@@ -28,3 +28,10 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-06] learn | Sweep digest and diary entry
 - `learnings/digests/2026-12-06-sweep.md`, `digests.md` row, diary entry, `learnings/campus/campus.md` additions.
+
+## [2026-12-06] decision | Tech-adjacent communities are in scope
+- New `decisions.md` (Zoe's curator decision log). First entry: communities adjacent to tech, such as those for professional women in general, are in scope.
+- Scope lines updated in `CLAUDE.md`, `README.md`, and `.claude/commands/scout.md`. No new vocabulary values added.
+
+## [2026-12-06] add | com-0003 Monday Girl (unverified)
+- Filed `registry/communities/com-0003-monday-girl.md` from the official homepage and terms, opened by hand only. Removed from `registry/candidates.md`; terms flag kept and linked to the record.

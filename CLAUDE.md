@@ -21,7 +21,7 @@ If you can't tell which one you're talking to, treat them as a visitor until the
 
 ## Scope
 
-- **Sector:** tech and STEM first. The schema leaves room for other sectors later (`sector` in the vocabulary), but don't add them until Zoe expands the scope.
+- **Sector:** tech, STEM and tech-adjacent communities. The schema leaves room for other sectors later (`sector` in the vocabulary), but don't add them until Zoe expands the scope.
 - **What counts as a community:** organizations, networks, associations and their chapters that are entities of their own: nonprofits, charities, social enterprises, companies whose product is the community, professional associations. A chapter of a national org gets its own record with `parent_id`.
 - **Not a community record:** company ERGs, informal meetup groups and online-only groups with no organization behind them, and standalone conferences. A conference run by a community is an **event** of that community.
 - **Regions:** three provinces, researched together: Alberta (`CA-AB`), Ontario (`CA-ON`) and British Columbia (`CA-BC`) (Zoe, 6 December 2026). The US comes later. Research in that order unless Zoe says otherwise.

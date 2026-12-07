@@ -6,7 +6,7 @@ A public registry of communities women can join, built on one idea: **visibility
 
 Every community gets the facts (who it's for, where, what it costs, what you get) and the spill: the full download from a best friend who's checked. Which resources are real and which are just on the website, what events they've actually held, and what members say in public.
 
-Starting with tech and STEM communities in Alberta, Ontario and British Columbia, then the US.
+Starting with tech, STEM and tech-adjacent communities in Alberta, Ontario and British Columbia, then the US.
 
 Curated by **Zoe Lavena**.
 
