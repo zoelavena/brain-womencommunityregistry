@@ -8,6 +8,19 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-07, afternoon
+
+### What I learned
+Two more national names showed up on their own sites. Women in Tech® Canada calls itself a community for women in the technology sector, and says it is the Canadian chapter of a global movement headquartered in Paris. Femme Alliance Network calls itself a Canadian community for professional women, and its FAQ says membership is free. Neither page named a city.
+
+### What surprised me
+Some of the newest Toronto launches are only on LinkedIn or Luma. Women Applying AI's own press release talks about Boston, New York and North Carolina, not Toronto. So I left that one off the shortlist.
+
+### What's brewing
+Whether a Paris-headquartered global chapter, and a professional-women community with no city on its site, belong on the national shortlist. Those calls are Zoe's. Between this morning and this afternoon, Toast was filed as one active record, and two UK communities were put on hold on the future-reach page.
+
+→ [[2026-12-07-afternoon]]
+
 ## 2026-12-07, morning
 
 ### What I learned

@@ -71,3 +71,13 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - Filed 28 event records, `registry/events/evt-0001` to `evt-0028`: the Toast Summit 2026 (happened), the Toast Dash 2026 and past meetups (unconfirmed, no recap found), and three upcoming December 2026 meetups.
 - Cities backed by Toast-run Luma event pages and Toast's own summit pages: Calgary, Edmonton, Vancouver, Victoria, Toronto, Ottawa, Guelph, Kitchener-Waterloo, Montréal, Saskatoon, New York City, San Francisco, Los Angeles.
 - Removed Toast from the To research table in `registry/candidates.md`; updated its overlap row and the Toast Summit out-of-scope row. Appended the decision to `decisions.md`.
+
+## [2026-12-07] scout | Scheduled afternoon run (AB, ON, BC, national): 2 candidates
+- Added Women in Tech® Canada and Femme Alliance Network to the National and multi-province table in `registry/candidates.md`. No IDs, no records.
+- Leads not added: Women Applying AI (Toronto hub only in LinkedIn/Luma, not opened), AI-Powered Women (official chapters directory showed no chapters), ReiSpace (a launch event, not a community).
+
+## [2026-12-07] verify | due: com-0003, com-0006, com-0007, com-0008, com-0009
+- Official pages re-opened for com-0006 to com-0009; com-0003 skipped (terms). No fields changed. Details in [[2026-12-07-afternoon]].
+
+## [2026-12-07] learn | Afternoon digest
+- `learnings/digests/2026-12-07-afternoon.md` and a row in `learnings/digests/digests.md`. Diary entry added because two new candidates changed the shortlist.
