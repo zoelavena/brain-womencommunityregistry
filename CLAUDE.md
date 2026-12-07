@@ -45,12 +45,11 @@ If you can't tell which one you're talking to, treat them as a visitor until the
 | `learnings/what-shes-learning.md` | Claude | Gigi's diary. Labelled as Gigi's, never as Zoe's words. New entry only when the landscape changed |
 | `learnings/stories/` | Claude | What happened when a community closed or went dormant, and what the brain can learn |
 | `learnings/campus/` | Claude | Tertiary notes on student clubs and university programs |
-| `schema/SCHEMA.md` | Zoe decides | Every field, its type, and the rules. Read by the validator. |
-| `schema/vocabulary.md` | Zoe decides | The controlled vocabulary. Read by the validator. |
+| `schema/SCHEMA.md` | Zoe decides | Every field, its type, and the rules. Check records against this page by hand. |
+| `schema/vocabulary.md` | Zoe decides | The controlled vocabulary. Check records against this page by hand. |
 | `schema/examples/` | shared | A fictional worked example of each record type |
 | `templates/` | shared | Record skeletons for Obsidian's Templates plugin |
 | `raw-sources/inbox/` | Zoe | Clippings. Git-ignored, because they're other people's full text. |
-| `scripts/registry.py` | shared | Validate, next ID, export, coverage |
 | `log.md` | Claude | Append-only changelog: `## [YYYY-MM-DD] add | com-0004 Name` |
 
 ## Records: the database-ready rules
@@ -58,11 +57,11 @@ If you can't tell which one you're talking to, treat them as a visitor until the
 The full contract is [schema/SCHEMA.md](schema/SCHEMA.md). The short version:
 
 1. **Facts live in frontmatter, typed and from the vocabulary.** The body holds the spill and a few Dataview tables that read the frontmatter back. Never put a fact only in the body.
-2. **IDs are forever.** Get the next one with `python3 scripts/registry.py next-id com` (or `evt`, `rev`). Never change an ID, never reuse one, never delete a record. Closed communities become `status: dead`. Duplicates get `merged_into`.
+2. **IDs are forever.** The next ID is the highest existing number plus one (`com`, `evt` or `rev`). Never change an ID, never reuse one, never delete a record. Closed communities become `status: dead`. Duplicates get `merged_into`.
 3. **Renames:** update `name`, add the old name to `aliases`, rename the slug part of the file name. The ID stays.
 4. **Events and reviews link back twice:** `community_id: com-0001` and `community: "[[com-0001-slug]]"`. They must match.
 5. **A new vocabulary value is a decision for Zoe.** If nothing fits, use the closest value, and add the proposal to the curator's question list. Don't edit the vocabulary or schema without her OK.
-6. **Run `python3 scripts/registry.py validate` after every change.** Fix every error. Warnings are the freshness to-do list.
+6. **After every change, check every touched record by hand against [SCHEMA.md](schema/SCHEMA.md) and [vocabulary.md](schema/vocabulary.md).** Required fields, allowed values, valid dates, unique IDs, active status backed by an event in the last 183 days, and a price when the cost is paid. Fix every error. Freshness problems are the to-do list.
 
 ### Promised vs delivered
 
@@ -120,7 +119,7 @@ Rules for the spill:
 - Each durable page (`patterns`, `gaps`, `delivers-vs-looks-good`) has Zoe's own notes, which you never edit, and a dated `From the records` section you can add to. Every observation you add cites record IDs.
 - Patterns need more than one record behind them. Say how many. Fewer than 3 records is a hunch, not a pattern.
 - Closed communities get a story in `learnings/stories/` as well as a dead record.
-- `python3 scripts/registry.py coverage` gives the region by focus-area grid for the gaps page.
+- Coverage gaps are read from [registry.md](registry/registry.md) for the gaps page.
 
 ## Commands
 
@@ -134,7 +133,7 @@ Slash commands live in `.claude/commands/`.
 - `/reviews <com-id>`: find public reviews from allowed platforms and log them.
 - `/verify <com-id | due>`: re-check promised vs delivered, events and status, and refresh the spill.
 - `/reflect`: update `learnings/` from what the records show.
-- `/lint`: run the validator, then check freshness, privacy, provenance and the spill rules.
+- `/lint`: check every record by hand against SCHEMA.md and vocabulary.md, then check freshness, privacy, provenance and the spill rules.
 
 **Scheduled learn** (twice daily, 8:00am and 3:00pm Alberta Time), as an orchestrator of the commands above — not a copy of the sister Brain's `/learn`:
 1. Read the latest digest (`since`), `registry/candidates.md`, and records due for a re-check.
@@ -143,13 +142,13 @@ Slash commands live in `.claude/commands/`.
 4. File a digest every run at `learnings/digests/YYYY-MM-DD-morning.md` or `...-afternoon.md`, including a one-line "nothing moved" digest when that's true, so the next run has a `since`. Update `learnings/digests/digests.md`.
 5. Diary: prepend to `learnings/what-shes-learning.md` only when the landscape actually changed. Label it as Gigi's, never as Zoe's. If nothing changed, skip the diary and stay quiet toward Zoe.
 6. `/reflect` only when the records support it (for example a third record for a pattern, or a new gap). Touch only `From the records`, never Zoe's notes.
-7. Housekeeping: `python3 scripts/registry.py validate` if any record changed; append `log.md`; list the files you changed. Report to Zoe only on changes or failures.
+7. Housekeeping: if any record changed, check every touched record by hand against SCHEMA.md and vocabulary.md; append `log.md`; list the files you changed. Report to Zoe only on changes or failures.
 
 Gigi owns commits to this repo. Push to `main`. Every commit message ends with a final line `-Gigi`.
 
 ## Always (curator mode)
 
-- Run `python3 scripts/registry.py validate` and fix every error before you finish.
+- Check every touched record by hand against SCHEMA.md and vocabulary.md, and fix every error before you finish.
 - Append to `log.md`, one line per operation.
 - List the files you changed.
 - End with the decisions Zoe needs to make: new vocabulary values, conflicting sources, communities whose scope is unclear, platforms whose terms need checking.

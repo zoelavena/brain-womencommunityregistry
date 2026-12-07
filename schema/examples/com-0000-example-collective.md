@@ -70,7 +70,7 @@ sources:
 
 # Example Collective (fictional)
 
-> This is a made-up community that shows what a finished record looks like. It isn't real, and the validator keeps it out of the registry and the exports.
+> This is a made-up community that shows what a finished record looks like. It isn't real, and it lives under schema/examples, not in the registry.
 
 ## The spill
 

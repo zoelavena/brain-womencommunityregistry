@@ -5,10 +5,10 @@ status: proposed
 
 # Controlled vocabulary
 
-**Status: proposed, v0.1. This is yours to shape.** Rename, merge, cut or add values, and the validator follows whatever this page says.
+**Status: proposed, v0.1. This is yours to shape.** Rename, merge, cut or add values, and a hand-check follows whatever this page says.
 
 How it works:
-- Every categorical field in [[SCHEMA]] draws its values from one list below. A value that isn't here fails validation, so values can't drift (`mentorship` vs `Mentoring` vs `mentor-program`).
+- Every categorical field in [[SCHEMA]] draws its values from one list below. A value that isn't here doesn't belong in a record, so values can't drift (`mentorship` vs `Mentoring` vs `mentor-program`).
 - Values are lowercase kebab-case slugs (except ISO codes and currencies). The text after each one is its definition: what it means, so two people would pick the same value.
 - **Add a value here first, then use it.** Renaming a value later means updating every record that uses it, so try to settle names early.
 - There's no free-form `tags` field on purpose. Every way you'd want to filter (offers, focus, region, audience, cost) is a typed field with its own list, which is what becomes a lookup table later.

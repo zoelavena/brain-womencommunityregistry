@@ -52,3 +52,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-06] decision | British Columbia added to the schema rollout order
 - Appended to `decisions.md`. `schema/SCHEMA.md` `rollout` is now `[CA-AB, CA-ON, CA-BC, US]`.
+
+## [2026-12-06] decision | The brain stays pure Markdown
+- Appended to `decisions.md`. Removed `scripts/registry.py`. Records are checked by hand against SCHEMA.md and vocabulary.md. Docs, commands, templates and `.gitignore` updated to match.

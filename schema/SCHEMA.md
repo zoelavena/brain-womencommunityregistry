@@ -4,18 +4,18 @@ type: doc
 
 # Schema
 
-This is the contract between the registry today (markdown files in Obsidian) and the registry later (a database). Every record's frontmatter follows it, and `scripts/registry.py validate` enforces it. The ```yaml blocks below are read by that script, so **editing this page changes the rules**.
+This is the contract between the registry today (markdown files in Obsidian) and the registry later (a database). Every record's frontmatter follows it. Check every touched record by hand against this page and [[vocabulary]]. The ```yaml blocks below are the rules, so **editing this page changes the rules**.
 
-When the registry moves to a database, each table here becomes a table there, each field becomes a column, and each `list<object>` becomes a child table keyed by its parent's ID. `python3 scripts/registry.py export` already writes them that way (`exports/*.jsonl`).
+When the registry moves to a database, each table here becomes a table there, each field becomes a column, and each `list<object>` becomes a child table keyed by its parent's ID.
 
 Categorical values come from [[vocabulary]]. Add a value there before using it in a record.
 
 ## Ground rules
 
-- **IDs never change and are never reused.** `com-0001`, `evt-0001`, `rev-0001`. Get the next one with `python3 scripts/registry.py next-id com`. A rename changes `name` and the slug in the file name, never the `id`.
+- **IDs never change and are never reused.** `com-0001`, `evt-0001`, `rev-0001`. The next ID is the highest existing number plus one. A rename changes `name` and the slug in the file name, never the `id`.
 - **File name** is `<id>-<slug>.md`, for example `com-0007-chic-geek.md`. The slug is lowercase kebab-case and may change on a rename. Obsidian updates the links.
 - **Never delete a record.** A community that folds becomes `status: dead`. A duplicate gets `merged_into` the record that keeps going. Both stay, so links and history don't break.
-- **Events and reviews link back two ways that must agree:** `community_id` (the database key) and `community` (the Obsidian link, so backlinks work). The validator checks they point at the same record.
+- **Events and reviews link back two ways that must agree:** `community_id` (the database key) and `community` (the Obsidian link, so backlinks work). Check they point at the same record.
 - **No people.** There is no field for a person's name, handle, email or photo, on purpose. Communities are recorded, individuals aren't.
 - **Plain YAML only:** one value per line, `YYYY-MM-DD` dates, quotes around anything containing `: ` or a wikilink, no multi-line strings. Empty optional fields can be left blank or removed.
 

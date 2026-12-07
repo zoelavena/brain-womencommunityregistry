@@ -1,5 +1,5 @@
 ---
-id:                       # python3 scripts/registry.py next-id com
+id:                       # next ID is the highest existing com number plus one
 type: community
 name:
 aliases: []

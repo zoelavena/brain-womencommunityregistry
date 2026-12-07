@@ -1,5 +1,5 @@
 ---
-id:                       # python3 scripts/registry.py next-id rev
+id:                       # next ID is the highest existing rev number plus one
 type: review
 community_id:
 community: "[[]]"

@@ -13,7 +13,7 @@ Rollout order: Alberta, then Ontario, then the US.
 <!-- Yours. Claude never edits this section. -->
 
 ## Coverage
-<!-- /reflect pastes the latest output of `python3 scripts/registry.py coverage` here, with its date. -->
+<!-- /reflect pastes the coverage gaps read from registry.md here, with its date. -->
 
 *No records yet.*
 

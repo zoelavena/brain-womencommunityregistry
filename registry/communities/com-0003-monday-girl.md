@@ -101,7 +101,7 @@ It's a company (Monday Girl Ltd., from their terms), and joining is paid and by 
 
 What they say you get: invites to exclusive meetups in flagship cities, including Toronto, Vancouver, Calgary, New York City, San Francisco and Chicago; a digital community and group chat; virtual workshops; mentor office hours; coaching; and a resource library with templates and a large video archive. There's also a member discount on summit tickets. All of that sits behind membership, so I couldn't check any of it from the outside, and I didn't open a public events page.
 
-I filed the status as unverified. The official site was live and openly taking membership applications, with current prices and present-tense meetup invites, but I didn't see a dated event from the last six months, and the validator wants that kind of activity before calling a community active.
+I filed the status as unverified. The official site was live and openly taking membership applications, with current prices and present-tense meetup invites, but I didn't see a dated event from the last six months, and an active status needs a dated event in the last 183 days.
 
 One more thing: their terms ban bots and scrapers. Anyone updating this record should only read a page or two the way a person would, never with a script.
 

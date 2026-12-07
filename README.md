@@ -57,9 +57,5 @@ Know a community that belongs here, run one and spotted something wrong, or want
 ## For the curator
 
 - Rules, voice and privacy: [CLAUDE.md](CLAUDE.md). The record contract: [schema/SCHEMA.md](schema/SCHEMA.md) and [schema/vocabulary.md](schema/vocabulary.md).
-- Commands: `/scout`, `/add`, `/reviews`, `/verify`, `/reflect`, `/lint`, `/ask`. The scheduled learn (8:00am and 3:00pm Alberta Time) maps to `/scout` (candidates only), `/verify due`, a digest every run, a diary entry only when something changed, and `/reflect` only with evidence. Then validate and log.
-- The tool (Python 3.9+, no installs):
-  - `python3 scripts/registry.py validate` checks every record against the schema
-  - `python3 scripts/registry.py next-id com` gives the next ID (`evt`, `rev` too)
-  - `python3 scripts/registry.py export` writes one JSONL file per future database table to `exports/`
-  - `python3 scripts/registry.py coverage` shows the region by focus-area grid for spotting gaps
+- Commands: `/scout`, `/add`, `/reviews`, `/verify`, `/reflect`, `/lint`, `/ask`. The scheduled learn (8:00am and 3:00pm Alberta Time) maps to `/scout` (candidates only), `/verify due`, a digest every run, a diary entry only when something changed, and `/reflect` only with evidence. Then check the records by hand and log.
+- Check every touched record by hand against [schema/SCHEMA.md](schema/SCHEMA.md) and [schema/vocabulary.md](schema/vocabulary.md): required fields, allowed values, valid dates, unique IDs, active status backed by an event in the last 183 days, and a price when the cost is paid. The next ID is the highest existing number plus one. Coverage gaps are read from [registry/registry.md](registry/registry.md).

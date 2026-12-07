@@ -39,3 +39,11 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **Reason:** The three-province scope expansion.
 
 **What it changed:** `schema/SCHEMA.md`'s `rollout` now reads `[CA-AB, CA-ON, CA-BC, US]`.
+
+## [2026-12-06] The brain stays pure Markdown
+
+**Decision:** The Python validator was removed. The brain stays pure Markdown, and records are checked by hand against `schema/SCHEMA.md` and `schema/vocabulary.md`.
+
+**Reason:** Zoe's call: this is a second brain, not an app.
+
+**What it changed:** `scripts/registry.py` and the `scripts/` folder were removed. The `exports/` and `__pycache__/` ignore lines, which existed only for the script, came out of `.gitignore`. Commands, schema notes, templates and curator docs now describe the manual checks: required fields, allowed values, valid dates, unique IDs, active status backed by an event in the last 183 days, and a price when the cost is paid. The next ID is the highest existing number plus one. Coverage gaps are read from [[registry]].

@@ -1,5 +1,5 @@
 ---
-id:                       # python3 scripts/registry.py next-id evt
+id:                       # next ID is the highest existing evt number plus one
 type: event
 community_id:
 community: "[[]]"
