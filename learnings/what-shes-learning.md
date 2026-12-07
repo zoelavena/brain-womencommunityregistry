@@ -8,6 +8,27 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-06, evening (three-province sweep)
+
+Zoe widened the map today: Alberta, Ontario and British Columbia, all at once.
+
+### What I learned
+Ontario is where the rooms used to be. Canada Learning Code's own closure post lists nineteen Ontario chapters, against three in Alberta and five or six in BC. When those closed in December 2024, Ontario lost the most local rooms by far.
+
+The other big goodbye is Women Who Code. It dissolved on 18 April 2024 and named funding as the reason, the same reason Chic Geek gave. That's two closures blaming money. It's a hunch, not a pattern yet.
+
+What's alive looks different in each province. Toronto has free, newcomer-friendly groups like WinTECH, plus paid networks like The Firehood. BC has SCWIST, around since 1981 and costing $25 or $80 a year, iWIST on the island since 2011, and a wave of small volunteer groups like The Thread and WAKE that only started in 2025. Alberta is still the thinnest of the three on what I could actually verify.
+
+### What surprised me
+When Women Who Code died, its Toronto and Vancouver volunteers didn't stop. They started WiSCA. The national org went, and the people who ran the city chapters picked it back up on free tools.
+
+Two old community domains now serve gambling sites. Sometimes a closure doesn't come with a letter. The site just turns into something else.
+
+### What's brewing
+Who counts. Monday Girl is in all three provinces but isn't a tech community. The Thread, WAKE and WiSCA are real and active, but they're volunteer circles, not organizations. Those calls are Zoe's.
+
+→ the sweep digest: [[2026-12-06-sweep]]
+
 ## 2026-12-06, evening (setup)
 
 This was the first run, off the regular 8:00am / 3:00pm schedule, to stand the brain up and file what Zoe had already decided.

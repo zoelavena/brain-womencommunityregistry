@@ -16,3 +16,15 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-06] learn | First digest (setup/evening) and first diary entry
 - `learnings/digests/2026-12-06-evening.md` and a diary entry in `learnings/what-shes-learning.md`. Off-schedule setup run, not the regular morning/afternoon slot.
+
+## [2026-12-06] docs | Scope widened to three provinces: Alberta, Ontario, British Columbia
+- CLAUDE.md regions line, README.md scope line, `.claude/commands/scout.md` rollout line, and the `registry/candidates.md` header. US stays later. `schema/SCHEMA.md` `rollout` rule left for Zoe.
+
+## [2026-12-06] scout | Three-province sweep (AB, ON, BC): 26 primary, 5 campus, 4 closed noted
+- `registry/candidates.md` reorganized by province, with a national section, an overlap table and a Terms flags section. Existing Alberta rows kept; retry notes added.
+
+## [2026-12-06] add | com-0002 Women Who Code (dead) and story page
+- Filed `registry/communities/com-0002-women-who-code.md` from the official closing post. `who_can_join` is the closest value, flagged. Story: `learnings/stories/women-who-code.md`. The CLC chapters story now lists Ontario and BC chapters too.
+
+## [2026-12-06] learn | Sweep digest and diary entry
+- `learnings/digests/2026-12-06-sweep.md`, `digests.md` row, diary entry, `learnings/campus/campus.md` additions.

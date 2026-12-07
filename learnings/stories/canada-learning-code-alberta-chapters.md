@@ -4,7 +4,7 @@ status: dead
 updated: 2026-12-06
 ---
 
-# Canada Learning Code's Alberta chapters
+# Canada Learning Code's Alberta chapters (and Ontario and BC, added in the 2026-12-06 sweep)
 
 This is Gigi's read of the official announcement, not Zoe's words. No chapter records have been filed. The schema can represent chapters (`parent_id` on a community record), but there were not enough official, chapter-level pages and facts to file Calgary, Edmonton or Red Deer as their own records. Noted here and on [[candidates]] for Zoe.
 
@@ -27,6 +27,15 @@ The national organization is still operating. On 2026-12-06 its site described C
 A national org can close the local rooms and keep a national, mostly online membership. Alberta women who used to have a chapter now have a different offer: paid, application-based, virtual, next intake in Fall 2026. That's a change in format and cost, not just a change of address.
 
 Whether Career Collective belongs in the primary registry (women-focused, open to all, still active nationally, with Alberta listed only as a newsletter city) is a question for Zoe, already on the candidates list.
+
+## Ontario and British Columbia chapters too (2026-12-06 sweep)
+
+The same announcement, opened again for the three-province sweep, lists chapters in Ontario and BC among those "Active chapters since 2012." It also says the first chapter-led workshop ran "in Vancouver, BC" more than ten years ago.
+
+- Ontario: Barrie, Belleville, Cornwall, Durham, Guelph, Hamilton, Kingston, Kitchener Waterloo, London, Markham, Milton, Mississauga, Niagara, Ottawa, Peterborough, Sudbury, Thunder Bay, Toronto, Windsor.
+- British Columbia: Kamloops, Kelowna, Nelson, Vancouver, Victoria. There is also a "CVI Chapter"; what CVI stands for isn't on the page.
+
+So Ontario had the most chapters of the three provinces, by far. Still no chapter records filed, for the same reason as Alberta: no chapter-level pages were opened. This page keeps its old file name so existing links don't break.
 
 ## Still checking
 - Individual official pages or leftover chapter URLs for Calgary, Edmonton and Red Deer were not opened; that's why chapter records were not filed.

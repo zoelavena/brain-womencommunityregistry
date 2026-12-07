@@ -12,3 +12,12 @@ Student clubs and university programs for women in tech and STEM. This is side r
 - [WiSER](https://wiseredmonton.com/) — **Borderline.** A WISEST sub-community, founded 2008, for graduate students and early-career professionals (academia, government and industry). Events are open to everyone unless an event says otherwise. Could belong in the primary registry if Zoe decides the early-career professional side is the main thing.
 - [UA-WiSE](https://www.uawise.com/) — U of A undergraduate student group. Official URL comes from the WISEST networks page. The UA-WiSE site itself returned 403 on 2026-12-06, so most facts are unverified.
 - [WISE UCalgary](https://www.uofcwise.com/) — University of Calgary student organization. The official site did not return a readable page on 2026-12-06 (JavaScript redirect only), so facts are unverified.
+
+### Added in the 2026-12-06 three-province sweep
+
+- [WiCS, University of Waterloo](https://uwaterloo.ca/women-in-computer-science/) — Ontario. University program site with WiCS Con 2026, orientation, an undergrad research program, and Technovation Girls Waterloo for youth. Who can join and cost unverified.
+- UofT WiCS — Ontario. The URL found (uoftwics.netlify.app) returned 404, so nothing is verified.
+- [UBC WiCS](https://www.ubcwics.com/) — BC. The site rendered only its title, so nothing is verified beyond the name.
+- SFU WiCS — BC. Named in a search summary only.
+- [WWEST](https://wwest.mech.ubc.ca/) — BC. The UBC site is labelled 2010–2015, with final reporting: an NSERC chair program for that term, not a club. Whether it carries on at UBC Okanagan is unverified.
+
