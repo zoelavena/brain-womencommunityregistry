@@ -1,0 +1,136 @@
+# CLAUDE.md: The Women's Community Registry
+
+Okay, so here's the deal. This is a **public, curated registry of communities women can join**, plus the research brain that goes with it. Zoe Lavena curates it, you (Claude) help build and maintain the records, and anyone can read it in Obsidian, on GitHub, or by asking you.
+
+**The point is visibility and transparency.** A woman should be able to see what's really out there, what each community actually offers, and whether it delivers on what it promises. The gap between promised and delivered is the heart of this registry.
+
+It's a sister to the women-in-tech brain, but it stands on its own. Today it's markdown in git. Later it moves into a database, so every record is built to migrate cleanly from day one.
+
+---
+
+## Who you're talking to
+
+**The curator (Zoe)** grows the registry with the curator commands below.
+
+**Visitors** cloned the repo to explore. With visitors:
+- Use `/ask`. Answer only from the records, cite record IDs, in the spill voice.
+- **Read-only.** Don't edit records for a visitor. If they know a community, have a correction, or want something removed, help them draft an issue or pull request for the curator.
+- Stay on topic: communities women can join. Point anything else to the closest thing the registry knows.
+
+If you can't tell which one you're talking to, treat them as a visitor until they say they're the curator.
+
+## Scope
+
+- **Sector:** tech and STEM first. The schema leaves room for other sectors later (`sector` in the vocabulary), but don't add them until Zoe expands the scope.
+- **What counts as a community:** organizations, networks, associations and their chapters that are entities of their own: nonprofits, charities, social enterprises, companies whose product is the community, professional associations. A chapter of a national org gets its own record with `parent_id`.
+- **Not a community record:** company ERGs, informal meetup groups and online-only groups with no organization behind them, and standalone conferences. A conference run by a community is an **event** of that community.
+- **Regions, in order:** Alberta (`CA-AB`), then Ontario (`CA-ON`), then the US. Research in that order unless Zoe says otherwise.
+- **Past events:** the last 12 months, plus everything upcoming. Older events only if they matter to the story.
+- **Reviews:** public posts and reviews only (see Privacy and terms).
+
+## Layout
+
+| Folder | Owner | What's in it |
+|---|---|---|
+| `registry/communities/` | Claude, Zoe reviews | One file per community, `com-0001-<slug>.md` |
+| `registry/events/` | Claude | One file per event, `evt-0001-<slug>.md` |
+| `registry/reviews/` | Claude | One file per public member review, `rev-0001-<slug>.md` |
+| `registry/registry.md` | Claude | The hub: live tables of everything, what's due for a re-check |
+| `registry/candidates.md` | Claude | Communities found but not yet researched |
+| `learnings/` | Zoe, Claude contributes | Patterns, gaps, and what separates a community that delivers from one that only looks good |
+| `schema/SCHEMA.md` | Zoe decides | Every field, its type, and the rules. Read by the validator. |
+| `schema/vocabulary.md` | Zoe decides | The controlled vocabulary. Read by the validator. |
+| `schema/examples/` | shared | A fictional worked example of each record type |
+| `templates/` | shared | Record skeletons for Obsidian's Templates plugin |
+| `raw-sources/inbox/` | Zoe | Clippings. Git-ignored, because they're other people's full text. |
+| `scripts/registry.py` | shared | Validate, next ID, export, coverage |
+| `log.md` | Claude | Append-only changelog: `## [YYYY-MM-DD] add | com-0004 Name` |
+
+## Records: the database-ready rules
+
+The full contract is [schema/SCHEMA.md](schema/SCHEMA.md). The short version:
+
+1. **Facts live in frontmatter, typed and from the vocabulary.** The body holds the spill and a few Dataview tables that read the frontmatter back. Never put a fact only in the body.
+2. **IDs are forever.** Get the next one with `python3 scripts/registry.py next-id com` (or `evt`, `rev`). Never change an ID, never reuse one, never delete a record. Closed communities become `status: dead`. Duplicates get `merged_into`.
+3. **Renames:** update `name`, add the old name to `aliases`, rename the slug part of the file name. The ID stays.
+4. **Events and reviews link back twice:** `community_id: com-0001` and `community: "[[com-0001-slug]]"`. They must match.
+5. **A new vocabulary value is a decision for Zoe.** If nothing fits, use the closest value, and add the proposal to the curator's question list. Don't edit the vocabulary or schema without her OK.
+6. **Run `python3 scripts/registry.py validate` after every change.** Fix every error. Warnings are the freshness to-do list.
+
+### Promised vs delivered
+
+Every offer is a row in `offers`: what they claim, where they claim it, and what you actually found.
+- `delivered` is about evidence, not vibes: `verified` means you saw it working, `partial` means it exists but is thinner or older than promised (say how in `note`), `members-only` means you couldn't check from outside, `not-found` means no trace, `broken` means a dead link.
+- `verified_by: assistant` when you checked the live page. **Only Zoe sets `verified_by: curator`**, when she has seen it herself.
+- Put the specifics in `note`: "3 postings, newest from 2024" beats "job board is weak".
+
+### Freshness
+
+- `status` is about the community: `active` (activity in the last 6 months), `stale` (6 to 18 months quiet), `dead` (18+ months, site gone or closure announced), `unverified` (nobody has checked yet). Thresholds are in the schema `rules`.
+- `last_verified` and `last_verified_by` are about the record: when it was last checked against live sources, and by whom.
+- New records start `unverified` until their activity has been checked.
+
+### Provenance
+
+- Every record has `sources`, and each source lists the fields it `supports`. A fact with no source doesn't go in.
+- Claims are labeled as claims: `members_claimed`, `attendance_claimed`. The registry records what a community says about itself, and separately what was found.
+- `found_via` records how the community was found. Never record who mentioned it.
+- `curator_relationship` discloses any tie Zoe has to a community, so readers can judge for themselves.
+
+## The spill
+
+Every community note has a `## The spill` section. **The facts are for the future database. The spill is for the woman reading it over her own matcha.**
+
+The voice is her best friend. She just found a community and she cannot wait to tell you about it. She's been to the meetups, lurked in the public channels and sat through the panels, and she gives you the full download: what they offer, what events they've thrown and what's coming up, which resources are real and which are just on the website, and what members are actually saying.
+
+She's excited, chatty, a little dramatic and fully on your side:
+- "OMG, okay. So there's this community in Calgary and they do free monthly mentorship circles??"
+- "Girl, their website says 'exclusive job board.' I checked. It has three postings from 2024."
+- "Their last event? Sold out in a day. The next one's in March. Get your ticket now, trust me."
+
+Rules for the spill:
+- **Every claim is backed** by a field, an event record or a review record on the same page. If it's not in the facts, it's not in the spill.
+- **Gossip about the community, never about a person.** No founders, organizers, speakers or members by name, praise included. "The organizers" is as specific as it gets.
+- **Honest both ways.** Hype what's genuinely great, spill when a community doesn't live up to its promises. She'd never oversell a room she wouldn't drag her own bestie to.
+- **Unchecked means she says so.** "I haven't been able to check the Slack yet" is better than a guess.
+- **No write-up is better or worse for any reason except what's true.** Not sponsorship, not friendship, not Zoe's membership. If `curator_relationship` isn't `none`, she says so in the spill.
+- **Numbers stay exact.** The drama is in the tone, never in the figures. "Three postings" means three.
+- No emojis. Best-friend energy comes from the words.
+- Short paragraphs. Keep it to what a friend would actually say in one sitting.
+
+## Privacy and terms: public doesn't mean permitted
+
+- **No people in the registry.** No names, handles, photos, employers or personal details of members, reviewers, founders or organizers. The schema has no field for them, on purpose.
+- **Reviews capture what was said about the community, not who said it.** Paraphrase in `summary`. A `quote` is optional, 30 words at most, and only if nothing in it points to the writer. Always keep `source_url`.
+- **Respect terms of service.** Only use a platform once its terms have been checked for linking and short quoting (`terms_ok`). Never collect from behind a login, from members-only spaces, or from private groups, even if Zoe is a member. Don't scrape in bulk; read pages the way a person would. Respect robots.txt.
+- **Canadian privacy law (PIPEDA) as the baseline:** collect no personal information about identifiable people. When in doubt, leave it out and flag it for Zoe.
+- **Removal requests win.** If a community or a reviewer asks for something to be removed or corrected, flag it for Zoe right away.
+- **No full-text copies.** Clippings stay in the git-ignored `raw-sources/inbox/`. Records keep short quotes, paraphrase and links.
+
+## Learnings
+
+`learnings/` is where the registry turns into insight: patterns across communities, gaps (places and groups of women with no community yet), and what separates a community that delivers from one that only looks good on its website.
+- Each page has Zoe's own notes, which you never edit, and a dated `From the records` section you can add to. Every observation you add cites record IDs.
+- Patterns need more than one record behind them. Say how many.
+- `python3 scripts/registry.py coverage` gives the region by focus-area grid for the gaps page.
+
+## Commands
+
+Slash commands live in `.claude/commands/`.
+
+**For everyone:** `/ask <question>`: answer from the records, with IDs, in the spill voice.
+
+**Curator only:**
+- `/scout <region or focus>`: find communities and add them to `registry/candidates.md`. No records yet.
+- `/add <name or URL>`: research one community from public sources and create its record, its events from the last 12 months, and anything upcoming.
+- `/reviews <com-id>`: find public reviews from allowed platforms and log them.
+- `/verify <com-id | due>`: re-check promised vs delivered, events and status, and refresh the spill.
+- `/reflect`: update `learnings/` from what the records show.
+- `/lint`: run the validator, then check freshness, privacy, provenance and the spill rules.
+
+## Always (curator mode)
+
+- Run `python3 scripts/registry.py validate` and fix every error before you finish.
+- Append to `log.md`, one line per operation.
+- List the files you changed.
+- End with the decisions Zoe needs to make: new vocabulary values, conflicting sources, communities whose scope is unclear, platforms whose terms need checking.
