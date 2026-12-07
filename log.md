@@ -65,3 +65,9 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-07] decision | Future-reach page for out-of-region communities; UK entries on hold
 - Appended to `decisions.md`. Communities outside the current rollout go on `registry/future-reach.md`, documented and on hold. WeAreTheCity and WeAreTechWomen (United Kingdom) are the first entries.
 - Linked from `README.md`, `registry/registry.md`, `registry/candidates.md` and the `CLAUDE.md` file map. One scope line added in `CLAUDE.md`. Official homepages were opened and loaded; no other research, and nothing was filed as a candidate or record.
+
+## [2026-12-07] add | com-0010 Toast (active), with the Toast Institute folded in
+- Filed `registry/communities/com-0010-toast.md` as one record, per Zoe's decision the same day. `curator_relationship` left unset.
+- Filed 28 event records, `registry/events/evt-0001` to `evt-0028`: the Toast Summit 2026 (happened), the Toast Dash 2026 and past meetups (unconfirmed, no recap found), and three upcoming December 2026 meetups.
+- Cities backed by Toast-run Luma event pages and Toast's own summit pages: Calgary, Edmonton, Vancouver, Victoria, Toronto, Ottawa, Guelph, Kitchener-Waterloo, Montréal, Saskatoon, New York City, San Francisco, Los Angeles.
+- Removed Toast from the To research table in `registry/candidates.md`; updated its overlap row and the Toast Summit out-of-scope row. Appended the decision to `decisions.md`.

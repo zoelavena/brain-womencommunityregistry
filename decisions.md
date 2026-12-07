@@ -55,3 +55,11 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **Reason:** Zoe's call, after introducing Vanessa: "I introduced you to Vanessa, can you put on hold on her communities in the UK? Maybe we need a page for future communities we'll reach. I just want to make sure those are documented."
 
 **What it changed:** Added `registry/future-reach.md` with the two UK communities on hold. Linked it from `README.md`, `registry/registry.md`, `registry/candidates.md` and the `CLAUDE.md` file map. A short line in `CLAUDE.md` now says out-of-region communities go on this page as on hold. Nothing was added to [[candidates]] or filed as a record.
+
+## [2026-12-07] Toast filed as one record, with the Toast Institute folded in
+
+**Decision:** Toast is filed as one community record, [[com-0010-toast]], with the Toast Institute (a not-for-profit incorporated October 5, 2025) folded into the same record, not a separate one. The curator's personal connection to Toast is not part of the research, so `curator_relationship` is left unset. Toast's major cities were to be found precisely, with no ambiguity.
+
+**Reason:** Zoe's call on December 7, 2026: "Add Toast as one company, and then fold in Toast institute in it. My connection to them doesn't matter in the research. Find the major cities, I don't want ambiguity."
+
+**What it changed:** Toast moved from the National and multi-province table in [[candidates]] to [[com-0010-toast]], with 28 event records in `registry/events/` (evt-0001 to evt-0028). The Toast overlap row in [[candidates]] now names the cities, and the Toast Summit row under Out of scope points to its event record. The city list comes from Toast-run event pages on its Luma calendar, Toast Monthly Events (linked from the trytoast.ca footer), and Toast's own summit pages. No new vocabulary values were added.
