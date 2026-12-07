@@ -63,3 +63,11 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **Reason:** Zoe's call on December 7, 2026: "Add Toast as one company, and then fold in Toast institute in it. My connection to them doesn't matter in the research. Find the major cities, I don't want ambiguity."
 
 **What it changed:** Toast moved from the National and multi-province table in [[candidates]] to [[com-0010-toast]], with 28 event records in `registry/events/` (evt-0001 to evt-0028). The Toast overlap row in [[candidates]] now names the cities, and the Toast Summit row under Out of scope points to its event record. The city list comes from Toast-run event pages on its Luma calendar, Toast Monthly Events (linked from the trytoast.ca footer), and Toast's own summit pages. No new vocabulary values were added.
+
+## [2026-12-07] Research scope tightened to breadth first
+
+**Decision:** The curator's research focuses on breadth: learn every community in scope and what it offers, from one first-touch visit, and record it. Freshness (re-checking listed records, `/verify`, keeping status and events current) is out of the curator's scope for now. It will be a separate scope later, once the registry/catalogue exists. Listing, featuring or removing a community, and new tags or vocabulary, still need Zoe's say-so.
+
+**Reason:** Zoe's call on December 7, 2026: "I care more about that you know the community and that you know what they offer, just the first touch is fine. I don't need you to be responsible for the freshness, that'll be a separate scope that I need to solve for next time. Right now we want to focus on the breadth of the search. Because once we have a list it will be easy to do the freshness once we have a registry/catalogue."
+
+**What it changed:** Added a "Research focus: breadth first" line to the scope in `CLAUDE.md`, and changed the scheduled-learn steps there so each run scouts for new communities (no longer "changes to listed ones") and learns what they offer from a first touch, with no `/verify due` or re-check of listed records. Updated the matching scheduled-learn line under "For the curator" in `README.md`. Added a note at the top of `.claude/commands/verify.md` saying `/verify` is out of the curator's scope for now; the command itself is kept. Nothing in `schema/` was changed.

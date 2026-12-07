@@ -3,6 +3,8 @@ description: Re-check a community (or everything due) against live sources
 argument-hint: <com-id, or "due" for everything past its re-check date>
 ---
 
+> **Out of scope for now (Zoe, 7 December 2026).** `/verify` and freshness re-checks are not the curator's job right now. The research scope is breadth first: learn every community in scope and what it offers from a first touch. Freshness will be a separate scope later, once the catalogue exists. This command is kept for then.
+
 Re-check $ARGUMENTS, following CLAUDE.md. For "due", check every record by hand against SCHEMA.md and vocabulary.md and take every community with a freshness problem, oldest first.
 
 For each community:

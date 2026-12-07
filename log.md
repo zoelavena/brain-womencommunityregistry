@@ -81,3 +81,10 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-07] learn | Afternoon digest
 - `learnings/digests/2026-12-07-afternoon.md` and a row in `learnings/digests/digests.md`. Diary entry added because two new candidates changed the shortlist.
+
+## [2026-12-07] decision | Research scope tightened to breadth first
+- Appended to `decisions.md`. The curator's research is breadth first: learn every community in scope and what it offers from one first-touch visit, and record it. Freshness (re-checking listed records, `/verify`, keeping status and events current) is out of the curator's scope for now, and will be a separate scope later once the catalogue exists.
+- `CLAUDE.md`: added a "Research focus: breadth first" scope line; in the scheduled learn, step 1 no longer reads records due for a re-check, step 2 no longer says "changes to listed ones", and step 3 is now a first-touch step instead of `/verify due`.
+- `README.md`: the scheduled-learn line under "For the curator" now says breadth first, first touch, with no `/verify due`.
+- `.claude/commands/verify.md`: short note at the top saying `/verify` is out of the curator's scope for now. The command is kept.
+- `AGENTS.md`, `schema/` and text Zoe wrote were not changed. No records or candidates changed.
