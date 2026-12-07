@@ -74,7 +74,7 @@ Okay, this one hurts. Women Who Code was the big one: a global community for wom
 
 The numbers are theirs, from that same goodbye post: over 360,000 technologists in the community, more than 20 thousand community-led events, more than $3.5 million in scholarships, and more than 14,000 jobs shared. Program services stopped and upcoming events were cancelled the day they announced it.
 
-Here's the Canada part. Women Who Code had a Toronto chapter and a Vancouver chapter, and some of their old volunteers now run WiSCA (Women in Software & Computing Canada), which is on our candidates list. Whether there was a Calgary chapter, I haven't been able to check.
+Here's the Canada part. Women Who Code had a Toronto chapter and a Vancouver chapter, and some of their old volunteers now run WiSCA (Women in Software & Computing Canada), filed as [[com-0006-wisca]]. Whether there was a Calgary chapter, I haven't been able to check.
 
 I couldn't find a membership fee on the official page I opened, so cost is unverified, not free. And heads up on "who could join": I filed it as women-focused-open-to-all because the post talks about "technologists" and about "diverse women and historically excluded people," but the post never spells out the rule. Zoe should confirm that one.
 

@@ -4,7 +4,7 @@ type: doc
 
 # Campus (tertiary)
 
-Student clubs and university programs for women in tech and STEM. This is side research for the future, not the main registry. Candidates live in the **Campus (tertiary)** section of [[candidates]]. Don't give them a community ID until Zoe promotes one.
+Tertiary research has two parts. Student clubs and university programs for women in tech and STEM stay here as side notes; candidates live in the **Campus (tertiary)** section of [[candidates]], and they don't get a community ID until Zoe promotes one. Volunteer-run groups with no organization behind them are also tertiary (Zoe, 6 December 2026), but those are filed as records in `registry/communities/` and marked tertiary in the record body.
 
 ## On the list
 
@@ -20,4 +20,12 @@ Student clubs and university programs for women in tech and STEM. This is side r
 - [UBC WiCS](https://www.ubcwics.com/) — BC. The site rendered only its title, so nothing is verified beyond the name.
 - SFU WiCS — BC. Named in a search summary only.
 - [WWEST](https://wwest.mech.ubc.ca/) — BC. The UBC site is labelled 2010–2015, with final reporting: an NSERC chair program for that term, not a club. Whether it carries on at UBC Okanagan is unverified.
+
+## Volunteer-run groups (tertiary)
+
+Filed as records, not campus candidates, after Zoe's 2026-12-06 decision. See [[decisions]].
+
+- [[com-0004-the-thread]] — The Thread, Greater Vancouver. Grassroots, volunteer-led, launched May 2025. Status: active.
+- [[com-0005-wake-collective]] — WAKE Collective, Vancouver. Volunteer-led community of BIPOC women founders, innovators and leaders. Status: active.
+- [[com-0006-wisca]] — WiSCA (Women in Software & Computing Canada), Toronto and Vancouver. Started by legacy volunteers from Women Who Code. Status: unverified (events are on Luma, which was not opened).
 

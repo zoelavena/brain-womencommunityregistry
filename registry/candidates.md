@@ -8,7 +8,7 @@ Communities found but not yet researched. `/scout` adds rows here, `/add` turns 
 
 **Regions.** Three provinces, researched together: Alberta (`CA-AB`), Ontario (`CA-ON`) and British Columbia (`CA-BC`), plus national and multi-province groups. The US comes later.
 
-**Three tiers.** Primary (the main registry) is active professional women-in-tech communities — they go in **To research**. Secondary is closed or dormant communities: once Zoe agrees, they become `status: dead` records in `registry/communities/` plus a story in `learnings/stories/`; until then, note them below rather than mixing them into the living shortlist. Tertiary is student clubs and university programs, kept in **Campus (tertiary)** and in `learnings/campus/`, not the main focus.
+**Three tiers.** Primary (the main registry) is active professional women-in-tech communities — they go in **To research**. Secondary is closed or dormant communities: once Zoe agrees, they become `status: dead` records in `registry/communities/` plus a story in `learnings/stories/`; until then, note them below rather than mixing them into the living shortlist. Tertiary is volunteer-run groups with no organization behind them, plus student clubs and university programs. Volunteer-run groups are filed as records in `registry/communities/` and marked tertiary in the record body. Campus groups stay in **Campus (tertiary)** and in `learnings/campus/`, not the main focus.
 
 ## To research
 
@@ -48,10 +48,10 @@ Communities found but not yet researched. `/scout` adds rows here, `/add` turns 
 | VanWIT (Vancouver Women in Technology) | https://vanwit.ca/ | CA-BC | web-search | 2026-12-06 | U: the site failed to load (TLS error from the box; page reader returned 500). Search index describes a volunteer-led org since 2016 with mentorship and networking. Everything unverified. |
 | Women in Product — Vancouver chapter | https://womenpm.org/join-our-community/vancouver/ | CA-BC | web-search | 2026-12-06 | V: official chapter page exists, with sponsorship and newsletter info. U: events, cost, activity. Chapter leads named on the page; not recorded. |
 | WCT — British Columbia chapter | https://wct-fct.com/ | CA-BC | web-search | 2026-12-06 | V: named in the WCT homepage Regional Chapters list. U: no linked chapter page. |
-| The Thread | Women+Tech | https://threadwomentech.com/ | CA-BC | web-search | 2026-12-06 | V (homepage): "a grassroots, volunteer-led initiative" in Vancouver, launched during Web Summit in May 2025; curated meetups, mentor circles, workshops. Scope question: may be an informal meetup group with no organization behind it. |
-| WAKE Collective | https://wakecollective.ca/ | CA-BC | web-search | 2026-12-06 | V (homepage): "Vancouver-based. Volunteer-led. Allies welcome." Community of BIPOC women founders, innovators and leaders; founder sessions, meetups, an annual gathering during Web Summit Vancouver; events are on Luma (not opened). Scope question: informal volunteer group? |
 | IEEE Thompson Okanagan Section — Women in Engineering | http://www.okanagan.ieee.ca/ | CA-BC | web-search | 2026-12-06 | U: from a search summary only; not opened. Same scope question as the Southern Alberta WIE group. |
 | YYJ Tech Ladies | unverified | CA-BC | web-search | 2026-12-06 | U: name only, from a search summary. If it is part of Tech Ladies, that platform bans automated access (see Terms flags). Not opened. |
+
+The Thread and WAKE Collective were moved out of this table on 2026-12-06 and filed as tertiary records, [[com-0004-the-thread]] and [[com-0005-wake-collective]], after Zoe decided volunteer-run groups are in scope as tertiary. See [[decisions]]. The Terms flags entry for Luma stays.
 
 ### National and multi-province
 
@@ -61,13 +61,14 @@ Communities found but not yet researched. `/scout` adds rows here, `/add` turns 
 | Women in Communications & Technology (WCT) | https://wct-fct.com/ | CA, CA-AB | web-search | 2026-12-06 | National org to advance women in the digitally driven workplace; footer lists an Alberta chapter. Official [about](https://wct-fct.com/about/) and [membership](https://wct-fct.com/membership/) opened. Verified: annual or monthly paid membership (cancel-notice rules stated); mentorship circles, online community, regional events; who they mean by "woman" includes trans and gender-nonconforming people; Ottawa mailing address; [ConnectAB](https://wct-fct.com/programs/connectab/) program. Unverified: membership dollar amounts (not on the membership page HTML); the Alberta chapter has no working page (`/chapters/alberta/` and a similar path both 404'd; footer names are not linked). **2026-12-06 sweep:** homepage footer opened again; it lists Regional Chapters: British Columbia, Alberta, Saskatchewan, Manitoba, London, Waterloo Region, Greater Toronto Area, National Capital Region, Quebec, Atlantic. The names are not linked, so no chapter pages were opened. Moved to National. |
 | Canada Learning Code (Career Collective) | https://www.canadalearningcode.ca/ | CA | web-search | 2026-12-06 | National not-for-profit still operating; [Career Collective](https://www.canadalearningcode.ca/career-collective/) is the current membership offer. Official homepage, Career Collective, and chapter-closure post opened. Verified: open to all, with an explicit focus on women and other equity-deserving groups; CAD $29/month (first month free; financial support available) or $250/year; next onboarding Fall 2026; charitable registration 834394108RR0001; newsletter still lists Calgary and Edmonton as cities of interest. Decision: is a women-focused-but-open-to-all national program in the primary registry? Local Alberta chapters are closed — see the note below and [[canada-learning-code-alberta-chapters]]. |
 | WiCyS Western Canada Affiliate | https://www.wicys.org/wicys-western-canada-affiliate/ | CA (western; Alberta not verified) | web-search | 2026-12-06 | Official WiCyS affiliate page opened, but it is thin (affiliate email and a leadership list). Join path and cost unverified: global membership/join URLs returned 403. Cities and whether the affiliate is Alberta-only are unverified. If filed, officer names stay out of the record. Parent would be WiCyS Global. |
-| WiSCA (Women in Software & Computing Canada) | https://www.womeninsoftware.ca/ | CA-ON, CA-BC | web-search | 2026-12-06 | V (homepage): legacy volunteers from Women Who Code Toronto and Women Who Code Vancouver "rebuilding community"; for women in software development and programming in Canada; workshops, coding sessions, networking; events on Luma (not opened); says it is "coordinating with legacy volunteers on event ideas." U: legal form, cost, recent events. Scope question: a volunteer group, possibly no organization behind it. Successor to [[com-0002-women-who-code]]. |
 | Women in AI (WAI) Canada | https://www.womeninai.co/canada | CA (Toronto, Edmonton, Calgary) | web-search | 2026-12-06 | V: official WAI Canada page lists city leads for Toronto, Edmonton and Calgary (plus Quebec City and Montreal) and programs such as WAI Mentorship Canada, hackathons and awards. U: join path, cost. Leads are named on the page; not recorded. Parent would be Women in AI (global). |
 | Women CyberSecurity Society (WCS2) | https://womencybersecuritysociety.org/ | CA? (province unverified) | web-search | 2026-12-06 | V (homepage, Join a Chapter page): "Women CyberSecurity Society Inc.", © 2018–2026; members portal, scholarships, CompTIA courses, International Women in Cyber Day. U: home province, chapter list (the chapter page rendered no chapters), cost. |
 | Coralus (formerly SheEO) | https://coralus.world/ | unverified | web-search | 2026-12-06 | V (homepage): claims 260+ ventures, $21M+ in non-extractive funding, 45% founders from excluded groups. U: the former name and Toronto base (search summaries only), membership terms. Scope question: founders across all sectors, not tech-specific. |
 | CanWIT (Canadian Women in Technology) | unverified | CA | web-search | 2026-12-06 | U: a CIO Association of Canada initiative per search results; the URL tried (ciocan.ca/canwit/) returned 404. May be dormant. |
 
 Monday Girl was moved out of this table on 2026-12-06 and filed as [[com-0003-monday-girl]], after Zoe decided tech-adjacent communities are in scope. See [[decisions]]. The overlap row and the Terms flags entry stay.
+
+WiSCA was moved out of this table on 2026-12-06 and filed as a tertiary record, [[com-0006-wisca]], after Zoe decided volunteer-run groups are in scope as tertiary. See [[decisions]]. The overlap row and the Terms flags entry for Luma stay.
 
 ### Overlap across provinces
 
@@ -83,7 +84,7 @@ Who shows up in more than one of the three provinces, from official pages opened
 | SWE affiliates | Calgary | Toronto, Ottawa (Ottawa not read) | none found | Affiliate sites |
 | Women in Product | none found | Toronto | Vancouver | Chapter pages |
 | Women in AI Canada | Calgary, Edmonton | Toronto | none listed | WAI Canada page city leads |
-| WiSCA | none | Toronto | Vancouver | Homepage (legacy WWC Toronto and Vancouver) |
+| WiSCA ([[com-0006-wisca]]) | none | Toronto | Vancouver | Homepage (legacy WWC Toronto and Vancouver); now a tertiary record |
 | SCWIST | national programs | national programs | Vancouver base unverified | "across Canada" on homepage |
 | Women Who Code (dead) | unverified | Toronto | Vancouver | Successor WiSCA's homepage names both chapters |
 
@@ -124,7 +125,7 @@ Sites whose terms or robots.txt limit automated access. For these, read only a f
 |---|---|---|---|---|
 | Monday Girl | Monday Girl ([[com-0003-monday-girl]]) | https://joinmondaygirl.com/terms | Terms (last updated August 2024): "You may not use any robot, spider, scraper, or other automated means to access or use the Services without our prior written consent." | Homepage and terms only, one at a time (2026-12-06) |
 | Meetup | Girl Geeks Toronto | Meetup terms (on GIGY's draft ban list; not re-opened) | Banned per GIGY's draft policy | Nothing opened |
-| Luma | WiSCA, WAKE Collective events | Luma terms (on GIGY's draft ban list; not re-opened) | Banned per GIGY's draft policy | Nothing opened |
+| Luma | WiSCA ([[com-0006-wisca]]), WAKE Collective ([[com-0005-wake-collective]]) events | Luma terms (on GIGY's draft ban list; not re-opened) | Banned per GIGY's draft policy | Nothing opened |
 | Tech Ladies | YYJ Tech Ladies (if affiliated) | Tech Ladies terms (on GIGY's draft ban list; not re-opened) | Banned per GIGY's draft policy | Nothing opened |
 | SWE affiliate sites | SWE Calgary, SWE Toronto, SWE Ottawa | https://calgary.swe.org/robots.txt | robots.txt allows general agents but disallows named AI and training crawlers (Amazonbot, Applebot-Extended, Bytespider, CCBot...); direct requests get a Cloudflare challenge | One homepage each for Calgary and Toronto, through a page reader; Ottawa not read |
 | Lean In Canada | Lean In Canada — Toronto | not checked | Bot challenge (HTTP 202) | Nothing read |

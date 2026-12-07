@@ -63,4 +63,12 @@ WHERE type = "community" AND status = "dead"
 SORT name ASC
 ```
 
+## Volunteer-run (tertiary)
+
+Volunteer-run groups with no organization behind them are tertiary (Zoe, 6 December 2026). They are filed as community records and marked tertiary in the record body until a tier field exists. Campus groups stay in [[campus]] until Zoe promotes one.
+
+- [[com-0004-the-thread]] — The Thread (active)
+- [[com-0005-wake-collective]] — WAKE Collective (active)
+- [[com-0006-wisca]] — WiSCA (unverified)
+
 See also: [[candidates]], [[patterns]], [[gaps]], [[delivers-vs-looks-good]], [[digests]], [[what-shes-learning]], [[stories]], [[campus]].

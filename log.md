@@ -35,3 +35,11 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-06] add | com-0003 Monday Girl (unverified)
 - Filed `registry/communities/com-0003-monday-girl.md` from the official homepage and terms, opened by hand only. Removed from `registry/candidates.md`; terms flag kept and linked to the record.
+
+## [2026-12-06] decision | Volunteer-run groups are in scope as tertiary
+- Appended to `decisions.md`. First stated as secondary and corrected the same day: secondary stays closed or dormant communities only; tertiary is volunteer-run groups plus student and campus groups.
+- Updated the three-tier line and the out-of-scope line in `CLAUDE.md`, and the three-tier header in `registry/candidates.md`. Notes added in `learnings/campus/campus.md` and `registry/registry.md`.
+
+## [2026-12-06] add | com-0004 The Thread (active), com-0005 WAKE Collective (active), com-0006 WiSCA (unverified)
+- Filed three tertiary volunteer-run records from official pages (The Thread homepage and Code of Engagement; WAKE homepage and Web Summit page; WiSCA homepage and code of conduct). Luma was not opened. Removed from `registry/candidates.md`; the Luma terms flag was kept and linked to the records.
+

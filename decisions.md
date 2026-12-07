@@ -15,3 +15,12 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **Reason:** Recorded from Zoe as her rule of thumb: women in tech also find community in broader professional networks.
 
 **What it changed:** The sector line in `CLAUDE.md`, and the matching scope lines in `README.md` and `.claude/commands/scout.md`, now say tech, STEM and tech-adjacent communities. Monday Girl was moved from [[candidates]] to a primary record, [[com-0003-monday-girl]]. No new vocabulary value was added; `sectors: [tech]` and `focus_areas: [tech-leadership]` are the closest existing values, flagged on the record for Zoe.
+
+## [2026-12-06] Volunteer-run groups are in scope (tertiary tier)
+
+**Decision:** Volunteer-run groups with no organization behind them are in scope, in the tertiary tier, alongside student and campus groups. Secondary stays closed or dormant communities only.
+
+**Reason:** Recorded as Zoe's call on the open question from the three-province sweep (The Thread, WAKE Collective and WiSCA). First stated as secondary and corrected the same day: secondary is reserved for closed or dormant communities.
+
+**What it changed:** The three-tier line and the out-of-scope line in `CLAUDE.md`, and the three-tier header in `registry/candidates.md`, now treat volunteer-run groups with no organization behind them as tertiary. The Thread, WAKE Collective and WiSCA moved from [[candidates]] to records: [[com-0004-the-thread]], [[com-0005-wake-collective]] and [[com-0006-wisca]].
+
