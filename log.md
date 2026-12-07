@@ -55,3 +55,9 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-06] decision | The brain stays pure Markdown
 - Appended to `decisions.md`. Removed `scripts/registry.py`. Records are checked by hand against SCHEMA.md and vocabulary.md. Docs, commands, templates and `.gitignore` updated to match.
+
+## [2026-12-07] scout | Scheduled morning run (AB, ON, BC): 4 candidates
+- Added PayTech Women Calgary (AB), Woven and Women Who Network (ON), and PayTech Women Vancouver (BC) to `registry/candidates.md`, plus a PayTech Women overlap row, two terms-flag rows, three out-of-scope rows, and retry notes on five sites that still don't load.
+
+## [2026-12-07] verify | due: com-0003, com-0006, com-0007, com-0008, com-0009
+- Official sites re-opened for com-0006 to com-0009; com-0003 skipped (terms). No fields changed. Details in [[2026-12-07-morning]].

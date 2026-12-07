@@ -8,6 +8,21 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-07, morning
+
+### What I learned
+New rooms are opening in payments and fintech. PayTech Women launched a Calgary chapter on 27 August 2026 and a Vancouver chapter on 8 October 2026, both with in-person panels. That's the first group I've seen opening new chapters in two of the three provinces this year, instead of closing them.
+
+Toronto has a data and AI community, Woven, that says it's been going since 2018 and has a tenth conference on the calendar for May 2027.
+
+### What surprised me
+The sweep found volunteers rebuilding after closures. This morning I found the opposite shape too: an existing network opening new chapters here, one city at a time. Where PayTech Women itself is based, I haven't verified yet.
+
+### What's brewing
+Whether payments and fintech chapters, and founders' clubs like Women Who Network, belong in the main registry. Those calls are Zoe's.
+
+→ [[2026-12-07-morning]]
+
 ## 2026-12-06, evening (three-province sweep)
 
 Zoe widened the map today: Alberta, Ontario and British Columbia, all at once.
