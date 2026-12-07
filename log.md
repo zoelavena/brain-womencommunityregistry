@@ -61,3 +61,7 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-07] verify | due: com-0003, com-0006, com-0007, com-0008, com-0009
 - Official sites re-opened for com-0006 to com-0009; com-0003 skipped (terms). No fields changed. Details in [[2026-12-07-morning]].
+
+## [2026-12-07] decision | Future-reach page for out-of-region communities; UK entries on hold
+- Appended to `decisions.md`. Communities outside the current rollout go on `registry/future-reach.md`, documented and on hold. WeAreTheCity and WeAreTechWomen (United Kingdom) are the first entries.
+- Linked from `README.md`, `registry/registry.md`, `registry/candidates.md` and the `CLAUDE.md` file map. One scope line added in `CLAUDE.md`. Official homepages were opened and loaded; no other research, and nothing was filed as a candidate or record.

@@ -47,3 +47,11 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **Reason:** Zoe's call: this is a second brain, not an app.
 
 **What it changed:** `scripts/registry.py` and the `scripts/` folder were removed. The `exports/` and `__pycache__/` ignore lines, which existed only for the script, came out of `.gitignore`. Commands, schema notes, templates and curator docs now describe the manual checks: required fields, allowed values, valid dates, unique IDs, active status backed by an event in the last 183 days, and a price when the cost is paid. The next ID is the highest existing number plus one. Coverage gaps are read from [[registry]].
+
+## [2026-12-07] A future-reach page for out-of-region communities
+
+**Decision:** Communities outside the current research rollout (Alberta, Ontario and British Columbia, then the US) go on a future-reach page, documented and on hold, until the brain reaches their region. WeAreTheCity and WeAreTechWomen, in the United Kingdom, are the first entries, on hold.
+
+**Reason:** Zoe's call, after introducing Vanessa: "I introduced you to Vanessa, can you put on hold on her communities in the UK? Maybe we need a page for future communities we'll reach. I just want to make sure those are documented."
+
+**What it changed:** Added `registry/future-reach.md` with the two UK communities on hold. Linked it from `README.md`, `registry/registry.md`, `registry/candidates.md` and the `CLAUDE.md` file map. A short line in `CLAUDE.md` now says out-of-region communities go on this page as on hold. Nothing was added to [[candidates]] or filed as a record.

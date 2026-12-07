@@ -19,6 +19,7 @@ Curated by **Zoe Lavena**.
 | [Gaps](learnings/gaps.md) | Where women don't have a community yet |
 | [Patterns](learnings/patterns.md) | What shows up across communities |
 | [Candidates](registry/candidates.md) | Communities found, not yet filed, including campus (tertiary) |
+| [Future reach](registry/future-reach.md) | Communities outside the current rollout, documented and on hold |
 | [Digests](learnings/digests/digests.md) | What changed in each scheduled run |
 | [What she's learning](learnings/what-shes-learning.md) | Gigi's diary (not Zoe's words) |
 | [Stories](learnings/stories/stories.md) | Closed or dormant communities, and what the brain can learn |

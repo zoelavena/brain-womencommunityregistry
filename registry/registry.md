@@ -71,4 +71,4 @@ Volunteer-run groups with no organization behind them are tertiary (Zoe, 6 Decem
 - [[com-0005-wake-collective]] — WAKE Collective (active)
 - [[com-0006-wisca]] — WiSCA (unverified)
 
-See also: [[candidates]], [[patterns]], [[gaps]], [[delivers-vs-looks-good]], [[digests]], [[what-shes-learning]], [[stories]], [[campus]].
+See also: [[candidates]], [[future-reach]], [[patterns]], [[gaps]], [[delivers-vs-looks-good]], [[digests]], [[what-shes-learning]], [[stories]], [[campus]].

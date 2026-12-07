@@ -6,7 +6,7 @@ type: doc
 
 Communities found but not yet researched. `/scout` adds rows here, `/add` turns a row into a record and removes it. Nothing here is a registry record yet, so nothing here gets an ID.
 
-**Regions.** Three provinces, researched together: Alberta (`CA-AB`), Ontario (`CA-ON`) and British Columbia (`CA-BC`), plus national and multi-province groups. The US comes later.
+**Regions.** Three provinces, researched together: Alberta (`CA-AB`), Ontario (`CA-ON`) and British Columbia (`CA-BC`), plus national and multi-province groups. The US comes later. Communities outside that rollout go on [[future-reach]], on hold, not on this list.
 
 **Three tiers.** Primary (the main registry) is active professional women-in-tech communities — they go in **To research**. Secondary is closed or dormant communities: once Zoe agrees, they become `status: dead` records in `registry/communities/` plus a story in `learnings/stories/`; until then, note them below rather than mixing them into the living shortlist. Tertiary is volunteer-run groups with no organization behind them, plus student clubs and university programs. Volunteer-run groups are filed as records in `registry/communities/` and marked tertiary in the record body. Campus groups stay in **Campus (tertiary)** and in `learnings/campus/`, not the main focus.
 
