@@ -24,3 +24,18 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 
 **What it changed:** The three-tier line and the out-of-scope line in `CLAUDE.md`, and the three-tier header in `registry/candidates.md`, now treat volunteer-run groups with no organization behind them as tertiary. The Thread, WAKE Collective and WiSCA moved from [[candidates]] to records: [[com-0004-the-thread]], [[com-0005-wake-collective]] and [[com-0006-wisca]].
 
+## [2026-12-06] An organization that calls itself a community is in scope
+
+**Decision:** Research stays specific to learning about communities; if an organization identifies itself as a community, it counts as in scope even if it isn't tech-specific.
+
+**Reason:** Recorded from Zoe as her rule of thumb, which settles the open question from the three-province sweep about Coralus, Lean In and WinSETT.
+
+**What it changed:** Coralus, Lean In Canada Toronto and WinSETT Centre moved from [[candidates]] to primary records: [[com-0007-coralus]], [[com-0008-lean-in-toronto]] and [[com-0009-winsett-centre]]. One line added to the scope in `CLAUDE.md` carrying the rule. No new vocabulary values were added; poor-fit `sectors` and `focus_areas` are flagged on each record.
+
+## [2026-12-06] British Columbia added to the schema rollout order
+
+**Decision:** The schema research order now includes British Columbia, after Alberta and Ontario, with the US still later.
+
+**Reason:** The three-province scope expansion.
+
+**What it changed:** `schema/SCHEMA.md`'s `rollout` now reads `[CA-AB, CA-ON, CA-BC, US]`.

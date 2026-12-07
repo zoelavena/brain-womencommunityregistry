@@ -43,3 +43,12 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-06] add | com-0004 The Thread (active), com-0005 WAKE Collective (active), com-0006 WiSCA (unverified)
 - Filed three tertiary volunteer-run records from official pages (The Thread homepage and Code of Engagement; WAKE homepage and Web Summit page; WiSCA homepage and code of conduct). Luma was not opened. Removed from `registry/candidates.md`; the Luma terms flag was kept and linked to the records.
 
+## [2026-12-06] decision | An organization that calls itself a community is in scope
+- Appended to `decisions.md`. Research stays about communities; if an organization identifies itself as a community, it is in scope even if it isn't tech-specific.
+- One scope line added in `CLAUDE.md`.
+
+## [2026-12-06] add | com-0007 Coralus, com-0008 Lean In Toronto, com-0009 WinSETT Centre (all unverified)
+- Filed three primary records from official pages. Removed from `registry/candidates.md`. Lean In terms flag kept and updated. Status is unverified on all three: no dated event record was logged.
+
+## [2026-12-06] decision | British Columbia added to the schema rollout order
+- Appended to `decisions.md`. `schema/SCHEMA.md` `rollout` is now `[CA-AB, CA-ON, CA-BC, US]`.

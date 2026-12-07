@@ -48,7 +48,7 @@ tables:
 
 ```yaml
 rules:
-  rollout: [CA-AB, CA-ON, US]   # research order: Alberta, then Ontario, then the US
+  rollout: [CA-AB, CA-ON, CA-BC, US]   # research order: Alberta, then Ontario, then British Columbia, then the US
   recheck_after_days: 180       # a record (or an offer check) older than this is due for a re-check
   active_window_days: 183       # 'active' means visible activity within this window
   stale_after_days: 183         # no visible activity for this long: 'stale'
