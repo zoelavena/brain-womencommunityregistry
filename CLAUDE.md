@@ -27,6 +27,8 @@ If you can't tell which one you're talking to, treat them as a visitor until the
 - **Regions, in order:** Alberta (`CA-AB`), then Ontario (`CA-ON`), then the US. Research in that order unless Zoe says otherwise.
 - **Past events:** the last 12 months, plus everything upcoming. Older events only if they matter to the story.
 - **Reviews:** public posts and reviews only (see Privacy and terms).
+- **Three tiers** (Zoe, 6 December 2026). Primary is active professional women-in-tech communities: the main registry. Secondary is closed or dormant communities: log them as `status: dead` records in `registry/communities/` and write a story in `learnings/stories/` about what happened and what the brain can learn. Tertiary is student clubs and university programs: side research, kept in `learnings/campus/` and in the **Campus (tertiary)** section of `registry/candidates.md`, not the main focus.
+- The registry's own conventions (the `registry/` layout, status words, and vocabulary) win over any pasted brief. Research is independent of GIGY.
 
 ## Layout
 
@@ -36,8 +38,12 @@ If you can't tell which one you're talking to, treat them as a visitor until the
 | `registry/events/` | Claude | One file per event, `evt-0001-<slug>.md` |
 | `registry/reviews/` | Claude | One file per public member review, `rev-0001-<slug>.md` |
 | `registry/registry.md` | Claude | The hub: live tables of everything, what's due for a re-check |
-| `registry/candidates.md` | Claude | Communities found but not yet researched |
-| `learnings/` | Zoe, Claude contributes | Patterns, gaps, and what separates a community that delivers from one that only looks good |
+| `registry/candidates.md` | Claude | Communities found but not yet researched. Primary in **To research**; tertiary in **Campus (tertiary)** |
+| `learnings/` | Zoe, Claude contributes | Durable insight: patterns, gaps, and what delivers vs what only looks good. Zoe's notes are never edited |
+| `learnings/digests/` | Claude | Dated scheduled-run notes: `YYYY-MM-DD-morning.md` (8:00am Alberta Time), `YYYY-MM-DD-afternoon.md` (3:00pm), plus `digests.md` |
+| `learnings/what-shes-learning.md` | Claude | Gigi's diary. Labelled as Gigi's, never as Zoe's words. New entry only when the landscape changed |
+| `learnings/stories/` | Claude | What happened when a community closed or went dormant, and what the brain can learn |
+| `learnings/campus/` | Claude | Tertiary notes on student clubs and university programs |
 | `schema/SCHEMA.md` | Zoe decides | Every field, its type, and the rules. Read by the validator. |
 | `schema/vocabulary.md` | Zoe decides | The controlled vocabulary. Read by the validator. |
 | `schema/examples/` | shared | A fictional worked example of each record type |
@@ -109,9 +115,10 @@ Rules for the spill:
 
 ## Learnings
 
-`learnings/` is where the registry turns into insight: patterns across communities, gaps (places and groups of women with no community yet), and what separates a community that delivers from one that only looks good on its website.
-- Each page has Zoe's own notes, which you never edit, and a dated `From the records` section you can add to. Every observation you add cites record IDs.
-- Patterns need more than one record behind them. Say how many.
+`learnings/` is where the registry turns into insight. Keep it apart from entries: listed records live in `registry/communities/` (and events and reviews); candidates stay on `registry/candidates.md` with no ID; digests, the diary, stories and campus notes live under `learnings/`.
+- Each durable page (`patterns`, `gaps`, `delivers-vs-looks-good`) has Zoe's own notes, which you never edit, and a dated `From the records` section you can add to. Every observation you add cites record IDs.
+- Patterns need more than one record behind them. Say how many. Fewer than 3 records is a hunch, not a pattern.
+- Closed communities get a story in `learnings/stories/` as well as a dead record.
 - `python3 scripts/registry.py coverage` gives the region by focus-area grid for the gaps page.
 
 ## Commands
@@ -127,6 +134,17 @@ Slash commands live in `.claude/commands/`.
 - `/verify <com-id | due>`: re-check promised vs delivered, events and status, and refresh the spill.
 - `/reflect`: update `learnings/` from what the records show.
 - `/lint`: run the validator, then check freshness, privacy, provenance and the spill rules.
+
+**Scheduled learn** (twice daily, 8:00am and 3:00pm Alberta Time), as an orchestrator of the commands above — not a copy of the sister Brain's `/learn`:
+1. Read the latest digest (`since`), `registry/candidates.md`, and records due for a re-check.
+2. `/scout` — new communities and changes to listed ones go to `registry/candidates.md` only (campus orgs to the Campus section). Never list, feature, or remove without Zoe's say-so. Never run `/add` on a schedule.
+3. `/verify due` — re-check listed records that are due, and any listed official page that has actually changed. Mark superseded facts with a date. Don't delete.
+4. File a digest every run at `learnings/digests/YYYY-MM-DD-morning.md` or `...-afternoon.md`, including a one-line "nothing moved" digest when that's true, so the next run has a `since`. Update `learnings/digests/digests.md`.
+5. Diary: prepend to `learnings/what-shes-learning.md` only when the landscape actually changed. Label it as Gigi's, never as Zoe's. If nothing changed, skip the diary and stay quiet toward Zoe.
+6. `/reflect` only when the records support it (for example a third record for a pattern, or a new gap). Touch only `From the records`, never Zoe's notes.
+7. Housekeeping: `python3 scripts/registry.py validate` if any record changed; append `log.md`; list the files you changed. Report to Zoe only on changes or failures.
+
+Gigi owns commits to this repo. Push to `main`. Every commit message ends with a final line `-Gigi`.
 
 ## Always (curator mode)
 

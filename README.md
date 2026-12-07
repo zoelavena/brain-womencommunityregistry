@@ -18,6 +18,11 @@ Curated by **Zoe Lavena**.
 | [What delivers](learnings/delivers-vs-looks-good.md) | What separates a community that delivers from one that only looks good |
 | [Gaps](learnings/gaps.md) | Where women don't have a community yet |
 | [Patterns](learnings/patterns.md) | What shows up across communities |
+| [Candidates](registry/candidates.md) | Communities found, not yet filed, including campus (tertiary) |
+| [Digests](learnings/digests/digests.md) | What changed in each scheduled run |
+| [What she's learning](learnings/what-shes-learning.md) | Gigi's diary (not Zoe's words) |
+| [Stories](learnings/stories/stories.md) | Closed or dormant communities, and what the brain can learn |
+| [Campus](learnings/campus/campus.md) | Student clubs and university programs, as side research |
 | [A worked example](schema/examples/com-0000-example-collective.md) | A fictional record, to show how to read one |
 
 ### Three ways to read it
@@ -52,7 +57,7 @@ Know a community that belongs here, run one and spotted something wrong, or want
 ## For the curator
 
 - Rules, voice and privacy: [CLAUDE.md](CLAUDE.md). The record contract: [schema/SCHEMA.md](schema/SCHEMA.md) and [schema/vocabulary.md](schema/vocabulary.md).
-- Commands: `/scout`, `/add`, `/reviews`, `/verify`, `/reflect`, `/lint`, `/ask`.
+- Commands: `/scout`, `/add`, `/reviews`, `/verify`, `/reflect`, `/lint`, `/ask`. The scheduled learn (8:00am and 3:00pm Alberta Time) maps to `/scout` (candidates only), `/verify due`, a digest every run, a diary entry only when something changed, and `/reflect` only with evidence. Then validate and log.
 - The tool (Python 3.9+, no installs):
   - `python3 scripts/registry.py validate` checks every record against the schema
   - `python3 scripts/registry.py next-id com` gives the next ID (`evt`, `rev` too)

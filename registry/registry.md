@@ -52,4 +52,15 @@ SORT posted DESC
 LIMIT 20
 ```
 
-See also: [[candidates]], [[patterns]], [[gaps]], [[delivers-vs-looks-good]].
+## Closed or dormant
+
+Dead records stay in the table above. Each one should also have a story in [[stories]] about what happened and what the brain can learn.
+
+```dataview
+TABLE WITHOUT ID file.link AS "Community", regions AS "Region", last_verified AS "Verified"
+FROM "registry/communities"
+WHERE type = "community" AND status = "dead"
+SORT name ASC
+```
+
+See also: [[candidates]], [[patterns]], [[gaps]], [[delivers-vs-looks-good]], [[digests]], [[what-shes-learning]], [[stories]], [[campus]].

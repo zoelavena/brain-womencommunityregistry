@@ -105,6 +105,7 @@ cost_model:
   membership: "Paid membership to join"
   paid: "No membership; you pay per program or event"
   pay-what-you-can: "Sliding scale or pay what you can"
+  unverified: "Official sources do not state a fee. Not the same as free."   # ? added 2026-12-06 so a record can be filed without inventing a cost. Confirm or revert.
 
 currency:
   CAD: "Canadian dollars"
