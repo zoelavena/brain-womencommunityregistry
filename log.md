@@ -115,3 +115,4 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-07] learn | Night digest
 - `learnings/digests/2026-12-07-night.md`, a row in `learnings/digests/digests.md` and a diary entry, because fourteen new names from events changed the picture.
+- Timing, box clock: first note 20:07:25, push 20:14:02 (search, write-up and commit together, 6 min 37 s); Sankey frame "Pipeline 2026-12-07 night" 20:14 to about 20:20.
