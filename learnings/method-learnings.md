@@ -26,7 +26,7 @@ Entries are dated by run, newest first. A new dated entry goes in after every ru
 - Run started 3:16pm on the box clock. Repo pull and reading digest, candidates, decisions and method log: 3:17pm.
 - Event search, tracing and first touch: 3:17pm to about 3:20pm. 18 web searches, 23 page opens (community sites and event pages), robots.txt for 11 domains.
 - Write-up (candidates, campus, digest, diary, this log): from about 3:20pm.
-- Commit and Sankey timing are added to [[log]] after the push.
+- Research commit 108eac1 pushed at 3:23pm. Sankey: started 3:23pm; the new frame "Pipeline 2026-12-08 afternoon" (a copy of the morning frame, placed to its right) had its counts, ribbons, chips and a new run card set in one scripted pass, and was checked by screenshot and a chip-count read by 3:28pm. It also picked up the 2026-12-08 scope decision (five names moved from waiting on Zoe to shortlisted primary, AspiHer and Megaphone Project added), which the morning frame predates.
 
 ### What it raised
 - Hub and incubator programs are now the most common shape of women-in-tech event outside Toronto (BVZ Women Who Build, WEtech InnovateHER, alongside Tech x Women and Edmonton Unlimited). That scope question is growing. → [[2026-12-08-afternoon]]
