@@ -10,6 +10,7 @@ Regular files are `YYYY-MM-DD-morning.md` and `YYYY-MM-DD-afternoon.md`. An off-
 
 | Date | Slot | What moved |
 |---|---|---|
+| [[2026-12-07-night]] | night (event-first trial, Calgary and Edmonton) | 14 new names on candidates from events in two cities: 9 candidates (Edmonton Unlimited's Women in Tech & Innovation and Wired for Potential, Lean In Calgary, SheLeadsTech Calgary, Tech Connect Alberta, Women Shaping Data + AI Canada, WomenHack, BrainSTEM Alliance, Ada's Team, SAIT WITT) and 5 leads (HER Tech Connect, HerAI, WiCyS student chapters, Women in Data Calgary, Edmonton WiMLDS); 8 known communities surfaced; no records changed |
 | [[2026-12-07-evening]] | evening (extra breadth run) | 14 new names on candidates: 11 in To research (WCE Calgary and Vancouver, WoSEC Ottawa, Leading Cyber Ladies Toronto, Ladies that UX Toronto and Vancouver, DAWEG Victoria, Black Women Tech Hub, IEEE Victoria WIE, Women in Payments Canada, CryptoChicks), 2 campus (CybHER MRU, WiCS Windsor), 1 closed noted (Technolgap); no listed records re-checked (breadth first) |
 | [[2026-12-07-afternoon]] | afternoon | 2 new national candidates (Women in Tech® Canada, Femme Alliance Network); due records re-checked with no changes; blocked sites retried in the browser and still failed |
 | [[2026-12-07-morning]] | morning | 4 new candidates (PayTech Women Calgary and Vancouver, Woven, Women Who Network), due records re-checked with no changes, blocked sites retried in the browser |

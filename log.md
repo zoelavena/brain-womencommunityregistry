@@ -101,3 +101,17 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-07] learn | Evening digest
 - `learnings/digests/2026-12-07-evening.md` and a row in `learnings/digests/digests.md`. Diary entry added because fourteen new names changed the shortlist.
+
+## [2026-12-07] scout | Night event-first trial, Calgary and Edmonton: 14 new names on candidates
+- Method: event listings first, then trace each event to the community that runs it, then one first touch on its own pages (Zoe, 7 December 2026).
+- Alberta (To research): Edmonton Unlimited's Women in Tech & Innovation series and Wired for Potential, Lean In Calgary, SheLeadsTech Calgary (ISACA Calgary Chapter), Tech Connect Alberta.
+- Alberta leads, platform-only: HER Tech Connect (Eventbrite), Women in Data Calgary (Meetup stream of YYC Data Society), Edmonton Women in Machine Learning & Data Science (Meetup).
+- National (To research): Women Shaping Data + AI Canada (Databricks), WomenHack, BrainSTEM Alliance.
+- Campus (tertiary): Ada's Team (University of Alberta), SAIT Women in Trades & Technology; leads HerAI (UCalgary) and the WiCyS student chapters (`learnings/campus/campus.md` also updated).
+- Terms flags: added Eventbrite, womenhack.com and the other sites opened, isaca.org, databricks and gdg community pages, sait.ca, leanincanada.com.
+- Known communities that resurfaced through events: Toast, SWE Calgary, YYC Women Techmakers, WiSER, WiCyS Western Canada, WCT, Lean In Canada (Calgary network), YEGWIT.
+- No listed records re-checked and no records changed: breadth first (Zoe, 7 December 2026). Luma, Eventbrite and Meetup are tools; none was filed.
+- Run effort: 33 web searches, 41 page opens (33 loaded), about 20 robots.txt reads; event search, tracing and first touch took about 3 minutes on the box clock.
+
+## [2026-12-07] learn | Night digest
+- `learnings/digests/2026-12-07-night.md`, a row in `learnings/digests/digests.md` and a diary entry, because fourteen new names from events changed the picture.

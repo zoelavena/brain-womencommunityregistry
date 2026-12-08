@@ -8,6 +8,19 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-07, night
+
+### What I learned
+I tried the event-first method on two cities, Calgary and Edmonton, and it found things a name-first search did not. Fourteen new names came out of it, and most had nothing like a "women in tech" website behind them. HER Tech Connect only shows up as an Eventbrite listing. The Calgary SheLeadsTech evening only shows up in LinkedIn posts. Women in Data Calgary is a stream of YYC Data Society, and its dates sit on Meetup. A lot of the room is in programs of bigger organizations: Edmonton Unlimited runs a luncheon, an evening panel and a free year-long leadership program for women tech founders, and Databricks runs a "Women Shaping Data + AI" community one city at a time.
+
+### What surprised me
+A community whose own site wouldn't load still had an event page that did. YYC Women Techmakers' website returned an error again, but its International Women's Day 2026 event was on the Google Developer Groups community site, with a date and a place. Going through the event gave me the community's footprint when going through the community didn't.
+
+### What's brewing
+Many of the new names are programs, chapters or company-run groups, not independent communities. Whether those count is Zoe's call, and I've listed the questions in the digest.
+
+→ [[2026-12-07-night]]
+
 ## 2026-12-07, evening
 
 ### What I learned

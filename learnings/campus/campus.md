@@ -26,6 +26,13 @@ Tertiary research has two parts. Student clubs and university programs for women
 - [CybHER MRU](https://www.cybher.ca/) — Alberta. Mount Royal University student club "supporting female-identifying individuals in tech". The [SAMRU Club Hub listing](https://clubs.samru.ca/club/cybher-mru/) describes networking events, mixers, mentorship, workshops and skill-building activities. Its own events section says "Stay tuned!"
 - [WiCS, University of Windsor](https://wics-uwindsor.ca/) — Ontario. Student-run community for women in Computer Science at UWindsor: workshops, study groups, networking, Discord. Newest events listed on the homepage: Summer Picnic August 2nd, 2025 and Crafts Night April 4th, 2025.
 
+### Added in the 2026-12-07 night event-first trial (Calgary and Edmonton)
+
+- [Ada's Team, University of Alberta](https://adahacks.ca/) — Alberta. Student group "that seeks to promote diversity and inclusivity in technology". Runs AdaHacks, "Alberta's first student-led hackathon for women and gender-diverse individuals" (7–8 Mar 2026; the next is 19–21 Mar 2027). Found through the AdaHacks 2026 event on Luma.
+- [SAIT Women in Trades & Technology (WITT)](https://www.sait.ca/events/2027/01/witt-monthly-meet-up) — Alberta. SAIT's monthly drop-in meet-up for female and gender-diverse instructors, students, apprentices and alumni in male-dominated fields; next on 18 Jan 2027. A SAIT program.
+- HerAI: Women in AI/ML (University of Calgary) — Alberta. Lead only: herai.ca returned HTTP 500 twice.
+- WiCyS student chapters (University of Alberta, University of Calgary) — Alberta. Lead only: the University of Alberta chapter co-hosted a WiCyS Western Canada evening in Edmonton (Luma event page); the Calgary chapter shows up only on LinkedIn.
+
 ## Volunteer-run groups (tertiary)
 
 Filed as records, not campus candidates, after Zoe's 2026-12-06 decision. See [[decisions]].
