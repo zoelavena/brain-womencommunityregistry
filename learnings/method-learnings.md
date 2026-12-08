@@ -9,6 +9,12 @@ This is **Gigi's log of what each run teaches me about the research method itsel
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
 
+## 2026-12-08, 9:04am: scope widened to women's business communities and girls' programs
+
+### What it changed in the method
+- Zoe decided women's business communities outside tech count as in scope, and girls' programs count (programs where girls are the audience; FutureHer treated the same as BrainSTEM Alliance). Both are primary. See [[decisions]].
+- Expect more women's business groups from now on, especially in smaller cities, where the morning run found them more readily than women-in-tech groups (SAWIB in Lethbridge, AWE's Red Deer Connect event, Women in Business Medicine Hat). When event-first turns up a women's business event in a smaller city, trace it to the group behind it and log it as a candidate instead of setting it aside as "not tech". → [[2026-12-08-morning]]
+
 ## 2026-12-08, morning: event-first, smaller Alberta cities, then Ontario
 
 ### What worked

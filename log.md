@@ -143,3 +143,12 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-08] learn | Morning digest
 - `learnings/digests/2026-12-08-morning.md`, a row in `learnings/digests/digests.md`, a diary entry, and a method-learnings entry.
 - Timing, box clock: run started about 08:23; event search and first touch about 08:25 to 08:33; research commit 0327d6a pushed 08:39:52; Sankey frame "Pipeline 2026-12-08 morning" after that, still being finished at 08:48.
+
+## [2026-12-08] docs | Zoe's decision: women's business communities and girls' programs are in scope (primary)
+- Zoe, 8 December 2026, 9:04am: "Yes and yes." Women's business communities outside tech count as in scope; girls' programs count (programs where girls are the audience), with FutureHer treated the same as BrainSTEM Alliance.
+- `decisions.md`: dated entry appended, placing both kinds in primary (To research, shortlisted primary).
+- `CLAUDE.md`: added a "Women's business and girls' programs" scope line, and a sentence to the Three tiers line (both Gigi's text). `registry/candidates.md`: the same sentence added to its Three tiers header.
+- `registry/candidates.md`: dated shortlisted-primary notes appended to the SAWIB, Alberta Women Entrepreneurs, Women in Business Medicine Hat, FutureHer, Women Who Network and BrainSTEM Alliance rows; existing facts unchanged. Two rows added from leads the 2026-12-07 evening run left out: aspiHer Women's Club (AspiHer), Alberta, and Megaphone Project, BC.
+- Pipeline classification CSV (box, outside the repo): SAWIB, AWE, Women in Business Medicine Hat, FutureHer and Women Who Network set to SP; AspiHer and Megaphone Project added as SP. No Figma frames edited.
+- `learnings/method-learnings.md`: short dated entry on the wider scope.
+- `schema/` and text Zoe wrote were not changed. No tags or vocabulary added.
