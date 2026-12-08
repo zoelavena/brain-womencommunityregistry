@@ -3,6 +3,8 @@ description: Find communities to research and add them to the candidates list
 argument-hint: <region and/or focus, e.g. "Alberta data-ai">
 ---
 
+> **Event-first (Zoe, 7 December 2026):** "let's flip it. Start with the events and know the community from there." Go city by city in rollout order (Alberta, Ontario, British Columbia, then the US). Start from public event listings of women-in-tech events, recent and upcoming, then trace each event to the community that runs it and make a first touch on that community's own pages. A group seen only on a platform (LinkedIn, Eventbrite and similar) is logged as a lead in `registry/candidates.md`, noting where it was seen, not dropped. Event tools such as Luma, Eventbrite and Meetup are tools, not communities, and are never filed as communities. Community-run event pages on Luma may be read and used as sources. Platforms whose own terms or robots.txt ban automated access (Meetup, LinkedIn, Monday Girl and so on) still stay out. Breadth first still applies: first touch, no freshness re-checks. The steps below are unchanged.
+
 Scout for communities that match: $ARGUMENTS (blank means the next gap across the three provinces, Alberta, Ontario and British Columbia, then the US).
 
 1. Read CLAUDE.md (scope) and `registry/candidates.md`, and list existing records so you don't duplicate anything, including `aliases`.

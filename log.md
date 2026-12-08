@@ -116,3 +116,12 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-07] learn | Night digest
 - `learnings/digests/2026-12-07-night.md`, a row in `learnings/digests/digests.md` and a diary entry, because fourteen new names from events changed the picture.
 - Timing, box clock: first note 20:07:25, push 20:14:02 (search, write-up and commit together, 6 min 37 s); Sankey frame "Pipeline 2026-12-07 night" 20:14 to about 20:20.
+
+## [2026-12-07] decision | Discovery flips to event-first
+- Appended to `decisions.md`. Zoe, 7 December 2026: "let's flip it. Start with the events and know the community from there." Discovery goes city by city in rollout order (AB, ON, BC, then the US): start from public event listings of women-in-tech events, trace each event to the community that runs it, first touch on that community's own pages. Platform-only sightings are logged as leads, noting where they were seen.
+- Event tools (Luma, Eventbrite, Meetup) are tools, not communities, and are never filed as communities (Zoe: "Luma isn't a community but a tool for the community"). Community-run event pages on Luma may be read and used as sources. Platforms whose own terms or robots.txt ban automated access (Meetup, LinkedIn, Monday Girl and so on) still stay out.
+- `CLAUDE.md`: added a "Discovery method: event-first" scope line; scheduled-learn step 2 now runs `/scout` event-first.
+- `README.md`: the scheduled-learn line under "For the curator" now says `/scout` is run event-first.
+- `.claude/commands/scout.md`: event-first note added at the top. Steps unchanged, including Zoe's step 2.
+- `registry/candidates.md`: in Terms flags, the Luma row's "Banned per GIGY's draft policy" is marked superseded 2026-12-07 and replaced with allowed for community-run event pages; old text kept. Meetup row unchanged ("Banned per GIGY's draft policy", terms "not re-opened"). Eventbrite row (added in the night trial, 758e850) unchanged: robots.txt allows general agents on event pages, terms not opened.
+- `schema/` and text Zoe wrote were not changed. No records or candidate rows changed.
