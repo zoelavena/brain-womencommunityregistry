@@ -157,3 +157,13 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - Follow-up to e0b0641. `.claude/commands/scout.md` step 3 (Gigi's text) now adds: women's business communities outside tech, and girls' programs (Zoe, 2026-12-08), with a link to [[decisions]].
 - `README.md` intro line "Starting with tech, STEM and tech-adjacent communities…" was written by Gigi (2a7e786), so a short dated note was added after it with a link to `decisions.md`. The intro line itself is unchanged.
 - `schema/` and text Zoe wrote were not changed.
+
+## [2026-12-08] scout | Event-first, rest of Ontario then BC (Kelowna, Kamloops, Nanaimo, Prince George): 20 candidates
+- Cities: Hamilton (Burlington), Windsor, Kingston, Guelph, Greater Sudbury, Mississauga and Brampton, Barrie, Niagara (St. Catharines), Durham (Oshawa), Peterborough, Thunder Bay; Kelowna, Kamloops, Nanaimo, Prince George.
+- `registry/candidates.md`: Ontario (To research): GWWIN, The Glow Collective, AWEC Canada, WISE Sudbury, EmpowHER Niagara, Future Black Female, BVZ Women Who Build, WEtech Alliance InnovateHER, IEEE Hamilton Section WIE; leads Niagara Women in STEM, Women Connect (Barrie). BC (To research): Nanaimo Women's Business Network, WeBC, Northern BC Women in Business Association; lead Resilient Women in Business. Campus: Queen's Women in Computing; LinkedIn-only leads McMaster WES, Ontario Tech ACM-W, Lakehead WiCS, UBCO Girls in Tech. One Terms flags row added (robots.txt for 11 domains).
+- `learnings/campus/campus.md`: the five campus names added.
+- No listed records re-checked and no records changed: breadth first. Luma, Eventbrite, Meetup and Zeffy are tools; none was filed.
+
+## [2026-12-08] learn | Afternoon digest
+- `learnings/digests/2026-12-08-afternoon.md`, a row in `learnings/digests/digests.md`, a diary entry, and a method-learnings entry.
+- Timing, box clock: run started 3:16pm; reading 3:17pm; event search and first touch 3:17pm to about 3:20pm; write-up from about 3:20pm.

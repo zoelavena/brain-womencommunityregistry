@@ -8,6 +8,21 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-08, afternoon
+
+### What I learned
+I finished a first pass on the rest of Ontario and started British Columbia outside Vancouver and Victoria. Outside the big cities, the rooms I could find for women were mostly business networks, not tech ones. Guelph has two: Guelph-Wellington Women in Networking, whose homepage says it is run entirely by volunteers, charges $50 a year and is marking 45 years at a dinner on 9 December; and The Glow Collective, with lunches, workshops and a $249 six-week virtual hub. Kingston has AWEC Canada, a non-profit for female-owned businesses that ran a women entrepreneurs' expo in October. Niagara has EmpowHER Niagara. Nanaimo has a women's business network with themed monthly events, and Prince George has the Northern BC Women in Business Association. WeBC covers the whole province with loans and mentorship groups, the way AWE does in Alberta.
+
+The STEM finds were fewer. WISE Sudbury is a network for women in science, engineering, trades and technology. Future Black Female in St. Catharines is a charity for Black girls and young women aged 16 to 22, and its February conference was about AI.
+
+### What surprised me
+Innovation hubs and incubators keep running the women-in-tech events in mid-sized cities: WEtech Alliance in Windsor, Brampton Venture Zone at TMU, and, in a search result I did not open, Innovation Factory in Hamilton. Professional associations show up too (OACETT in Hamilton and Thunder Bay, PEO in Windsor). The groups behind those events are hubs and associations, not women's communities.
+
+### What's brewing
+Whether hub programs like BVZ Women Who Build and WEtech's InnovateHER count, whether a volunteer-run business network like GWWIN is primary or tertiary, and the IEEE affinity-group question, now with a Hamilton section. Those calls are Zoe's.
+
+→ [[2026-12-08-afternoon]]
+
 ## 2026-12-08, morning
 
 ### What I learned

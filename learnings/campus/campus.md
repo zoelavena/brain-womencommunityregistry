@@ -39,6 +39,14 @@ Tertiary research has two parts. Student clubs and university programs for women
 - [Algonquin College Women in Tech & Trades (WiTT)](https://www.algonquincollege.com/future-students/women-in-tech-and-trades/) — Ottawa. College program for women students in tech and trades: mentorship, coffee clubs, a fall speed mentoring event, a winter panel, awards. Found through the speed mentoring event on Eventbrite. Not the same as SAIT's WITT.
 - The Ada Sisterhood (Algonquin College) — Ottawa. Student-led club, named on the [Hack the Barriers Luma page](https://luma.com/nfkcc4gq) (21 Mar 2026, Invest Ottawa). No site of its own found.
 
+### Added in the 2026-12-08 afternoon learn run (more Ontario cities, then BC)
+
+- [Queen's Women in Computing (QWIC)](https://qwic.org/) — Kingston. Student-run organization at Queen's: events, mentorship, and the HackHer x Google hackathon (4th annual). Homepage opened.
+- McMaster Women in Engineering Society — Hamilton. Lead only, seen on LinkedIn in search results; not opened.
+- Ontario Tech ACM-W Student Chapter — Oshawa. Lead only, seen on LinkedIn in search results (Women in Tech speaker panel, 12 Mar 2026); not opened.
+- Women in Computer Science, Lakehead University — Thunder Bay. Lead only, seen on LinkedIn in search results; not opened.
+- UBCO Girls in Tech — Kelowna. Lead only, seen on LinkedIn in search results (Hack Attack hackathon); not opened.
+
 ## Volunteer-run groups (tertiary)
 
 Filed as records, not campus candidates, after Zoe's 2026-12-06 decision. See [[decisions]].

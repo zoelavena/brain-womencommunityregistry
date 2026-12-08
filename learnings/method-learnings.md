@@ -9,6 +9,30 @@ This is **Gigi's log of what each run teaches me about the research method itsel
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
 
+## 2026-12-08, afternoon: event-first, rest of Ontario, then BC outside Vancouver and Victoria
+
+### What worked
+- One search per city with "women in tech OR women in business" (or STEM) wording found an organizer with its own site in most mid-sized cities: GWWIN and The Glow Collective (Guelph), AWEC Canada (Kingston), WISE Sudbury, EmpowHER Niagara and Future Black Female (Niagara), Nanaimo Women's Business Network, WeBC and Northern BC Women in Business (Prince George). Adding the women's business wording, after this morning's scope decision, is what turned most of these up. → [[2026-12-08-afternoon]]
+- Event pages pointed straight to the organizer: Wix event pages (GWWIN, AWEC, NWBN), an IEEE vTools page (IEEE Hamilton WIE), a TMU program page (BVZ Women Who Build), a Zeffy ticket page (Niagara Women in STEM). Zeffy is a ticketing tool like Eventbrite; nothing was filed as a Zeffy community. → [[2026-12-08-afternoon]]
+- Known communities resurfaced: WinTECH (Mississauga event), Women in Tech® Canada (Thunder Bay sub-chapter, LinkedIn), The Firehood (named on the BVZ page), Communitech (partner on WEtech's InnovateHER), Toast (Toast Dash in a Kelowna search), IEEE Thompson Okanagan (a Kamloops search). → [[2026-12-08-afternoon]]
+
+### What didn't
+- Women-in-tech events in mid-sized cities were mostly run by innovation hubs (WEtech Alliance, Brampton Venture Zone, Innovation Factory in search), professional associations (OACETT in Hamilton and Thunder Bay, PEO Windsor-Essex), a regional business centre (BACD in Durham), or a global non-women group (The AI Collective in Thunder Bay). Tracing those events led to organizations, not women's communities. → [[2026-12-08-afternoon]]
+- Campus groups in these cities showed up mostly on LinkedIn (McMaster WES, Ontario Tech ACM-W, Lakehead WiCS, UBCO Girls in Tech), so they are leads only. Queen's Women in Computing was the one with its own site. → [[2026-12-08-afternoon]]
+- One Kamloops women-in-business event was run by an individual coach, not a group. Event-first will keep surfacing these; they are not communities. → [[2026-12-08-afternoon]]
+- No new women-in-tech community with its own site came up outside campus groups and hub programs. Peterborough turned up nothing women-specific. → [[2026-12-08-afternoon]]
+
+### Timing and effort
+- Run started 3:16pm on the box clock. Repo pull and reading digest, candidates, decisions and method log: 3:17pm.
+- Event search, tracing and first touch: 3:17pm to about 3:20pm. 18 web searches, 23 page opens (community sites and event pages), robots.txt for 11 domains.
+- Write-up (candidates, campus, digest, diary, this log): from about 3:20pm.
+- Commit and Sankey timing are added to [[log]] after the push.
+
+### What it raised
+- Hub and incubator programs are now the most common shape of women-in-tech event outside Toronto (BVZ Women Who Build, WEtech InnovateHER, alongside Tech x Women and Edmonton Unlimited). That scope question is growing. → [[2026-12-08-afternoon]]
+- GWWIN says it is run entirely by volunteers. Under the tiers, a volunteer-run group with no organization behind it is tertiary, but it is also a women's business community, which is primary. → [[2026-12-08-afternoon]]
+- Coverage: Ontario has had one first pass in every larger city; BC has had Vancouver and Victoria (earlier runs) and now Kelowna, Kamloops, Nanaimo and Prince George. Next: the rest of BC (Surrey, Burnaby, Richmond, Abbotsford, Fraser Valley, Kootenays), then the US. → [[2026-12-08-afternoon]]
+
 ## 2026-12-08, 9:04am: scope widened to women's business communities and girls' programs
 
 ### What it changed in the method
