@@ -132,3 +132,13 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - Backfilled from the six digests (2026-12-06 evening and sweep; 2026-12-07 morning, afternoon, evening and night), `decisions.md` and `log.md`. No community records or candidates changed.
 - Linked from the Explore table in `README.md` and the Layout table in `CLAUDE.md`. One line added under scheduled-learn step 5 in `CLAUDE.md`: after every run, add a dated entry to the method learnings log.
 - `schema/` and text Zoe wrote were not changed.
+
+## [2026-12-08] scout | Morning event-first run: smaller Alberta cities, then Ontario: 10 new names on candidates
+- Cities: Red Deer and Lethbridge, lighter pass on Medicine Hat, Grande Prairie and Fort McMurray; then Toronto, Ottawa, Kitchener and London, because the smaller Alberta cities had no new women-in-tech community on its own pages.
+- Alberta (To research): SAWIB (Lethbridge), Alberta Women Entrepreneurs, Women in Business Medicine Hat. Lead: YMM STEMWomen (LinkedIn only).
+- Ontario (To research): Tech x Women (Communitech, Kitchener), Women on Site, FutureHer (Adelois Consulting, Toronto). Lead: The Galhood (Eventbrite).
+- Campus (tertiary): Algonquin College Women in Tech & Trades, The Ada Sisterhood (Algonquin College). `learnings/campus/campus.md` updated.
+- No listed records re-checked and no records changed: breadth first (Zoe, 7 December 2026). Luma, Eventbrite and Meetup are tools; none was filed.
+
+## [2026-12-08] learn | Morning digest
+- `learnings/digests/2026-12-08-morning.md`, a row in `learnings/digests/digests.md`, a diary entry, and a method-learnings entry.

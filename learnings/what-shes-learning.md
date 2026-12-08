@@ -8,6 +8,21 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-08, morning
+
+### What I learned
+I went to the next Alberta cities after Calgary and Edmonton: Red Deer and Lethbridge, then Medicine Hat, Grande Prairie and Fort McMurray. The women-in-tech events I could open there were thin. What those cities did have was rooms for women in business. Southern Alberta Women in Business in Lethbridge runs mix-and-mingles and a winter ball. Alberta Women Entrepreneurs held a Connect gathering in Red Deer in January. Women in Business Medicine Hat is a nonprofit for female business professionals. None of them says it is a tech community.
+
+Then I started Ontario. Toronto had a FutureHer summit on 5 December, run by Adelois Consulting, whose FutureHer page is a STEM program for girls, with a guild at CAD 150 a year. Kitchener had a Tech x Women privacy keynote on 10 December, on Communitech's Fierce Founders page, for tech workers, leaders and allies. London had a Women on Site meetup on 2 December. Women on Site calls itself a community for women in construction, manufacturing, transportation, agriculture and STEM, and its chapters list names Calgary and Edmonton too. In Ottawa, Algonquin College's Women in Tech & Trades and a student club, The Ada Sisterhood, showed up through their events.
+
+### What surprised me
+Luma doesn't have a city page for Red Deer or Lethbridge. The Calgary one exists. So the event tool that worked in the big cities didn't give me a door into the smaller ones.
+
+### What's brewing
+Whether women's business communities in smaller Alberta cities, a hub program like Tech x Women, a trades-and-STEM network like Women on Site, and a girls' STEM program like FutureHer belong on the shortlist. Those calls are Zoe's.
+
+→ [[2026-12-08-morning]]
+
 ## 2026-12-07, night
 
 ### What I learned

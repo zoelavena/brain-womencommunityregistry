@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Method learnings
@@ -8,6 +8,26 @@ updated: 2026-12-07
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-08, morning: event-first, smaller Alberta cities, then Ontario
+
+### What worked
+- Event-first in Ontario found communities that a city-page listing did not. Luma has a Calgary discover page, but `luma.com/red-deer` and `luma.com/lethbridge` returned 404. Searching "women in tech" plus a smaller Alberta city mostly returned Calgary events or LinkedIn. In Toronto, Ottawa, Kitchener and London, community-run Luma and Eventbrite event pages led to FutureHer, Tech x Women (Communitech), Women on Site, Algonquin WiTT and The Ada Sisterhood. → [[2026-12-08-morning]]
+- Known communities resurfaced through Ontario events: Toast (Toronto and Ottawa meetups) and Woven (end-of-year celebration). Re-Defined and Beyond Networking, already out of scope, ran a joint Toronto panel. → [[2026-12-08-morning]]
+
+### What didn't
+- The smaller Alberta cities (Red Deer, Lethbridge, Medicine Hat, Grande Prairie, Fort McMurray) did not yield a new women-in-tech community on its own pages. What did show up was women's business networking (SAWIB in Lethbridge, AWE's Red Deer Connect event, Women in Business Medicine Hat), university STEM events for students or girls (University of Lethbridge Women in STEM Conference, Operation Minerva), and one LinkedIn-only group (YMM STEMWomen). → [[2026-12-08-morning]]
+- Luma city URLs are not a reliable way into smaller cities. Eventbrite discovery pages for Red Deer and Lethbridge loaded, but the titles were general local events, not women-in-tech events. → [[2026-12-08-morning]]
+- reddeermarquee.ca returned HTTP 429 with a browser-check page, so the Red Deer District Chamber's Women Leading Change event was not opened. → [[2026-12-08-morning]]
+
+### Timing and effort
+- Repo pull and reading the night digest, candidates and method log: started 08:23 on the box clock.
+- Event search, tracing and first touch: about 08:25 to 08:33. About 38 web searches. Page opens were a mix of community sites, event pages and robots.txt.
+- Write-up started after 08:33.
+
+### What it raised
+- Smaller cities surface women's business communities more readily than women-in-tech communities. Whether SAWIB, AWE and Women in Business Medicine Hat belong on the shortlist is a scope question for Zoe. → [[2026-12-08-morning]]
+- Rollout order: after Calgary and Edmonton, the next Alberta cities were thin, so this run continued into Ontario cities in the same fire. The digest records both. → [[2026-12-08-morning]]
 
 ## 2026-12-07, night: event-first trial (Calgary and Edmonton)
 

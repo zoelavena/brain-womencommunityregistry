@@ -33,6 +33,12 @@ Tertiary research has two parts. Student clubs and university programs for women
 - HerAI: Women in AI/ML (University of Calgary) — Alberta. Lead only: herai.ca returned HTTP 500 twice.
 - WiCyS student chapters (University of Alberta, University of Calgary) — Alberta. Lead only: the University of Alberta chapter co-hosted a WiCyS Western Canada evening in Edmonton (Luma event page); the Calgary chapter shows up only on LinkedIn.
 
+
+### Added in the 2026-12-08 morning learn run (Ontario, after the smaller Alberta cities)
+
+- [Algonquin College Women in Tech & Trades (WiTT)](https://www.algonquincollege.com/future-students/women-in-tech-and-trades/) — Ottawa. College program for women students in tech and trades: mentorship, coffee clubs, a fall speed mentoring event, a winter panel, awards. Found through the speed mentoring event on Eventbrite. Not the same as SAIT's WITT.
+- The Ada Sisterhood (Algonquin College) — Ottawa. Student-led club, named on the [Hack the Barriers Luma page](https://luma.com/nfkcc4gq) (21 Mar 2026, Invest Ottawa). No site of its own found.
+
 ## Volunteer-run groups (tertiary)
 
 Filed as records, not campus candidates, after Zoe's 2026-12-06 decision. See [[decisions]].
