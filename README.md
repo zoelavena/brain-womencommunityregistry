@@ -22,6 +22,7 @@ Curated by **Zoe Lavena**.
 | [Future reach](registry/future-reach.md) | Communities outside the current rollout, documented and on hold |
 | [Digests](learnings/digests/digests.md) | What changed in each scheduled run |
 | [What she's learning](learnings/what-shes-learning.md) | Gigi's diary (not Zoe's words) |
+| [Method learnings](learnings/method-learnings.md) | Gigi's log of what each run teaches about the research method (not Zoe's words) |
 | [Stories](learnings/stories/stories.md) | Closed or dormant communities, and what the brain can learn |
 | [Campus](learnings/campus/campus.md) | Student clubs and university programs, as side research |
 | [A worked example](schema/examples/com-0000-example-collective.md) | A fictional record, to show how to read one |

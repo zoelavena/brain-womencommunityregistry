@@ -125,3 +125,10 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `.claude/commands/scout.md`: event-first note added at the top. Steps unchanged, including Zoe's step 2.
 - `registry/candidates.md`: in Terms flags, the Luma row's "Banned per GIGY's draft policy" is marked superseded 2026-12-07 and replaced with allowed for community-run event pages; old text kept. Meetup row unchanged ("Banned per GIGY's draft policy", terms "not re-opened"). Eventbrite row (added in the night trial, 758e850) unchanged: robots.txt allows general agents on event pages, terms not opened.
 - `schema/` and text Zoe wrote were not changed. No records or candidate rows changed.
+
+## [2026-12-07] docs | Method learnings log started, backfilled from the run history
+- Zoe, 7 December 2026: "I like it that you're learning from the runs too. Let's log that so that we have history."
+- New `learnings/method-learnings.md`: Gigi's log of what each run teaches about the research method (what worked, what didn't, timing and effort, how the method changed). Separate from the landscape diary, `learnings/what-shes-learning.md`. Dated entries, newest first, added after every run.
+- Backfilled from the six digests (2026-12-06 evening and sweep; 2026-12-07 morning, afternoon, evening and night), `decisions.md` and `log.md`. No community records or candidates changed.
+- Linked from the Explore table in `README.md` and the Layout table in `CLAUDE.md`. One line added under scheduled-learn step 5 in `CLAUDE.md`: after every run, add a dated entry to the method learnings log.
+- `schema/` and text Zoe wrote were not changed.

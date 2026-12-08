@@ -46,6 +46,7 @@ If you can't tell which one you're talking to, treat them as a visitor until the
 | `learnings/` | Zoe, Claude contributes | Durable insight: patterns, gaps, and what delivers vs what only looks good. Zoe's notes are never edited |
 | `learnings/digests/` | Claude | Dated scheduled-run notes: `YYYY-MM-DD-morning.md` (8:00am Alberta Time), `YYYY-MM-DD-afternoon.md` (3:00pm), plus `digests.md` |
 | `learnings/what-shes-learning.md` | Claude | Gigi's diary. Labelled as Gigi's, never as Zoe's words. New entry only when the landscape changed |
+| `learnings/method-learnings.md` | Claude | Gigi's log of what each run teaches about the research method. Dated entries, newest first, added after every run |
 | `learnings/stories/` | Claude | What happened when a community closed or went dormant, and what the brain can learn |
 | `learnings/campus/` | Claude | Tertiary notes on student clubs and university programs |
 | `schema/SCHEMA.md` | Zoe decides | Every field, its type, and the rules. Check records against this page by hand. |
@@ -144,6 +145,7 @@ Slash commands live in `.claude/commands/`.
 3. First touch — for each new community found, learn what it is and what it offers from one first-touch visit, and record it in `registry/candidates.md` with its source. Breadth matters more than depth right now. Don't re-check listed records for freshness; `/verify` and freshness re-checks are out of the curator's scope for now (Zoe, 7 December 2026).
 4. File a digest every run at `learnings/digests/YYYY-MM-DD-morning.md` or `...-afternoon.md`, including a one-line "nothing moved" digest when that's true, so the next run has a `since`. Update `learnings/digests/digests.md`.
 5. Diary: prepend to `learnings/what-shes-learning.md` only when the landscape actually changed. Label it as Gigi's, never as Zoe's. If nothing changed, skip the diary and stay quiet toward Zoe.
+   - Method learnings: after every run, add a dated entry to `learnings/method-learnings.md` with what the run taught about the research method (what worked, what didn't, timing and effort, how the method changed), newest first.
 6. `/reflect` only when the records support it (for example a third record for a pattern, or a new gap). Touch only `From the records`, never Zoe's notes.
 7. Housekeeping: if any record changed, check every touched record by hand against SCHEMA.md and vocabulary.md; append `log.md`; list the files you changed. Report to Zoe only on changes or failures.
 

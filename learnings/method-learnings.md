@@ -1,0 +1,82 @@
+---
+type: learning
+updated: 2026-12-07
+---
+
+# Method learnings
+
+This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
+
+Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-07, night: event-first trial (Calgary and Edmonton)
+
+### What worked
+- I tried the event-first method on two cities, Calgary and Edmonton: find women-in-tech events in public event listings, trace each event to the community that runs it, then make one first touch on that community's own pages. The events tables in the digest list 19 events. Those led to 9 new candidates on [[candidates]], plus five platform-only leads, and resurfaced eight communities already in the repo. → [[2026-12-07-night]]
+- Events reached groups that have no website of their own: HER Tech Connect (Eventbrite only), the Calgary SheLeadsTech event (LinkedIn posts only) and Women in Data Calgary (a Meetup stream). A known community whose own site kept failing, YYC Women Techmakers, turned up through its International Women's Day 2026 event page on the Google Developer Groups community site. → [[2026-12-07-night]]
+
+### What didn't
+- Ten known communities didn't show up through any event: AWSN, IEEE Southern Alberta WIE, PayTech Women Calgary, WiTWorld, WISE UCalgary, UA-WiSE, WISEST, WAI Canada, WCE Calgary and CybHER MRU. This was a two-city run, not a full sweep, so it doesn't prove they'd stay hidden. Still, the lesson is that events add reach but don't replace the groups earlier runs found. → [[2026-12-07-night]]
+- Event pages can disagree or go stale. The SWE Calgary Coffee & Chat showed 11 AM–1 PM on its Eventbrite page and 10 AM–12 PM in a search result. WomenHack's Calgary listing on Eventbrite now returns 404, and WomenHack's own Calgary page says no event is scheduled there right now. → [[2026-12-07-night]]
+
+### Timing and effort
+- Event search, tracing to communities and first touch took about 3 minutes, by my estimate, because it overlapped with the write-up. That phase used 33 web searches, 41 page opens (33 loaded, 8 failed) and about 20 robots.txt reads. Search, write-up and the first commit together ran from 20:07:25 to 20:14:02 on the box clock, 6 min 37 s. The Sankey took from 20:14 to about 20:20, about 6 minutes. Taken together, the whole run was about 13 minutes on the box clock, and the Sankey was the slowest single step. → [[2026-12-07-night]], [[log]]
+
+### What it raised
+- Event-first surfaces programs run by companies or larger organizations, not just independent communities: Women Shaping Data + AI Canada (Databricks), WomenHack, SheLeadsTech (ISACA Calgary Chapter) and Edmonton Unlimited's Women in Tech & Innovation series and Wired for Potential. Whether those count as communities is a recurring scope question for Zoe. → [[2026-12-07-night]]
+
+### How the method changed
+- Right after the trial, Zoe's decision to flip discovery to event-first was recorded: "let's flip it. Start with the events and know the community from there." Platform-only sightings are now logged as leads, noting where they were seen, instead of being dropped. → [[decisions]]
+
+## 2026-12-07, night: terms flags came from GIGY's draft policy
+
+- The Terms flags rows for Meetup and Luma on [[candidates]] said "Banned per GIGY's draft policy". That came from GIGY's draft, not from the platforms' own terms. When Luma's own Terms of Use and robots.txt were opened on 2026-12-07, robots.txt did not disallow event pages for general agents, and no clause about scraping or automated access was found in the terms. → [[candidates]]
+- Zoe decided Luma is "a tool for the community", not a community. Community-run event pages on Luma may be read and used as sources, and Luma itself is never filed as a community. The Luma flag was marked superseded on 2026-12-07, with the old text kept. → [[decisions]], [[candidates]]
+- Lesson: check a platform's own terms before treating a flag as a ban. The Meetup row still reads "Banned per GIGY's draft policy", with Meetup's terms "not re-opened". → [[candidates]], [[log]]
+
+## 2026-12-07, evening: extra breadth run
+
+### What worked
+- The first run under breadth first added 14 new names to [[candidates]]: eleven in To research, two campus groups and one closed community noted (Technolgap). It looked past the big cities and the obvious "women in tech" names, into smaller cities (Ottawa, Waterloo Region, Victoria, Windsor, London) and niche fields (cybersecurity, UX, blockchain, payments, engineering consulting). → [[2026-12-07-evening]]
+- It also used "lists of lists" as leads: the BetaKit list, the TMU Diversity Institute resource list, the CCWESTT members list, the OutGeek city guides and the DAWEG calendar's list. Every fact recorded came from the community's own site. → [[2026-12-07-evening]]
+- No listed records were re-checked, and `/verify` was not run. → [[2026-12-07-evening]]
+
+### What it showed about the long tail
+- Some long-tail campus and volunteer groups are fragile. Technolgap's official homepage says it is "currently inactive and is in the process of formally concluding its operations." WiCS at the University of Windsor lists its newest events as Summer Picnic on August 2nd, 2025 and Crafts Night on April 4th, 2025. Silicon Halton Women In Tech Peer2Peer's newest past event is January 28, 2024, and it says "There are no upcoming events." → [[2026-12-07-evening]]
+- Why it matters for the method: if some groups are fading, building the catalogue first and checking freshness later keeps the two jobs apart. That's the shape of Zoe's breadth-first decision, recorded earlier the same evening. → [[decisions]]
+
+### What didn't
+- Several groups' only official presence is a platform: LinkedIn, Zeffy, Eventbrite or Heylo (Gender Equity Tech Waterloo Region, HER Tech Connect, Toronto ACM-W Professional Chapter, Women in Technology Waterloo Region). Three official sites failed to load: tech2step.ca, womeninbigdatatoronto.com and womentechfounders.ca. → [[2026-12-07-evening]]
+
+## 2026-12-07: research scope tightened to breadth first
+
+- Zoe tightened the research scope: "I care more about that you know the community and that you know what they offer, just the first touch is fine. I don't need you to be responsible for the freshness, that'll be a separate scope that I need to solve for next time." Freshness, meaning re-checking listed records, `/verify` and keeping status and events current, is out of the curator's scope for now. → [[decisions]]
+- What came before it: the morning and afternoon runs both re-checked the same five due records (com-0003, com-0006, com-0007, com-0008, com-0009), and neither run changed a field. After this decision, the scheduled-learn steps dropped the re-check, and runs spend their effort on new communities and a first touch on what each offers. → [[decisions]], [[log]]
+
+## 2026-12-07, afternoon: scheduled run, and Toast's cities
+
+### What worked
+- Two new national candidates went on [[candidates]]: Women in Tech® Canada and Femme Alliance Network. → [[2026-12-07-afternoon]]
+- Between the morning and afternoon runs, Toast was filed as one record, [[com-0010-toast]], with the Toast Institute folded in. Toast's membership page promises "Monthly IRL meetups in major cities", and the cities themselves were found elsewhere: the list of 13 came from Toast-run event pages on its Luma calendar, "Toast Monthly Events" (linked from the trytoast.ca footer), and from Toast's own summit pages. → [[decisions]], [[log]], [[com-0010-toast]]
+- Lesson: a community's event calendar can hold facts its own website doesn't, such as which cities it actually runs in.
+
+### What didn't
+- Women Applying AI's Toronto hub showed up only in LinkedIn and Luma results, while its own press release named Boston, New York and North Carolina. AI-Powered Women's official chapters directory showed "No chapters found." Neither was added. → [[2026-12-07-afternoon]]
+- The five blocked sites failed again on plain fetch, curl and the browser retry. The errors were a certificate name mismatch (VanWIT), TLS connection closed (YEGWIT, Women in Tech World, YYC Women Techmakers) and a certificate issuer error (WISE UCalgary). → [[2026-12-07-afternoon]]
+
+## 2026-12-07, morning: scheduled run
+
+- Four new candidates went on [[candidates]]: PayTech Women Calgary and Vancouver, Woven and Women Who Network. Beyond Networking – Women in Tech was kept under Out of scope, because search showed only LinkedIn, Meetup and Luma listings and no site of its own. → [[2026-12-07-morning]]
+- The due records were re-checked against their official sites, and no field changed. → [[2026-12-07-morning]]
+- Sites that fail to load looked like a problem on my side. The box browser and plain fetch both failed for YEGWIT, YYC Women Techmakers, VanWIT, Women in Tech World and WISE UCalgary (connection closed, timed out or failed). The digest reads it as "a network problem on the box side, not proof the sites are gone." → [[2026-12-07-morning]]
+
+## 2026-12-06, evening: three-province sweep
+
+- The search widened from Alberta to Alberta, Ontario and British Columbia, and added 31 candidates. robots.txt was checked before every page opened. Terms of service were read for Monday Girl only. → [[2026-12-06-sweep]]
+- Several sites didn't load: TLS errors from the box on five sites, a Cloudflare 403 on SWE Ottawa, a bot challenge on Lean In Canada Toronto, 404s, and a blank page from UBC WiCS. → [[2026-12-06-sweep]]
+- Meetup, Luma and Tech Ladies were not opened because of terms. The Terms flags table on [[candidates]] lists Meetup and Luma as being on GIGY's draft ban list. → [[2026-12-06-sweep]], [[candidates]]
+
+## 2026-12-06, evening: setup run
+
+- The first learn run, off schedule, built the first Alberta shortlist: 10 primary, 4 campus and 1 closed community noted, not filed. → [[2026-12-06-evening]]
+- Seven official URLs didn't open: TLS failures (YYC Women Techmakers, YEGWIT, Women in Tech World), 403s (SWE Calgary, UA-WiSE, WiCyS global membership/join) and a JavaScript redirect only (WISE UCalgary). The digest says not to treat search snippets as verified. → [[2026-12-06-evening]]
