@@ -152,3 +152,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - Pipeline classification CSV (box, outside the repo): SAWIB, AWE, Women in Business Medicine Hat, FutureHer and Women Who Network set to SP; AspiHer and Megaphone Project added as SP. No Figma frames edited.
 - `learnings/method-learnings.md`: short dated entry on the wider scope.
 - `schema/` and text Zoe wrote were not changed. No tags or vocabulary added.
+
+## [2026-12-08] docs | Wider scope (Zoe, 2026-12-08) added to /scout and README
+- Follow-up to e0b0641. `.claude/commands/scout.md` step 3 (Gigi's text) now adds: women's business communities outside tech, and girls' programs (Zoe, 2026-12-08), with a link to [[decisions]].
+- `README.md` intro line "Starting with tech, STEM and tech-adjacent communities…" was written by Gigi (2a7e786), so a short dated note was added after it with a link to `decisions.md`. The intro line itself is unchanged.
+- `schema/` and text Zoe wrote were not changed.

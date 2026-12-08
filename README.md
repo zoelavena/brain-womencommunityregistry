@@ -8,6 +8,8 @@ Every community gets the facts (who it's for, where, what it costs, what you get
 
 Starting with tech, STEM and tech-adjacent communities in Alberta, Ontario and British Columbia, then the US.
 
+> **Wider scope (Zoe, 2026-12-08):** women's business communities outside tech, and girls' programs (programs where girls are the audience), are also in scope, as primary. See [decisions](decisions.md).
+
 Curated by **Zoe Lavena**.
 
 ## Explore
