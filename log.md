@@ -142,3 +142,4 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-08] learn | Morning digest
 - `learnings/digests/2026-12-08-morning.md`, a row in `learnings/digests/digests.md`, a diary entry, and a method-learnings entry.
+- Timing, box clock: run started about 08:23; event search and first touch about 08:25 to 08:33; research commit 0327d6a pushed 08:39:52; Sankey frame "Pipeline 2026-12-08 morning" after that, still being finished at 08:48.

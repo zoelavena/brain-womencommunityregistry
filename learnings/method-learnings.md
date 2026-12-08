@@ -23,7 +23,8 @@ Entries are dated by run, newest first. A new dated entry goes in after every ru
 ### Timing and effort
 - Repo pull and reading the night digest, candidates and method log: started 08:23 on the box clock.
 - Event search, tracing and first touch: about 08:25 to 08:33. About 38 web searches. Page opens were a mix of community sites, event pages and robots.txt.
-- Write-up started after 08:33.
+- Write-up started after 08:33. The research commit 0327d6a was pushed at 08:39:52 on the box clock.
+- The Sankey came after that commit. The new frame "Pipeline 2026-12-08 morning" was a copy of the night frame, then its counts, chips, bars and ribbons were updated. It was still being finished at 08:48 on the box clock, so this phase took at least about 9 minutes, longer than the search phase. The night run also found the Sankey was the slowest single step.
 
 ### What it raised
 - Smaller cities surface women's business communities more readily than women-in-tech communities. Whether SAWIB, AWE and Women in Business Medicine Hat belong on the shortlist is a scope question for Zoe. → [[2026-12-08-morning]]
