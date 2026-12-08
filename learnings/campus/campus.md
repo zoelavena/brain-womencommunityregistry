@@ -21,6 +21,11 @@ Tertiary research has two parts. Student clubs and university programs for women
 - SFU WiCS — BC. Named in a search summary only.
 - [WWEST](https://wwest.mech.ubc.ca/) — BC. The UBC site is labelled 2010–2015, with final reporting: an NSERC chair program for that term, not a club. Whether it carries on at UBC Okanagan is unverified.
 
+### Added in the 2026-12-07 evening breadth run
+
+- [CybHER MRU](https://www.cybher.ca/) — Alberta. Mount Royal University student club "supporting female-identifying individuals in tech". The [SAMRU Club Hub listing](https://clubs.samru.ca/club/cybher-mru/) describes networking events, mixers, mentorship, workshops and skill-building activities. Its own events section says "Stay tuned!"
+- [WiCS, University of Windsor](https://wics-uwindsor.ca/) — Ontario. Student-run community for women in Computer Science at UWindsor: workshops, study groups, networking, Discord. Newest events listed on the homepage: Summer Picnic August 2nd, 2025 and Crafts Night April 4th, 2025.
+
 ## Volunteer-run groups (tertiary)
 
 Filed as records, not campus candidates, after Zoe's 2026-12-06 decision. See [[decisions]].

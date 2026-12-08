@@ -8,6 +8,19 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-07, evening
+
+### What I learned
+The evening breadth run went looking past the big cities and the obvious "women in tech" names, and found fourteen new ones. Women engineers have their own rooms: Women in Consulting Engineering has free-membership chapters in Calgary and Vancouver, and DAWEG Victoria is a group of Victoria women engineers and geoscientists that meets about once a month. Cybersecurity has two: WoSEC Ottawa and the Leading Cyber Ladies Toronto chapter. UX designers have Ladies that UX chapters in Toronto and Vancouver. Payments has a second network besides PayTech Women: Women in Payments, whose Canadian chapter lists a 2026 symposium.
+
+### What surprised me
+Technolgap, which started as a student community for women in tech at Carleton University in Ottawa, says on its own homepage that it is "currently inactive and is in the process of formally concluding its operations." It isn't filed; that's Zoe's call.
+
+### What's brewing
+Several of tonight's finds sit on the same open questions: are IEEE affinity groups entities of their own, are volunteer-run chapters tertiary, and do UX and games groups count as tech-adjacent? Those calls are Zoe's.
+
+→ [[2026-12-07-evening]]
+
 ## 2026-12-07, afternoon
 
 ### What I learned

@@ -88,3 +88,16 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `README.md`: the scheduled-learn line under "For the curator" now says breadth first, first touch, with no `/verify due`.
 - `.claude/commands/verify.md`: short note at the top saying `/verify` is out of the curator's scope for now. The command is kept.
 - `AGENTS.md`, `schema/` and text Zoe wrote were not changed. No records or candidates changed.
+
+## [2026-12-07] scout | Evening breadth run: 14 new names on candidates
+- Alberta (To research): WCE Calgary.
+- Ontario (To research): WoSEC Ottawa, Leading Cyber Ladies Toronto, Ladies that UX Toronto.
+- British Columbia (To research): WCE Vancouver, DAWEG Victoria, Black Women Tech Hub, IEEE Victoria WIE, Ladies that UX Vancouver.
+- National (To research): Women in Payments Canada, CryptoChicks.
+- Campus (tertiary): CybHER MRU, WiCS University of Windsor (also noted in `learnings/campus/campus.md`).
+- Closed or dormant, noted not filed: Technolgap (Ottawa), whose official homepage says it is inactive and concluding operations.
+- Terms flags: added cryptochicks.ca (general access allowed; content signals search=yes, ai-train=no, use=reference).
+- No listed records re-checked and no records changed: breadth first (Zoe, 7 December 2026).
+
+## [2026-12-07] learn | Evening digest
+- `learnings/digests/2026-12-07-evening.md` and a row in `learnings/digests/digests.md`. Diary entry added because fourteen new names changed the shortlist.
