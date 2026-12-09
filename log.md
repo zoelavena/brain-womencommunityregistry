@@ -199,3 +199,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `learnings/digests/2026-12-09-afternoon.md`, a row in `learnings/digests/digests.md`, a diary entry, and a method-learnings entry.
 - No records changed; nothing in `schema/` changed; no tags or vocabulary.
 - Timing, box clock: run started 3:22pm; reading 3:22pm to 3:23pm; event search and first touch 3:23pm to 3:26pm; write-up from 3:26pm.
+
+## [2026-12-09] learn | Afternoon Sankey
+- Figma "WCR Learnings Dashboard", page Pipeline: new frame "Pipeline 2026-12-09 afternoon" (node 55:1948), a copy of the Dec 9 morning frame placed to its right; earlier frames not edited.
+- Counts from the box pipeline classification CSV (155 rows): 155 attempted, 108 reached, 16 terms or platform, 17 lead only, 14 failed to load; 93 in scope (72 primary, 2 secondary, 19 tertiary), 11 waiting on Zoe, 3 on hold, 7 out of scope, 41 undecided; 10 filed (3 active, 5 unverified, 2 dead), 145 not filed. Zoe's 2:29pm decisions applied on the frame too: Penticton WIB, Langley WBN, Chilliwack WLC and Science World Girls and STEAM moved from waiting to primary; GWWIN and CVWBN moved from primary to tertiary. New run card: 18 entered, 11 reached, 1 failed to load, 6 not opened.
+- Timing, box clock: research commit 7b11dbf pushed about 3:27pm; Sankey from 3:27pm to 3:31pm.

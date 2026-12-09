@@ -31,6 +31,7 @@ Entries are dated by run, newest first. A new dated entry goes in after every ru
 - Run started 3:22pm on the box clock. Repo pull and reading digest, candidates, decisions and method log: 3:22pm to 3:23pm.
 - Event search, tracing and first touch: 3:23pm to 3:26pm. 26 web searches, 24 page opens (two failed), robots.txt for 15 domains (one re-read).
 - Write-up (candidates, digest, diary, this log, pipeline CSV): from 3:26pm.
+- Sankey: from 3:27pm to 3:31pm. The new frame "Pipeline 2026-12-09 afternoon" (a copy of the Dec 9 morning frame) had counts, ribbons, chips and a new run card set in one scripted pass from the box CSV, then was checked by screenshot. The run card needed a fourth bar segment (failed to load), which the morning card did not have.
 - NYC is part done; the next run continues NYC before the SF Bay Area.
 
 ## 2026-12-09, 2:29pm: Zoe's answers on chambers, science centres, volunteer-run groups, the US and Facebook
