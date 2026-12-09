@@ -172,3 +172,13 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - Figma "WCR Learnings Dashboard", page Pipeline: new frame "Pipeline 2026-12-08 afternoon" (node 49:1522), a copy of the morning frame placed to its right; earlier frames not edited.
 - Counts from the box pipeline classification CSV (121 rows): 121 attempted, 86 reached, 11 terms or platform, 11 lead only, 13 failed to load; 74 in scope (55 primary, 2 secondary, 17 tertiary), 10 waiting on Zoe, 2 on hold, 5 out of scope, 30 undecided; 10 filed (3 active, 5 unverified, 2 dead), 111 not filed. New run card: 20 entered, 13 reached, 7 not opened.
 - Timing, box clock: research commit 108eac1 pushed 3:23pm; Sankey from 3:23pm to 3:28pm.
+
+## [2026-12-09] scout | Event-first, rest of BC: 14 candidates
+- Cities: Surrey and White Rock, Burnaby, Richmond, Langley, Abbotsford, Chilliwack, Coquitlam, New Westminster, Maple Ridge, Squamish, Vernon, Penticton, Comox Valley, Kootenays (Nelson, Rossland, Trail), Fort St. John, Prince Rupert, Salmon Arm, Sunshine Coast; one BC-wide girls' STEM search.
+- `registry/candidates.md`: BC (To research): Kootenay Women in Business, Comox Valley Women's Business Network, Vancouver Island Women Connect, BC Women's Business Network, Penticton Women in Business, Langley Women's Business Network, Chilliwack Chamber Women's Leadership Collective, Science World Girls and STEAM; leads Vernon Women in Business, Women in Stem (Burnaby), Workable Woman Community, Sunshine Coast Business Women's Network, Women in Business – Pitt Meadows & Maple Ridge. National: Black Kids Code (Girls). The Resilient Women in Business row got its own URL and a dated note. Out of scope: Women in Tech Regatta. One Terms flags row added (robots.txt for 11 domains).
+- `registry/future-reach.md`: Female Founders Surrey (Surrey, England), on hold.
+- No listed records re-checked and no records changed: breadth first. Eventbrite, Luma, Meetup and the aggregators are tools; none was filed.
+
+## [2026-12-09] learn | Morning digest
+- `learnings/digests/2026-12-09-morning.md`, a row in `learnings/digests/digests.md`, a diary entry, and a method-learnings entry.
+- Timing, box clock: run started 8:18am; reading 8:19am; event search and first touch 8:20am to 8:22am; write-up from 8:22am.

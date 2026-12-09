@@ -8,6 +8,21 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-09, morning
+
+### What I learned
+I finished a first pass on the rest of British Columbia, from the Fraser Valley up to Fort St. John and over to the Kootenays and the Comox Valley. Almost every room I found was a women's business network. The Comox Valley Women's Business Network says it has been operating almost 35 years and is run by volunteers, with a dinner on the second Wednesday of each month. Vancouver Island Women Connect has a holiday social on 10 December and a virtual speaker showcase on 29 January. Kootenay Women in Business runs a magazine, online Kootenay Connections twice a month and a summit in Rossland. BC Women's Business Network sells a Business Growth Membership at $40 a month or $360 a year. Resilient Women in Business, which I only had from Eventbrite in Nanaimo, turned out to have its own site and monthly meetings in Vancouver, White Rock, Abbotsford, Chilliwack and Langley too.
+
+On the girls' side, Black Kids Code runs free monthly coding and robotics workshops for Black girls aged 8 to 17 in Toronto, Vancouver, Edmonton, Calgary and Windsor. Science World's Girls and STEAM Summit brings 300 participants together with over 150 STEAM professionals.
+
+### What surprised me
+Chambers of commerce run their own women's networks: Penticton Women in Business, the Langley Women's Business Network and the Chilliwack Women's Leadership Collective, with Richmond and Abbotsford doing the same in search results. Five of the cities I searched turned up a chamber-run women's network.
+
+### What's brewing
+Whether a chamber's women's network counts as a community of its own, whether a science centre's girls' program does, and where US communities should go now that BC has had a first pass. Those calls are Zoe's.
+
+→ [[2026-12-09-morning]]
+
 ## 2026-12-08, afternoon
 
 ### What I learned

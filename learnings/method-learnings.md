@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Method learnings
@@ -8,6 +8,31 @@ updated: 2026-12-08
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-09, morning: event-first, rest of British Columbia
+
+### What worked
+- One search per city or city group with women-in-business wording kept finding organizers with their own sites in BC: Kootenay Women in Business, Comox Valley Women's Business Network, Vancouver Island Women Connect and BC Women's Business Network. → [[2026-12-09-morning]]
+- Event pages pointed to the organizer: Eventbrite organizer names (Vernon Women in Business, Women in Stem, Resilient Women in Business), chamber event pages (Langley, Chilliwack), and a community's own events page (Kootenay Women in Business). → [[2026-12-09-morning]]
+- A lead from the last run got its own site this run: Resilient Women in Business, first seen on Eventbrite in Nanaimo, turned up again in Surrey, Abbotsford, Chilliwack and Langley searches, and a search for its name found resilientwomeninbusiness.com. Searching a lead's name once, when it resurfaces, can turn a platform-only lead into a reached candidate. → [[2026-12-09-morning]]
+- A separate girls' STEM search for BC found two girls' programs (Black Kids Code, Science World Girls and STEAM) that the city searches did not. → [[2026-12-09-morning]]
+- Known communities resurfaced: The Thread (a Burnaby brunch on Luma), VanWIT (an Eventbrite evening on 10 Dec), WeBC (named on the CVWBN homepage and in Fort St. John news). → [[2026-12-09-morning]]
+
+### What didn't
+- No new women-in-tech community with its own site came up in these BC cities. Women-in-tech events in the Lower Mainland were run by an accelerator with a law firm (Rise & Raise), by an event series produced by a firm (Women in Tech Regatta), or by communities already on the list (The Thread, VanWIT). → [[2026-12-09-morning]]
+- Chambers of commerce and boards of trade ran many of the women's business events in Penticton, Langley, Chilliwack, Richmond, Abbotsford and Surrey. That shape needs a scope call before it can be counted. → [[2026-12-09-morning]]
+- Several smaller-city groups live mostly on Facebook (Sunshine Coast, Vernon, Pitt Meadows and Maple Ridge). Facebook has no Terms flags row, so those stay leads. → [[2026-12-09-morning]]
+- Event aggregators (AllEvents, happeningnext, stayhappening) filled many search results. They pointed to real events but are not sources; the organizer's own page or the community-run Eventbrite page had to be found separately. → [[2026-12-09-morning]]
+- A "Surrey" search returned a group in Surrey, England (Female Founders Surrey, on Meetup), so place names shared with the UK need a check before filing. → [[2026-12-09-morning]]
+
+### Timing and effort
+- Run started 8:18am on the box clock. Repo pull and reading digest, candidates, decisions and method log: 8:19am.
+- Event search, tracing and first touch: 8:20am to 8:22am. 27 web searches, 14 page opens (community sites and event pages), robots.txt for 11 domains (plus one retry).
+- Write-up (candidates, future reach, digest, diary, this log): from 8:22am. Commit and Sankey times are in [[log]].
+
+### What it raised
+- Chamber-run women's networks are a new recurring shape, alongside hub programs. → [[2026-12-09-morning]]
+- Coverage: Alberta, Ontario and BC have each had a first pass in every larger city area found. The next step in the rollout is the US, and where US finds go is a question for Zoe. → [[2026-12-09-morning]]
 
 ## 2026-12-08, afternoon: event-first, rest of Ontario, then BC outside Vancouver and Victoria
 
