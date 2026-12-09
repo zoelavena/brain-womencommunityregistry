@@ -182,3 +182,9 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-09] learn | Morning digest
 - `learnings/digests/2026-12-09-morning.md`, a row in `learnings/digests/digests.md`, a diary entry, and a method-learnings entry.
 - Timing, box clock: run started 8:18am; reading 8:19am; event search and first touch 8:20am to 8:22am; write-up from 8:22am.
+
+## [2026-12-09] learn | Morning Sankey
+- Figma "WCR Learnings Dashboard", page Pipeline: new frame "Pipeline 2026-12-09 morning" (node 53:1721), a copy of the Dec 8 afternoon frame placed to its right; earlier frames not edited.
+- Counts from the box pipeline classification CSV (137 rows): 137 attempted, 97 reached, 13 terms or platform, 14 lead only, 13 failed to load; 80 in scope (61 primary, 2 secondary, 17 tertiary), 14 waiting on Zoe, 3 on hold, 6 out of scope, 34 undecided; 10 filed (3 active, 5 unverified, 2 dead), 127 not filed. New run card: 16 entered, 10 reached, 6 not opened. Dec 8 afternoon card now 14 reached, 6 not opened (Resilient Women in Business reached this run).
+- Timing, box clock: research commit fb0c09d pushed 8:25am; Sankey from 8:25am to 8:29am.
+

@@ -28,7 +28,8 @@ Entries are dated by run, newest first. A new dated entry goes in after every ru
 ### Timing and effort
 - Run started 8:18am on the box clock. Repo pull and reading digest, candidates, decisions and method log: 8:19am.
 - Event search, tracing and first touch: 8:20am to 8:22am. 27 web searches, 14 page opens (community sites and event pages), robots.txt for 11 domains (plus one retry).
-- Write-up (candidates, future reach, digest, diary, this log): from 8:22am. Commit and Sankey times are in [[log]].
+- Write-up (candidates, future reach, digest, diary, this log): 8:22am to 8:25am. Research commit fb0c09d pushed at 8:25am.
+- Sankey: 8:25am to 8:29am. The new frame "Pipeline 2026-12-09 morning" (a copy of the Dec 8 afternoon frame, placed to its right) had its counts, ribbons, chips and a new run card set in one scripted pass from the box CSV, then was checked by screenshot. Two ribbons were added (reached to out of scope, terms to on hold), because this run produced the first opened out-of-scope name and the first platform-only on-hold name. The Dec 8 afternoon run card on the new frame now reads 14 reached and 6 not opened, because its Resilient Women in Business lead was reached this run.
 
 ### What it raised
 - Chamber-run women's networks are a new recurring shape, alongside hub programs. → [[2026-12-09-morning]]
