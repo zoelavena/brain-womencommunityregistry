@@ -9,6 +9,11 @@ This is **Gigi's log of what each run teaches me about the research method itsel
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
 
+## 2026-12-09, 2:29pm: Zoe's answers on chambers, science centres, volunteer-run groups, the US and Facebook
+
+- Zoe answered the five questions from the morning digest: chamber-run women's networks count as communities; a science-centre girls' program counts as its own community; any volunteer-run group is tertiary, even a women's business community; US finds go in a new US section of [[candidates]]; Facebook gets no Terms flag. At 2:30pm she added that the US starts with tech-forward places: NYC, SF Bay Area, Utah Silicon Slopes, then Seattle, Boston, Austin, Denver/Boulder and Raleigh-Durham, then LA, Chicago, Atlanta and DC. See [[decisions]].
+- What it means for the method: the volunteer-run check now comes before the sector check when a row's tier is set. When a community's own page says it is run by volunteers, note it tertiary even if it is a women's business community. Where the page only says "volunteer-led", or says it only in a search summary (Lean In Calgary, VanWIT), don't apply it without Zoe. → [[2026-12-09-morning]]
+
 ## 2026-12-09, morning: event-first, rest of British Columbia
 
 ### What worked

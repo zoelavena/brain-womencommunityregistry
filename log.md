@@ -188,3 +188,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - Counts from the box pipeline classification CSV (137 rows): 137 attempted, 97 reached, 13 terms or platform, 14 lead only, 13 failed to load; 80 in scope (61 primary, 2 secondary, 17 tertiary), 14 waiting on Zoe, 3 on hold, 6 out of scope, 34 undecided; 10 filed (3 active, 5 unverified, 2 dead), 127 not filed. New run card: 16 entered, 10 reached, 6 not opened. Dec 8 afternoon card now 14 reached, 6 not opened (Resilient Women in Business reached this run).
 - Timing, box clock: research commit fb0c09d pushed 8:25am; Sankey from 8:25am to 8:29am.
 
+
+## [2026-12-09] decisions | Zoe's answers on chambers, science centres, volunteer-run groups, the US and Facebook
+- `decisions.md`: new entry recording Zoe's 2:29pm answers (chamber-run women's networks count; science-centre girls' programs count; any volunteer-run group is tertiary; US finds go in a US section of candidates; no Facebook Terms flag) and her 2:30pm US rollout order (NYC; SF Bay Area; Utah Silicon Slopes; Seattle, Boston, Austin, Denver/Boulder, Raleigh-Durham; LA, Chicago, Atlanta, DC).
+- `registry/candidates.md`: dated shortlisted-primary notes on Penticton Women in Business, Langley Women's Business Network, Chilliwack Chamber Women's Leadership Collective and Science World Girls and STEAM; dated tertiary notes on GWWIN, CVWBN, Leading Cyber Ladies — Toronto and DAWEG Victoria. New empty **United States (US)** section under To research, with the rollout order. Dated Facebook line under Terms flags, no row.
+- `CLAUDE.md`, `.claude/commands/scout.md`, `learnings/method-learnings.md`: dated notes added. Nothing in `schema/` changed; no tags or vocabulary.
