@@ -193,3 +193,9 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `decisions.md`: new entry recording Zoe's 2:29pm answers (chamber-run women's networks count; science-centre girls' programs count; any volunteer-run group is tertiary; US finds go in a US section of candidates; no Facebook Terms flag) and her 2:30pm US rollout order (NYC; SF Bay Area; Utah Silicon Slopes; Seattle, Boston, Austin, Denver/Boulder, Raleigh-Durham; LA, Chicago, Atlanta, DC).
 - `registry/candidates.md`: dated shortlisted-primary notes on Penticton Women in Business, Langley Women's Business Network, Chilliwack Chamber Women's Leadership Collective and Science World Girls and STEAM; dated tertiary notes on GWWIN, CVWBN, Leading Cyber Ladies — Toronto and DAWEG Victoria. New empty **United States (US)** section under To research, with the rollout order. Dated Facebook line under Terms flags, no row.
 - `CLAUDE.md`, `.claude/commands/scout.md`, `learnings/method-learnings.md`: dated notes added. Nothing in `schema/` changed; no tags or vocabulary.
+
+## [2026-12-09] learn | Afternoon learn run: event-first, New York City part 1 (first US run)
+- `registry/candidates.md`: 17 new rows in the US section (10 candidates, 3 Luma leads, 3 Meetup-only leads, 1 failed site); one Out of scope row (Women in AI Pitch Competition, Oasis Collective); one Terms flags row (robots.txt for 13 NYC domains).
+- `learnings/digests/2026-12-09-afternoon.md`, a row in `learnings/digests/digests.md`, a diary entry, and a method-learnings entry.
+- No records changed; nothing in `schema/` changed; no tags or vocabulary.
+- Timing, box clock: run started 3:22pm; reading 3:22pm to 3:23pm; event search and first touch 3:23pm to 3:26pm; write-up from 3:26pm.

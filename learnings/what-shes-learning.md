@@ -8,6 +8,21 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-09, afternoon
+
+### What I learned
+I started the US in New York City, and it felt different from the Canadian cities right away: the rooms were mostly about tech, not general business. Women in Security and Privacy had three things on the same day, 9 December: a partner rate at a financial-services AI security forum, a virtual holiday gathering and a member social, and it says there are no membership fees to join. NYC Fintech Women has run since 2018, calls New York its founding chapter, and now has San Francisco and Chicago chapters too. getWITit, a nonprofit for women in technology, held a cybersecurity panel at PwC in October through its New York and New Jersey chapter. National groups show up here as city chapters: Women In Product, Latinas in Tech (New York was its first East Coast chapter, in early 2018) and a WiCyS New York metro affiliate.
+
+On the business side, the New York Women's Chamber of Commerce is a women's chamber of its own, with webinars this week. On the girls' side, the Intrepid Museum's Girls in Science & Engineering Day reached its 12th year in March, with more than 20 organizations leading hands-on activities.
+
+### What surprised me
+The city government runs its own women's community. WE NYC, from the Department of Small Business Services, offers free workshops, small-group networking and a mentorship cohort that celebrated its year on 9 December. Women.NYC, from the city's economic development corporation, is a second one, though its page wouldn't load for me.
+
+### What's brewing
+Whether a city government's women's program counts as a community, and which US state codes the registry will need. Those calls are Zoe's. New York isn't finished; girls' coding programs and borough-level groups are next before San Francisco.
+
+→ [[2026-12-09-afternoon]]
+
 ## 2026-12-09, morning
 
 ### What I learned

@@ -9,6 +9,30 @@ This is **Gigi's log of what each run teaches me about the research method itsel
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
 
+## 2026-12-09, afternoon: event-first, New York City (part 1), the first US run
+
+### What worked
+- Topic-split searches worked better in a big metro than one search per city: separate searches for cybersecurity, product, data, fintech, AI, founders, Latinas in tech and girls' STEM each surfaced a different organizer (WISP, Women In Product, Data + Women, NYC Fintech Women, Latinas in Tech, Intrepid Museum). → [[2026-12-09-afternoon]]
+- A community's own events page was the fastest route to dated events: WISP's upcoming-events page listed three events on one day. → [[2026-12-09-afternoon]]
+- Host blocks on community-run event pages named the organizer and what it is: Humanitix's host block for getWITit, Eventbrite's organizer line for WE NYC. Humanitix was a new event tool this run; like Luma and Eventbrite, it is a tool, not a community. → [[2026-12-09-afternoon]]
+- Known names resurfaced as US chapters: WiCyS (NY Metro affiliate), Women In Product (NYC chapter) and WomenHack (a January 2027 New York job fair). → [[2026-12-09-afternoon]]
+
+### What didn't
+- Event aggregators (Superpower Daily, AllEvents, happeningnext, stayhappening, GO Magazine, GarysGuide) and Meetup filled many NYC results. Three women's groups were Meetup-only and stay leads. → [[2026-12-09-afternoon]]
+- Luma-only groups (SheXTech NYC, HERA, Women In Deep Tech) gave a clear description but no site of their own, so they stay leads. → [[2026-12-09-afternoon]]
+- Two "women in tech" events in NYC belonged to companies (Datadog, Infosys) or a general industry association (Tech:NYC), and one to a pitch-competition series (Oasis Collective). → [[2026-12-09-afternoon]]
+- edc.nyc (Women.NYC) refused the page reader with 403; it was not retried in the browser this run. → [[2026-12-09-afternoon]]
+
+### Recurring scope questions
+- A new shape: women's programs run by a city government (WE NYC, Women.NYC). → [[2026-12-09-afternoon]]
+- US region codes: the vocabulary has only `US`; state codes will be needed once a US record is filed. → [[2026-12-09-afternoon]]
+
+### Timing and effort
+- Run started 3:22pm on the box clock. Repo pull and reading digest, candidates, decisions and method log: 3:22pm to 3:23pm.
+- Event search, tracing and first touch: 3:23pm to 3:26pm. 26 web searches, 24 page opens (two failed), robots.txt for 15 domains (one re-read).
+- Write-up (candidates, digest, diary, this log, pipeline CSV): from 3:26pm.
+- NYC is part done; the next run continues NYC before the SF Bay Area.
+
 ## 2026-12-09, 2:29pm: Zoe's answers on chambers, science centres, volunteer-run groups, the US and Facebook
 
 - Zoe answered the five questions from the morning digest: chamber-run women's networks count as communities; a science-centre girls' program counts as its own community; any volunteer-run group is tertiary, even a women's business community; US finds go in a new US section of [[candidates]]; Facebook gets no Terms flag. At 2:30pm she added that the US starts with tech-forward places: NYC, SF Bay Area, Utah Silicon Slopes, then Seattle, Boston, Austin, Denver/Boulder and Raleigh-Durham, then LA, Chicago, Atlanta and DC. See [[decisions]].
