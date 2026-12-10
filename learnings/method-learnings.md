@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Method learnings
@@ -8,6 +8,33 @@ updated: 2026-12-09
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-10, morning: event-first, New York City (part 2) and San Francisco Bay Area (part 1)
+
+### What worked
+- A separate girls' STEM search again found what the city searches didn't: Girls Who Code, Black Girls Code, Girls Inc. of NYC, the AIANY Girls Build! day and, in the Bay Area, Techbridge Girls. → [[2026-12-10-morning]]
+- Borough searches (Brooklyn, Queens) found women's business groups the citywide searches missed: the Queens Women's Chamber of Commerce through its gala on Eventbrite, plus two SBA-funded women's business centres. → [[2026-12-10-morning]]
+- A name from last run's "seen but not filed" list (Girls Who Code, a partner at the Intrepid day) was traced this run through a community program's Eventbrite page. Keeping those names in the digest gives the next run a head start. → [[2026-12-10-morning]]
+- Eventbrite organizer lines named the community behind an event again (Queens Women's Chamber of Commerce, Women Who Whiskey, United Cultural Association). → [[2026-12-10-morning]]
+- A known community resurfaced as new chapters: Women In Product (San Francisco, with South Bay and Tri-Valley listed separately). → [[2026-12-10-morning]]
+
+### What didn't
+- A search for a group's name can turn up a different industry: "Girls Who Build" led to women in construction (NAWIC, PWC NY), a corner the tech searches had never reached. → [[2026-12-10-morning]]
+- Many Bay Area "women in tech" events were run by event companies, accelerators or platforms (AI Valley, The Tech Bros, Oasis Collective, FemTechConf), not by women's communities. → [[2026-12-10-morning]]
+- Aggregators (AllEvents, happeningnext, stayhappening, Superpower Daily, foundercal) and Meetup filled most first results again. Two events (Products by Women's social, She Means Business's Queens expo) were seen only on aggregators. → [[2026-12-10-morning]]
+- A Luma event page timed out once. A summit page had already moved to its next year's dates (LWTSUMMIT 2027), so the October 2026 edition is search-only. → [[2026-12-10-morning]]
+
+### Recurring scope questions
+- New: SBA-funded women's business centres, and a girls' program run by a professional association's committee. Still open: city government programs, US state region codes, open-to-all networks. → [[2026-12-10-morning]]
+
+### Housekeeping
+- The US table in [[candidates]] had its header separator under its last row, and the Out of scope table had a blank line inside it. Both came from earlier runs' inserts. Check that a table still renders after adding rows. → [[2026-12-10-morning]]
+
+### Timing and effort
+- Run started 7:51am on the box clock. Repo pull and reading digest, candidates, decisions and method log: 7:51am to 7:52am.
+- Event search, tracing and first touch: 7:52am to 7:54am. 28 web searches, 26 page opens (one Luma page timed out), robots.txt for 16 domains.
+- Write-up (candidates, digest, diary, this log, pipeline CSV): from 7:55am.
+- NYC first pass is done; the Bay Area is part done, and the next run continues there before Utah's Silicon Slopes.
 
 ## 2026-12-09, afternoon: event-first, New York City (part 1), the first US run
 

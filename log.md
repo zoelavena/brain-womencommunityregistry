@@ -204,3 +204,10 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - Figma "WCR Learnings Dashboard", page Pipeline: new frame "Pipeline 2026-12-09 afternoon" (node 55:1948), a copy of the Dec 9 morning frame placed to its right; earlier frames not edited.
 - Counts from the box pipeline classification CSV (155 rows): 155 attempted, 108 reached, 16 terms or platform, 17 lead only, 14 failed to load; 93 in scope (72 primary, 2 secondary, 19 tertiary), 11 waiting on Zoe, 3 on hold, 7 out of scope, 41 undecided; 10 filed (3 active, 5 unverified, 2 dead), 145 not filed. Zoe's 2:29pm decisions applied on the frame too: Penticton WIB, Langley WBN, Chilliwack WLC and Science World Girls and STEAM moved from waiting to primary; GWWIN and CVWBN moved from primary to tertiary. New run card: 18 entered, 11 reached, 1 failed to load, 6 not opened.
 - Timing, box clock: research commit 7b11dbf pushed about 3:27pm; Sankey from 3:27pm to 3:31pm.
+
+## [2026-12-10] learn | Morning digest, event-first New York City part 2 and San Francisco Bay Area part 1
+- Scout (event-first, US): NYC part 2 (girls' STEM, Brooklyn, Queens, women's business, construction and architecture) and the Bay Area part 1 (San Francisco, Oakland, San Jose and Silicon Valley). 21 rows added to the US section of registry/candidates.md (15 candidates, 6 leads); Women Who Whiskey and Tech Intersections added to Out of scope; one Terms flags row added for the 16 domains whose robots.txt was read.
+- Fixed two table breaks in registry/candidates.md (the US table separator and a blank line in Out of scope); no facts changed.
+- Filed learnings/digests/2026-12-10-morning.md; updated learnings/digests/digests.md, learnings/what-shes-learning.md and learnings/method-learnings.md.
+- No records created or changed; no vocabulary or schema changes.
+
