@@ -34,6 +34,7 @@ Entries are dated by run, newest first. A new dated entry goes in after every ru
 - Run started 7:51am on the box clock. Repo pull and reading digest, candidates, decisions and method log: 7:51am to 7:52am.
 - Event search, tracing and first touch: 7:52am to 7:54am. 28 web searches, 26 page opens (one Luma page timed out), robots.txt for 16 domains.
 - Write-up (candidates, digest, diary, this log, pipeline CSV): from 7:55am.
+- Sankey: from 7:58am to 08:00am. The new frame "Pipeline 2026-12-10 morning" (a copy of the Dec 9 afternoon frame) had counts, ribbons, chips and a new run card set in one scripted pass from the box CSV, then was checked by screenshot. One new ribbon was needed: a reached name that is still undecided.
 - NYC first pass is done; the Bay Area is part done, and the next run continues there before Utah's Silicon Slopes.
 
 ## 2026-12-09, afternoon: event-first, New York City (part 1), the first US run

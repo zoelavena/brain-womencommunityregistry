@@ -211,3 +211,9 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - Filed learnings/digests/2026-12-10-morning.md; updated learnings/digests/digests.md, learnings/what-shes-learning.md and learnings/method-learnings.md.
 - No records created or changed; no vocabulary or schema changes.
 
+
+## [2026-12-10] learn | Morning Sankey
+- Figma "WCR Learnings Dashboard", page Pipeline: new frame "Pipeline 2026-12-10 morning" (node 62:2184), a copy of the Dec 9 afternoon frame placed to its right; earlier frames not edited.
+- Counts from the box pipeline classification CSV (178 rows): 178 attempted, 124 reached, 17 terms or platform, 23 lead only, 14 failed to load; 104 in scope (83 primary, 2 secondary, 19 tertiary), 14 waiting on Zoe, 3 on hold, 9 out of scope, 48 undecided; 10 filed (3 active, 5 unverified, 2 dead), 168 not filed. New run card: 23 entered, 16 reached, 0 failed to load, 7 not opened. Women Who Whiskey is counted as lead only (only its Eventbrite page was opened), and a new ribbon shows the one reached name that is undecided (Silicon Valley Women Leaders Association).
+- Timing, box clock: research commit 32316dd pushed about 7:57am; Sankey from 7:58am to 08:00am.
+
