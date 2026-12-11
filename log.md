@@ -226,3 +226,10 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `learnings/digests/2026-12-11-morning.md`: new digest. Bay Area first pass done; Utah started (Salt Lake City, Lehi, Provo, plus one Ogden chamber network). 26 searches, 24 page opens, robots.txt for 19 domains.
 - `registry/candidates.md`: 25 new rows in the US section (17 candidates, 8 leads); a dated note on the National Coalition of 100 Black Women, Oakland Bay Area Chapter lead (site found, About page opened); Financial Women of San Francisco added to Out of scope (finance); a new Terms flags row for the 19 domains read.
 - `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
+
+## [2026-12-11] learn | Follow-up: Utah directory read in a browser
+- utwomenleaders.org's Utah women's business networking directory (hosted by the Utah Chapter of the Women Leaders Association; "62 groups in Utah"), JS-only to plain fetch this morning, was read in a browser once (HTTP 200). Used as a discovery source only; no group sites opened; no contact details copied.
+- `registry/candidates.md`: 32 leads added to the US section ("seen in the utwomenleaders.org directory, 2026-12-11, not yet first-touched"); a dated directory note under the US section header; 5 rows (9 directory entries: realtors, construction, commercial real estate, building, trades) added to Out of scope under the 2026-12-10 rule. Five groups already listed were not changed.
+- `learnings/digests/2026-12-11-morning.md`: follow-up section, 16 names held for Zoe under Borderline / needs Zoe, frontmatter `candidates_added` 25 → 57. `learnings/digests/digests.md` row and `learnings/method-learnings.md` entry updated.
+- No records created or changed; nothing in `schema/` changed; no tags or vocabulary.
+

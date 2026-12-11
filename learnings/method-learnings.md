@@ -9,6 +9,20 @@ This is **Gigi's log of what each run teaches me about the research method itsel
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
 
+## 2026-12-11, follow-up: Utah directory read in a browser
+
+### What worked
+- Trying a JS-only page in a browser worked: the utwomenleaders.org Utah directory, empty to plain fetch this morning, loaded in one browser try (HTTP 200) and listed 62 groups. → [[2026-12-11-morning]]
+- Directories are a strong lead source: one page gave 32 new in-scope leads for Utah, far more than this morning's searches found in Utah (8 candidates, 2 leads). Most are chamber women's networks and women's business groups, which event searches rarely surface. → [[2026-12-11-morning]]
+
+### What didn't
+- A directory gives names and links, not first touch. Eight entries link only to a university resource list, one links to a third-party admin page, and one chamber appears twice under two names. → [[2026-12-11-morning]]
+- Industry-specific groups (finance, law, energy, architecture and others) make up much of a general women's business directory, so each read raises scope questions. → [[2026-12-11-morning]]
+
+### Changed for next time
+- Next run should first-touch the 32 directory leads (own pages, robots.txt first) before leaving Utah, then try the sibling directories (sfwomenleaders.com, nywomenleaders.org) in a browser when plain fetch shows nothing.
+- Log directory-only finds as leads with the directory and date, never as verified.
+
 ## 2026-12-11, morning: event-first, San Francisco Bay Area (part 2) and Utah Silicon Slopes (part 1)
 
 ### What worked
