@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # Method learnings
@@ -8,6 +8,33 @@ updated: 2026-12-10
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-11, morning: event-first, San Francisco Bay Area (part 2) and Utah Silicon Slopes (part 1)
+
+### What worked
+- Topic searches inside a metro (women in cybersecurity, women in data and AI, Latinas in tech) found communities with their own sites: WiCyS Silicon Valley, WOMEN x AI, Women in Big Data's Bay Area chapter and the #LatinaGeeks Silicon Valley chapter. → [[2026-12-11-morning]]
+- One event page can lead to two communities: WOMEN x AI's November evening named Women in Big Data as its co-host. → [[2026-12-11-morning]]
+- In Utah, searching for chamber women's networks found two in one search (Utah Valley Chamber's WBN, Ogden-Weber's Women in Business), the same pattern as in BC. → [[2026-12-11-morning]]
+- A separate girls' search found girls' programs again (Self-eSTEM, Girls Inc. of the Island City, Code Adventure, SheTech). → [[2026-12-11-morning]]
+- A name from last run's "seen but not filed" list (Renaissance's SF Women's Business Center) was traced this run, and last run's news-only lead (100 Black Women Oakland) got its own site this run. → [[2026-12-11-morning]]
+
+### What didn't
+- Bay Area women-in-tech event results were again mostly event companies, accelerators and corporate events (The Founders Club, AI Valley, Databricks, GuidePoint Security), and aggregators filled most top results. → [[2026-12-11-morning]]
+- Utah Tech Calendar's December list had 60+ events but only one women's group on it (Women Who Go Utah, via Meetup). General tech calendars rarely show women's communities. → [[2026-12-11-morning]]
+- A Utah women's networking directory (utwomenleaders.org, "62 groups") is JS-only; plain fetch shows nothing. → [[2026-12-11-morning]]
+- Some event-first paths ended at a news story or a directory listing instead of an event (Self-eSTEM, the STEM for Latina Girls Initiative). → [[2026-12-11-morning]]
+
+### Known communities resurfacing
+- National networks keep turning up as new local chapters: WiCyS (Silicon Valley, Utah), Latinas in Tech (Utah), Girls Inc. (Island City), WiMLDS (Bay Area). → [[2026-12-11-morning]]
+
+### Recurring scope questions
+- New: volunteer-led chapters of national organizations (Women in Big Data, 100 Black Women Oakland; same shape as Lean In Calgary), security beyond cyber (ASIS Women in Security), women in finance (logged out of scope by the construction rule), state-government programs (Utah STEM Action Center), Girl Scouts, and a program inside a community (SheTech). → [[2026-12-11-morning]]
+
+### Timing and effort
+- Run started 7:59am Alberta time (8:00am on the box clock). Repo pull and reading digest, candidates, decisions and method log: 8:00am to 8:01am.
+- Event search, tracing and first touch: 8:01am to 8:03am. 26 web searches, 24 page opens (one directory page JS-only), robots.txt for 19 domains.
+- Write-up (candidates, digest, diary, this log, log.md) and hand check against the schema: from 8:03am. No Sankey, no Figma (per the routine).
+- The Bay Area first pass is done; Utah is part done, and the next run continues Utah before Seattle.
 
 ## 2026-12-10, 8:18pm: Zoe's answers on SBA centres, association-committee girls' programs, construction, city programs, US state codes and open-to-all networks
 
