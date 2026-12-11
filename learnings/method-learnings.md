@@ -9,6 +9,11 @@ This is **Gigi's log of what each run teaches me about the research method itsel
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
 
+## 2026-12-10, 8:18pm: Zoe's answers on SBA centres, association-committee girls' programs, construction, city programs, US state codes and open-to-all networks
+
+- Zoe answered the questions from the Dec 9 afternoon and Dec 10 morning digests: SBA-funded women's business centres count; girls' programs run by a professional association's committee count, and so does the committee itself; women in construction are out ("Only women in tech and adjacent not construction."); city government women's programs count; US state region codes are approved, pending `schema/vocabulary.md`; networks open to everyone that centre women count. Lean In Calgary is still undecided. See [[decisions]].
+- What it means for the method: a precedent from an earlier shortlist is not a decision. The construction groups were shortlisted on the Women on Site precedent, and Zoe ruled construction out. When a new find is borderline on sector, ask instead of leaning on a similar row. Women on Site itself was left unchanged for Zoe. US state region codes can be used in candidates once they are in the vocabulary; until then rows keep "US (place)". → [[2026-12-10-morning]]
+
 ## 2026-12-10, morning: event-first, New York City (part 2) and San Francisco Bay Area (part 1)
 
 ### What worked

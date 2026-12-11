@@ -7,6 +7,8 @@ argument-hint: <region and/or focus, e.g. "Alberta data-ai">
 
 > **Scope and US section (Zoe, 2026-12-09):** Women's networks run by a chamber of commerce, and girls' programs run by a science centre, count as communities (primary). Any volunteer-run group is tertiary, even a women's business community. US finds go in the **United States (US)** section of `registry/candidates.md`, not on `registry/future-reach.md`. Start the US with tech-forward places: 1. NYC; 2. SF Bay Area; 3. Utah Silicon Slopes (Salt Lake City, Lehi, Provo); 4. Seattle, Boston, Austin, Denver/Boulder and Raleigh-Durham; 5. LA, Chicago, Atlanta and DC (Zoe named NYC, SF and Utah; Gigi proposed the rest). See [[decisions]].
 
+> **Scope (Zoe, 2026-12-10):** Also count as communities (primary): SBA-funded women's business centres, girls' programs run by a professional association's committee (and the committee itself as a women's community), women's programs run by a city government, and networks open to everyone that centre women. Women in construction are out of scope: "Only women in tech and adjacent not construction." US state region codes (`US-NY`, `US-CA` and so on) are approved, pending addition to `schema/vocabulary.md` by its owner. Lean In Calgary's tier is still undecided. See [[decisions]].
+
 Scout for communities that match: $ARGUMENTS (blank means the next gap across the three provinces, Alberta, Ontario and British Columbia, then the US).
 
 1. Read CLAUDE.md (scope) and `registry/candidates.md`, and list existing records so you don't duplicate anything, including `aliases`.
