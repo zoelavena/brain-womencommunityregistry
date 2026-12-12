@@ -233,3 +233,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `learnings/digests/2026-12-11-morning.md`: follow-up section, 16 names held for Zoe under Borderline / needs Zoe, frontmatter `candidates_added` 25 → 57. `learnings/digests/digests.md` row and `learnings/method-learnings.md` entry updated.
 - No records created or changed; nothing in `schema/` changed; no tags or vocabulary.
 
+
+## [2026-12-12] learn | Morning digest, Utah directory first touch and event-first Seattle part 1
+- `learnings/digests/2026-12-12-morning.md`: new digest. Utah first pass done; Seattle started. 26 searches, 62 page opens, robots.txt requested for about 45 domains.
+- `registry/candidates.md`: 32 Utah directory lead rows updated (19 first-touched and marked V, 6 marked failed or needs browser check, 7 noted as having no URL); 31 new rows in the US section (16 candidates, 15 leads), incl. one Los Angeles find; a dated note under the US section header; one Terms flags row for the domains read this run.
+- `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.

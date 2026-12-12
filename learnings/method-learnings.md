@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # Method learnings
@@ -8,6 +8,37 @@ updated: 2026-12-11
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-12, morning: Utah directory first touch and Seattle (part 1)
+
+### What worked
+- First-touching a directory's leads in one batch was fast and productive: 19 of 32 Utah leads gave readable own pages, and most of them name a schedule (for example "the 2nd Tuesday of every month"). → [[2026-12-12-morning]]
+- Opening the leads caught directory errors: "Utah Women in Tech" is really Irene's Women in Tech Throughline, the WLI address redirects to Sego Leadership, and the Brazil-Utah link redirects to a committees page. → [[2026-12-12-morning]]
+- In Seattle, a women founders search found three communities with their own sites (Seattle Women's Network, The CEO Society, TiE Women), and a news story led to a fourth (The SWELL). → [[2026-12-12-morning]]
+- Topic searches inside a metro worked again: cybersecurity (WiCyS Western Washington), data (WiDS Puget Sound), cloud (Women in Cloud), UX (Ladies that UX, Hexagon UX). → [[2026-12-12-morning]]
+- One news story listed several older Seattle names (The Riveter, Female Founders Alliance), which is a quick way into a city's history. → [[2026-12-12-morning]]
+
+### What didn't
+- Seven directory leads had no official URL, and six sites failed to load or showed no content (TLS failure, bot challenges, HTTP 500, JS-only text). → [[2026-12-12-morning]]
+- General Seattle women-in-tech and Black-women-in-tech searches returned mostly general tech calendars and the GeekWire Gala, not women's communities. → [[2026-12-12-morning]]
+- Women's business centre searches crossed regions: a Seattle search turned up an LA centre (NEW-WBC) and an Olympia one (WCWB). → [[2026-12-12-morning]]
+- Some event paths ended at a news story, a Facebook page or a Substack, not an own site (WEA, HERMVMT, AI, Her Way). → [[2026-12-12-morning]]
+
+### Known communities resurfacing
+- WiCyS (Western Washington), Latinas in Tech (Seattle), WiMLDS (Salt Lake City, Seattle), Ladies that UX (Seattle) and the Women Leaders Association (Salt Lake City, Seattle) came up again as local chapters. Women in Tech Regatta came up on The SWELL's site. Women Tech Council, WBCUtah, Code Adventure and WomenHack came up again in Utah searches. → [[2026-12-12-morning]]
+
+### Recurring scope questions
+- New: function-based networks (Talent Collective), company-run girls' programs (Women Who Succeed), programs inside a larger organization (TiE Women, WeROC), coding schools (Ada, Tech-Moms), selective membership (IWF Utah, Utah Women's Forum), campus-affiliated directory names, and finds outside the current city (Oregon, LA). → [[2026-12-12-morning]]
+
+### Changed for next time
+- After a directory read, first-touch its leads in the next run before new searches; it turns a list of names into verified rows quickly.
+- Search a city's women's business centre by its state name too, and log out-of-city finds with their region rather than dropping them.
+
+### Timing and effort
+- Box clock. Run started 7:53am. Repo pull and reading digest, candidates, decisions and method log: 7:53am to 7:54am.
+- First touch of the Utah directory leads, Utah event searches and Seattle event searches: 7:54am to 7:59am. 26 web searches; 62 page opens (32 for directory leads, 5 for new Utah finds, 25 for Seattle), failures included; robots.txt requested for about 45 domains.
+- Write-up (candidates, digest, diary, this log, log.md) and hand check: from 7:59am. No Sankey, no Figma (per the routine).
+- Utah first pass is done. Seattle is part done; the next run finishes Seattle, then Boston.
 
 ## 2026-12-11, follow-up: Utah directory read in a browser
 
