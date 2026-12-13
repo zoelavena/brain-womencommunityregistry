@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # Method learnings
@@ -8,6 +8,44 @@ updated: 2026-12-12
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-13, morning: Seattle (part 2), Boston (part 1) and Austin (part 1)
+
+### What worked
+- A local startup newsletter's monthly event list was the best single Boston source: Startup Boston's December list (one page) led to She Builds Boston and the MassRobotics Women in Robotics meetup. → [[2026-12-13-morning]]
+- A kids' STEM listing blog (BostonTechMom) led to a girls' program (MassRobotics Jumpstart) that girls' STEM searches did not return on their own. → [[2026-12-13-morning]]
+- Science and life-science searches found communities that tech searches missed: two AWIS chapters (Seattle, Massachusetts) and WIB-Greater Boston. → [[2026-12-13-morning]]
+- One community's event led to another: an AAUW newsletter, found while tracing the Seattle AWIS social, named AAUW Seattle's Tech Trek camp. Austin Women in Technology's site named Girlstart as a partner. → [[2026-12-13-morning]]
+- A chamber's community events calendar showed women's programs run by other organizations (She Means Business, the WGU Impactors Network), not only the chamber's own. → [[2026-12-13-morning]]
+- City government pages read cleanly and give dated events (Cambridge's Women's Entrepreneurship Network, Boston's WE BOS). → [[2026-12-13-morning]]
+
+### What didn't
+- General "women in tech" searches in Boston and Austin returned mostly WomenHack pages, aggregators and event companies (OutGeek, Business Founders Group). → [[2026-12-13-morning]]
+- "Black women in tech" searches in Seattle, Boston and Austin found no Black women's community in this run; results were general calendars. → [[2026-12-13-morning]]
+- Austin girls' STEM searches returned only general kids' robotics classes. → [[2026-12-13-morning]]
+- A city name alone can mislead: an "Austin Area Chamber" result was Austin, Minnesota. → [[2026-12-13-morning]]
+- Two guessed URLs failed (rooftopglobal.org, an AAUW page id). Reading the link from a page already opened worked both times. → [[2026-12-13-morning]]
+
+### Known communities resurfacing
+- New local chapters of networks already on the list: AWIS (Seattle, Massachusetts), WiMLDS (Boston, Austin), Latinas in Tech (Boston), Women In Product (Boston), SWE (Boston), WiCyS (Austin), NAWBO (Austin). The CEO Society, The SWELL, Ladies in Seattle Tech, Bold Women In Business Redmond, WomenHack and Tech Intersections came up again. → [[2026-12-13-morning]]
+
+### Blocked sources
+- y-we.org failed for the second run (certificate name error), boston.swe.org gave 403 and a verification page, girlstart.org's homepage gave a bot challenge. bostonbusinesswomen.com and womenpm.org needed a page reader (HTTP 202). → [[2026-12-13-morning]]
+
+### Recurring scope questions
+- Girls' programs inside broader organizations (AAUW, MassRobotics), programs inside a larger organization (Startup Boston, MassRobotics, TiE Boston), university-run programs for working women (MIT and Microsoft's WiDS Cambridge, WGU, TWU), volunteer-run chapters (LiT Boston), state-government programs (Key4Women), and look-alike names (Women X Foundation, WomenX, Womenx Innovators). → [[2026-12-13-morning]]
+
+### Changed for next time
+- Look for each metro's startup newsletter or ecosystem calendar early; one monthly list can hold several women's groups.
+- Add science and life-science searches (AWIS, Women In Bio) to every metro.
+- Add the state to city searches ("Austin, Texas").
+- Take URLs from pages already opened rather than guessing them.
+
+### Timing and effort
+- Box clock. Run started 7:59am. Repo pull and reading digest, candidates, decisions and method log: 7:59am to 8:01am.
+- Event searches, tracing and first touch: 8:01am to 8:05am (Seattle, then Boston, then Austin). 35 web searches (8 Seattle, 20 Boston, 7 Austin); 55 page opens (14, 30, 11), failures included; robots.txt requested for 32 domains.
+- Writing candidates rows: 8:05am to 8:07am. Write-up (digest, diary, this log, log.md) and hand check: from 8:07am. No Sankey, no Figma (per the routine).
+- Seattle first pass is done. Boston and Austin are part done; the next run finishes Austin, then goes to Denver/Boulder. Boston may need a part 2 later (Black women's groups, more girls' programs, women in cybersecurity).
 
 ## 2026-12-12, morning: Utah directory first touch and Seattle (part 1)
 
