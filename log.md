@@ -243,3 +243,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `learnings/digests/2026-12-13-morning.md`: new digest. Seattle first pass done; Boston and Austin started. 35 searches, 55 page opens, robots.txt requested for 32 domains.
 - `registry/candidates.md`: 39 new rows in the US section (27 candidates, 12 leads), incl. one NYC find (Luminary); 1 new row in Campus (TWU Center for Women Entrepreneurs); 2 rows in Out of scope (She Builds Boston, building industry; Massachusetts Conference for Women); a dated retry note on the Y-WE Tech lead; one Terms flags row for the domains read this run.
 - `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
+
+## [2026-12-14] learn | Morning digest, event-first Austin part 2, Denver/Boulder and Raleigh-Durham part 1
+- `learnings/digests/2026-12-14-morning.md`: new digest. Austin and Denver/Boulder first passes done; Raleigh-Durham started. 45 searches, 30 page opens, robots.txt requested for 22 domains.
+- `registry/candidates.md`: 29 new rows in the US section (18 candidates, 11 leads); one Terms flags row for the domains read this run.
+- `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.

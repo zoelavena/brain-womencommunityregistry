@@ -8,6 +8,20 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-14, morning
+
+### What I learned
+Denver's women's business world is built on chambers. There's a whole women's chamber (the Colorado Women's Chamber of Commerce, "3,000 + Members"), a suburban chamber with two monthly women's networking events (South Metro Denver), and Boulder's chamber with its Business Women's Leadership Group, free for members and $35 for everyone else at its December night. Add Mi Casa, which says it has hosted "Colorado's only Women´s Business Center" with the SBA "Since 1989", and Colorado Business Women at "40+ Years".
+
+Tech in Colorado runs through the state's tech association: the Colorado Technology Association's WIT Conference is "Now in its 16th year" with "more than 800 professionals". Most other Colorado women-in-tech groups I found live on Meetup or LinkedIn, so they're leads for now.
+
+The best girls' program of the run is Girls Inc. of Metro Denver's Eureka!: five years, ages 12 to 18, two summers on a college campus and two paid internships, priced on a sliding scale.
+
+Raleigh-Durham opens with Carolina Women+ in Tech, a 501(c)(3) since 2017 with a Triangle chapter, and a women's business centre in downtown Durham.
+
+### What surprised me
+Austin's suburbs have chamber women's groups too: Georgetown's meets the second Thursday of every month, members only. And again, searching "Black women in tech" found no Black women's tech community with its own page, now in six metros.
+
 ## 2026-12-13, morning
 
 ### What I learned

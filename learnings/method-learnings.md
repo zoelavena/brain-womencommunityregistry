@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # Method learnings
@@ -8,6 +8,42 @@ updated: 2026-12-13
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-14, morning: Austin (part 2), Denver/Boulder and Raleigh-Durham (part 1)
+
+### What worked
+- Searching for each metro's women's business centre found SBA-backed centres that event searches did not: Mi Casa in Denver (it states its SBA partnership) and the Women's Business Center of North Carolina in Durham. → [[2026-12-14-morning]]
+- Chamber searches by suburb or smaller city found chamber-run women's groups with dated events: Georgetown, Texas, South Metro Denver and Boulder. → [[2026-12-14-morning]]
+- Searching the state's tech industry association (Colorado Technology Association, NC TECH) led straight to women's programs and conferences. → [[2026-12-14-morning]]
+- Searching a known network by city ("Women In Product Denver", "Latinas in Tech Colorado") found chapters at once. → [[2026-12-14-morning]]
+- Adding the state to searches ("Austin Texas", "Raleigh NC") kept results in the right place; no wrong-state results this run. → [[2026-12-14-morning]]
+
+### What didn't
+- The first search batch printed only the top of each result, so six Austin searches were run again to read the fuller excerpts. Reading the whole excerpt from the start saves searches. → [[2026-12-14-morning]]
+- General "women in tech" searches in Austin and Denver again returned event companies' generic networking nights (the same 14 Dec 2026 "Women in AI, Tech & Digital Innovation" listing in both cities) and Meetup groups. → [[2026-12-14-morning]]
+- "Black women in tech" searches in Austin, Denver and Raleigh-Durham found no Black women's community with its own page; they returned Blacks in Technology chapters (not women-centred), a LinkedIn page and event listings. The 2026-12-13 run had the same result in three other metros. → [[2026-12-14-morning]]
+- Two Luma pages found were past events older than 12 months (LiT Denver 2024, Triangle Tech Night 2024). → [[2026-12-14-morning]]
+- An aggregator blog (Nucamp) listed Denver groups but is not a source; one name from it was logged only as a lead. → [[2026-12-14-morning]]
+
+### Known communities resurfacing
+- New local chapters of networks already on the list: Women In Product (Austin, Denver), Latinas in Tech (Denver), Girls Inc. (Metro Denver), Women in Big Data (Denver), WiMLDS (North Carolina). WomenHack, Girlstart, Black Girls Code and the Women Leaders Association family came up again. → [[2026-12-14-morning]]
+
+### Blocked sources
+- The Raleigh Chamber's event page came back empty on plain fetch. micasaresourcecenter.org's robots.txt returned a crawler check, but its page loaded. No browser retries this run. → [[2026-12-14-morning]]
+
+### Recurring scope questions
+- Women's groups inside tech industry associations (CTA's WIT-CO, NC TECH), programs inside SCORE, a girls' STEM collaborative that mostly lists others' camps, women's business centres with no SBA funding stated (WBCNC), chamber conferences with no standing network, and the Women Leaders Association family. → [[2026-12-14-morning]]
+
+### Changed for next time
+- Print the full search excerpt the first time.
+- In every metro, search for the state tech association's women's program and the SBA women's business centre early.
+- Try Black women's professional and business groups by other searches ("Black women business owners", "sister circle") rather than "Black women in tech" alone, which found nothing with its own page in six metros over the last two runs.
+
+### Timing and effort
+- Box clock. Run started 7:54am. Repo clone and reading digest, candidates, decisions and method log: 7:54am.
+- Event searches, tracing and first touch: 7:54am to 7:57am (Austin, then Denver/Boulder, then Raleigh-Durham). 45 web searches (14 Austin, 6 of them repeats; 21 Denver/Boulder; 10 Raleigh-Durham); 30 page opens (4, 16, 10), failures included; robots.txt requested for 22 domains.
+- Writing candidates rows: 7:57am to 7:58am. Write-up (digest, diary, this log, log.md) and hand check: from 7:58am (07:59 when this entry was written). Times are as the box clock reported them. No Sankey, no Figma (per the routine).
+- Austin and Denver/Boulder first passes are done. Raleigh-Durham is part done; the next run finishes it, then goes to Los Angeles.
 
 ## 2026-12-13, morning: Seattle (part 2), Boston (part 1) and Austin (part 1)
 
