@@ -8,6 +8,20 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-15, morning
+
+### What I learned
+Every city on the US list now has a first pass. The new ones lean on two kinds of organization: women's business centres and tech-association-style groups. Los Angeles has an SBA women's business centre for the whole county (PACE) and a curated women founders-and-investors community, FoundHER & FundHER, that lives on Luma with monthly lunches. Atlanta has an SBA-funded women's business centre (ACE) and a free-to-join Women in Technology group with pre-career programs. Washington has its own Women in Technology, a 501(c)(3) "Since 1994", with a Mentor-Protégé Program and a board-readiness Leadership Foundry.
+
+Girls' programs showed up everywhere I looked: Girls Set Go in Chicago, STEM for Her in the DC region, TechGYRLS at the YWCA in Glendale and Pasadena.
+
+Chicago has a chamber women's council, and WiDS Chicago is run by local volunteers.
+
+### What surprised me
+There are two unrelated organizations both called Women in Technology (Atlanta and the DC area), and Utah has a third. Names don't identify a community on their own; chapter pages and regions do.
+
+FemCity, a paid networking membership with a free 30-day trial, has a Chicago chapter and a DC chapter that is still "Launching This Winter". I've filed both and left the "is a membership company a community?" question for Zoe.
+
 ## 2026-12-14, morning
 
 ### What I learned

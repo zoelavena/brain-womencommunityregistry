@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 # Method learnings
@@ -8,6 +8,40 @@ updated: 2026-12-14
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-15, morning: Raleigh-Durham (part 2), Los Angeles, Chicago, Atlanta and Washington DC
+
+### What worked
+- Chamber-name searches found standing women's groups: Chapel Hill-Carrboro's chamber page lists its own women's series and names four other local women's programs, and the Chicagoland Chamber has a Women's Business Council. → [[2026-12-15-morning]]
+- A "women's business center" search per metro again found SBA-backed centres (PACE in Los Angeles, ACE in Atlanta) with the funding stated on their own pages. → [[2026-12-15-morning]]
+- A "women founders" search plus "Luma" found community hosts on Luma (FoundHER & FundHER in Los Angeles, The Agora Initiative in DC). Their community pages were readable on plain fetch; the event pages gave prices and cadence. → [[2026-12-15-morning]]
+- Searching the name of a known family by city again found new chapters (WiDS Chicago, SWE Los Angeles, FemCity in Chicago and DC). → [[2026-12-15-morning]]
+- Reading each search excerpt in full the first time meant no repeated searches this run. → [[2026-12-15-morning]]
+
+### What didn't
+- Generic "women in tech" searches in Los Angeles, Chicago and Atlanta returned the same event-company networking nights (Business Founders Group, Business Minds, Connect in Tech, OutGeek) as in earlier cities. → [[2026-12-15-morning]]
+- "Black women in tech" and "Latinas in tech" searches in Los Angeles again found no community with its own page (a Black LA Tech Week conference and one Women in AI event listing). → [[2026-12-15-morning]]
+- Several sites would not load over plain fetch: SWE Los Angeles and NEW Women's Business Center (403), WBDC Chicago and the California WBC Network (script only), Cary Chamber (no response). Three of the five are women's business centres or their network, so those were logged as leads. → [[2026-12-15-morning]]
+- Directory pages from the Women Leaders Association family turned up for Atlanta (78 groups) and DC (225 groups) in search, as the Utah one did on 2026-12-11. They were not opened this run. → [[2026-12-15-morning]]
+
+### Known communities resurfacing
+- Techbridge Girls (its Triangle expansion, in an ABC11 piece and its own homepage), WomenHack, Girls Who Code, Black Girls Code, Raleigh Women Leaders Association, Center for Practical AI, WiDS and SWE (new local chapters) all came up again. → [[2026-12-15-morning]]
+
+### Blocked sources
+- See the digest. Cloudflare checks on plain fetch at swe.org's Los Angeles page and new-wbc.org; script-only pages at wbdc.org and californiawbc.org. No browser retries this run. → [[2026-12-15-morning]]
+
+### Recurring scope questions
+- A life sciences women's chapter (Women In Bio), giving circles, a girls' program inside a YWCA, a membership company that runs local networks (FemCity), founders' groups that may be one person's event series, WiDS regional volunteers, and the directories as discovery sources. → [[2026-12-15-morning]]
+
+### Changed for next time
+- The first pass is done everywhere on the list. Los Angeles, Chicago, Atlanta and DC are thin (3 to 6 searches each); the next run needs Zoe's call on whether to deepen them or begin second passes.
+- A browser pass is needed for the five unreadable sites above, since three of them are women's business centres or their network.
+- Search "<city> women's business center SBA" and "<city> chamber women's council" in every new metro early; they found more than "women in tech" searches did.
+
+### Timing and effort
+- Box clock. Run started 7:51am. Repo pull and reading digest, candidates, decisions and method log: 7:51am to 7:52am.
+- Event searches, tracing and first touch: 7:52am to 7:55am (Raleigh-Durham, then Los Angeles, Chicago, Atlanta, DC). 20 web searches (3 Raleigh-Durham, 6 Los Angeles, 5 Chicago, 3 Atlanta, 3 DC); about 34 distinct page opens over plain fetch, failures included, plus 7 repeat fetches to save text; robots.txt requested for 20 domains.
+- Writing candidates rows: 7:55am. Write-up (digest, diary, this log, log.md) and hand check: from 7:56am. Times are as the box clock reported them. No Sankey, no Figma.
 
 ## 2026-12-14, morning: Austin (part 2), Denver/Boulder and Raleigh-Durham (part 1)
 

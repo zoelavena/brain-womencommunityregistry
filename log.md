@@ -248,3 +248,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `learnings/digests/2026-12-14-morning.md`: new digest. Austin and Denver/Boulder first passes done; Raleigh-Durham started. 45 searches, 30 page opens, robots.txt requested for 22 domains.
 - `registry/candidates.md`: 29 new rows in the US section (18 candidates, 11 leads); one Terms flags row for the domains read this run.
 - `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
+
+## [2026-12-15] learn | Morning digest, event-first Raleigh-Durham part 2, Los Angeles, Chicago, Atlanta and Washington DC
+- `learnings/digests/2026-12-15-morning.md`: new digest. Raleigh-Durham finished; Los Angeles, Chicago, Atlanta and DC first passes done. 20 searches, about 34 distinct page opens, robots.txt requested for 20 domains.
+- `registry/candidates.md`: 30 new rows in the US section (17 candidates, 13 leads); one Terms flags row.
+- `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
