@@ -22,13 +22,14 @@ Entries are dated by run, newest first. A new dated entry goes in after every ru
 - Generic "women in tech" searches in Los Angeles, Chicago and Atlanta returned the same event-company networking nights (Business Founders Group, Business Minds, Connect in Tech, OutGeek) as in earlier cities. → [[2026-12-15-morning]]
 - "Black women in tech" and "Latinas in tech" searches in Los Angeles again found no community with its own page (a Black LA Tech Week conference and one Women in AI event listing). → [[2026-12-15-morning]]
 - Several sites would not load over plain fetch: SWE Los Angeles and NEW Women's Business Center (403), WBDC Chicago and the California WBC Network (script only), Cary Chamber (no response). Three of the five are women's business centres or their network, so those were logged as leads. → [[2026-12-15-morning]]
+- Follow-up the same morning: a browser opened all five. Four gave first-touch facts (SWE Los Angeles, NEW WBC, WBDC, California WBC Network), so three leads became candidates; Cary Chamber is a "coming soon" placeholder. The browser retry is worth doing in the same run rather than leaving sites for later. The California network's map named two more Los Angeles centres (Vermont Slauson, Pasadena) and showed NEW WBC twice, and today's NEW WBC row duplicates a 2026-12-12 row, so a name check across earlier rows before filing would have caught it.
 - Directory pages from the Women Leaders Association family turned up for Atlanta (78 groups) and DC (225 groups) in search, as the Utah one did on 2026-12-11. They were not opened this run. → [[2026-12-15-morning]]
 
 ### Known communities resurfacing
 - Techbridge Girls (its Triangle expansion, in an ABC11 piece and its own homepage), WomenHack, Girls Who Code, Black Girls Code, Raleigh Women Leaders Association, Center for Practical AI, WiDS and SWE (new local chapters) all came up again. → [[2026-12-15-morning]]
 
 ### Blocked sources
-- See the digest. Cloudflare checks on plain fetch at swe.org's Los Angeles page and new-wbc.org; script-only pages at wbdc.org and californiawbc.org. No browser retries this run. → [[2026-12-15-morning]]
+- See the digest. Cloudflare checks on plain fetch at swe.org's Los Angeles page and new-wbc.org; script-only pages at wbdc.org and californiawbc.org. No browser retry in the first pass; a browser pass later the same morning opened them (see "What didn't"). → [[2026-12-15-morning]]
 
 ### Recurring scope questions
 - A life sciences women's chapter (Women In Bio), giving circles, a girls' program inside a YWCA, a membership company that runs local networks (FemCity), founders' groups that may be one person's event series, WiDS regional volunteers, and the directories as discovery sources. → [[2026-12-15-morning]]
