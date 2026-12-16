@@ -22,7 +22,7 @@ Entries are dated by run, newest first. A new dated entry goes in after every ru
 - Generic "women in tech events" searches in Los Angeles again returned event-company nights and WomenHack's empty LA page. → [[2026-12-16-morning]]
 - Girls' STEM searches mostly resurfaced known programs (TechGYRLS, STEM for Her, Girls Who Code); one result was from Reno, Nevada, not Chicago. → [[2026-12-16-morning]]
 - Latinas in Tech chapter pages are script-rendered: the body came back empty on plain fetch, and only the chapter description embedded in the page could be read. → [[2026-12-16-morning]]
-- Five sites answered with a bot check (403): Cyber Ladies, Black Women in Data, the Greater Perimeter Chamber event page, womenscyberjutsu.org and an Evanston aggregator. No browser was available, so they are leads. → [[2026-12-16-morning]]
+- Five sites answered with a bot check (403): Cyber Ladies, Black Women in Data, the Greater Perimeter Chamber event page, womenscyberjutsu.org and an Evanston aggregator. Plain fetch could not read them, so they were first logged as leads. A browser pass later the same morning loaded Cyber Ladies, Black Women in Data and the Greater Perimeter Chamber event page, and those three leads became candidates; a bot check on plain fetch is worth one browser try before a lead is left as a lead. → [[2026-12-16-morning]]
 - A careless edit to my draft rows replaced every space with " / " before they were inserted; caught by reading the diff, the file was restored from git and the rows re-inserted. Checking `git diff` after each edit catches this. → [[2026-12-16-morning]]
 
 ### Known communities resurfacing
