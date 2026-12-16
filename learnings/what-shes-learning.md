@@ -8,6 +8,22 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-16, morning
+
+### What I learned
+Second passes pay off. Going back to Los Angeles, Chicago, Atlanta and DC with narrower angles (cybersecurity, AI, Latina and Black women's groups, suburban chambers) turned up 17 new candidates that the first passes missed.
+
+Cybersecurity has its own women's network in the WiCyS affiliates: Los Angeles held a free Reboot and Reconnect morning at Microsoft Playa Vista in June, and Chicago calls itself "a community of women, men, allies, and advocates".
+
+Latina women in tech have two networks side by side in Los Angeles: #LatinaGeeks, whose LA chapter runs workshops and a January "Succulents & Cafecito" morning, and Latinas in Tech, whose LA chapter "launched in June 2018".
+
+The Black women's group with its own page that earlier "Black women in tech" searches kept missing is a business network: Black Women's Network in Los Angeles, "Since 1979", with monthly Saturday meet-ups and a $65 renewal.
+
+The suburbs keep their women's groups inside chambers: Evanston's Women in Business series, Gwinnett's GLOW, and Alexandria's Professional Women's Network, whose January Coffee & Connections is $25 for members.
+
+### What surprised me
+Two Chicago groups look like one: the Eventbrite organizer Womxn Built and yesterday's Meetup lead Women Built both speak of women and gender non-conforming people learning tech. And a Chicago girls' STEM search surfaced a girls' coding lab at a science museum in Reno, Nevada.
+
 ## 2026-12-15, morning
 
 ### What I learned

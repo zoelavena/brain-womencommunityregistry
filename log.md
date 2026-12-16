@@ -257,3 +257,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-15] learn | Browser follow-up on sites that failed plain fetch
 - `registry/candidates.md`: browser first touch for SWE Los Angeles, NEW Women's Business Center and WBDC Chicago (leads turned into candidates), the California Women's Business Centers Network row updated, Cary Chamber note added; 2 new leads from the network map (Vermont Slauson WBC, Pasadena WBC). NEW WBC noted as a duplicate of its 2026-12-12 row.
 - `learnings/digests/2026-12-15-morning.md`, `learnings/digests/digests.md`, `learnings/method-learnings.md`: counts and browser pass noted. No records created, no listed records edited, nothing in `schema/` changed.
+
+## [2026-12-16] learn | Morning digest, event-first second passes in Los Angeles, Chicago, Atlanta and Washington DC
+- `learnings/digests/2026-12-16-morning.md`: new digest. Second passes in the four thin metros from 2026-12-15. 37 searches, 57 page fetches, robots.txt requested for 21 domains.
+- `registry/candidates.md`: 21 new rows in the US section (17 candidates, 4 leads), 1 new Campus row (Girls Who Code at UIC Club); one Terms flags row.
+- `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.

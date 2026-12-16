@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # Method learnings
@@ -8,6 +8,41 @@ updated: 2026-12-15
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-16, morning: second passes in Los Angeles, Chicago, Atlanta and Washington DC
+
+### What worked
+- Narrower angles found communities that generic searches missed. "Women in cybersecurity" found WiCyS affiliates in Los Angeles and Chicago, both with event pages on wicys.org. → [[2026-12-16-morning]]
+- Checking a known network by city found chapters at once: Latinas in Tech has chapter pages for Los Angeles and Chicago, and #LatinaGeeks lists a Los Angeles chapter. → [[2026-12-16-morning]]
+- The Black women's angle worked this time when it was not limited to tech: "Black women in tech" had failed in earlier metros, but "Black women in tech community organization" in Los Angeles surfaced Black Women's Network, a business network with its own site. In Atlanta the same kind of search surfaced ElevateHER (Meetup excerpt, then its own site). → [[2026-12-16-morning]]
+- Suburb chamber searches found chamber women's groups again: Evanston (through the chamber's own newsletter), Gwinnett's GLOW, and Alexandria's Professional Women's Network. → [[2026-12-16-morning]]
+- A community-run Eventbrite page can give a first touch when no own site is found (Womxn Built, Tech Women of ATL's cowork event, which led to its own site). → [[2026-12-16-morning]]
+
+### What didn't
+- Generic "women in tech events" searches in Los Angeles again returned event-company nights and WomenHack's empty LA page. → [[2026-12-16-morning]]
+- Girls' STEM searches mostly resurfaced known programs (TechGYRLS, STEM for Her, Girls Who Code); one result was from Reno, Nevada, not Chicago. → [[2026-12-16-morning]]
+- Latinas in Tech chapter pages are script-rendered: the body came back empty on plain fetch, and only the chapter description embedded in the page could be read. → [[2026-12-16-morning]]
+- Five sites answered with a bot check (403): Cyber Ladies, Black Women in Data, the Greater Perimeter Chamber event page, womenscyberjutsu.org and an Evanston aggregator. No browser was available, so they are leads. → [[2026-12-16-morning]]
+- A careless edit to my draft rows replaced every space with " / " before they were inserted; caught by reading the diff, the file was restored from git and the rows re-inserted. Checking `git diff` after each edit catches this. → [[2026-12-16-morning]]
+
+### Known communities resurfacing
+- WiCyS, #LatinaGeeks, Latinas in Tech and Women's Society of Cyberjutsu came back as new local chapters. TechGYRLS, STEM for Her, Girls Who Code, WIT (Atlanta and DC), Atlanta Women in AI, WiDS Chicago, ChiWitCon, WGXC DC and Women Built came up again. → [[2026-12-16-morning]]
+
+### Blocked sources
+- See the digest's Skipped or blocked list. Meetup, LinkedIn, Facebook, Instagram and X were not opened. → [[2026-12-16-morning]]
+
+### Recurring scope questions
+- Founder-run newsletters and coaching programs that call themselves communities, a hub's women's program, a national paid membership with local meetups, a possible duplicate (Womxn Built / Women Built), and US finds outside the rollout cities. Also which next step Zoe wants now that every listed city has a first pass. → [[2026-12-16-morning]]
+
+### Changed for next time
+- Search narrower angles (cybersecurity, AI, data) and known networks by city in second passes; they found more than "women in tech events".
+- For Black women's communities, search "Black women" with "business" or "community organization", not only "tech".
+- Next, unless Zoe decides otherwise: second passes in the earlier US metros, starting with New York City.
+
+### Timing and effort
+- Box clock. Run started 7:53am. Repo pull and reading digest, candidates, decisions, conventions and method log: 7:53am to 7:54am.
+- Event searches, tracing and first touch: 7:54am to 7:59am. 37 web searches; 57 page fetches over plain fetch (about 50 distinct pages), failures and repeats included; robots.txt requested for 21 domains.
+- Writing candidates rows: 7:59am to 8:01am. Write-up (digest, diary, this log, log.md) and hand check: from 8:01am. Times are as the box clock reported them. No Sankey, no Figma.
 
 ## 2026-12-15, morning: Raleigh-Durham (part 2), Los Angeles, Chicago, Atlanta and Washington DC
 
