@@ -31,6 +31,7 @@ Entries are dated by run, newest first. A new dated entry goes in after every ru
 
 ### Blocked sources
 - See the digest's Skipped or blocked list. Meetup, LinkedIn, Facebook, Instagram and X were not opened. → [[2026-12-17-morning]]
+- Browser pass, later the same morning: the two SF Chamber calendar pages that returned 403 on plain fetch both loaded in the browser. It confirmed the Spark Conference lead and showed that the Holiday Market on the chamber calendar links a NAWBO Eventbrite page rather than naming the chamber as organizer, so a calendar host is not always the event's organizer. → [[2026-12-17-morning]]
 
 ### Recurring scope questions
 - Open-to-all groups that are Black women-led, volunteer-run nonprofits, online membership communities, a media platform with events, an events marketplace run by a community, a founder-run creative community, and a chamber's yearly conference for women. Also which next step Zoe wants. → [[2026-12-17-morning]]

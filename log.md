@@ -271,3 +271,7 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `learnings/digests/2026-12-17-morning.md`: new digest. Second passes in New York City and the SF Bay Area. 39 searches, 53 curl page fetches, 4 Markdown pages, 4 page-reader opens, robots.txt requested for 26 domains.
 - `registry/candidates.md`: 19 new rows in the US section (14 candidates, 5 leads); one Terms flags row.
 - `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
+
+## [2026-12-17] learn | Browser follow-up on the SF Chamber calendar pages
+- `registry/candidates.md`: browser details added to the San Francisco Chamber — Spark Conference lead (2026 edition: date, host, audience, ticket prices); the Holiday Market on the same calendar links a NAWBO Eventbrite page.
+- `learnings/digests/2026-12-17-morning.md`, `learnings/method-learnings.md`: browser pass noted. No new rows, no records created, no listed records edited, nothing in `schema/` changed.
