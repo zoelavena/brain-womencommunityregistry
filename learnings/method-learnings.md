@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # Method learnings
@@ -8,6 +8,42 @@ updated: 2026-12-16
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-17, morning: second passes in New York City and the SF Bay Area
+
+### What worked
+- A co-hosted event is a directory of communities. The Women in AI Holiday Party in New York (17 Dec 2026) listed about ten women-in-AI communities as hosts; tracing the names led to own pages for 3percentclub, Women Defining AI, Willa and Table Stakes Media, and to Luma pages for Her Tech Community. Reading the co-host list of a joint event found more than a new search angle did. → [[2026-12-17-morning]]
+- A community's own event pages can name partner communities: Audacious AF's page for its 17 Nov 2026 skills share named Women Defining AI and linked its site. → [[2026-12-17-morning]]
+- Some sites publish Markdown copies of their pages: audaciousaf.com lists them in /llms.txt, which made its event details (price, dates) easy to read. → [[2026-12-17-morning]]
+- Borough and suburb searches found chamber and coalition women's groups again: the Staten Island Chamber's Leading Ladies Collective and SCWBEC on Long Island. → [[2026-12-17-morning]]
+- The page reader opened pages that plain fetch could not read: SWE New York (403 bot check) and the Staten Island chamber page (navigation only). → [[2026-12-17-morning]]
+
+### What didn't
+- The Bronx women's business search returned an awards event run by a media company and general small-business events, no women's community with its own page. → [[2026-12-17-morning]]
+- The women in cybersecurity search in New York returned only known rows (WiCyS, WISP). → [[2026-12-17-morning]]
+- The Black women and Latinas searches in New York and the Bay Area resurfaced known rows or Meetup and Eventbrite groups that are not women-centred. → [[2026-12-17-morning]]
+- A search for a co-host name can return a different organization with a similar name: "She.AI Club" led to SheAI (sheai.co), which was not confirmed as the same group. → [[2026-12-17-morning]]
+- A copy of an official site on another domain (scwbec-website.vercel.app) came up in search; the official domain scwbec.org was used instead. → [[2026-12-17-morning]]
+- A chamber name can be shared across states: the "South Valley Chamber" Women in Business event in a Silicon Valley search is the Utah chamber already listed. → [[2026-12-17-morning]]
+
+### Known communities resurfacing
+- WomenHack, WE NYC, Renaissance WBC, #LatinaGeeks Silicon Valley, EntrepreneuHER, Silicon Valley Women Leaders Association, Girls Who Code and Products by Women came up again. SWE and Ladies that UX came back as new New York chapters. → [[2026-12-17-morning]]
+
+### Blocked sources
+- See the digest's Skipped or blocked list. Meetup, LinkedIn, Facebook, Instagram and X were not opened. → [[2026-12-17-morning]]
+
+### Recurring scope questions
+- Open-to-all groups that are Black women-led, volunteer-run nonprofits, online membership communities, a media platform with events, an events marketplace run by a community, a founder-run creative community, and a chamber's yearly conference for women. Also which next step Zoe wants. → [[2026-12-17-morning]]
+
+### Changed for next time
+- When an event lists co-hosts or partner communities, trace each name to its own pages before running more searches.
+- Check that a site found in search is on the organization's own domain, not a copy.
+- Next, unless Zoe decides otherwise: second passes in Utah, Seattle and Boston, or more depth in NYC (Westchester, the Bronx) and the Bay Area (Marin, San Mateo).
+
+### Timing and effort
+- Box clock. Run fired 7:54am; work began 7:55am. Repo clone and reading digest, candidates, decisions, conventions and method log: 7:55am to 7:56am.
+- Event searches, tracing and first touch: 7:56am to 8:00am (New York City, then the Bay Area). 39 web searches; 53 curl page fetches (failures and repeats included), 4 Markdown pages and 4 page-reader opens; robots.txt requested for 26 domains.
+- Writing candidates rows: 8:00am to 8:02am. Write-up (digest, diary, this log, log.md) and hand check: from 8:02am. Times are as the box clock reported them. No Sankey, no Figma.
 
 ## 2026-12-16, morning: second passes in Los Angeles, Chicago, Atlanta and Washington DC
 

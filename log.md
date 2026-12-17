@@ -266,3 +266,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-16] learn | Browser follow-up on sites that failed plain fetch
 - `registry/candidates.md`: browser first touch for Greater Perimeter Chamber Women's Business Network, Black Women in Data and Cyber Ladies (leads turned into candidates); notes added to the Women's Society of Cyberjutsu SoCal lead, Evanston Chamber Women in Business, and the Latinas in Tech Los Angeles and Chicago chapters.
 - `learnings/digests/2026-12-16-morning.md`, `learnings/digests/digests.md`, `learnings/method-learnings.md`: counts and browser pass noted. No records created, no listed records edited, nothing in `schema/` changed.
+
+## [2026-12-17] learn | Morning digest, event-first second passes in New York City and the SF Bay Area
+- `learnings/digests/2026-12-17-morning.md`: new digest. Second passes in New York City and the SF Bay Area. 39 searches, 53 curl page fetches, 4 Markdown pages, 4 page-reader opens, robots.txt requested for 26 domains.
+- `registry/candidates.md`: 19 new rows in the US section (14 candidates, 5 leads); one Terms flags row.
+- `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
