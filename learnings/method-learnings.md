@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Method learnings
@@ -8,6 +8,39 @@ updated: 2026-12-17
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-18, morning: second passes in Utah's Silicon Slopes and Seattle, Boston started
+
+### What worked
+- Life sciences and science angles found communities that tech searches had missed in the first passes: BioHive's Women in Technology & Science in Salt Lake City and WIB-Seattle. The 2026-12-13 run saw the same in Seattle and Boston with AWIS. → [[2026-12-18-morning]]
+- Checking a known network by city worked again: Ladies that UX has a Salt Lake City chapter page, and Women In Bio and ASIS Women in Security have Seattle or Puget Sound chapters. → [[2026-12-18-morning]]
+- An ethnicity angle beyond Black and Latina women found communities in Seattle: RISE2GETHER (Asian women) from an Asian women in tech search, and SAWE (South Asian women entrepreneurs) from the same search. → [[2026-12-18-morning]]
+- A founder-resources guide (Seattle Startups Info) named Seattle Female Founders, which earlier Seattle searches had not surfaced. Its site did not load, so it is a lead. → [[2026-12-18-morning]]
+- A women founders events list in search named GeekGirlCon, a convention-centred nonprofit not found in the first Seattle passes. → [[2026-12-18-morning]]
+
+### What didn't
+- Generic "women in tech events" searches in Salt Lake City, Provo and Seattle returned WomenHack pages, event calendars with no women's events, and event companies (OutGeek). → [[2026-12-18-morning]]
+- The Black women searches in Utah, Seattle and Boston found marketplaces and expos, not a women's community with its own page. → [[2026-12-18-morning]]
+- Follow-ups on the Utah leads Women's Executive Alliance and Utah SWENext found no own pages; both stay leads. → [[2026-12-18-morning]]
+- Boston's light second pass mostly returned known rows (She Builds Boston, Women X Foundation, Female Founders of Boston) and OutGeek. → [[2026-12-18-morning]]
+
+### Known communities resurfacing
+- Women Tech Council, SheTech Explorer, Tech-Moms, WiCyS Utah and Western Washington, Women Defining AI, The SWELL, The CEO Society, Seattle Women's Network, She Builds Boston, MassRobotics Women in Robotics, Women X Foundation, Female Founders of Boston and Women in Tech Regatta came up again. Ladies that UX, Women In Bio, ASIS Women in Security and Women&TECH came back as new local chapters or groups. → [[2026-12-18-morning]]
+
+### Blocked sources
+- seattlefemalefounders.org (TLS error; page reader 500) and ywcaworks.org (page reader 403) need a browser. sheleadsaicreate.com did not respond. Meetup, LinkedIn, Facebook, Instagram and X were not opened. → [[2026-12-18-morning]]
+
+### Recurring scope questions
+- Online communities and academies, convention-centred nonprofits, women's communities inside life sciences nonprofits, security committees, paid membership networks, volunteer-run looks, and chamber events for Latinas. Also which next step Zoe wants. → [[2026-12-18-morning]]
+
+### Changed for next time
+- In second passes, search life sciences, ethnicity (Asian, South Asian) and known-network-by-city angles before generic women-in-tech searches.
+- Next, unless Zoe decides otherwise: finish Boston's second pass, then more depth in NYC and the Bay Area, or the Utah leads that still need a browser.
+
+### Timing and effort
+- Box clock. Run fired 7:56am; work began 7:57am. Reading digest, earlier Utah, Seattle and Boston digests, candidates, decisions, conventions and method log: 7:57am to 7:58am.
+- Event searches, tracing and first touch: 7:58am to 8:01am (Utah, then Seattle, then Boston). 40 web searches; 41 curl page fetches (failures and repeats included) and 2 page-reader tries; robots.txt requested for 21 domains.
+- Filing (candidates rows and digest): 8:01am to 8:02am. Write-up (digests index, diary, this log, log.md) and hand check: from 8:02am. Times are as the box clock reported them. No Sankey, no Figma.
 
 ## 2026-12-17, morning: second passes in New York City and the SF Bay Area
 
