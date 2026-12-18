@@ -28,14 +28,14 @@ Entries are dated by run, newest first. A new dated entry goes in after every ru
 - Women Tech Council, SheTech Explorer, Tech-Moms, WiCyS Utah and Western Washington, Women Defining AI, The SWELL, The CEO Society, Seattle Women's Network, She Builds Boston, MassRobotics Women in Robotics, Women X Foundation, Female Founders of Boston and Women in Tech Regatta came up again. Ladies that UX, Women In Bio, ASIS Women in Security and Women&TECH came back as new local chapters or groups. → [[2026-12-18-morning]]
 
 ### Blocked sources
-- seattlefemalefounders.org (TLS error; page reader 500) and ywcaworks.org (page reader 403) need a browser. sheleadsaicreate.com did not respond. Meetup, LinkedIn, Facebook, Instagram and X were not opened. → [[2026-12-18-morning]]
+- seattlefemalefounders.org (TLS error; page reader 500) and ywcaworks.org (page reader 403) did not open. The browser pass later the same morning failed too: the connection was closed on the first, and the second returned 403 Access denied. A browser retry does not always rescue a blocked site. sheleadsaicreate.com did not respond. Meetup, LinkedIn, Facebook, Instagram and X were not opened. → [[2026-12-18-morning]]
 
 ### Recurring scope questions
 - Online communities and academies, convention-centred nonprofits, women's communities inside life sciences nonprofits, security committees, paid membership networks, volunteer-run looks, and chamber events for Latinas. Also which next step Zoe wants. → [[2026-12-18-morning]]
 
 ### Changed for next time
 - In second passes, search life sciences, ethnicity (Asian, South Asian) and known-network-by-city angles before generic women-in-tech searches.
-- Next, unless Zoe decides otherwise: finish Boston's second pass, then more depth in NYC and the Bay Area, or the Utah leads that still need a browser.
+- Next, unless Zoe decides otherwise: finish Boston's second pass, then more depth in NYC and the Bay Area, or the Utah leads that were blocked.
 
 ### Timing and effort
 - Box clock. Run fired 7:56am; work began 7:57am. Reading digest, earlier Utah, Seattle and Boston digests, candidates, decisions, conventions and method log: 7:57am to 7:58am.

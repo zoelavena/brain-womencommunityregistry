@@ -280,3 +280,7 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `learnings/digests/2026-12-18-morning.md`: new digest. Second passes in Utah's Silicon Slopes and Seattle; Boston second pass started. 40 searches, 41 curl page fetches, 2 page-reader tries, robots.txt requested for 21 domains.
 - `registry/candidates.md`: 15 new rows in the US section (9 candidates, 6 leads); one Terms flags row.
 - `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
+
+## [2026-12-18] learn | Browser follow-up on two blocked Seattle pages
+- `registry/candidates.md`: browser result noted on the Seattle Female Founders and YWCA Seattle King Snohomish — Femme2STEM leads; both still failed to load and stay leads.
+- `learnings/digests/2026-12-18-morning.md`, `learnings/method-learnings.md`: browser pass noted. No new rows, no records created, no listed records edited, nothing in `schema/` changed.
