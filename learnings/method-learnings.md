@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # Method learnings
@@ -8,6 +8,41 @@ updated: 2026-12-18
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-19, morning: Boston second pass finished, Austin second pass started
+
+### What worked
+- State directories of women's business networking groups, hosted by the Women Leaders Association, found communities that event searches had not surfaced. mawomenleaders.org lists 39 Massachusetts groups; first touches on its names gave Women's Business League, North Shore Women Connect, South Shore Women's Business Network, WBG Connects and International Women's Forum Massachusetts. austinwomenleaders.org gave Austin Indian Women in Business, HWNT Austin and Texas Women in Business Austin. The same family of directories gave the Utah leads on 2026-12-11. → [[2026-12-19-morning]]
+- A startup-events calendar in search results named WEST, a STEM women's network in Cambridge and Boston that the earlier Boston passes had not found. → [[2026-12-19-morning]]
+- Checking a known network by city worked again: Ladies that UX has Boston and Austin chapter pages, and the International Women's Forum has a Massachusetts affiliate. → [[2026-12-19-morning]]
+- Luma searches for women founders and women in AI in Boston and Austin found community-run event pages that name the community and link its own site: MKTG WMN, HUMN, Women in AI Club, Creative Collective, Women + AI, DivInc. → [[2026-12-19-morning]]
+- The page reader opened three pages that plain fetch could not read: the MKTG WMN homepage (page shell only), and the IWF/MA and HWNT Austin pages (Cloudflare "Just a moment..."). → [[2026-12-19-morning]]
+
+### What didn't
+- Generic women-in-tech event searches in Boston and Austin again returned event companies (OutGeek, "Women in Tech Austin") and WomenHack pages. → [[2026-12-19-morning]]
+- The women in cybersecurity searches in Boston and Austin returned company events and the known WiCyS Austin lead. The Black women searches in both cities returned known rows, marketplaces or event listings. → [[2026-12-19-morning]]
+- An Austin life sciences search returned Women in Life Sciences, whose listed events are in Amsterdam, Oxford and Cambridge (UK). → [[2026-12-19-morning]]
+- One directory link no longer leads to the organization: hertexas.co redirects to an auto-repair site, and its join page shows a gambling page. Her Texas is a lead. → [[2026-12-19-morning]]
+- Today's run instruction said Austin had not had a first pass, but the 2026-12-14 digest records Austin's first pass as done. The instruction's city order was followed as Austin's second pass, and the mismatch is noted in the digest for Zoe. → [[2026-12-19-morning]]
+
+### Known communities resurfacing
+- WiDS Cambridge, Girlstart, Science Club for Girls, Latinas in Tech Boston, She Builds Boston, Female Founders of Boston, Austin Women in Technology, NAWBO Austin and She Means Business came up again. Ladies that UX (Boston, Austin) and the International Women's Forum (Massachusetts) came back as new local chapters. → [[2026-12-19-morning]]
+
+### Blocked sources
+- iwfma.org and hwnt.org showed a Cloudflare check on plain fetch; the page reader read both. hertexas.co no longer shows Her Texas. joinhumn.com is a parked domain. Meetup, LinkedIn, Facebook, Instagram and X were not opened. → [[2026-12-19-morning]]
+
+### Recurring scope questions
+- Marketing as tech-adjacent, cohort programs and accelerators, a membership and coworking house, a national events-and-grants organization, grassroots groups run by one person, a fellowship and gala, and a girls' day open to all K-8 students. Also which next step Zoe wants. → [[2026-12-19-morning]]
+
+### Changed for next time
+- In second passes, check the Women Leaders Association state directory for the city (for example bostonwomenleaders.org was also seen in search) alongside event searches.
+- Check that a directory link still leads to the organization before relying on it.
+- Next, unless Zoe decides otherwise: finish Austin's second pass, then second passes in Denver/Boulder and Raleigh-Durham, or more depth in NYC and the Bay Area.
+
+### Timing and effort
+- Box clock. Run fired 7:59am; work began 8:00am. Pull and reading conventions, decisions, candidates, the 2026-12-18 digest and method log: 8:00am to 8:01am.
+- Event searches, tracing and first touch: 8:01am to 8:04am (Boston, then Austin from 8:03am). 39 web searches; 60 curl page fetches (failures and repeats included) and 4 page-reader opens; robots.txt requested for 28 domains.
+- Filing (candidates rows): 8:04am to 8:06am. Write-up (digest, digests index, diary, this log, log.md) and hand check: from 8:06am. Times are as the box clock reported them. No Sankey, no Figma.
 
 ## 2026-12-18, morning: second passes in Utah's Silicon Slopes and Seattle, Boston started
 

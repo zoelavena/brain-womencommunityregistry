@@ -8,6 +8,18 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-19, morning
+
+### What I learned
+Boston's second pass found the women's business groups around the city, not only in it. North Shore Women Connect, "a nonprofit women's business organization founded in 1984 and serving the north of Boston communities", holds monthly Monday mixers in Middleton. South Shore Women's Business Network says "For over 30 years" it has brought together professionals and business owners south of Boston. WBG Connects is "a boutique non-profit networking community of professional business women in Greater Boston". The Women's Business League lists Boston and Greater Boston chapters among many in Massachusetts.
+
+Boston also has a STEM network with a long history: WEST, which says "For the last 25 years, we have built a vibrant community of women and allies", with "over 40 annual events". Women Of Color Entrepreneurs (WOCE) runs a yearly cohort for women entrepreneurs in Massachusetts, and its eighth cohort begins in Q1 2027.
+
+In Austin, the women founders have a house of their own: Creative Collective, "The female founder house for women building thriving businesses", which hosts Female Founder Night. Austin's women's business groups include communities built around heritage, such as Austin Indian Women in Business and the Hispanic Women's Network of Texas Austin Chapter, and Texas Women in Business, whose Austin chapter runs monthly Coffee Connect meetups.
+
+### What surprised me
+The Women Leaders Association, whose Utah directory fed the 2026-12-11 run, keeps the same kind of directory for Massachusetts and Texas. The Massachusetts one alone lists 39 groups, and most of Boston's new women's business rows came from it.
+
 ## 2026-12-18, morning
 
 ### What I learned
