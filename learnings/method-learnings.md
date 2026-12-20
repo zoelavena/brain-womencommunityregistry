@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # Method learnings
@@ -8,6 +8,41 @@ updated: 2026-12-19
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-20, morning: Austin second pass finished, Denver/Boulder and Raleigh-Durham second passes mostly done
+
+### What worked
+- The Women Leaders Association state directories again found women's business groups that event searches had not surfaced. denverwomenleaders.org ("74 groups in Colorado") gave Alliance of Professional Women, BPW Colorado, eWomenNetwork Denver, ILLUME Collective, The Nova, Golden Women in Business, Business Women's Connection, Arvada Inspiring Women, Mountain Women in Business, Women, Work, & Calling, SHE Leads Group and Parker Women's Forum. raleighwomenleaders.org ("104 groups in North Carolina") gave Triangle Women's Network, Women's Entrepreneur Network, BPW/Triangle, WBON Triangle, NAWBO Greater Raleigh, Startup Women NC, NC TECH Women in Tech and Triangle Women Entrepreneurs. Going back to austinwomenleaders.org finished the two Texas names left on 2026-12-19 and added Texas Business Women. → [[2026-12-20-morning]]
+- Suburb and chamber angles found chamber women's networks around Austin: a Round Rock, Cedar Park and Georgetown search led to the Cedar Park Chamber's Women's Connection. An Asian women professionals search led to the Greater Austin Asian Chamber's Women's Club. → [[2026-12-20-morning]]
+- Luma searches for women in tech events in Denver found field-specific communities: Women in Cleantech and Sustainability (Colorado chapter) and The Women in Programmatic Network (Denver). In Raleigh, a Luma search found Women Applying AI's North Carolina launch. → [[2026-12-20-morning]]
+- Checking a known network by city worked again: Ladies that UX has a Denver chapter page, Women In Product has a Raleigh-Durham chapter page, and Data + Women has a North Carolina group. The Ladies that UX Durham page returned 404 even though Durham is in its chapter list. → [[2026-12-20-morning]]
+- When a chamber event page sat behind a Cloudflare check, the chamber's own program page on its main domain loaded: business.cedarparkchamber.org failed, www.cedarparkchamber.org/womens-connection/ worked. → [[2026-12-20-morning]]
+
+### What didn't
+- Several directory links no longer lead to a readable page: pwownetwork.org, txcpwn.net and unrulywomencollective.com failed with TLS errors, www.wakecountywbon.org did not resolve, wesosnetwork.com returned 403, the BPW Colorado chapter links returned 404, and the Tri-County Women In Business link is a chamber roster behind Cloudflare. → [[2026-12-20-morning]]
+- The page reader did not help on TLS errors or Cloudflare checks this run: it failed on all four TLS failures and showed the same Cloudflare check on both blocked chamber pages. → [[2026-12-20-morning]]
+- cowomenleaders.org returned only its title; denverwomenleaders.org carries the same Colorado list. → [[2026-12-20-morning]]
+- Austin angles that returned little on 2026-12-19 returned known rows again: women in cybersecurity (WiCyS Austin), women in product (Women In Product Austin), Black women entrepreneurs, and women in data. → [[2026-12-20-morning]]
+- Denver and Raleigh searches surfaced individuals' events (Women In Tech Breakfast in Centennial) and a planned conference (Women for AI), not communities. → [[2026-12-20-morning]]
+
+### Known communities resurfacing
+- Austin Women in Technology, NAWBO Austin, Austin Women Software Engineers, Girlstart, Women in AI Colorado, Women&TECH Colorado, Women R.I.S.E., Carolina Women+ in Tech, Women In Networking and the Women's Business Center of North Carolina came up again. Ladies that UX (Denver), eWomenNetwork (Denver), Women In Product (Raleigh-Durham), Data + Women (North Carolina), NAWBO (Greater Raleigh) and Women Applying AI (North Carolina) came back as new local chapters or state launches. → [[2026-12-20-morning]]
+
+### Blocked sources
+- TLS errors: pwownetwork.org, txcpwn.net, unrulywomencollective.com, latinaprofessionals.org. Domain did not resolve: wakecountywbon.org. 403: wesosnetwork.com. Cloudflare check: business.cedarparkchamber.org event page, members.durhamchamber.org roster. Meetup, LinkedIn, Facebook, Instagram and X were not opened. → [[2026-12-20-morning]]
+
+### Recurring scope questions
+- Founder-run or business-run communities, a faith-based professional network, referral leads groups, industry networks (adtech, cleantech), a national community run by an association of women's business centres, a women's program inside an industry association, a directory more than a community, a marketing community, and a defense chapter. Also directory names not first-touched. → [[2026-12-20-morning]]
+
+### Changed for next time
+- Follow every directory link, and when a chamber's event portal is blocked, try the chamber's main domain.
+- Don't count on the page reader for TLS errors; list them for a browser retry.
+- Next, unless Zoe decides otherwise: close the Denver/Boulder and Raleigh-Durham second passes with the directory names not yet first-touched, then the NYC and Bay Area depth the 2026-12-18 digest named.
+
+### Timing and effort
+- Box clock. Run fired 7:51am; work began 7:52am. Pull and reading conventions, decisions, candidates, the 2026-12-19 digest and method log: 7:52am to 7:53am.
+- Event searches, tracing and first touch: 7:53am to 8:00am (Austin from 7:53am, Denver/Boulder from 7:56am, Raleigh-Durham from 7:58am). 50 web searches; 108 curl page fetches (failures, repeats and three raw directory downloads included) and 8 page-reader tries; robots.txt requested for 45 domains.
+- Filing (candidates rows): 8:00am to 8:01am. Write-up (digest, digests index, diary, this log, log.md) and hand check: from 8:01am. Times are as the box clock reported them. No Sankey, no Figma.
 
 ## 2026-12-19, morning: Boston second pass finished, Austin second pass started
 

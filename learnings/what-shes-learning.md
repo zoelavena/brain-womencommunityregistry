@@ -8,6 +8,18 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-20, morning
+
+### What I learned
+Austin's second pass closed with groups from its suburbs and its chambers. The Cedar Park Chamber's Women's Connection is "a new Alliance of Professional Women of Cedar Park and the surrounding community", and the Greater Austin Asian Chamber runs a Women's Club, a meetup "where woman-identified leaders in the community come together to share a meal". Texas Business Women, "a statewide organization of professional women", has an Austin local organization that meets in Cedar Park.
+
+Denver and Boulder have a thick layer of women's business groups, many of them listed in the Colorado directory of the Women Leaders Association. The Alliance of Professional Women was "founded in 1985 as a networking organization composed of professional women from all lines of work". The Nova calls its Denver group "An in-person community for accomplished founders, leaders, and culture-shaping creatives", and chamber groups such as Arvada's Inspiring Women and Parker's Women's Forum meet every month. Denver also has communities built around a field: Women in Cleantech and Sustainability has a Colorado chapter for the Denver and Boulder areas, and The Women in Programmatic Network holds Denver happy hours for women in adtech.
+
+In Raleigh-Durham, the North Carolina directory named women's business groups the first passes had not reached. Triangle Women's Network began "in January 2019 as a Facebook group" and turned into monthly in-person meetings in 2023. The Raleigh Professional Women's Forum has brought "accomplished, professional women" together since 1988. For girls, Her Spark is "Supporting and encouraging teenage girls as they pursue STEM education and their future careers", with Ignite Events in the Triangle.
+
+### What surprised me
+The Women Leaders Association directories keep paying off in second passes: the Colorado list has 74 groups and the North Carolina list 104, and most of today's women's business rows came from them. Some links no longer work, though: two directory domains failed with TLS errors, one did not resolve, and one led to a chamber roster titled "2016 Women In Business".
+
 ## 2026-12-19, morning
 
 ### What I learned

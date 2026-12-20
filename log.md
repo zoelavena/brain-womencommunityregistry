@@ -289,3 +289,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `learnings/digests/2026-12-19-morning.md`: new digest. Boston second pass finished; Austin second pass started (Austin's first pass was done on 2026-12-13 and 2026-12-14). 39 searches, 60 curl page fetches, 4 page-reader opens, robots.txt requested for 28 domains.
 - `registry/candidates.md`: 24 new rows (18 US candidates, 5 US leads, 1 campus); 2 Out of scope rows; one Terms flags row; a dated note on the Massachusetts and Texas directories under the US section header.
 - `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
+
+## [2026-12-20] learn | Morning digest, event-first Austin second pass finished, Denver/Boulder and Raleigh-Durham second passes mostly done
+- `learnings/digests/2026-12-20-morning.md`: new digest. Austin second pass finished; Denver/Boulder and Raleigh-Durham second passes mostly done. 50 searches, 108 curl page fetches, 8 page-reader tries, robots.txt requested for 45 domains.
+- `registry/candidates.md`: 49 new rows (38 US candidates, 8 US leads, 3 campus); 4 Out of scope rows; one Terms flags row; a dated note on the Colorado, North Carolina and Texas directories under the US section header.
+- `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
