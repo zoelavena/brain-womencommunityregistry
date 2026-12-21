@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 # Method learnings
@@ -8,6 +8,37 @@ updated: 2026-12-20
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-21, morning: Denver/Boulder and Raleigh-Durham second passes closed, Westchester, Bronx, Marin and San Mateo depth started
+
+### What worked
+- Following the leftover directory names closed both second passes: of the seven non-Meetup leftovers, four became candidates (Castle Rock Women of Influence, Longmont CLAW, Greater Raleigh Chamber Professional Women's Luncheon, The Successful Business Women). When the directory link for the Longmont group sat on the chamber's event portal behind Cloudflare, the page reader opened it, and the chamber calendar showed the group under its current name, CLAW. → [[2026-12-21-morning]]
+- The Women Leaders Association directories exist for New York (nywomenleaders.org) and California (cawomenleaders.org, "200 groups in California"). Filtering them by place gave the Westchester, Bronx and Marin names: WEDC, eWomenNetwork Westchester, the NANBPWC clubs, Marin Women at Work and Peninsula Women's Business Connections. → [[2026-12-21-morning]]
+- A Luma event can point to a community by name: the Thursday Women of Westchester event said it was "borrowing the format from Wednesday Women", whose own site describes a membership for executive women. → [[2026-12-21-morning]]
+- Place-specific women's business searches found groups with their own sites: Marin Women at Work, NEWofMarin and Peninsula Women's Business Connections. → [[2026-12-21-morning]]
+
+### What didn't
+- Generic women-in-tech event searches for Westchester, the Bronx, Marin and San Mateo again returned event companies and WomenHack pages, or events in New York City and San Francisco proper. → [[2026-12-21-morning]]
+- The Bronx searches found BOC Women's Business Centers (already listed), a media event (Power Women of the Bronx), Bronx Tech Hub (not women-specific) and a girls' cheer nonprofit, but no new Bronx women's tech or business community with its own site. → [[2026-12-21-morning]]
+- Some directory links no longer lead to the organization: wowcastlerock.com is a parked domain, the AnewAmerica Oakland link returned 404, the Berkeley BPW page returned 500, and the Greater Raleigh Chamber link led to its Young Professionals Network page (the luncheon pages were found by search instead). → [[2026-12-21-morning]]
+
+### Known communities resurfacing
+- BOC Women's Business Centers, HERA and BPW Colorado came up again. eWomenNetwork, NANBPWC, ABWA and BPW came back as new local chapters or club lists. → [[2026-12-21-morning]]
+
+### Blocked sources
+- Parked domain: wowcastlerock.com. HTTP 500: bpwcal.org Berkeley club. 404: AnewAmerica Oakland link. Did not render: carolinawomeninbusiness.com. Needs JavaScript: the Lean In circle page. Cloudflare check: my.longmontchamber.org (opened through the page reader) and raleighnc.gov. Meetup, LinkedIn, Facebook, Instagram and X were not opened. No browser pass this run. → [[2026-12-21-morning]]
+
+### Recurring scope questions
+- A business council's women's council, a training and lending centre that describes a community of women business owners, referral groups, a paid executive membership, meetups hosted by individuals, a girls' program that is not STEM, and an advocacy coalition. → [[2026-12-21-morning]]
+
+### Changed for next time
+- Open the state Women Leaders Association directory for each new US area, and check its names against existing rows before first touch.
+- Next, unless Zoe decides otherwise: finish the Westchester, Bronx, Marin and San Mateo depth, checking the remaining New York and California directory names against existing rows.
+
+### Timing and effort
+- Box clock. Run fired 7:53am; work began 7:53am. Pull and reading conventions, decisions, candidates, the 2026-12-20 digest and method log: 7:53am to 7:54am.
+- Event searches, tracing and first touch: 7:54am to about 7:59am (Colorado and North Carolina leftovers from 7:54am, Westchester, Bronx, Marin and San Mateo from about 7:56am). 40 web searches; about 100 plain page fetches (the run's fetch limit was reached near the end) and about 20 page-reader opens; robots.txt requested for 26 domains.
+- Filing, write-up and hand check: from about 7:59am. No Sankey, no Figma.
 
 ## 2026-12-20, morning: Austin second pass finished, Denver/Boulder and Raleigh-Durham second passes mostly done
 

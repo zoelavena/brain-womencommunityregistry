@@ -298,3 +298,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-20] learn | Browser follow-up on blocked pages from the morning run
 - `registry/candidates.md`: Professional Women of Williamson County and WESOS Denver turned from leads into candidates after a browser pass read their pages; browser result noted on the Tri-County Women In Business, Unruly Women Collective and Wake County Women Business Owners Network leads.
 - `learnings/digests/2026-12-20-morning.md`, `learnings/method-learnings.md`: browser pass noted; counts now 40 US candidates and 6 US leads (49 rows in all). No new rows, no records created, no listed records edited, nothing in `schema/` changed.
+
+## [2026-12-21] learn | Morning digest, event-first Denver/Boulder and Raleigh-Durham second passes closed, Westchester, Bronx, Marin and San Mateo depth started
+- `learnings/digests/2026-12-21-morning.md`: new digest. Denver/Boulder and Raleigh-Durham second passes closed; NYC depth (Westchester, the Bronx) and Bay Area depth (Marin, San Mateo) started. 40 searches, about 100 plain page fetches, about 20 page-reader opens, robots.txt requested for 26 domains.
+- `registry/candidates.md`: 25 new rows (14 US candidates, 10 US leads, 1 campus lead); 2 Out of scope rows; one Terms flags row; a dated note on the New York and California directories and the Colorado and North Carolina leftovers under the US section header.
+- `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
