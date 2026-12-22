@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # Method learnings
@@ -8,6 +8,39 @@ updated: 2026-12-21
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-22, morning: remaining New York and California directory names checked for NYC and the Bay Area
+
+### What worked
+- The Women Leaders Association directory lists are on `womens-business-networking.html`, not on the chapter homepage or `memberlist.html` (which embeds a list of individual members). The page's structured data gave all 194 New York directory entries and all 200 California entries with place and link, so each name could be checked against existing rows. → [[2026-12-22-morning]]
+- Checking directory names against existing rows before first touch kept known rows out: BOC centers, Brooklyn Women's Business Center, WE NYC, NAWBO-SFBA, PBWC and others were already listed. → [[2026-12-22-morning]]
+- Event searches added communities the directories did not list: a Brooklyn search led to Brooklyn Women's Business Circle, and a San Mateo County search led to Polka Dot Powerhouse San Mateo. Ellevate's chapter events list showed an Ellevate Long Island Chapter event. → [[2026-12-22-morning]]
+- AnewAmerica's homepage links its Oakland center page, which worked although the directory link returned 404 on 2026-12-21. → [[2026-12-22-morning]]
+
+### What didn't
+- Ellevate chapter pages did not load: the New York chapter link returned 404 for both slug variants, and the chapters list did not render. → [[2026-12-22-morning]]
+- Directory links were stale again: the French-American Chamber committee link led to 404, the BWC links point to a staging site, the WITI links redirect to a homepage about AI consulting, AFWA East Bay's domain did not resolve, and the Women In Bio San Francisco link returned 404. → [[2026-12-22-morning]]
+- Place names collide: an "East Bay" women entrepreneurs search returned WEBOND of the East Bay Chamber of Commerce in Rhode Island. → [[2026-12-22-morning]]
+- Westchester, Bronx and Marin searches again returned known rows, media events and Meetup groups. → [[2026-12-22-morning]]
+
+### Known communities resurfacing
+- Audacious AF, Table Stakes Media, Willa and Her Tech Community came up again as co-hosts of a Women in AI holiday party. BOC Women's Business Centers, Girls Who Code, Techbridge Girls and She Means Business: Long Island came up again in searches. NAWBO, ABWA, eWomenNetwork, NANBPWC, NFBPWC, Ellevate, AnewAmerica and Polka Dot Powerhouse came back as new local chapters or listings. → [[2026-12-22-morning]]
+
+### Blocked sources
+- 404: Ellevate New York chapter page, French-American Chamber committee page, Women In Bio San Francisco Bay Area. Cloudflare check: nationalwomenscouncil.org and bwcworld.com. Domain did not resolve: afwaeastbay.org, tlc-nanbpwc.org. HTTP 500: bpwcal.org Berkeley club. Meetup and LinkedIn were not opened. No browser pass this run. → [[2026-12-22-morning]]
+
+### Recurring scope questions
+- Referral groups, online-only communities, paid company-run memberships and eWomenNetwork chapters without a managing director came up again. New this run: invitation-only membership (Women's Forum of New York), a higher-education leaders' network (NYS ACE), and go-to-market roles (Women in Revenue). Finance groups were logged out of scope, while the Utah finance names were held for Zoe on 2026-12-11. → [[2026-12-22-morning]]
+
+### Changed for next time
+- Open `womens-business-networking.html` on a Women Leaders Association state site to get the directory list.
+- When a directory link fails, check the organization's homepage for a working link before leaving the name as a lead.
+- Next, unless Zoe decides otherwise: the next open depth earlier digests named (directory leads with failed pages, thin suburbs in LA, Chicago, Atlanta and DC).
+
+### Timing and effort
+- Box clock. Run started 7:59am; work began 7:59am. Pull and reading conventions, decisions, candidates, the 2026-12-21 digest and method log: 7:59am to about 8:00am.
+- Directories, event searches, tracing and first touch: about 8:00am to 8:08am. 25 web searches; about 85 plain page fetches and 7 page-reader tries; robots.txt requested for 33 domains.
+- Filing, write-up and hand check: from about 8:08am. No Sankey, no Figma.
 
 ## 2026-12-21, morning: Denver/Boulder and Raleigh-Durham second passes closed, Westchester, Bronx, Marin and San Mateo depth started
 
