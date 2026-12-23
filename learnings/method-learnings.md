@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Method learnings
@@ -8,6 +8,38 @@ updated: 2026-12-22
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-23, morning: thin suburbs depth in Los Angeles, Chicago, Atlanta and Washington DC
+
+### What worked
+- The Women Leaders Association directories exist for Los Angeles (lawomenleaders.org), Chicago (chicagowomenleaders.org, "144 women's business networking groups in Illinois and Indiana"), Atlanta (atlantawomenleaders.org) and Washington DC (washingtonwomenleaders.org, 225 entries). The Atlanta and DC directories had only been seen in search on 2026-12-15. Their structured data gave each name with place and link, and most new candidates came from them. The Virginia and Maryland directories show their lists in an embedded frame on urlserve.net, which was read. → [[2026-12-23-morning]]
+- When a directory link failed, another page on the same site worked: the Oak Park-River Forest chamber link /groups-women-in-business returned 404, and the chamber's affinity groups page listed the Women in Business meetings. → [[2026-12-23-morning]]
+- Event searches added finds the directories did not list: Women of SaaS (Pasadena Luma mixer), AAUW Pasadena STEM Savvy, DemoChicks, Long Beach Women for Good, AI-Powered Women, Boolean Girl, Design Like a Girl and Girls Inc. DC. → [[2026-12-23-morning]]
+
+### What didn't
+- Suburb event searches often returned event companies, aggregators and Meetup groups, or events in the city centre. → [[2026-12-23-morning]]
+- Directory places can disagree with the group's own site: ABWA Wind Song is listed under San Fernando Valley, but its site says Huntington Beach. → [[2026-12-23-morning]]
+- Directory links can point to a different organization: chicagowomensnetwork.org serves the Chicago Women Leaders Association, and the Culver City Chamber Women in Business page has no group content. → [[2026-12-23-morning]]
+- Some pages are stale: DCFemTech shows a cancelled event and a 2019 copyright, GWWN says it is not hosting events, and Latinas Rise lists a September 2025 event as upcoming. → [[2026-12-23-morning]]
+
+### Known communities resurfacing
+- Cobb Women in Business, Gwinnett GLOW, Greater Perimeter WBN, ACE Women's Business Center, WIT, FemCity, STEM for Her, TechGYRLS and Girls Set Go came up again. NAWBO, eWomenNetwork, ABWA, FemCity, Women In Product, WESOS, Women's Business League, AAUW and Girls Inc. came back as new local chapters or listings. → [[2026-12-23-morning]]
+
+### Blocked sources
+- Cloudflare check: business.lbchamber.com event pages. 404: oprfchamber.org directory link. Timed out: bpwcal.org Burbank club, cfcc.org. www.wesosnetwork.com/robots.txt disallows all general agents ("User-agent: *" with "Disallow: /"), so WESOS Chicago is a lead and its page content is not used. Meetup and LinkedIn were not opened. No browser pass this run. → [[2026-12-23-morning]]
+
+### Recurring scope questions
+- Senior-leader memberships, referral circles, and possibly dormant groups came up again. New this run: a county workforce committee (WiT LA), a media and technology industry network (WICT SoCal), a food and drink industry group (Let's Talk Womxn), girls in construction-related fields (DemoChicks), a giving circle, a philanthropic networking group, a municipal accelerator, and a network founded in Berlin with US hubs. → [[2026-12-23-morning]]
+
+### Changed for next time
+- Check robots.txt before using a page as a source, including pages that load through the page reader.
+- Check a directory's place against the group's own site.
+- Next, unless Zoe decides otherwise: the Long Island and Hudson Valley names in the New York directory, or the remaining directory leads with failed pages if a browser pass is available.
+
+### Timing and effort
+- Box clock. Run started about 8:01am; work began 8:02am. Clone and reading conventions, decisions, candidates, the 2026-12-22 digest and method log: 8:02am to about 8:03am.
+- Directories, event searches, tracing and first touch: about 8:03am to 8:08am. 24 web searches; about 75 page opens, counting directory pages, frames, failures, repeats and page-reader opens; robots.txt requested for about 60 domains.
+- Filing, write-up and hand check: from about 8:08am. No Sankey, no Figma.
 
 ## 2026-12-22, morning: remaining New York and California directory names checked for NYC and the Bay Area
 

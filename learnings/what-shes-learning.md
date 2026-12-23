@@ -8,6 +8,16 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-23, morning
+
+### What I learned
+The four metros that had only light second passes each have a Women Leaders Association directory of women's business groups, and those directories named a layer of chamber councils, chapters and business centres around each city. In Los Angeles, NAWBO-LA calls itself "a community of entrepreneurs, business leaders, and advocates", and NLBWA Los Angeles has supported Latina entrepreneurs and professionals "Since 2003". The Long Beach Area Chamber's Women's Business Council runs a Business Owners' Sisterhood Social. Around Chicago, chamber groups in Oak Park-River Forest, Orland Park and Elgin run monthly or regular women's meetings, and the Oak Park group lists its next meeting for January 8, 2027.
+
+In Atlanta, the Women's Entrepreneurship Initiative, "Founded in 2015", describes itself as "the nation's only municipally-funded accelerator for women entrepreneurs", and the Atlanta Black Chambers has a Women's League for Black women CEOs. Around Washington DC, two SBA-funded women's business centres serve Maryland's capital region and Northern Virginia, and girls' STEM programs include Boolean Girl clubhouses and Girls Inc. of the DC metropolitan area.
+
+### What surprised me
+The Greater Washington Women's Network still says it "is not hosting networking events and other activities (in-person and virtual) at this time during COVID-19 and other variable diseases", and DCFemTech's page shows only a cancelled event and a 2019 copyright. The ABWA Wind Song chapter site says Huntington Beach, while the Los Angeles directory lists it under the San Fernando Valley.
+
 ## 2026-12-22, morning
 
 ### What I learned

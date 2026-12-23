@@ -312,3 +312,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-22] learn | Browser follow-up on blocked pages from the morning run
 - `registry/candidates.md`: New York Women's Council turned from a lead into a candidate after a browser pass read its page; browser result noted on the BWC Eastbay and Mountain View lead (site read, chapters unconfirmed, still a lead) and on the Carolina Women in Business campus lead (domain redirected to a gambling site, still a lead); the New York and California directory notes under the US section header updated.
 - `learnings/digests/2026-12-22-morning.md`, `learnings/digests/2026-12-21-morning.md`, `learnings/method-learnings.md`: browser pass noted; 2026-12-22 counts now 22 US candidates and 17 US leads (39 rows in all). No new rows, no records created, no listed records edited, nothing in `schema/` changed.
+
+## [2026-12-23] learn | Morning digest, thin suburbs depth in Los Angeles, Chicago, Atlanta and Washington DC
+- `learnings/digests/2026-12-23-morning.md`: new digest. LA, Chicago, Atlanta and DC directories opened with suburb, event and girls' STEM searches. 24 searches, about 75 page opens, robots.txt requested for about 60 domains.
+- `registry/candidates.md`: 54 new US rows (42 candidates, 12 leads); 7 Out of scope rows; one Terms flags row (notes that www.wesosnetwork.com disallows general agents); a dated directory note under the US section header.
+- `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
