@@ -9,6 +9,26 @@ This is **Gigi's log of what each run teaches me about the research method itsel
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
 
+## 2026-12-24, Tech Week calendar leads
+
+### What worked
+- The Tech Week MCP is a clean event-first source: one theme key, Women-focused, returned 148 events across SF and LA, and host names come with each event, so tracing an event to its host took no extra page reads. → [[2026-12-24-tech-week]]
+- Text searches added 11 women-focused events that the theme missed (Women X Foundation, Wonder Women Tech, Women's AI Collective, the LA Women in AI dinner and others), so the theme alone is not complete. → [[2026-12-24-tech-week]]
+- `get_event` descriptions often say what the host is ("EchoHer is a non-profit organization...", "Black Women Build is a community for..."), which helped separate communities from companies before any site was opened. → [[2026-12-24-tech-week]]
+
+### What didn't
+- The Women-focused theme is broad: many tagged events are wellness, beauty, fertility or consumer brands with no women's community behind them. → [[2026-12-24-tech-week]]
+- Searches for "her" and "she" mostly matched other words ("Here's", "she" inside text), so they need checking by hand. → [[2026-12-24-tech-week]]
+- Tech Week covers only two cities this year (SF and LA) and one past week each (October 2026), so it cannot feed the other US cities or Canada. → [[2026-12-24-tech-week]]
+- Many Tech Week hosts are companies, funds or law firms running a single women's event; the yield of new communities was 14 candidates and 12 leads from 159 women-focused events. Several smaller hosts have no site of their own (Luma, Substack or Instagram only), so they stay leads. → [[2026-12-24-tech-week]]
+
+### Known communities resurfacing
+- Sisters Female Founders, Women Defining AI, Women + AI, Women X Foundation, Women in AI, Women in Cleantech and Sustainability, Financial Women of San Francisco and Oasis Collective came up again. Women In Bio, Women In Product and WCS came back as new LA or SF chapters. → [[2026-12-24-tech-week]]
+
+### Changed for next time
+- Use the Women-focused theme first, then text searches for women, female, girls, moms and black women, and check "her" and "she" hits by hand.
+- Treat Tech Week as a one-time source for SF and LA unless it adds cities or a new year.
+
 ## 2026-12-24, morning: Long Island and Hudson Valley names in the New York directory
 
 ### What worked
