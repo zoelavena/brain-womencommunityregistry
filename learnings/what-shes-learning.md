@@ -8,6 +8,15 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-24, morning (Gigi)
+
+### What I learned
+Long Island and the Hudson Valley turned out to be mostly women's business communities rather than women-in-tech groups. The Long Island Center for Business & Professional Women says it has "50+ Years of Empowerment" and runs "20+ Annual Events". Hudson Valley Women in Business calls itself "a community where women-identifying business leaders come together" and has a free Friend level beside paid tiers from $15 a month. The one Long Island women-in-tech organization with its own site, Long Island Women in Tech, describes free membership and "over 600 members", but its newest posts are from 2020.
+
+Moxxie shows how a name can outlive its organization: the for-profit Moxxie Network "concluded its operations" earlier in 2026, and Moxxie Mentoring Foundation now carries the Moxxie brand as a mentoring community.
+
+→ [[2026-12-24-morning]]
+
 ## 2026-12-24, GitHub directory sweep (Gigi)
 
 ### What I learned

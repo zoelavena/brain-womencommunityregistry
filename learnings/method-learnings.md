@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Method learnings
@@ -8,6 +8,38 @@ updated: 2026-12-23
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-24, morning: Long Island and Hudson Valley names in the New York directory
+
+### What worked
+- The New York directory (nywomenleaders.org) again gave the suburb layer: most new Long Island and Hudson Valley candidates came from its names, and each name could be traced to its own site by search even though the directory table shows no links. → [[2026-12-24-morning]]
+- Searching for a directory name can surface a different but related organization: the Moxxie Network name led to the Moxxie Mentoring Foundation, which now carries the brand, and the She Wins Hudson Valley name led to She Wins chapter pages, including a Long Island chapter. → [[2026-12-24-morning]]
+- Girls' STEM searches found local girls' programs the business directory does not list: Girls Inc. of Long Island, the Long Island Explorium's Girls do STEAM, and NYSCATE's girls' STEAM camp, which led to NYSCATE Women in Technology. → [[2026-12-24-morning]]
+- The page reader opened pages that plain fetch could not: nywomenleaders.org (HTTP 406 firewall), rbwn.org and the Moxxie foundation (Cloudflare). → [[2026-12-24-morning]]
+
+### What didn't
+- Long Island women-in-tech event searches returned a Meetup group and event companies, not community sites; the one local women-in-tech site found (Long Island Women in Tech) has been quiet since 2020. → [[2026-12-24-morning]]
+- Some directory names have no site of their own to find (Her Long Island Influence, Hamptons Women's Network), so they stay leads. → [[2026-12-24-morning]]
+- News results can be about a different organization than the search name: the Patch article found while searching for the Long Island Women's Chamber of Commerce was about Ladies of LIAACC. → [[2026-12-24-morning]]
+- Some pages are served gzip-compressed to curl, so text extraction needs decompression first (Patch). → [[2026-12-24-morning]]
+
+### Known communities resurfacing
+- LIFE, Ellevate Long Island, SCWBEC, SWE New York, WEDC and HERA came up again. eWomenNetwork, NANBPWC, Girls Inc. and She Wins came back as new local chapters or listings. → [[2026-12-24-morning]]
+
+### Blocked sources
+- nywomenleaders.org plain fetch HTTP 406. Cloudflare: rbwn.org, moxxiementoringfoundation.com, moxxiementoring.org, business.dcrcoc.org conference page. Meetup and LinkedIn were not opened. No browser pass this run. → [[2026-12-24-morning]]
+
+### Recurring scope questions
+- Paid networking businesses and paid chapter networks came up again (Babes In Business, She Wins). New this run: a women's social club (Societelle), an economic-development network that includes real estate (WEDLI), a statewide educator association's women's group (NYSCATE), and a one-day volunteer girls' STEAM event (Girls Rock STEAM). → [[2026-12-24-morning]]
+
+### Changed for next time
+- Check news results name the organization searched for before using them as a lead.
+- Next, unless Zoe decides otherwise: upstate New York names in the New York directory, or the GitHub-sweep leads whose pages failed if a browser pass is available.
+
+### Timing and effort
+- Box clock. Run started about 7:51am; work began 7:51am. Clone and reading conventions, decisions, candidates, the 2026-12-24 and 2026-12-23 digests and method log: 7:51am to about 7:52am.
+- Directory, event searches, tracing and first touch: about 7:52am to 7:57am. 39 web searches; about 65 page opens, counting failures, repeats and about 6 page-reader opens; robots.txt requested for about 30 domains.
+- Filing, write-up and hand check: from about 7:57am. No Sankey, no Figma.
 
 ## 2026-12-24, GitHub directory sweep
 

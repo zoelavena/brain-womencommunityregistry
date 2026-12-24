@@ -323,3 +323,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `registry/candidates.md`: 67 new rows (44 candidates: 42 US and 2 national; 19 leads: 18 US and 1 Alberta, Women in Agile and Tech Calgary; 2 campus; 2 closed or dormant); one Terms flags row (devchix.com disallows all general agents); a dated GitHub directory sweep note under the US section header.
 - `registry/future-reach.md`: new section "Other regions, noted from the GitHub directory sweep (2026-12-24)" with 17 rows of international names, on hold.
 - `learnings/digests/2026-12-24-github-sweep.md`: new digest. `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
+
+## [2026-12-24] learn | Morning digest, Long Island and Hudson Valley names in the New York directory
+- `learnings/digests/2026-12-24-morning.md`: new digest. Long Island and Hudson Valley names in nywomenleaders.org checked with event and girls' STEM searches. 39 searches, about 65 page opens, robots.txt requested for about 30 domains.
+- `registry/candidates.md`: 24 new US rows (16 candidates, 8 leads); 1 Closed or dormant row (Moxxie Network); 1 Out of scope row (Women's Council of Realtors Long Island, Hudson Valley, Dutchess County); one Terms flags row; a dated directory note under the US section header.
+- `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
