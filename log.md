@@ -317,3 +317,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `learnings/digests/2026-12-23-morning.md`: new digest. LA, Chicago, Atlanta and DC directories opened with suburb, event and girls' STEM searches. 24 searches, about 75 page opens, robots.txt requested for about 60 domains.
 - `registry/candidates.md`: 54 new US rows (42 candidates, 12 leads); 7 Out of scope rows; one Terms flags row (notes that www.wesosnetwork.com disallows general agents); a dated directory note under the US section header.
 - `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
+
+## [2026-12-24] build | Yellow pages directory, first version
+- `yellow-pages/`: a web directory of the registry. `build.py` reads `registry/communities/` and `registry/candidates.md`, applies `curation.json` (heading, cost, one-line description, exclusions) and writes `listings.json`; `index.html` shows it. 591 open listings (8 full records, 406 first look, 177 not checked yet) and 4 closed. No records, candidates, schema or vocabulary changed.
