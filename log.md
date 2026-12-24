@@ -326,3 +326,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-24] build | Slambook redesigned for professional women
 - `slambook/index.html`: wine-red notebook cover, white label with the search on it, ruled pages with a margin line, and handwriting for promises with evidence behind them. Stickers and bubble lettering removed. Listings unchanged.
+
+## [2026-12-24] build | Skyline: the registry by city
+- `skyline/index.html`: a second, separate web version. Each building is a place, each window a community, and bright windows have been checked. It has search, kinds, a shortlist, and a page per community with promises, what was found and what to ask before joining. It reads the same `slambook/listings.json`, so run `python3 slambook/build.py` to refresh both. No records, candidates, schema or vocabulary changed.
