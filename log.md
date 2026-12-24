@@ -329,3 +329,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-24] build | Skyline: the registry by city
 - `skyline/index.html`: a second, separate web version. Each building is a place, each window a community, and bright windows have been checked. It has search, kinds, a shortlist, and a page per community with promises, what was found and what to ask before joining. It reads the same `slambook/listings.json`, so run `python3 slambook/build.py` to refresh both. No records, candidates, schema or vocabulary changed.
+
+## [2026-12-24] build | Skyline kept as the web version
+- Zoe chose the skyline over the slambook. `build.py`, `curation.json` and `listings.json` moved from `slambook/` to `skyline/`, and the slambook page was removed from the repo (it stays in git history). Run `python3 skyline/build.py` to refresh the listings. No records, candidates, schema or vocabulary changed.

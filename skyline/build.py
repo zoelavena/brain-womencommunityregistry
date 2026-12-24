@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Builds listings.json for the slambook from the registry.
+"""Builds listings.json for the skyline page from the registry.
 
-Run from anywhere: python3 slambook/build.py
+Run from anywhere: python3 skyline/build.py
 Reads registry/communities/*.md and registry/candidates.md, then applies
 curation.json (heading, cost, one-line description and exclusions, keyed by the
 community's name). A new row works without a curation entry: it gets a
