@@ -332,3 +332,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-24] build | Skyline kept as the web version
 - Zoe chose the skyline over the slambook. `build.py`, `curation.json` and `listings.json` moved from `slambook/` to `skyline/`, and the slambook page was removed from the repo (it stays in git history). Run `python3 skyline/build.py` to refresh the listings. No records, candidates, schema or vocabulary changed.
+
+## [2026-12-24] build | The web page moved out of this repo
+- `skyline/` was removed. The page is now a site of its own in a separate repo, and it reads `registry/communities/` and `registry/candidates.md` live from `main`. Keep those paths, the section names and the column order in `candidates.md` as they are, or the page falls back to its saved copy. No records, candidates, schema or vocabulary changed.
