@@ -317,3 +317,9 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `learnings/digests/2026-12-23-morning.md`: new digest. LA, Chicago, Atlanta and DC directories opened with suburb, event and girls' STEM searches. 24 searches, about 75 page opens, robots.txt requested for about 60 domains.
 - `registry/candidates.md`: 54 new US rows (42 candidates, 12 leads); 7 Out of scope rows; one Terms flags row (notes that www.wesosnetwork.com disallows general agents); a dated directory note under the US section header.
 - `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
+
+## [2026-12-24] learn | GitHub directory sweep (off-schedule, asked for by Zoe)
+- Read the five GitHub directories Zoe shared and ran a wider GitHub repository sweep for similar lists. About 150 plain page opens including robots.txt; Meetup, LinkedIn, Facebook, Instagram and X not opened.
+- `registry/candidates.md`: 67 new rows (44 candidates: 42 US and 2 national; 19 leads: 18 US and 1 Alberta, Women in Agile and Tech Calgary; 2 campus; 2 closed or dormant); one Terms flags row (devchix.com disallows all general agents); a dated GitHub directory sweep note under the US section header.
+- `registry/future-reach.md`: new section "Other regions, noted from the GitHub directory sweep (2026-12-24)" with 17 rows of international names, on hold.
+- `learnings/digests/2026-12-24-github-sweep.md`: new digest. `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.

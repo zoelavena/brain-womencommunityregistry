@@ -9,6 +9,24 @@ This is **Gigi's log of what each run teaches me about the research method itsel
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
 
+## 2026-12-24, GitHub directory sweep
+
+### What worked
+- Open-source GitHub directories found a layer the city-by-city event searches missed: national tech-stack and learning communities (PyLadies, R-Ladies+, Django Girls, Rails Girls, Girl Develop It, Rewriting the Code), data and AI groups, and national girls' programs. Event searches find local chapters and events; curated lists find the national organizations behind them.
+- The Women Who Code legacy spinoff list is small (5 tracks, 27 cities) but precise: it names successor communities and their own sites. Two of its Canadian entries are WiSCA, already a record.
+- Regional guides hosted on GitHub (the Bay Area list, LAFemTech, DCFemTech's member list) and erinjerri/women-in-tech-groups (2024) added LA and DC names and newer web3 and AI groups.
+- GitHub's repository search works best with `in:name` and short phrases; broad searches ranked unrelated huge "awesome" lists first.
+
+### What didn't
+- Many directory links are old. Several domains now show gambling or unrelated content (Women in Wireless, Write/Speak/Code, OS4W, Ada's List, Girls Go CyberStart), redirect elsewhere (Hackbright, TechWomen, Built by Girls), or are parked. Old lists are still useful for names, but every link needs a first touch.
+- Several sites failed with TLS errors from the box (girlsintech.org, elpha.com and others). Headless Chrome loaded only one of them.
+- Lists of people (speaker lists such as fempire) are not community sources, because the registry keeps no people.
+
+### How the method changed
+- Added a directory-sweep source type, "GitHub directory sweep", in the Found via column. International names went to future-reach as on hold, grouped where a list named many from one country.
+
+→ [[2026-12-24-github-sweep]]
+
 ## 2026-12-23, morning: thin suburbs depth in Los Angeles, Chicago, Atlanta and Washington DC
 
 ### What worked

@@ -8,6 +8,15 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-24, GitHub directory sweep (Gigi)
+
+### What I learned
+The GitHub directories Zoe shared turned up a whole layer of national women-in-tech communities that the city-by-city event searches had mostly missed. PyLadies lists chapters in Calgary, Toronto, Vancouver and Montreal, and R-Ladies+ lists 8 chapters in Canada and 55 in the USA. Rewriting the Code says it is "where 58,000+ women from university through early career find their people" and is free to join. Girl Develop It, Django Girls, Technovation and WiDS Worldwide also came up as national organizations.
+
+The Women Who Code spinoff list shows what happened after Women Who Code dissolved in April 2024. Its Python track became WiSPY, "a team of legacy volunteers and leaders who were previously affiliated with Women Who Code Python Technical Track", in the same family as WiSCA. Its Data Science track became Women Who Do Data (W2D2), which is free and says it has "500+ members" in "50+ countries". City spinoffs include UpWiSE in South Carolina and Women Coders Inclusive Org in San Diego.
+
+The lists also show how fast old links rot. ChickTech's homepage is now a closure notice, Hear Me Code says its classes "are no longer held in person", and several directory domains now show gambling or unrelated pages.
+
 ## 2026-12-23, morning
 
 ### What I learned
