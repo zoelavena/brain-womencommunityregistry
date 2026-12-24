@@ -328,3 +328,7 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `learnings/digests/2026-12-24-morning.md`: new digest. Long Island and Hudson Valley names in nywomenleaders.org checked with event and girls' STEM searches. 39 searches, about 65 page opens, robots.txt requested for about 30 domains.
 - `registry/candidates.md`: 24 new US rows (16 candidates, 8 leads); 1 Closed or dormant row (Moxxie Network); 1 Out of scope row (Women's Council of Realtors Long Island, Hudson Valley, Dutchess County); one Terms flags row; a dated directory note under the US section header.
 - `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
+
+## [2026-12-24] learn | Browser follow-up on the blocked WLA conference page from the morning run
+- `registry/candidates.md`: Dutchess County Regional Chamber Women's Leadership Alliance candidate row updated with facts from its 2026 conference page (read in a browser after its Cloudflare check cleared itself) and from wlahv.org (plain fetch; redirects to the chamber's WLA Leadership page).
+- `learnings/digests/2026-12-24-morning.md`, `learnings/method-learnings.md`: browser read of the conference page noted in place of "not read" and "No browser pass"; event row and candidate summary updated. No new rows, no records created, no listed records edited, nothing in `schema/` changed.

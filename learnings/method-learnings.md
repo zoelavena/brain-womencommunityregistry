@@ -27,7 +27,7 @@ Entries are dated by run, newest first. A new dated entry goes in after every ru
 - LIFE, Ellevate Long Island, SCWBEC, SWE New York, WEDC and HERA came up again. eWomenNetwork, NANBPWC, Girls Inc. and She Wins came back as new local chapters or listings. → [[2026-12-24-morning]]
 
 ### Blocked sources
-- nywomenleaders.org plain fetch HTTP 406. Cloudflare: rbwn.org, moxxiementoringfoundation.com, moxxiementoring.org, business.dcrcoc.org conference page. Meetup and LinkedIn were not opened. No browser pass this run. → [[2026-12-24-morning]]
+- nywomenleaders.org plain fetch HTTP 406. Cloudflare: rbwn.org, moxxiementoringfoundation.com, moxxiementoring.org, business.dcrcoc.org conference page. Meetup and LinkedIn were not opened. No browser pass this run. Later the same morning the business.dcrcoc.org WLA conference page was read in a browser after its Cloudflare check cleared itself. wlahv.org loaded on plain fetch and redirects to the chamber's own WLA Leadership page, so a domain named on an event page can lead back to a site already read. → [[2026-12-24-morning]]
 
 ### Recurring scope questions
 - Paid networking businesses and paid chapter networks came up again (Babes In Business, She Wins). New this run: a women's social club (Societelle), an economic-development network that includes real estate (WEDLI), a statewide educator association's women's group (NYSCATE), and a one-day volunteer girls' STEAM event (Girls Rock STEAM). → [[2026-12-24-morning]]
