@@ -323,3 +323,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-24] build | The directory becomes a slambook
 - `yellow-pages/` is now `slambook/`. New look and wording for the page; the listings, headings, search and links are unchanged. Run `python3 slambook/build.py` to rebuild `listings.json`. No records, candidates, schema or vocabulary changed.
+
+## [2026-12-24] build | Slambook redesigned for professional women
+- `slambook/index.html`: wine-red notebook cover, white label with the search on it, ruled pages with a margin line, and handwriting for promises with evidence behind them. Stickers and bubble lettering removed. Listings unchanged.
