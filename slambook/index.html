@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Women's community slambook</title>
+<meta name="claude:search" content="A slambook of communities women can join in Canada and the US: women in tech, STEM, founders, business networks, girls' programs and campus clubs. Look up a community by name, topic, place or cost, read its filled-in page, and see which ones have been checked. Looks like a spiral notebook with coloured paper, stickers and pen handwriting. Also called a community directory, autograph book or registry.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@500..700&family=Patrick+Hand&display=swap">
+<style>
+:root{color-scheme:light dark;
+--ink:light-dark(#1b2a97,#e9e6ff);--soft:light-dark(#5a4a86,#bdb2dd);--pop:light-dark(#c30d62,#ff9cc8);
+--card:light-dark(#fff,#1d1933);--line:light-dark(#1b2a9755,#e9e6ff50);--page:light-dark(#fff,#15122a);
+--cover:#ff86b8;--pen:#1b2a97;
+--p0:light-dark(#ffe0ec,#33152a);--s0:#ff86b8;
+--p1:light-dark(#fff3b0,#2d270d);--s1:#ffd52e;
+--p2:light-dark(#d5efff,#10263c);--s2:#6fc8ff;
+--p3:light-dark(#ffe2c9,#35200f);--s3:#ff9d57;
+--p4:light-dark(#e8e0ff,#251b45);--s4:#b9a2ff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:19px/1.35 "Patrick Hand","Comic Sans MS",cursive;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3,h4,p,ul{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3,h4,.k,button,form label{font-family:DynaPuff,"Comic Sans MS",cursive}
+h1,h2,h3{line-height:1.08;font-weight:700;text-wrap:balance}
+:focus-visible{outline:3px solid var(--pop);outline-offset:2px;border-radius:4px}
+.band{padding-inline:max(16px,calc((100vw - 1240px)/2),4vw)}
+
+.mast{background:var(--cover);color:var(--pen);position:relative;overflow:hidden}
+.mast .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:8px 28px;align-items:center;padding-block:22px 44px}
+.mast h1{font-size:clamp(38px,6vw,76px);line-height:.98}
+.mast p{margin-top:14px;max-width:38ch;font-size:21px;line-height:1.3}
+.mast svg{display:block;width:100%;height:auto;overflow:visible}
+
+.sheet{position:relative;background:var(--p,var(--page));padding-block:44px 48px}
+.sheet::before{content:"";position:absolute;inset:-24px 0 auto;height:48px;z-index:1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='48'%3E%3Ccircle cx='20' cy='7' r='5.5' fill='%231b1640'/%3E%3Ccircle cx='20' cy='41' r='5.5' fill='%231b1640'/%3E%3Cpath d='M17 8C10 14 10 34 17 40M23 8C16 14 16 34 23 40' fill='none' stroke='%238d93b8' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M16.500 10C11 16 11 32 16 38M22.500 10C17 16 17 32 22 38' fill='none' stroke='%23f4f5ff' stroke-width='1.500' stroke-linecap='round'/%3E%3C/svg%3E") 50% 0 repeat-x}
+
+form{display:flex;flex-wrap:wrap;gap:12px 14px;align-items:baseline;font-size:26px}
+form label{font-weight:600;font-size:21px;display:flex;align-items:baseline;gap:12px;flex:1 1 230px}
+form .q{flex:2 1 380px}form label span{flex:none}
+input[type=search],select{flex:1 1 auto;width:100%;height:48px;border:0;border-bottom:3px dashed var(--ink);border-radius:0;background:transparent;color:var(--pop);font:26px "Patrick Hand","Comic Sans MS",cursive;padding:0 4px}
+select option,select optgroup{font:17px sans-serif;color:#17123a;background:#fff}
+input::placeholder{color:var(--soft);opacity:1}
+form .tick{flex:0 1 auto;align-items:center;min-height:48px;cursor:pointer}
+input[type=checkbox]{width:24px;height:24px;margin:0;flex:none;accent-color:#c30d62}
+
+.index{margin-top:30px}
+.index h2{font-size:26px;margin-bottom:12px}
+.index ul{display:flex;flex-wrap:wrap;gap:10px}
+.index a{display:flex;align-items:center;gap:10px;min-height:46px;padding:6px 16px;background:var(--s);color:var(--pen);font:600 17px/1.15 DynaPuff,"Comic Sans MS",cursive;text-decoration:none;border-radius:16px 16px 4px 4px}
+.index a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.index b{font:22px/1 "Patrick Hand",cursive}
+
+.tally{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-top:24px}
+.tally p{font-size:24px}
+button{min-height:46px;padding:0 18px;border:3px solid var(--ink);border-radius:14px;background:none;color:inherit;font-weight:600;font-size:16px;cursor:pointer}
+button:hover{background:var(--ink);color:var(--page)}
+
+.head>h2{position:sticky;top:0;z-index:2;background:var(--s);color:var(--pen);padding:9px 18px 11px;border-radius:0 0 18px 18px;font-size:clamp(25px,3.4vw,36px);display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+.head>h2 a{flex:none;font-size:16px;font-weight:600;white-space:nowrap;padding-block:6px}
+.see{padding:12px 0 0}
+.ads{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:34px 26px;margin-top:34px;align-items:start}
+.ad{position:relative;background:var(--card);padding:34px 24px 18px;border-radius:4px;box-shadow:5px 6px 0 var(--line)}
+.ad:nth-child(odd){rotate:-.7deg}.ad:nth-child(even){rotate:.6deg}
+.ad::before{content:"";position:absolute;top:-13px;left:50%;width:120px;height:28px;margin-left:-60px;rotate:-2deg;background:repeating-linear-gradient(115deg,var(--s) 0 10px,#fff 10px 16px);opacity:.92}
+.ad .st{position:absolute;right:12px;top:14px;width:62px;height:62px;overflow:visible;rotate:10deg}
+.ad h3{font-size:34px;padding-right:66px}
+.ad h3 a,.nm a{text-decoration:none}.ad h3 a:hover,.nm a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.k{font-size:14px;font-weight:600;color:var(--soft);margin-right:6px}
+.r{border-bottom:2px dotted var(--line);padding:7px 0 3px}
+.cost{color:var(--pop)}
+.ad h4{margin:16px 0 0;font-size:15px;font-weight:600;color:var(--soft);display:flex;justify-content:space-between}
+.ad li{display:flex;justify-content:space-between;gap:12px;border-bottom:2px dotted var(--line);padding:4px 0 2px}
+.ad li b{font-weight:400;text-align:end}
+.ad li b.yes{padding:0 12px;border:2.5px solid var(--pop);border-radius:58% 42% 55% 45%/60% 48% 52% 40%;rotate:-2deg}
+.no{text-decoration:underline wavy var(--pop) 2px;text-underline-offset:3px}
+summary{cursor:pointer;font:600 16px DynaPuff,"Comic Sans MS",cursive;min-height:44px;display:flex;align-items:center;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";font-size:22px;line-height:1;width:16px;color:var(--pop)}
+[open]>summary::before{content:"–"}
+.ad>details:first-of-type{margin-top:8px}
+details p{margin-bottom:10px}
+
+.cols{columns:3 320px;column-gap:36px;margin-top:28px}
+.l{break-inside:avoid;padding-bottom:24px}
+.nm{font:600 19px/1.2 DynaPuff,"Comic Sans MS",cursive}
+.l p{margin-top:3px;line-height:1.28}
+.ln{display:flex;flex-wrap:wrap;gap:0 16px}
+.ln .r{flex:1 1 auto}
+.ln a{overflow-wrap:anywhere}
+.sub{font-size:23px;margin-top:18px}
+.sub+p{color:var(--soft)}
+.un{margin-top:16px}.un .l{padding-bottom:14px}.un .nm{font:20px/1.2 "Patrick Hand",cursive}
+
+.empty{max-width:60ch}.empty h2{font-size:32px}.empty p{margin-top:8px}.empty button{margin-top:16px}
+.gone .l>.nm{text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:var(--pop)}
+footer{--p:var(--cover);color:var(--pen)}
+footer h2{font-size:32px;margin-bottom:14px}
+footer .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,195px),1fr));gap:20px 28px}
+footer h3{font-size:20px;margin-bottom:4px}
+footer .end{margin-top:26px;padding-top:14px;border-top:3px dashed var(--pen)}
+footer :focus-visible,.mast :focus-visible{outline-color:var(--pen)}
+
+@media(max-width:640px){
+.mast .in{grid-template-columns:1fr;padding-block:20px 38px}.mast p{margin-top:8px;font-size:20px}.mast svg{max-width:420px;margin-inline:auto}
+form label,form .q{flex:1 1 100%}form label span{min-width:52px}
+.index ul{gap:8px}.index a{font-size:15px;padding:5px 12px;gap:7px}
+.ad{padding-inline:18px}.ad h3{font-size:30px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="flower"><g fill="#ffd52e"><circle cx="0" cy="-27" r="21"/><circle cx="25.700" cy="-8.300" r="21"/><circle cx="15.900" cy="21.800" r="21"/><circle cx="-15.900" cy="21.800" r="21"/><circle cx="-25.700" cy="-8.300" r="21"/></g><circle r="22" fill="#ff9d57"/><g class="in" stroke="none"><ellipse cx="-7" cy="-4" rx="3" ry="5" fill="#1b2a97"/><ellipse cx="7" cy="-4" rx="3" ry="5" fill="#1b2a97"/></g><path d="M-10 5Q0 17 10 5" fill="none" stroke="#1b2a97" stroke-width="3.500" stroke-linecap="round"/></g>
+<g id="star"><path d="M0-46 13-16 45-13 21 9 29 41 0 24-29 41-21 9-45-13-13-16Z" fill="#6fc8ff"/><path d="M0-46 13-16 45-13 21 9 29 41 0 24Z" fill="#46a9ea" stroke="none"/><path d="M-26-7-12-9-6-22" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="heart"><path d="M0 40C-50 8-48-34-22-36-8-37 0-26 0-20 0-26 8-37 22-36 48-34 50 8 0 40Z" fill="#ef2f6e"/><path d="M0 40C50 8 48-34 22-36 36-14 26 14 0 40Z" fill="#c30d52" stroke="none"/><path d="M-32-12Q-31-24-21-26" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/></g>
+<g id="cherry"><path d="M-18 14Q-10-22 14-42M20 18Q22-14 14-42" fill="none" stroke="#1f8a4c" stroke-width="5" stroke-linecap="round"/><path d="M14-42Q-14-52-30-34-6-24 14-42Z" fill="#35b56a"/><circle cx="-20" cy="24" r="19" fill="#ef2f6e"/><circle cx="21" cy="28" r="19" fill="#d81b57"/><path d="M-31 20Q-29 12-22 11M10 24Q12 16 19 15" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g>
+<g id="fly"><path d="M0-4C-12-46-52-42-46-12-43 4-20 8 0 2-26 8-34 36-14 38-4 38 0 20 0 8 0 20 4 38 14 38 34 36 26 8 0 2 20 8 43 4 46-12 52-42 12-46 0-4Z" fill="#b9a2ff"/><path d="M0-4C12-46 52-42 46-12 43 4 20 8 0 2 26 8 34 36 14 38 4 38 0 20 0 8Z" fill="#8f70f0" stroke="none"/><g stroke="none"><circle cx="-30" cy="-18" r="7" fill="#fff"/><circle cx="30" cy="-18" r="7" fill="#fff"/><circle cx="-14" cy="24" r="4" fill="#ffd52e"/><circle cx="14" cy="24" r="4" fill="#ffd52e"/></g><path d="M0-14V20M0-14Q-6-28-13-30M0-14Q6-28 13-30" fill="none" stroke="#1b2a97" stroke-width="5" stroke-linecap="round"/></g>
+</defs></svg>
+<header class="mast"><div class="band in">
+<div>
+<h1>Women's community slambook</h1>
+<p>Every community gets a page: where it is, what it costs and, where we've checked, whether it keeps its promises.</p>
+</div>
+<svg viewBox="0 0 620 400" role="img" aria-label="A slambook page being filled in with a gel pen, covered in stickers">
+<defs><linearGradient id="barrel" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#8fe0ff"/><stop offset=".5" stop-color="#2f9fe6"/><stop offset="1" stop-color="#1467b4"/></linearGradient></defs>
+<g transform="rotate(4 310 200)"><path d="M118 34H512V376H118Z" fill="#d94e8b"/><path d="M108 24H502V366H108Z" fill="#ffd52e"/></g>
+<g transform="rotate(-3 310 200)"><path d="M112 24H506V366H112Z" fill="#fff"/>
+<path d="M112 90H506M112 134H506M112 178H506M112 222H506M112 266H506M112 310H506" stroke="#a9d8f7" stroke-width="2"/><path d="M160 24V366" stroke="#ff86b8" stroke-width="2.500"/>
+<g fill="#d94e8b"><circle cx="136" cy="72" r="8"/><circle cx="136" cy="196" r="8"/><circle cx="136" cy="320" r="8"/></g>
+<g font-family="DynaPuff,'Comic Sans MS',cursive" font-weight="600" font-size="19" fill="#5a4a86"><text x="174" y="84">Name</text><text x="174" y="128">Lives in</text><text x="174" y="172">Costs</text><text x="174" y="216">Promises</text><text x="174" y="260">Is it real?</text></g>
+<g font-family="'Patrick Hand','Comic Sans MS',cursive" font-size="29" fill="#1b2a97"><text x="236" y="85">your next community</text><text x="264" y="129">Canada, the US, online</text><text x="244" y="173">free or not, it says</text><text x="272" y="217">mentors, events, jobs</text><text x="292" y="261" fill="#c30d62">let's find out</text></g>
+<path id="scrib" d="M292 270Q330 276 368 270T442 268" fill="none" stroke="#c30d62" stroke-width="4" stroke-linecap="round"/></g>
+<g transform="translate(446 262) rotate(38)"><path d="M10 16 26 4 214 4Q226 6 226 17T214 32H26Z" fill="#8a2c5c" opacity=".35" transform="translate(-4 20)"/>
+<path d="M0 14 30 0V28Z" fill="#dfe4ff"/><path d="M0 14 10 9V19Z" fill="#c30d62"/><path d="M30-2H170V30H30Z" fill="url(#barrel)"/><path d="M30-2H62V30H30Z" fill="#1b2a97"/><path d="M36 4V24M44 4V24M52 4V24" stroke="#5c6bd6" stroke-width="3"/><path d="M170-4H206Q216-4 216 14T206 32H170Z" fill="#ffd52e"/><path d="M216 14H232" stroke="#1b2a97" stroke-width="9" stroke-linecap="round"/><path d="M118-8H196Q202-8 202-2V2H118Z" fill="#fff"/><path d="M68 5H164" stroke="#e2f7ff" stroke-width="4" stroke-linecap="round"/></g>
+<g id="stk"></g>
+</svg>
+</div></header>
+
+<main>
+<div class="sheet band">
+<form id="f" role="search">
+<label class="q" for="q"><span>I'm looking for</span><input type="search" id="q" autocomplete="off" placeholder="mentors, AI…"></label>
+<label for="where"><span>in</span><select id="where"><option value="">anywhere</option></select></label>
+<label for="cost"><span>for</span><select id="cost"><option value="">any cost</option><option value="f">free, or a free level</option><option value="p">a listed price</option><option value="u">cost not found yet</option></select></label>
+<label class="tick" for="chk"><input type="checkbox" id="chk">Only ones we've checked</label>
+</form>
+<nav class="index" id="headings" aria-labelledby="ih"><h2 id="ih">Flip to a page</h2><ul id="idx"></ul></nav>
+<div class="tally"><p id="n" aria-live="polite">Opening the slambook…</p><button type="button" id="clear" hidden>Start over</button></div>
+</div>
+<div id="book"></div>
+</main>
+
+<footer class="sheet band">
+<h2>House rules</h2>
+<div class="g">
+<div><h3>Taped-in pages</h3><p>Researched in full. Each one shows what the community promises beside what was found. Nobody pays for a page.</p></div>
+<div><h3>Short entries</h3><p>One look at the community's own pages. Lines in quotation marks are the community's words, and member counts are its own claims.</p></div>
+<div><h3>Blank pages</h3><p>Seen in a search, a directory or an event listing, but not checked yet. It may be quiet, renamed or gone.</p></div>
+<div><h3>Costs</h3><p>Shown only when a price or “free” was found. No cost shown means it hasn't been found, not that it's free. Prices can change.</p></div>
+<div><h3>Gossip</h3><p>About communities, never about people. No member, organizer or reviewer is named.</p></div>
+</div>
+<p class="end">Built from the <a href="https://github.com/zoelavena/brain-womencommunityregistry">Women's Community Registry</a> as it stood on <span id="asof">the last build</span>. To correct or remove an entry, open an issue there.</p>
+</footer>
+
+<script>
+{
+const H={ai:"AI and data",biz:"Business networks",cam:"Campus clubs and programs",cham:"Chamber of commerce groups",ctr:"Business centres and city programs",sec:"Cybersecurity",des:"Design, product and marketing",fin:"Fintech and payments",fnd:"Founders and funding",grl:"Girls' programs",led:"Leadership",sci:"Science and engineering",tec:"Women in tech"};
+const SLUG={ai:"ai-data",biz:"business-networks",cam:"campus",cham:"chambers",ctr:"business-centres",sec:"cybersecurity",des:"design-product",fin:"fintech",fnd:"founders",grl:"girls",led:"leadership",sci:"science",tec:"women-in-tech"};
+const SEE={ai:["tec","cam"],biz:["cham","ctr","fnd"],cam:["grl","tec"],cham:["biz","ctr"],ctr:["fnd","cham"],sec:["tec","ai"],des:["tec","fnd"],fin:["tec","fnd"],fnd:["ctr","biz"],grl:["cam","sci"],led:["biz","cham"],sci:["tec","grl"],tec:["ai","sec","sci","des"]};
+const A={ab:"Alberta",bc:"British Columbia",on:"Ontario",ca:"Canada-wide",ga:"Atlanta and Georgia",tx:"Austin and Texas",ma:"Boston and New England",il:"Chicago and Illinois",co:"Denver, Boulder and Colorado",la:"Los Angeles and Southern California",ny:"New York",nc:"Raleigh-Durham and North Carolina",sf:"San Francisco Bay Area",wa:"Seattle and Washington",ut:"Utah",dc:"Washington, DC area",us:"US-wide, worldwide or online"};
+const CAN=["ab","bc","on","ca"],US=Object.keys(A).filter(k=>!CAN.includes(k));
+const OFFER={mentorship:"Mentorship",sponsorship:"Sponsorship","peer-circles":"Peer circles","job-board":"Job board","career-coaching":"Career coaching",workshops:"Workshops","courses-training":"Courses","leadership-program":"Leadership program","networking-events":"Events and meetups",conference:"Conference","online-community":"Online community","speaking-opportunities":"Speaking spots",scholarships:"Scholarships","grants-funding":"Funding","perks-discounts":"Perks","resource-library":"Resource library",newsletter:"Newsletter",volunteering:"Volunteering","childcare-support":"Childcare"};
+const FOUND={verified:"Yes",partial:"Partly","members-only":"Members only","not-found":"Not found",broken:"Broken link",unchecked:"Not checked"};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safe=u=>/^https?:\/\//.test(u||"")?u:"";
+const dom=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch{return""}};
+const day=d=>{const[y,m,n]=d.split("-").map(Number);return n+" "+["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][m-1]+" "+y};
+const link=(e,t)=>safe(e.u)?`<a href="${esc(e.u)}">${t}</a>`:t;
+const fold=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[’']/g,"");
+let all=[];
+
+// Stickers: a white die-cut edge under each one
+const stick=(id,x,y,s,a)=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})"><use href="#${id}" x="3" y="6" fill="#8a2c5c" stroke="#a83a70" stroke-width="16" stroke-linejoin="round" opacity=".35"/><use href="#${id}" stroke="#fff" stroke-width="15" stroke-linejoin="round"/><use href="#${id}"/></g>`;
+$("stk").innerHTML=stick("flower",82,92,1.2,-12)+stick("heart",560,92,1.15,14)+stick("cherry",74,300,1.1,-8)+stick("star",262,340,.95,10)+stick("fly",396,30,.8,8);
+const STK=["star","flower","heart","cherry","fly"];
+
+const opt=k=>`<option value="${k}">${esc(A[k])}</option>`;
+$("where").insertAdjacentHTML("beforeend",`<optgroup label="Canada"><option value="CAN">All of Canada</option>${CAN.map(opt).join("")}</optgroup><optgroup label="United States"><option value="USA">All of the United States</option>${US.map(opt).join("")}</optgroup>`);
+
+const STORE="slambook-lookup",state=()=>({q:$("q").value,where:$("where").value,cost:$("cost").value,chk:$("chk").checked});
+const put=s=>{if(!s)return;$("q").value=s.q||"";$("where").value=s.where||"";$("cost").value=s.cost||"";if($("where").selectedIndex<0)$("where").value="";if($("cost").selectedIndex<0)$("cost").value="";$("chk").checked=!!s.chk};
+const save=()=>{const s=state();try{localStorage.setItem(STORE,JSON.stringify({...s,q:""}))}catch{}};
+
+const row=(k,v,c)=>v?`<div class="r${c?" "+c:""}"><span class="k">${k}</span>${v}</div>`:"";
+const lives=e=>row("Lives in",esc(e.p))+(e.v?row("Run by","volunteers"):"");
+const site=e=>safe(e.u)?row("Find them",`<a href="${esc(e.u)}" aria-label="${esc(e.n)} website, ${esc(dom(e.u))}">${esc(dom(e.u))}</a>`):"";
+const listing=e=>`<li class="l"><div class="nm">${link(e,esc(e.n))}</div>${e.t?`<p>${esc(e.t)}</p>`:""}<div class="ln">${lives(e)}${row("Costs",esc(e.ct),"cost")}${site(e)}</div></li>`;
+const spill=e=>`<details><summary>Read the spill</summary>${e.sp.map(p=>`<p>${esc(p)}</p>`).join("")}</details>`;
+const ad=(e,i)=>`<article class="ad"><svg class="st" viewBox="-60 -60 120 120" aria-hidden="true"><use href="#${STK[(i+e.n.length)%5]}"/></svg><h3>${link(e,esc(e.n))}</h3>${row("About",esc(e.t))}${lives(e)}${row("Costs",esc(e.ct),"cost")}
+<h4><span>They promise</span><span>Is it real?</span></h4><ul>${e.o.map(o=>`<li><span>${esc(OFFER[o[0]]||o[0])}</span><b class="${o[2]==="verified"?"yes":/not-found|broken|partial/.test(o[2])?"no":""}">${esc(FOUND[o[2]]||o[2])}</b></li>`).join("")}</ul>
+<details><summary>What we found, in detail</summary>${e.o.map(o=>`<p><span class="k">${esc(OFFER[o[0]]||o[0])}</span>${esc(o[1])}. ${esc(o[3])}</p>`).join("")}</details>${spill(e)}
+${site(e)}${row("Last checked",esc(day(e.d))+(e.st==="active"?", active":", recent activity not confirmed"))}</article>`;
+
+const match=(e,s,words)=>{
+ if(s.chk&&!e.l)return false;
+ if(s.where==="CAN"?!e.a.some(k=>CAN.includes(k)):s.where==="USA"?!e.a.some(k=>US.includes(k)):s.where&&!e.a.includes(s.where))return false;
+ const c=e.c||"u";
+ if(s.cost==="f"&&c!=="f"&&c!=="m")return false;
+ if(s.cost==="p"&&c!=="p"&&c!=="m")return false;
+ if(s.cost==="u"&&(c!=="u"||e.st==="dead"))return false;
+ return words.every(w=>e.x.includes(w))};
+
+const draw=()=>{
+ const s=state(),words=fold(s.q).split(/\s+/).filter(Boolean),hit=all.filter(e=>match(e,s,words));
+ const live=hit.filter(e=>e.st!=="dead"),gone=hit.filter(e=>e.st==="dead"),keys=Object.keys(H).sort((a,b)=>H[a].localeCompare(H[b]));
+ const hue=k=>keys.indexOf(k)%5,by=k=>live.filter(e=>e.h===k),on=s.q||s.where||s.cost||s.chk;
+ $("idx").innerHTML=keys.filter(k=>by(k).length).map(k=>{const n=by(k).length;return`<li style="--s:var(--s${hue(k)})"><a href="#${SLUG[k]}">${esc(H[k])} <b>${n}</b></a></li>`}).join("");
+ $("headings").hidden=!live.length;
+ $("n").textContent=on?`${live.length} of ${all.filter(e=>e.st!=="dead").length} communities match`:`${live.length} communities, ${live.filter(e=>e.l).length} of them checked`;
+ $("clear").hidden=!on;
+ $("book").innerHTML=keys.map(k=>{
+  const r=by(k);if(!r.length)return"";
+  const ads=r.filter(e=>e.l===2),li=r.filter(e=>e.l===1),un=r.filter(e=>!e.l);
+  return`<section class="head sheet band" id="${SLUG[k]}" style="--p:var(--p${hue(k)});--s:var(--s${hue(k)})"><h2>${esc(H[k])}<a href="#headings" >Flip back</a></h2>
+<p class="see">${r.length} listed. See also ${SEE[k].filter(j=>by(j).length).map(j=>`<a href="#${SLUG[j]}">${esc(H[j])}</a>`).join(", ")||"nothing else for this search"}</p>
+${ads.length?`<div class="ads">${ads.map(ad).join("")}</div>`:""}
+${li.length?`<ul class="cols">${li.map(listing).join("")}</ul>`:""}
+${un.length?`<h3 class="sub">Blank pages</h3><p>We've seen these names but haven't checked them yet.</p><ul class="cols un">${un.map(listing).join("")}</ul>`:""}</section>`}).join("")
+ +(gone.length?`<section class="head gone sheet band" id="closed" style="--p:var(--page);--s:var(--s1)"><h2>Said goodbye<a href="#headings" >Flip back</a></h2><p class="see">${gone.length} closed, or closing down.</p><ul class="cols">${gone.map(e=>e.sp?listing(e).replace("</li>",spill(e)+"</li>"):listing(e)).join("")}</ul></section>`:"")
+ +(hit.length?"":`<div class="sheet band" style="--p:var(--p1)"><div class="empty"><h2>No page matches that</h2><p>Try a shorter word, a wider place, or any cost. The slambook covers Alberta, Ontario, British Columbia and twelve US areas so far.</p><button type="button" data-clear>Start over</button></div></div>`);
+};
+const clear=()=>{put({});save();draw();$("q").focus()};
+let t;
+$("q").addEventListener("input",()=>{clearTimeout(t);t=setTimeout(draw,120)});
+for(const i of["where","cost","chk"])$(i).addEventListener("change",()=>{save();draw()});
+$("f").addEventListener("submit",e=>{e.preventDefault();draw();$("n").scrollIntoView({block:"start"})});
+$("clear").addEventListener("click",clear);
+$("book").addEventListener("click",e=>{if(e.target.closest("[data-clear]"))clear()});
+
+const start=async d=>{
+ try{put(JSON.parse(localStorage.getItem(STORE)||"null"))}catch{}
+ if(d&&d.look)put(d.look);
+ try{
+  const r=await fetch("listings.json");if(!r.ok)throw 0;
+  all=await r.json();
+  for(const e of all)e.x=fold([e.n,e.t,e.p,H[e.h],...e.a.map(k=>A[k]),e.ct,...(e.o||[]).map(o=>OFFER[o[0]]||"")].join(" "));
+  $("asof").textContent=day(all.reduce((m,e)=>e.d>m?e.d:m,""));
+  draw();
+  const h=location.hash.slice(1);if(h&&$(h)){await document.fonts?.ready;$(h).scrollIntoView({behavior:"instant"})}
+ }catch{$("n").textContent="The pages didn't load. Refresh the page to try again."}
+};
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({look:state()}));
+if(hot?.ready)hot.ready(start);else start(hot?.data);
+}
+</script>
+</body>
+</html>

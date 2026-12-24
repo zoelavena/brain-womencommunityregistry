@@ -320,3 +320,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-24] build | Yellow pages directory, first version
 - `yellow-pages/`: a web directory of the registry. `build.py` reads `registry/communities/` and `registry/candidates.md`, applies `curation.json` (heading, cost, one-line description, exclusions) and writes `listings.json`; `index.html` shows it. 591 open listings (8 full records, 406 first look, 177 not checked yet) and 4 closed. No records, candidates, schema or vocabulary changed.
+
+## [2026-12-24] build | The directory becomes a slambook
+- `yellow-pages/` is now `slambook/`. New look and wording for the page; the listings, headings, search and links are unchanged. Run `python3 slambook/build.py` to rebuild `listings.json`. No records, candidates, schema or vocabulary changed.
