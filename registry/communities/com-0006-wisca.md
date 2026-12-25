@@ -8,7 +8,7 @@ org_type: professional-association
 regions: [CA-ON, CA-BC]
 cities: [Toronto, Vancouver]
 reach: national
-format:
+format: in-person
 cost_model: unverified
 price_notes: "No membership fee was stated on the official pages opened on 2026-12-06. Cost model is unverified, not free."
 who_can_join: women-only
@@ -175,5 +175,16 @@ FLATTEN sources AS s
 - Membership cost, if any. Filed as `cost_model: unverified`.
 - `curator_relationship` is unset. Zoe should fill it in if she has a tie to WiSCA.
 - Update 2026-12-24: status is now `active` after Zoe's hand check, per her status rule (see [[decisions]]). Previous status `unverified` is kept in the follow-up section. The only dated public event found is from June 27, 2024, which is outside the vocabulary's 6-month window for `active`.
+- Update 2026-12-24, later: Zoe confirmed "Yes, my hand check is enough to call it active." Her hand check is enough for `active` even when the last dated public event is older than 6 months.
 - `format` is blank at Zoe's direction ("clear it, it's unknown"), but the schema marks `format` as required. Zoe may want an "unknown" format value in the vocabulary; none was added.
 - Format evidence from past events is in the follow-up section: one in-person Toronto social on June 27, 2024. Format stays blank until Zoe decides.
+- Update 2026-12-24, later: Zoe decided "yes file it as in person for wisca". `format: in-person`.
+
+## Zoe's confirmation on status (2026-12-24, later the same day)
+
+- Asked whether her hand check is enough to call WiSCA active, Zoe said "Yes, my hand check is enough to call it active." `status: active` stays, with `last_verified: 2026-12-24` and `last_verified_by: curator`, even though the only dated public event found is from June 27, 2024. See [[decisions]].
+
+## Zoe's format decision (2026-12-24, later the same day)
+
+- Zoe decided "yes file it as in person for wisca". `format: in-person`, based on the only past event found: the High Park picnic social in Toronto, June 27, 2024 (https://luma.com/ep2vq98k).
+- History: `format: hybrid` (filed 2026-12-06, inferred from the mix of Slack and events); then blank, cleared earlier on 2026-12-24 at Zoe's direction ("clear it, it's unknown"); now `in-person`.

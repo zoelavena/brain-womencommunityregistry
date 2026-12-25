@@ -347,3 +347,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `registry/communities/com-0006-wisca.md`: status `unverified` to `active` (last_verified 2026-12-24, curator). `who_can_join` unchanged, with a note quoting the Code of Conduct. `format` cleared (was hybrid). Past-event evidence from Luma recorded in a follow-up section; format not set from it. Source rows added.
 - `registry/registry.md`: WiSCA index status updated, previous value noted.
 - `decisions.md`: status rule recorded. `learnings/digests/2026-12-24-hand-check-sync.md`: addendum appended. `schema/` unchanged, no vocabulary value added.
+
+## [2026-12-24] sync | Zoe's confirmations on Monday Girl and WiSCA
+- `registry/communities/com-0003-monday-girl.md`: Zoe confirmed `founder` stays in `career_stages` ("Yes, founder should stay."), and that Montreal, Ottawa and Halifax stay in `cities` ("Keep them because there are events happening in those provinces."). No field values changed. New dated section.
+- `registry/communities/com-0006-wisca.md`: Zoe confirmed "Yes, my hand check is enough to call it active." Status stays `active`. `format` blank to `in-person`, per Zoe ("yes file it as in person for wisca"); history kept: hybrid, then cleared. New dated sections.
+- `decisions.md`: hand-check rule updated with Zoe's confirmation; WiSCA format decision added. `learnings/digests/2026-12-24-hand-check-sync.md`: note added to the addendum. Review sheet cell O4: the sentence "Zoe has not yet decided on this record." removed at Zoe's request; the repo did not carry that sentence.

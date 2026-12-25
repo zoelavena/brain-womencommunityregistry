@@ -39,3 +39,11 @@ Zoe answered the questions above. Applied to the two records; no website of Mond
 3. Monday Girl: should `founder` stay in `career_stages`?
 4. Monday Girl: the schema describes `cities` as cities with chapters or regular in-person activity; Montreal, Ottawa and Halifax were listed by Zoe as where members are from.
 5. WiSCA: the only dated public event found is June 27, 2024, outside the 6-month window; it is `active` on Zoe's hand check.
+
+### Zoe's confirmations (2026-12-24, later the same day)
+
+- Monday Girl: "Yes, founder should stay." `career_stages` unchanged.
+- Monday Girl: Montreal, Ottawa and Halifax stay, "Keep them because there are events happening in those provinces."
+- WiSCA: "Yes, my hand check is enough to call it active." Added to the hand-check rule in decisions.md. Still open: whether Zoe wants a separate `active-manual` value.
+- WiSCA format: "yes file it as in person for wisca". `format: in-person`; history kept (hybrid, then cleared).
+- Sheet note "Zoe has not yet decided on this record." removed from O4 at Zoe's request ("Yes remove that note"). Not present in the repo.

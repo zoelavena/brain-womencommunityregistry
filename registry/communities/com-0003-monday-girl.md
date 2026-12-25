@@ -203,4 +203,11 @@ FLATTEN sources AS s
 - Update 2026-12-24: status is now `active` after Zoe's hand check, per her status rule (see [[decisions]]). Previous status `unverified` is kept above.
 - Platinum membership details come from search-result snippets only, because Monday Girl's terms ban automated access and its pages were not opened. A hand check by Zoe could confirm the Platinum price, criteria and launch timing on the live pages.
 - Whether `founder` belongs in `career_stages` is Zoe's call; it was added because the Platinum snippets name founders.
+- Update 2026-12-24: Zoe confirmed "Yes, founder should stay."
 - Whether the job board is public or members-only was not checked.
+
+## Zoe's confirmations (2026-12-24, later the same day)
+
+- **Career stages:** asked whether `founder` should stay in `career_stages`, Zoe said "Yes, founder should stay." `career_stages: [early-career, mid-career, senior, executive, founder]` is unchanged.
+- **Cities:** asked about Montreal, Ottawa and Halifax, Zoe said "Keep them because there are events happening in those provinces." They stay in `cities`, and `CA-QC` and `CA-NS` stay in `regions`. This is Zoe's reason for keeping them alongside the schema's description of `cities` as "Cities with chapters or regular in-person activity".
+- **Sheet note:** Zoe said "Yes remove that note" about the review-sheet note "Zoe has not yet decided on this record." That sentence was removed from the sheet's notes cell for this record. The repo did not carry that sentence; her verdict "Good to go" is recorded above and in [[decisions]].
