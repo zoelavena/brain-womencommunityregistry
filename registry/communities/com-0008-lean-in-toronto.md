@@ -12,9 +12,9 @@ reach: local
 format: hybrid
 cost_model: free
 price_notes: "The official Join a Circle and Upcoming Events pages, opened on 2026-12-06, describe Lean In Connect membership as free. Event or Circle fees, if any, were not stated on the pages opened."
-who_can_join: women-only
+who_can_join: women-focused-open-to-all
 career_stages: []
-sectors: [tech]
+sectors: [cross-industry]
 focus_areas: [tech-leadership]
 join_url: https://www.leanincanada.com/join-a-circle/
 offers:
@@ -25,20 +25,6 @@ offers:
     checked: 2026-12-06
     verified_by: assistant
     note: "The Toronto page describes speaker events and Circle-based connection. The Upcoming Events page listed an in-person Toronto event, 'Beyond the Hustle,' on 2026-12-09, 6:30-8:30pm ET. No event record has been filed yet, so this is not counted as logged activity for status."
-  - type: peer-circles
-    claim: Circles, small groups for mentorship, advice, skill-building and support, in person or virtual, facilitated through LeanIn.org
-    claimed_at: https://www.leanincanada.com/join-a-circle/
-    delivered: members-only
-    checked: 2026-12-06
-    verified_by: assistant
-    note: "Described on the official Join a Circle page. Circles are requested through LeanIn.org / Lean In Connect. Not checkable from outside without an account."
-  - type: online-community
-    claim: Lean In Connect, a free platform to find a Canadian Circle, join a city network and see events
-    claimed_at: https://www.leanincanada.com/join-a-circle/
-    delivered: members-only
-    checked: 2026-12-06
-    verified_by: assistant
-    note: "Described as free on the official pages. The platform itself was not opened."
 status: active
 last_verified: 2026-12-24
 last_verified_by: curator
@@ -107,6 +93,30 @@ Zoe hand-checked this record in her review sheet (row 9, marked green as finishe
 - **Join link (B9):** Zoe said "Keep it join a circle." `join_url` stays https://www.leanincanada.com/join-a-circle/, confirmed by Zoe.
 - **Chapter:** Zoe said "This kind is actually a part of 'Lean In' it's self created circles not a community." and "keep them but not as a 'business' kind of community or not as a standalone community because they're an 'off shoot' from a bigger one." She also said "all of those are 'powered by' Lean In; Calgary, Toronto.. etc the person who creates it can name it however they want." This record is filed as a Lean In chapter: `org_type: chapter` (already `chapter` since 2026-12-06, unchanged) and `parent_id: com-0011`, the new Lean In parent record [[com-0011-lean-in]]. `parent_id` was unset before. See [[decisions]].
 
+
+## Zoe's answers on row 9 and sector (2026-12-24, later the same day)
+
+- **Who can join (D9):** Zoe said "yes open to all". `who_can_join` changed from `women-only` (filed 2026-12-06) to `women-focused-open-to-all`, the vocabulary value for "Centres women, but anyone can join".
+- **Sector (F9):** Zoe approved `cross-industry` ("Yep, add cross-industry"). `sectors` changed from `[tech]` (filed 2026-12-06) to `[cross-industry]`. `focus_areas: [tech-leadership]` unchanged.
+- **Offers (K9):** Zoe said "add those as offers for 'Lean In' not for this 'off shoot' tho. the only offer for the off shoots are the regular meet ups and networking". This record now lists only the `networking-events` offer (regular meetups and networking). The free monthly newsletter and the free guides for starting and running a Circle were added to the Lean In parent, [[com-0011-lean-in]]. Two offers filed on 2026-12-06 were removed from this record and moved to the parent, because Circles and Lean In Connect are Lean In programs. They are kept here as history:
+
+```
+  - type: peer-circles
+    claim: Circles, small groups for mentorship, advice, skill-building and support, in person or virtual, facilitated through LeanIn.org
+    claimed_at: https://www.leanincanada.com/join-a-circle/
+    delivered: members-only
+    checked: 2026-12-06
+    verified_by: assistant
+    note: "Described on the official Join a Circle page. Circles are requested through LeanIn.org / Lean In Connect. Not checkable from outside without an account."
+  - type: online-community
+    claim: Lean In Connect, a free platform to find a Canadian Circle, join a city network and see events
+    claimed_at: https://www.leanincanada.com/join-a-circle/
+    delivered: members-only
+    checked: 2026-12-06
+    verified_by: assistant
+    note: "Described as free on the official pages. The platform itself was not opened."
+```
+
 ## Promised vs delivered
 
 ```dataview
@@ -155,3 +165,4 @@ FLATTEN sources AS s
 - Status is `unverified` because no event record has been logged, even though an upcoming Toronto event on 2026-12-09 was listed on the official pages.
 - Update 2026-12-24: status is now `active` after Zoe's hand check, per her standing rule (see [[decisions]]). Previous status `unverified` is kept in the hand-check section.
 - Team names on the Toronto page were excluded, on purpose.
+- Update 2026-12-24, later: resolved. `sectors` is now `[cross-industry]` (was `[tech]`). `who_can_join` is now `women-focused-open-to-all` (was `women-only`), per Zoe: "yes open to all". Offers reduced to `networking-events` per Zoe; removed offers kept in the dated section above.

@@ -378,3 +378,10 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-24] decision | Lean In offshoots kept for now; inclusion added as an open question
 - Zoe may drop offshoots later; existing Lean In entries kept, no Network directory rows added. Open question recorded in `decisions.md`.
+
+## [2026-12-24] sync | Zoe's row 9 answers, `cross-industry` sector, Lean In parent filled in
+- `schema/vocabulary.md`: added `cross-industry` under `sector`, approved by Zoe ("Yep, add cross-industry"). No other schema change.
+- `sectors` changed from `[tech]` to `[cross-industry]` on [[com-0003-monday-girl]], [[com-0007-coralus]], [[com-0008-lean-in-toronto]] and [[com-0011-lean-in]]; old value kept; `focus_areas` unchanged; poor-fit sector items resolved.
+- [[com-0008-lean-in-toronto]]: `who_can_join` `women-only` to `women-focused-open-to-all` (D9, "yes open to all"). Offers reduced to `networking-events`; Circles and Lean In Connect offers moved to the parent and kept as history.
+- [[com-0011-lean-in]]: filled from the two leanin.org pages Gigi read once each on 2026-12-24 at Zoe's request despite the terms: `who_can_join`, `regions`, `reach`, `format`, `career_stages`, `sectors`, `focus_areas`, offers including newsletter and Circle guides. Status stays `unverified`. `org_type` unset. No Network directory entries added as candidates.
+- `decisions.md`: two entries. `CLAUDE.md`: Lean In line extended with the offers rule.

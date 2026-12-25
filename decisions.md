@@ -167,3 +167,15 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **Update (Zoe, 2026-12-24, later):** "I'm thinking of not including the 'off shoot' Lean In, but for now keep them, I'll decide in the future if we see another example of this type". Existing Lean In entries stay as filed. The Lean In Network directory (https://community.leanin.org/topics, read once at Zoe's request on 2026-12-24; it lists 33 private Networks, including Canada, Toronto, Vancouver, Edmonton, Women of Color in Seattle and Together in Minneapolis-St. Paul) was not added as rows.
 
 **Open question for Zoe (added at her request, 2026-12-24):** Should offshoots like the Lean In Networks and Circles be included in the registry at all? Kept for now; Zoe will decide when another example of this type comes up. Each digest's "Borderline / needs Zoe" section carries this until it is answered.
+
+## [2026-12-24] Sector value `cross-industry` added
+
+**Decision (Zoe, 2026-12-24):** "Yep, add cross-industry". Asked how to file a community that "could literally be in anything, marketing, sales etc, not just tech", Gigi proposed the value `cross-industry`, and Zoe approved it.
+
+**What it changed:** `schema/vocabulary.md` gained `cross-industry: "Open to any industry or field; not tied to one sector"` under `sector`. A one-time schema change on Zoe's say-so; nothing else in `schema/` changed. `sectors: [cross-industry]` applied to [[com-0011-lean-in]], [[com-0008-lean-in-toronto]], [[com-0007-coralus]] and [[com-0003-monday-girl]], replacing `[tech]`; the old value is kept in each record. Their `focus_areas` are unchanged.
+
+## [2026-12-24] Lean In offshoot chapters list only meetups and networking as offers
+
+**Decision (Zoe, 2026-12-24):** "add those as offers for 'Lean In' not for this 'off shoot' tho. the only offer for the off shoots are the regular meet ups and networking". Offshoot chapters list only their regular meetups and networking as offers; program offers belong to the Lean In parent.
+
+**What it changed:** [[com-0008-lean-in-toronto]] now lists only its `networking-events` offer. Its Circles (`peer-circles`) and Lean In Connect (`online-community`) offers, filed 2026-12-06, moved to [[com-0011-lean-in]] and are kept as history in the Toronto record. The free monthly newsletter (`newsletter`) and the free guides for starting and running a Circle (`resource-library`) were added to [[com-0011-lean-in]], with `verified_by: curator`. Also on row 9, Zoe said "yes open to all": [[com-0008-lean-in-toronto]] `who_can_join` changed from `women-only` to `women-focused-open-to-all`. One line added to the Lean In rule in `CLAUDE.md`.

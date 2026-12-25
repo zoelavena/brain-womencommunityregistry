@@ -148,6 +148,7 @@ audience_focus:   # ? use only when the community says so itself, never inferred
 sector:   # tech and STEM first; more sectors get added here when the registry expands
   tech: "Technology and digital careers"
   stem: "Science, engineering and math beyond tech"
+  cross-industry: "Open to any industry or field; not tied to one sector"
 
 focus_area:
   general-tech: "Tech broadly, no single specialty"

@@ -16,7 +16,7 @@ price_period: month
 price_notes: "Official homepage, opened by hand on 2026-12-06: USD $21/month, billed annually. A $250 USD coaching plan, billed annually, and a $50 one-time initiation fee were also listed. Membership is by application. Update 2026-12-24: search-result snippets of Monday Girl's own Platinum pages (not opened, because its terms ban automated access) describe a second tier, Monday Girl Platinum, at $2,999 CAD per year or $862.25 CAD per quarter, for founders, C-suite executives and senior operators; the same snippets call the other tier Monday Girl Core, for early to mid-stage women building toward senior leadership. Sources: https://joinmondaygirl.com/platinum-faq and https://joinmondaygirl.com/platinum. Snippets only, not confirmed on the live pages."
 who_can_join: women-and-gender-diverse
 career_stages: [early-career, mid-career, senior, executive, founder]
-sectors: [tech]
+sectors: [cross-industry]
 focus_areas: [tech-leadership]
 join_url: https://joinmondaygirl.com/
 offers:
@@ -211,3 +211,4 @@ FLATTEN sources AS s
 - **Career stages:** asked whether `founder` should stay in `career_stages`, Zoe said "Yes, founder should stay." `career_stages: [early-career, mid-career, senior, executive, founder]` is unchanged.
 - **Cities:** asked about Montreal, Ottawa and Halifax, Zoe said "Keep them because there are events happening in those provinces." They stay in `cities`, and `CA-QC` and `CA-NS` stay in `regions`. This is Zoe's reason for keeping them alongside the schema's description of `cities` as "Cities with chapters or regular in-person activity".
 - **Sheet note:** Zoe said "Yes remove that note" about the review-sheet note "Zoe has not yet decided on this record." That sentence was removed from the sheet's notes cell for this record. The repo did not carry that sentence; her verdict "Good to go" is recorded above and in [[decisions]].
+- Update 2026-12-24, later: resolved. Zoe approved the sector value `cross-industry` ("Yep, add cross-industry"). `sectors` changed from `[tech]` (filed 2026-12-06) to `[cross-industry]`. `focus_areas: [tech-leadership]` unchanged; the vocabulary defines `tech-leadership` as "Leadership, management, boards".

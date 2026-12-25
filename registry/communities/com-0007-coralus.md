@@ -16,7 +16,7 @@ price_period: month
 price_notes: "Official about, join and activate pages, opened on 2026-12-06: $92/month or $1,100/year. The join page says payment is charged in Canadian dollars (CAD). The annual window to join was listed as OPEN, closing December 15 (the page did not state the year). The activate page also lists UK, New Zealand and Australia prices, which are not filed here."
 who_can_join: women-and-gender-diverse
 career_stages: [founder]
-sectors: [tech]
+sectors: [cross-industry]
 focus_areas: [tech-entrepreneurship]
 join_url: https://coralus.world/join
 offers:
@@ -203,3 +203,4 @@ FLATTEN sources AS s
 
 - Zoe said "Add the codes". Region codes `GB` (United Kingdom), `NZ` (New Zealand) and `AU` (Australia) were added to [[vocabulary]] on her say-so. See [[decisions]].
 - `regions` is now `[CA, US, GB, NZ, AU]`, listing the exact countries from her G8 hand check: "Canada", "US", "UK", "New Zealand", "Australia". Sources named in her G8 note: https://coralus.world/ and https://plus.coralus.world/activate, checked 2026-12-24. Previous value: `[CA, US]` (filed 2026-12-06).
+- Update 2026-12-24, later: resolved. Zoe approved the sector value `cross-industry` ("Yep, add cross-industry"). `sectors` changed from `[tech]` (filed 2026-12-06) to `[cross-industry]`. `focus_areas: [tech-entrepreneurship]` unchanged.

@@ -75,3 +75,10 @@ Zoe answered the questions above. Applied to the two records; no website of Mond
 - Lean In Toronto: `parent_id: com-0011`; join link kept as Join a Circle (B9).
 - Candidate rows noted, not promoted: Lean In Calgary, LA Women in Tech (a Lean In Circle), NC TECH — Lean In Circles and Women in Tech, Triangle Women Entrepreneurs — A Lean In Circle.
 - leanin.org terms ban automated access; parent record is minimal and unverified.
+
+### Zoe's row 9 answers and the cross-industry sector (2026-12-24)
+
+- `cross-industry` added to the vocabulary on Zoe's approval; applied to Monday Girl, Coralus, Lean In Toronto and Lean In.
+- D9: Lean In Toronto `who_can_join` now `women-focused-open-to-all`.
+- K9: newsletter and Circle guides added to the Lean In parent; Toronto lists only `networking-events`.
+- Lean In parent filled from two leanin.org pages read once at Zoe's request; still `unverified`.
