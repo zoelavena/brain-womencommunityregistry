@@ -391,3 +391,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-24] proposal | Field proposals drafted for Zoe's review
 - Added `field-proposals-2026-12-24.md` at the repo root: which cost, time, value and access facts existing fields already cover, and ten proposals, each marked "Proposed — needs Zoe's approval". No change to `schema/` or any record.
+
+## [2026-12-24] decision | One-time backfill of cost and value facts
+- Zoe approved one full backfill of existing records, once; timing pending her answer. `CLAUDE.md` rule and `decisions.md` updated.
