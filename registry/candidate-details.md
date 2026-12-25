@@ -153,13 +153,13 @@ events_12m:
 ```yaml
 offer_schedules:
   - offer: "YYC Data Meetup (Platform Calgary)"
-    schedule: {frequency: irregular}
+    schedule: {frequency: bi-monthly}
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
 ```
-- **Note:** Page states "Held bi-monthly at Platform Calgary" (every two months; closest vocabulary value is `irregular`). No pricing or dated events on this page.
+- **Note:** Page states "Held bi-monthly at Platform Calgary" (every two months). Schedule changed from `irregular` to `bi-monthly` on 2026-12-25 after Zoe approved the `bi-monthly` value; previously recorded as `irregular`. No pricing or dated events on this page.
 
 ### Edmonton Women in Machine Learning & Data Science
 - **Section:** Alberta (CA-AB)
@@ -3036,3 +3036,597 @@ events_12m:
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Womenx Innovators
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Female Founders of Boston
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Cambridge Women Business Accelerator Meetup Group
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Austin Women in Technology (AWT)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://awtaustin.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Upcoming events listed are in January 2027, outside the events window. No prices shown.
+
+### NAWBO Austin chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://nawbo.org/events/category/chapter/austin (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly luncheon meetings"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** The listed monthly luncheon is January 13, 2027, outside the events window. No prices shown.
+
+### She Means Business (Foundation for Better Business, Austin)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-03-06
+      title: "She Means Business conference: Building a Buzzworthy Business (members-only)"
+      url: https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business
+```
+- **Note:** Described as a yearlong leadership and entrepreneurship community, with up to 125 women leaders in 2026. Membership is "affordably priced"; no amount shown.
+
+### Austin Women in Tech Impactors Network (WGU)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.austinchamber.com/events/austin-women-in-tech-impactors-network-meeting-fireside-chat (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Network meeting"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "'Free Event | Lunch Provided'"
+    basis: claimed
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-04-09
+      title: "Austin Women in Tech Impactors Network meeting (fireside chat)"
+      url: https://www.austinchamber.com/events/austin-women-in-tech-impactors-network-meeting-fireside-chat
+```
+
+### Luminary
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.weareluminary.com/ (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: open
+  selective: not-applicable
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page says "There's no application, no gatekeeping" and "No Applications". Memberships are offered with no prices shown on the homepage.
+
+### Austin Women in Machine Learning & Data Science (Austin WiMLDS)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women in Data Science and AI – ATX
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### WiCyS Austin
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women in AI + Security + Data Governance (Austin)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women In Product — Austin chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://womenpm.org/join-our-community/austin/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapter page gives a welcome and chapter leads only; no prices, access terms or dated events shown.
+
+### Georgetown Chamber — Women in Business Alliance (Georgetown, Texas)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://business.georgetownchamber.org/events/details/wib-women-in-business-alliance-9672 (official-site, verified_by: assistant; direct request returned HTTP 403, read through the page reader)
+```yaml
+offer_schedules:
+  - offer: "Women in Business Alliance meeting (second Thursday of each month)"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-12-10
+      title: "Women In Business Alliance - Dec 10, 2026"
+      url: https://business.georgetownchamber.org/events/details/wib-women-in-business-alliance-9672
+```
+- **Note:** Page calls it "an exclusive, members-only program" for Chamber members. Fees/Admission gives no amount; attendees were asked to bring a wrapped gift valued at $25 for the gift exchange (currency not stated).
+
+### Texas Girls Collaborative Project
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.txgcp.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page says TxGCP "has been on a temporary hiatus. Activities will return in 2027." Audience is educators and advocates for women and girls in STEM.
+
+### Round Rock Womens Networking Group
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Austin Women Software Engineers
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Colorado Women's Chamber of Commerce (CWCC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://cwcc.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly peer groups"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Membership levels mention discounted pricing on programs and networking events; no amounts shown. Dated items on the homepage are news posts.
+
+### Colorado Business Women (CBW)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.coloradobizwomen.com/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly luncheon events in Denver"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page shows "Join Our Free Trial" with no terms. Testimonials ignored.
+
+### Mi Casa Women's Business Center (Mi Casa Resource Center)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://micasaresourcecenter.org/business-pathways/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Amounts shown are funding figures, not prices. No dated events on the page. Testimonials ignored.
+
+### Girls Inc. of Metro Denver — Eureka!
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://girlsincdenver.org/eureka (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+access:
+  join_route: application
+offer_schedules:
+  - offer: "Eureka! program"
+    schedule: {frequency: cohort-based}
+    program_structure:
+      duration: "Intensive five-year STEM program for girls ages 12-18"
+  - offer: "Monthly Teen-Saturday activities (school year)"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page says girls "are eligible to apply to join Eureka!" through an interest form, and programming is "for low to no cost"; no amount shown.
+
+### South Metro Denver Chamber — Women in Business Program
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.bestchamber.com/women-in-business.html (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Morning Momentum (monthly)"
+    schedule: {frequency: monthly}
+  - offer: "Convo & Cocktails (monthly)"
+    schedule: {frequency: monthly}
+  - offer: "Annual Women in Business Conference (September)"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page says "MEN ARE ALWAYS INVITED!" The annual conference is a ticketed event; no price shown. No dated events listed.
+
+### Boulder Chamber — Business Women's Leadership Group (BWLG)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://business.boulderchamber.com/events-calendar/Details/bwlg-women-s-night-of-connection-1573136?sourceTypeId=Website (official-site, verified_by: assistant; direct request returned HTTP 403, read through the page reader)
+```yaml
+price_tiers:
+  - name: "BWLG Women's Night of Connection, members"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "Free for members"
+    basis: claimed
+  - name: "BWLG Women's Night of Connection, non-members"
+    kind: event-ticket
+    amount: 35
+    period: per-event
+    includes: "Currency not stated"
+    basis: claimed
+  - name: "Vendor table"
+    kind: add-on
+    amount: 250
+    period: per-event
+    includes: "2 attendee tickets included; currency not stated"
+    basis: claimed
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-12-02
+      title: "BWLG Women's Night of Connection 2026"
+      url: https://business.boulderchamber.com/events-calendar/Details/bwlg-women-s-night-of-connection-1573136?sourceTypeId=Website
+```
+
+### Women R.I.S.E. (Women Rising In Success & Entrepreneurship)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.womenrise.co/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly mingle"
+    schedule: {frequency: monthly}
+  - offer: "Weekly coworking hour"
+    schedule: {frequency: weekly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Women In Product — Denver chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://womenpm.org/join-our-community/denver/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapter page points to the newsletter for upcoming events; no prices or dated events shown.
+
+### Colorado Technology Association — Women in Technology (WIT-CO) and the WIT Conference
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://coloradotechnology.org/wit-conference/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-09-09
+      title: "2026 WIT Conference"
+      url: https://coloradotechnology.org/wit-conference/
+```
+- **Note:** Registration is closed. The ticket prices section describes the 2021 conference and shows no 2026 prices, so no price is recorded.
+
+### SCORE Denver & WY — Women's Networking Group
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.score.org/co/denver-wy/denver-wy-scores-womens-networking-group/ (official-site, verified_by: assistant; direct request returned HTTP 403, read through the page reader)
+```yaml
+offer_schedules:
+  - offer: "Women's Networking Group quarterly meeting"
+    schedule: {frequency: quarterly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page says a sponsor is hosting the 2026 quarterly events and providing food and beverages; no price stated. Testimonials ignored.
+
+### Denver Women Leaders Association
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://denverwomenleaders.org/schedule.html (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Professional Membership"
+    kind: dues-tier
+    amount: 199
+    period: year
+    includes: "Sale price; 'Price returns to $399/year'; currency not stated"
+    basis: claimed
+  - name: "Featured Membership"
+    kind: dues-tier
+    amount: 495
+    period: year
+    includes: "Currency not stated"
+    basis: claimed
+  - name: "Events-Only"
+    kind: dues-tier
+    amount: 199
+    period: year
+    includes: "Events only (12 monthly sessions); currency not stated"
+    basis: claimed
+offer_schedules:
+  - offer: "Monthly Women Rising and HerWealth sessions"
+    schedule: {frequency: monthly}
+  - offer: "Weekly Success Clinics"
+    schedule: {frequency: weekly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page says "You will LOVE It or Your Money Back"; no refund window stated. Testimonials ignored.
+
+### Latinas in Tech — Denver chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://luma.com/zufxausw (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** The listed event, "Celebración de la Mujer", is dated Wednesday, March 27 (page text says 2024; event data gives 2024-03-28 UTC), outside the events window.
+
+### Women in AI Colorado
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women&TECH Colorado
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women in Tech Colorado
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women in Big Data — Denver chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Girl Develop It Boulder/Denver
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### LIFT – Women of CSA Colorado
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### WITI Denver
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Carolina Women+ in Tech — Raleigh chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://carolinawomenintech.org/raleigh-women-in-tech-carolina-women-in-tech-raleigh/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapter page mentions membership options and lists the leadership team; no prices or dated events shown.
+
+### Women's Business Center of North Carolina (WBCNC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://theinstitutenc.org/cepe/wbcnc (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Upcoming events are listed in a client portal, which was not opened. No prices shown.
+
+### Women In Networking (WIN)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://win-nc.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page lists chapters and says visitors can attend a meeting; no prices or dated events shown. Testimonials ignored.
+
+### Durham Women in Tech
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### NC Women in Machine Learning and Data Science
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women In Bio — RTP chapter (WIB-RTP)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Events/Event_Display.aspx?EventKey=RT121026 (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Holiday Celebration, members"
+    kind: event-ticket
+    amount: 30
+    period: per-event
+    includes: "Currency not stated"
+    basis: claimed
+  - name: "Holiday Celebration, non-members"
+    kind: event-ticket
+    amount: 45
+    period: per-event
+    includes: "Currency not stated"
+    basis: claimed
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-12-10
+      title: "WIB-RTP: Holiday Celebration"
+      url: https://engage.womeninbio.org/Web/Shared_Content/Web/Events/Event_Display.aspx?EventKey=RT121026
+```
+- **Note:** Page links a refund policy; its terms were not read.
+
+### Chapel Hill-Carrboro Chamber — Women's Networking
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.carolinachamber.org/women-networking-events/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Women's networking events (quarterly: two evening seminars and socials, two workday luncheons each year)"
+    schedule: {frequency: quarterly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** The 2026 series lists Wednesday, March 18, Wednesday, May 13, a summer seminar and social, and a November 2026 luncheon, but no individual event links or full dates for all, so none are counted.
+
+### Chapel Hill-Carrboro Women CONNECT
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### 100 Women Who Give a Hoot
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Cary Chamber of Commerce — Business of Women
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Triangle Women in STEM (TriWiSTEM)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### FoundHER & FundHER
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://luma.com/6q91k5l2 (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "February FoundHER and FundHER Lunch ticket"
+    kind: event-ticket
+    amount: 20
+    period: per-event
+    includes: "Currency not stated"
+    basis: claimed
+access:
+  join_route: application
+offer_schedules:
+  - offer: "Monthly founder lunches"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Registration says "Approval Required" and "Your registration is subject to host approval." The listed lunch is in February 2027, outside the events window. Events are "intentionally limited in size"; no capacity number shown.
+
+### PACE Women's Business Center (Los Angeles)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://pacelabdc.org/pacewbc/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Amounts shown are program funding figures, not prices. No dated events shown.
+
+### NEW Women's Business Center (New Economics for Women)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.new-wbc.org/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+price_tiers:
+  - name: "Remote webinars and on-demand courses"
+    kind: program-fee
+    amount: 0
+    includes: "Free remote webinars and registrations for on-demand courses for members"
+    basis: claimed
+offer_schedules:
+  - offer: "On-demand courses"
+    schedule: {frequency: on-demand}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Same site as the earlier row "NEW Women's Business Center (NEW-WBC)". Upcoming events listed are in January 2027, outside the events window.

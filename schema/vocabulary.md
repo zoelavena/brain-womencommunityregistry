@@ -251,6 +251,7 @@ waitlist_status:
 frequency:
   weekly: "About once a week"
   biweekly: "About every two weeks"
+  bi-monthly: "Every two months"
   monthly: "About once a month"
   quarterly: "About every three months"
   annual: "Once a year"

@@ -430,3 +430,9 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - This batch: skipped for no official URL: 13. Skipped for terms/bot flags: 1 (`SWE Boston (Society of Women Engineers, Boston section)`). Failed to load: 0.
 - Langley Women's Business Network: the `invite-only` note now cites the earlier `registry/candidates.md` note and its date (event page opened 2026-12-09 morning), and says it was not re-seen on 2026-12-25.
 - **Stopped at:** **United States (US)**, last row: `Metro Boston Data Ladies`. **Resume at:** **United States (US)**, next row: `Womenx Innovators`. After the US section: Campus (tertiary), then Closed or dormant.
+
+## [2026-12-25] backfill | Candidate backfill continued: United States (US), rows 151-200; `bi-monthly` frequency added
+- `registry/candidate-details.md`: added US rows 151-200 (`Womenx Innovators` through `NEW Women's Business Center (New Economics for Women)`). Running total 297 of 711 candidate rows.
+- This batch: skipped for no official URL: 22. Failed to load: 0. No terms skips.
+- Zoe approved a bi-monthly frequency value ("Yes bi monthly"): added `bi-monthly: "Every two months"` to `frequency` in `schema/vocabulary.md` and recorded the decision in `decisions.md`. Women in Data Calgary (a YYC Data Society stream) schedule changed from `irregular` to `bi-monthly`, with the old value kept in its note.
+- **Stopped at:** **United States (US)**, last row: `NEW Women's Business Center (New Economics for Women)`. **Resume at:** **United States (US)**, next row: `API SBC Women's Business Center`. After the US section: Campus (tertiary), then Closed or dormant.

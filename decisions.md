@@ -197,3 +197,9 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 - **`top_career_stage` ranking:** ladder runs `student < early-career < mid-career < senior < executive`. `founder`, `career-changer` and `returner` are not on the ladder and do not count toward the top stage. Fill only from what the community states, or from its most senior stated audience.
 
 **What it changed:** Added the approved fields and vocabularies to `schema/SCHEMA.md` and `schema/vocabulary.md`, marked each proposal's status in `field-proposals-2026-12-24.md`, and updated `CLAUDE.md` so new first touches fill these fields when public pages show them. One-time backfill of filed records and candidates runs next, skipping sites whose terms ban automated access.
+
+## [2026-12-25] Frequency value `bi-monthly` added
+
+**Decision (Zoe, 2026-12-25):** "Yes bi monthly". Asked whether to add a bi-monthly value to the `frequency` vocabulary, Zoe approved it.
+
+**What it changed:** `schema/vocabulary.md` gained `bi-monthly: "Every two months"` under `frequency`. Women in Data Calgary (a YYC Data Society stream), whose page states "Held bi-monthly at Platform Calgary", changed from `irregular` to `bi-monthly` in `registry/candidate-details.md`; the old value is kept in its note. From now on, `bi-monthly` is used wherever a page says bi-monthly.
