@@ -318,6 +318,24 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `registry/candidates.md`: 54 new US rows (42 candidates, 12 leads); 7 Out of scope rows; one Terms flags row (notes that www.wesosnetwork.com disallows general agents); a dated directory note under the US section header.
 - `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
 
+## [2026-12-24] build | Yellow pages directory, first version
+- `yellow-pages/`: a web directory of the registry. `build.py` reads `registry/communities/` and `registry/candidates.md`, applies `curation.json` (heading, cost, one-line description, exclusions) and writes `listings.json`; `index.html` shows it. 591 open listings (8 full records, 406 first look, 177 not checked yet) and 4 closed. No records, candidates, schema or vocabulary changed.
+
+## [2026-12-24] build | The directory becomes a slambook
+- `yellow-pages/` is now `slambook/`. New look and wording for the page; the listings, headings, search and links are unchanged. Run `python3 slambook/build.py` to rebuild `listings.json`. No records, candidates, schema or vocabulary changed.
+
+## [2026-12-24] build | Slambook redesigned for professional women
+- `slambook/index.html`: wine-red notebook cover, white label with the search on it, ruled pages with a margin line, and handwriting for promises with evidence behind them. Stickers and bubble lettering removed. Listings unchanged.
+
+## [2026-12-24] build | Skyline: the registry by city
+- `skyline/index.html`: a second, separate web version. Each building is a place, each window a community, and bright windows have been checked. It has search, kinds, a shortlist, and a page per community with promises, what was found and what to ask before joining. It reads the same `slambook/listings.json`, so run `python3 slambook/build.py` to refresh both. No records, candidates, schema or vocabulary changed.
+
+## [2026-12-24] build | Skyline kept as the web version
+- Zoe chose the skyline over the slambook. `build.py`, `curation.json` and `listings.json` moved from `slambook/` to `skyline/`, and the slambook page was removed from the repo (it stays in git history). Run `python3 skyline/build.py` to refresh the listings. No records, candidates, schema or vocabulary changed.
+
+## [2026-12-24] build | The web page moved out of this repo
+- `skyline/` was removed. The page is now a site of its own in a separate repo, and it reads `registry/communities/` and `registry/candidates.md` live from `main`. Keep those paths, the section names and the column order in `candidates.md` as they are, or the page falls back to its saved copy. No records, candidates, schema or vocabulary changed.
+
 ## [2026-12-24] learn | GitHub directory sweep (off-schedule, asked for by Zoe)
 - Read the five GitHub directories Zoe shared and ran a wider GitHub repository sweep for similar lists. About 150 plain page opens including robots.txt; Meetup, LinkedIn, Facebook, Instagram and X not opened.
 - `registry/candidates.md`: 67 new rows (44 candidates: 42 US and 2 national; 19 leads: 18 US and 1 Alberta, Women in Agile and Tech Calgary; 2 campus; 2 closed or dormant); one Terms flags row (devchix.com disallows all general agents); a dated GitHub directory sweep note under the US section header.
@@ -337,20 +355,32 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `registry/candidates.md`: 26 new rows in the United States (US) section: 14 candidates (EchoHer, Vibe Code Mama, Female Founder Collective, AI After 5, Our Third Place, Retail Women in Tech, WIB-Los Angeles, Women In Product — Los Angeles chapter, WCS Los Angeles Chapter, WCS San Francisco Bay Area Chapter, Blackbird House, Brown Girl Angels, Ayana Foundation, Yooop) and 12 leads (GLITCHED — Women in Game Dev, The Investment Committee, BrazenEra, SheFundraises, Black Women Build (Los Angeles), Glow Girl Social Club, Chief, Women's AI Collective, EmpowHer — Female Entrepreneurs Community, RoamHer, Light Her Way, The Thoughtful Society). 9 grouped rows added under Out of scope, kept for reference. No records created, no listed rows edited, nothing in `schema/` changed.
 - `learnings/digests/2026-12-24-tech-week.md`: new digest. `learnings/digests/digests.md`: index row added. `learnings/method-learnings.md`: dated entry on Tech Week as a source.
 
-## [2026-12-24] build | Yellow pages directory, first version
-- `yellow-pages/`: a web directory of the registry. `build.py` reads `registry/communities/` and `registry/candidates.md`, applies `curation.json` (heading, cost, one-line description, exclusions) and writes `listings.json`; `index.html` shows it. 591 open listings (8 full records, 406 first look, 177 not checked yet) and 4 closed. No records, candidates, schema or vocabulary changed.
+## [2026-12-24] sync | Zoe's hand checks from the review sheet (green rows 4 and 7)
+- `registry/communities/com-0003-monday-girl.md`: Zoe's hand check (Dec 24, 2026), verdict "Good to go", recorded in a new dated section. `last_verified` 2026-12-06 to 2026-12-24, `last_verified_by` assistant to curator; previous values kept in the section. Status stays `unverified`, as her status cell says. `who_can_join` women-only to women-and-gender-diverse, from her recorded quotes; previous value kept. Source row added for her hand check.
+- `registry/communities/com-0006-wisca.md`: Zoe's hand check (Dec 24, 2026) recorded in a new dated section. `last_verified` 2026-12-06 to 2026-12-24, `last_verified_by` assistant to curator; previous values kept. Status stays `unverified`. No other field changed. Source row added for her hand check.
+- `decisions.md`: Monday Girl "Good to go" recorded as Zoe's decision. `learnings/digests/2026-12-24-hand-check-sync.md`: new digest. `registry/candidates.md` and `schema/` unchanged. No site opened.
 
-## [2026-12-24] build | The directory becomes a slambook
-- `yellow-pages/` is now `slambook/`. New look and wording for the page; the listings, headings, search and links are unchanged. Run `python3 slambook/build.py` to rebuild `listings.json`. No records, candidates, schema or vocabulary changed.
+## [2026-12-24] sync | Zoe's answers on Monday Girl and WiSCA after the hand-check sync
+- `registry/communities/com-0003-monday-girl.md`: status `unverified` to `active` (last_verified 2026-12-24, curator). `job-board` offer added from Zoe's hand check. Cities Montreal, Ottawa, Halifax added; regions CA-QC, CA-NS added. `career_stages` filed: early-career, mid-career, senior, executive, founder. Platinum membership noted in `price_notes` from search-result snippets; Monday Girl pages not opened. Previous values kept. Follow-up section added.
+- `registry/communities/com-0006-wisca.md`: status `unverified` to `active` (last_verified 2026-12-24, curator). `who_can_join` unchanged, with a note quoting the Code of Conduct. `format` cleared (was hybrid). Past-event evidence from Luma recorded in a follow-up section; format not set from it. Source rows added.
+- `registry/registry.md`: WiSCA index status updated, previous value noted.
+- `decisions.md`: status rule recorded. `learnings/digests/2026-12-24-hand-check-sync.md`: addendum appended. `schema/` unchanged, no vocabulary value added.
 
-## [2026-12-24] build | Slambook redesigned for professional women
-- `slambook/index.html`: wine-red notebook cover, white label with the search on it, ruled pages with a margin line, and handwriting for promises with evidence behind them. Stickers and bubble lettering removed. Listings unchanged.
+## [2026-12-24] sync | Zoe's confirmations on Monday Girl and WiSCA
+- `registry/communities/com-0003-monday-girl.md`: Zoe confirmed `founder` stays in `career_stages` ("Yes, founder should stay."), and that Montreal, Ottawa and Halifax stay in `cities` ("Keep them because there are events happening in those provinces."). No field values changed. New dated section.
+- `registry/communities/com-0006-wisca.md`: Zoe confirmed "Yes, my hand check is enough to call it active." Status stays `active`. `format` blank to `in-person`, per Zoe ("yes file it as in person for wisca"); history kept: hybrid, then cleared. New dated sections.
+- `decisions.md`: hand-check rule updated with Zoe's confirmation; WiSCA format decision added. `learnings/digests/2026-12-24-hand-check-sync.md`: note added to the addendum. Review sheet cell O4: the sentence "Zoe has not yet decided on this record." removed at Zoe's request; the repo did not carry that sentence.
 
-## [2026-12-24] build | Skyline: the registry by city
-- `skyline/index.html`: a second, separate web version. Each building is a place, each window a community, and bright windows have been checked. It has search, kinds, a shortlist, and a page per community with promises, what was found and what to ask before joining. It reads the same `slambook/listings.json`, so run `python3 slambook/build.py` to refresh both. No records, candidates, schema or vocabulary changed.
+## [2026-12-24] sync | Zoe's hand check of sheet row 8 (Coralus)
+- `registry/communities/com-0007-coralus.md`: Zoe's hand check (sheet row 8, verdict "Good"; Q8 blank, dated 2026-12-24) recorded in a new dated section. Status `unverified` to `active`; `last_verified` 2026-12-06 to 2026-12-24; `last_verified_by` assistant to curator. Previous values kept. Source row added. No other field changed; differences in her row (join link, who can join, career stage, focus, regions, offers) left for Zoe. `schema/` unchanged. No site opened.
 
-## [2026-12-24] build | Skyline kept as the web version
-- Zoe chose the skyline over the slambook. `build.py`, `curation.json` and `listings.json` moved from `slambook/` to `skyline/`, and the slambook page was removed from the repo (it stays in git history). Run `python3 skyline/build.py` to refresh the listings. No records, candidates, schema or vocabulary changed.
+## [2026-12-24] sync | Zoe's answers on the Coralus row 8 questions
+- `registry/communities/com-0007-coralus.md`: `join_url` changed to https://coralus.world/join per Zoe ("use the join"); previous https://plus.coralus.world/activate kept. `who_can_join`, `career_stages` and `focus_areas` unchanged, with her confirmations noted; who-can-join note quotes "women and non-binary folks" from the Coralus article of October 1, 2026 named in her D8 note. Regions: exact countries Canada, US, UK, New Zealand, Australia recorded; `regions` stays [CA, US] because UK, New Zealand and Australia have no vocabulary codes. Three offers added from K8: Illuminate gatherings and in-person retreats and gatherings (networking-events), pod conversations (peer-circles). `schema/` unchanged.
 
-## [2026-12-24] build | The web page moved out of this repo
-- `skyline/` was removed. The page is now a site of its own in a separate repo, and it reads `registry/communities/` and `registry/candidates.md` live from `main`. Keep those paths, the section names and the column order in `candidates.md` as they are, or the page falls back to its saved copy. No records, candidates, schema or vocabulary changed.
+## [2026-12-24] sync | Region codes GB, NZ and AU added on Zoe's say-so; Coralus regions updated
+- `schema/vocabulary.md`: added `AU`, `GB` and `NZ` region codes, per Zoe ("Add the codes"). No other schema change.
+- `registry/communities/com-0007-coralus.md`: `regions` [CA, US] to [CA, US, GB, NZ, AU], sourced to her G8 hand check and the sources in her G8 note. Previous value kept. "Still checking" regions item resolved.
+- `decisions.md`: decision recorded as Zoe's.
+
+## [2026-12-24] sync | Zoe's hand check of sheet row 9 (Lean In Toronto)
+- `registry/communities/com-0008-lean-in-toronto.md`: Zoe's hand check (sheet row 9, verdict "Good"; Q9 blank, dated 2026-12-24) recorded in a new dated section. Status `unverified` to `active`; `last_verified` 2026-12-06 to 2026-12-24; `last_verified_by` assistant to curator. Previous values kept. Source row added. No other field changed; differences in her row (join link, who can join, focus, offers) left for Zoe. `schema/` unchanged. No site opened.

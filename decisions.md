@@ -116,3 +116,31 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **Women on Site:** the Dec 10 morning digest had shortlisted the construction groups "on the Women on Site precedent". Women on Site (Ontario table of [[candidates]], shortlisted primary in the box pipeline CSV; its row still carries the scope question "building industries and trades, with STEM named. Tech-adjacent enough?") was **not** changed or moved. Removing or reclassifying it needs Zoe's say-so.
 
 **What it changed:** In [[candidates]], dated shortlisted-primary notes were added to Brooklyn Women's Business Center, BOC Women's Business Centers, AIANY Girls Build!, WE NYC and Women.NYC (all waiting before), and to WISP, Data + Women NYC and Canada Learning Code (already shortlisted primary in the box CSV). The three construction rows were moved from the US section to **Out of scope, kept for reference**, with their earlier notes kept and the reason added. A dated note on US state codes was added under the US section header; row labels were not changed. A dated note was added to the Lean In Calgary row. In `CLAUDE.md` and `.claude/commands/scout.md`, dated notes were added (Gigi's lines). A dated entry was added to `learnings/method-learnings.md`. In the pipeline classification CSV on the box: Brooklyn WBC, BOC WBCs, AIANY Girls Build! and WE NYC W → SP; Women.NYC U → SP; NAWIC Greater NY and PWC NY SP → O; Girls Who Build U → O. Nothing in `schema/` was changed.
+
+## [2026-12-24] Monday Girl stays: Zoe's hand check says "Good to go"
+
+**Decision (Zoe, 2026-12-24):** In her review sheet of the registry, Zoe marked the Monday Girl row (com-0003, sheet row 4) green as finished and wrote the verdict "Good to go". Earlier the same day the question of how Monday Girl got into the registry, given its terms ban scraping, was left for Zoe to decide. "Good to go" is read as her say-so that the record stays as filed. It is not a scope change.
+
+**What it changed:** [[com-0003-monday-girl]] got a dated hand-check section recording Zoe's check, with `last_verified: 2026-12-24` and `last_verified_by: curator` (previously 2026-12-06, assistant) and a source row for her hand check. Status stays `unverified`, as her status cell says. `who_can_join` changed from `women-only` to `women-and-gender-diverse`, based on her recorded quotes "Monday Girl is Trans inclusive." and the welcome to "anyone who identifies with she/her, they/them pronouns"; the previous value is kept in the record. [[com-0006-wisca]] (sheet row 7, also green) got the same dated hand-check section and check date; no field values changed there, and Zoe gave no verdict on it. Nothing in `registry/candidates.md` or `schema/` changed.
+
+## [2026-12-24] A community Zoe hand-checks is filed as active, with verified_by curator
+
+**Decision (Zoe, 2026-12-24):** "A community Zoe hand-checks is filed as active, with verified_by curator." When Zoe checks a community by hand and it is running, its status is `active`, and `last_verified_by: curator` records that she checked it herself.
+
+**Reason:** After syncing her hand checks of Monday Girl and WiSCA, Zoe asked what the best status is. She first suggested a separate status, "active-manual": 'keep it active-manual as a specific status. But it's essentially "active" maybe there's a better way to note that I manually checked it and it's now active'. Gigi recommended keeping the existing `active` status and recording her check in the existing `last_verified_by: curator` field ("Zoe checked it herself"), so status keeps saying whether the community is running and the checker field says who checked. The records follow that recommendation. No new status value was added.
+
+**What it changed:** [[com-0003-monday-girl]] and [[com-0006-wisca]] moved from `status: unverified` to `status: active`, with `last_verified: 2026-12-24` and `last_verified_by: curator`. The previous status is kept in each record. Nothing in `schema/` changed. If Zoe still wants a separate value such as `active-manual`, she can add it to [[vocabulary]] herself; it was not added.
+
+**Also answered by Zoe the same day:** Monday Girl's job board is an offer; Montreal, Ottawa and Halifax are added to Monday Girl's cities ("that's what is from their website verbatim"); career stages are "whatever we call from junior to exec", checked against the Platinum membership; WiSCA's who can join stays as filed, verbatim from its website; WiSCA's format is cleared ("clear it, it's unknown").
+
+**Update (Zoe, 2026-12-24, later the same day):** Zoe's hand check is enough for `active`, even when the last dated public event is older than 6 months. Asked about WiSCA, whose only dated public event found is from June 27, 2024, she said "Yes, my hand check is enough to call it active." [[com-0006-wisca]] stays `status: active` with `last_verified_by: curator`.
+
+**Update (Zoe, 2026-12-24, later the same day):** WiSCA's format. Zoe said "yes file it as in person for wisca". [[com-0006-wisca]] is now `format: in-person`, based on the only past event found, the High Park picnic in Toronto on June 27, 2024. History: `hybrid` (2026-12-06), then blank after she said "clear it, it's unknown" earlier on 2026-12-24.
+
+## [2026-12-24] Region codes for the United Kingdom, New Zealand and Australia
+
+**Decision (Zoe, 2026-12-24):** "Add the codes". Region codes for the United Kingdom, New Zealand and Australia are added to [[vocabulary]].
+
+**Reason:** Zoe's hand check of Coralus (sheet row 8, G8) lists the exact countries from the site: "Canada", "US", "UK", "New Zealand", "Australia". She asked to list the exact countries rather than `global`. The UK, New Zealand and Australia had no codes.
+
+**What it changed:** [[vocabulary]] gained `AU: "Australia, country-wide"`, `GB: "United Kingdom, country-wide"` and `NZ: "New Zealand, country-wide"`, placed after `US` and before `global`. This was a one-time exception to the rule that Gigi does not change `schema/`, made on Zoe's say-so. Nothing else in `schema/` changed; the rollout list in SCHEMA.md is a research order and was left as is. [[com-0007-coralus]] is now `regions: [CA, US, GB, NZ, AU]`; previous value `[CA, US]` kept.

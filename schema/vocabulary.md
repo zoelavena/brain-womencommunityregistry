@@ -86,6 +86,9 @@ region:
   CA-SK: "Saskatchewan"
   CA-YT: "Yukon"
   US: "United States, country-wide"   # add states (US-CA, US-NY, ...) as records need them
+  AU: "Australia, country-wide"
+  GB: "United Kingdom, country-wide"
+  NZ: "New Zealand, country-wide"
   global: "Open to members anywhere, no regional home"
 
 reach:
