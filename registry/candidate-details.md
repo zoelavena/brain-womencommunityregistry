@@ -8625,3 +8625,637 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Founder Fellowship grants of $3,000-$10,000 are grants, not prices. EchoHer Gala 2027 early bird tickets are on sale; no amount or date on this page. No dated events in the window.
+
+### Vibe Code Mama
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.vibecodemama.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Claude SMB workshops"
+    kind: event-ticket
+    amount: 0
+    includes: "'Free hands-on workshops for women building businesses.'"
+    basis: claimed
+  - name: "Demo Nights"
+    kind: event-ticket
+    amount: 0
+    includes: "'Free RSVP'"
+    basis: claimed
+access:
+  join_route: invite-only
+  waitlist: open
+offer_schedules:
+  - offer: "Demo Nights and monthly showcases"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'invite-only, complimentary WhatsApp community'. Tinker Lab waitlist is offered. No dated events shown.
+
+### Female Founder Collective (FFC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://femalefoundercollective.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Session 1 of Founder's Operating Manual starts May 19th' has no year, so it is not counted. VIP membership is named with no price. No prices shown.
+
+### AI After 5
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://aiafter5.com/ (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+offer_schedules:
+  - offer: "Open drop-ins in every chapter city"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Apply for Membership'. Press items dated October 6, 2026 and October 29, 2026 are not events. No prices or dated events shown.
+
+### Our Third Place (O3P)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.o3p.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Monthly membership"
+    kind: dues-tier
+    amount: 18
+    period: month
+    includes: "'$18/' and 'month'; 'Billed monthly. Cancel anytime.'; currency not stated"
+    basis: claimed
+  - name: "Annual membership"
+    kind: dues-tier
+    amount: 179
+    period: year
+    includes: "'$179/' and 'year'; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  free_trial: not-stated
+  expensable: not-stated
+access:
+  join_route: open
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Cancel anytime. No application review period.' One experience per quarter is included; that is a benefit, not a quarterly price. Testimonials ignored. No dated events shown.
+
+### Retail Women in Tech (RWIT, Retail Connections)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://retailwomenintech.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page calls itself a 'no-paywall' organization; no membership price is stated. No dated events shown.
+
+### WIB-Los Angeles (Women In Bio)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Los-Angeles.aspx (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Upcoming events listed are January 8, February 19 and February 23, 2027, outside the events window. Latest news items have no dates. A Refund Policy link is present; terms were not on this page. No prices shown.
+
+### Women In Product — Los Angeles chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (robots.txt returned 403; page reader timed out). No fields filled.
+
+### Women in Cleantech and Sustainability (WCS) — Los Angeles Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.womenincleantechsustainability.org/chapters/la-chapter/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 12
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-12-02
+      title: "When WCS Met WRISE: A Sparkling Holiday Mixer"
+      url: https://www.womenincleantechsustainability.org/chapters/la-chapter/
+    - date: 2026-11-22
+      title: "Project Angel Food Volunteer Day with WCS"
+      url: https://www.womenincleantechsustainability.org/chapters/la-chapter/
+    - date: 2026-10-18
+      title: "LA Tech Week - Hike and Network"
+      url: https://www.womenincleantechsustainability.org/chapters/la-chapter/
+    - date: 2026-10-13
+      title: "The Impact of AI: Exploring a Sustainable Path Forward - #LATechWeek"
+      url: https://www.womenincleantechsustainability.org/chapters/la-chapter/
+    - date: 2026-06-28
+      title: "An Ocean Breeze Yoga and Meditation with Baran Isik"
+      url: https://www.womenincleantechsustainability.org/chapters/la-chapter/
+    - date: 2026-05-26
+      title: "Networking as a Superpower: Build Your Personal Advisory Board"
+      url: https://www.womenincleantechsustainability.org/chapters/la-chapter/
+    - date: 2026-04-12
+      title: "LA Networking Hike"
+      url: https://www.womenincleantechsustainability.org/chapters/la-chapter/
+    - date: 2026-04-09
+      title: "Circular Impact in Action: Homeboy Recycling Tour + Climate Week Mixer"
+      url: https://www.womenincleantechsustainability.org/chapters/la-chapter/
+    - date: 2026-03-19
+      title: "Leading the Change We Need - Workshop for Inclusive Leadership Transformation"
+      url: https://www.womenincleantechsustainability.org/chapters/la-chapter/
+    - date: 2026-02-07
+      title: "February LA Chapter Members Meeting"
+      url: https://www.womenincleantechsustainability.org/chapters/la-chapter/
+    - date: 2026-02-01
+      title: "DTECH - WCS Happy Hour"
+      url: https://www.womenincleantechsustainability.org/chapters/la-chapter/
+    - date: 2026-01-24
+      title: "Community Garden Day with WCS LA & LA Neighborhood Land Trust"
+      url: https://www.womenincleantechsustainability.org/chapters/la-chapter/
+```
+- **Note:** 'No upcoming local events are scheduled.' 'Dive Into 2026: Women in CleanTech Polar Plunge! (LA) - Canceled' on January 3, 2026 is not counted. Volunteer text says the chapter plans 'multiple events each month'; that is a volunteer duty, not recorded as the chapter schedule. No prices shown.
+
+### Women in Cleantech and Sustainability (WCS) — San Francisco Bay Area Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.womenincleantechsustainability.org/chapters/sf-chapter/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 3
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-12-02
+      title: "Café Cheer with Cozy Connections: A WCS SF Pre-Holiday Networking Social"
+      url: https://www.womenincleantechsustainability.org/chapters/sf-chapter/
+    - date: 2026-09-26
+      title: "Turning: A Fall Release Walk"
+      url: https://www.womenincleantechsustainability.org/chapters/sf-chapter/
+    - date: 2026-07-24
+      title: "WCS SF Lakeside Picnic & Networking: Connect, Recharge, and Grow"
+      url: https://www.womenincleantechsustainability.org/chapters/sf-chapter/
+```
+- **Note:** Past events are paginated (pages 1-9); only the first page was read, so the count is a minimum. January 21, 2027 event is outside the window. No prices shown.
+
+### Blackbird House (Blackbird Collective)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.blackbird.house/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page says Blackbird has 'five membership opportunities'; no amounts on this page. No dated events shown.
+
+### Brown Girl Angels
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://browngirlangels.com/ (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Apply For Angel Membership'. Angel membership is for accredited investors. Testimonials ignored. No prices or dated events shown.
+
+### Ayana Foundation
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://ayana.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage is a page index for a hub for women-led startups. No prices or dated events shown.
+
+### Yooop
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://yooop.app/ (official-site, verified_by: assistant)
+```yaml
+access:
+  waitlist: open
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page offers 'Join the Waitlist' and 'Become a member'. No prices or dated events shown.
+
+### GLITCHED — Women in Game Dev (SF Bay)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://luma.com/yc002d5k (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "GLITCHED events"
+    schedule: {frequency: bi-monthly}
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-08-19
+      title: "GLITCHED - Women in Game Dev Meetup - Inspired Design and Informed Marketing"
+      url: https://luma.com/yc002d5k
+```
+- **Note:** 'We host bi-monthly events'. This is one event page, so other events in the window may not be listed. No ticket price shown.
+
+### The Investment Committee (TIC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://substack.com/@theinvestmentcommittee (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Substack profile page. No prices or dated events shown.
+
+### BrazenEra
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://luma.com/2jk8tdya (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+offer_schedules:
+  - offer: "BrazenEra Power Walk"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'is a monthly gathering'. Event page says 'Request to Join' and that the location is shared with approved attendees. 'Saturday, July 25th' has no year, so it is not counted. Attendance is 'intentionally limited'; no capacity number. No price shown.
+
+### SheFundraises
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
+
+### Black Women Build (Los Angeles)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Glow Girl Social Club
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://glowgirlsocialclub.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage has little text beyond the club name and a contact form. No prices or dated events shown.
+
+### Chief
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (terms/bot flag in `candidates.md`: Chief is on the ban list). Page content not used.
+
+### Women's AI Collective
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### EmpowHer — Female Entrepreneurs Community
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### RoamHer
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Light Her Way (listed on Tech Week as Light The Way)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### The Thoughtful Society
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### WISEST (Women in Scholarship, Engineering, Science & Technology)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://www.ualberta.ca/en/women-in-scholarship-engineering-science-technology/index.html (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Programs named include Choices Conference, SET Conference, Summer Research Program and mentoring. The $20,000 figure is a fundraising goal, not a price. No dated events shown.
+
+### WiSER (Women in Science, Engineering & Research)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://wiseredmonton.com/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Annual Industry Mixer"
+    schedule: {frequency: annual}
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-11-14
+      title: "WiSER's Annual Industry Mixer 2026"
+      url: https://wiseredmonton.com/
+```
+- **Note:** Aimed at graduate students and early-career professionals. A September 28 financial literacy workshop is mentioned without a year, so it is not counted. No prices shown.
+
+### UA-WiSE (University of Alberta Women in Science and Engineering)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://www.uawise.com/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'empowering all undergraduate students underrepresented in STEM fields'. BTA 2026 is named without a date. No prices shown.
+
+### WISE UCalgary (Women in Science and Engineering)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
+
+### WiCS — University of Waterloo (Women in Computer Science)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://uwaterloo.ca/women-in-computer-science/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** December Newsletter 2026 is dated Tuesday, December 8, 2026; it is a newsletter, not an event. WiCS CON 2026 and other programs are named without dates. No prices shown.
+
+### UofT WiCS (Women in Computer Science, University of Toronto)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### UBC WiCS
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://www.ubcwics.com/ (official-site, verified_by: assistant; direct page text was only the site name; page read through the page reader)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Listed events: WiCS Intro to Agentic Coding Workshop January 12, WiCS x Tri-Mentorship: LeetCode Jam January 26, WiCS Black History Month Event February 4, and WiCS Valentine's Social February 11. No year is shown, so none are counted. No prices shown.
+
+### SFU WiCS
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### WWEST (Westcoast Women in Engineering, Science & Technology)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://wwest.mech.ubc.ca/ (official-site, verified_by: assistant; direct request returned a browser verification page; page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** The listed page says it is an archive of WWEST 2010-2015 and points to www.wwest.ca for current information. That other site was not opened. No prices or dated events shown.
+
+### CybHER MRU
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://www.cybher.ca/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Upcoming Events' says 'Stay tuned!' No prices shown.
+
+### WiCS — University of Windsor
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://wics-uwindsor.ca/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Recent events listed are August 2nd, 2025 and April 4th, 2025, both before the events window. No prices shown.
+
+### Ada's Team (University of Alberta)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://www.adahacks.ca/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page title is 'AdaHacks 2027'. The page description calls it a student-led hackathon for women and gender-diverse individuals. No visible page text beyond the title, and no prices or dates shown.
+
+### SAIT Women in Trades & Technology (WITT)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://www.sait.ca/events/2027/01/witt-monthly-meet-up (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+offer_schedules:
+  - offer: "WITT Monthly Meet-Up"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** The listed event is January 18, 2027, outside the events window. Described as casual drop-in gatherings. No price shown.
+
+### HerAI: Women in AI/ML (University of Calgary)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
+
+### WiCyS student chapters, University of Calgary and University of Alberta
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Algonquin College Women in Tech & Trades (WiTT)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://www.algonquincollege.com/future-students/women-in-tech-and-trades/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Program for women students in tech and trades, with mentorship and events. No prices or dated events shown.
+
+### The Ada Sisterhood (Algonquin College)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://luma.com/nfkcc4gq (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-03-21
+      title: "Hack the Barriers"
+      url: https://luma.com/nfkcc4gq
+```
+- **Note:** Organized by The Ada Sisterhood, a student-led club at Algonquin College. A team-building event on Thursday, March 19 has no year, so it is not counted. No price shown.
+
+### Queen's Women in Computing (QWIC)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://qwic.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** '$2000+ in Prizes' is a prize pool, not a price. HackHer is named without a date. No dated events shown.
+
+### McMaster Women in Engineering Society (WES)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Ontario Tech ACM-W Student Chapter
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women in Computer Science, Lakehead University
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### UBCO Girls in Tech
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Texas Woman's University — Center for Women Entrepreneurs (CWE Accelerator – Austin)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://twu.edu/center-women-entrepreneurs/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Saturday & Quarterly Workshops"
+    schedule: {frequency: quarterly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** The page lists CWE Accelerator locations, including Austin, and Saturday and Quarterly Workshops. No prices or dated events shown.
+
+### Girls Who Code at UIC Club
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://wiep.uic.edu/communityoutreach/gwcuic/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+price_tiers:
+  - name: "Girls Who Code at UIC Club, 2026-2027"
+    kind: program-fee
+    amount: 0
+    includes: "'FREE'"
+    basis: claimed
+access:
+  join_route: application
+offer_schedules:
+  - offer: "Club program, September 26, 2026 - April 10, 2027"
+    schedule: {frequency: cohort-based}
+    program_structure:
+      duration: "September 26, 2026 - April 10, 2027"
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-10-31
+      title: "In-person Halloween celebration"
+      url: https://wiep.uic.edu/communityoutreach/gwcuic/
+```
+- **Note:** For 9th-12th grade students. Program application was due Sept. 19, 2026. Most sessions are virtual.
+
+### Women in STEM at UT Austin (WiSTEM) — STEM Girl Day
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://girlday.utexas.edu/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+price_tiers:
+  - name: "STEM Girl Day"
+    kind: event-ticket
+    amount: 0
+    includes: "'FREE hands-on' STEM activities; sponsors help 'keep the day free'"
+    basis: claimed
+offer_schedules:
+  - offer: "STEM Girl Day"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** STEM Girl Day at UT Austin 2027 is Saturday, February 27, 2027, outside the events window. For elementary and middle school students.

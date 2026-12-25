@@ -474,3 +474,9 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - This batch: skipped for no official URL: 3. Skipped for terms/bot flags: 1 (`LI Women in Tech (Meetup)`). Failed to load: 2 (`Long Beach Women in Tech`, `Athena.LA`).
 - Quarterly prices: none in this batch. Quarter price period is still unanswered, so any quarterly price stays without a period and the note says it is billed per quarter.
 - **Stopped at:** **United States (US)**, last row: `EchoHer`. **Resume at:** **United States (US)**, next row: `Vibe Code Mama`. After the US section: Campus (tertiary), then Closed or dormant.
+
+## [2026-12-25] backfill | Candidate backfill continued: United States (US), rows 551-575, and Campus (tertiary), rows 1-25
+- `registry/candidate-details.md`: added US rows 551-575 (`Vibe Code Mama` through `The Thoughtful Society`) and Campus rows 1-25 (`WISEST (Women in Scholarship, Engineering, Science & Technology)` through `Women in STEM at UT Austin (WiSTEM) — STEM Girl Day`). Running total 697 of 711 candidate rows.
+- This batch: skipped for no official URL: 13. Skipped for terms/bot flags: 1 (`Chief`; the fetch saved the page before the ban was noticed, and the content was not used). Failed to load: 4 (`Women In Product — Los Angeles chapter`, `SheFundraises`, `WISE UCalgary (Women in Science and Engineering)`, `HerAI: Women in AI/ML (University of Calgary)`).
+- Quarterly prices: none in this batch. Quarter price period is still unanswered.
+- **Stopped at:** **Campus (tertiary)**, last row: `Women in STEM at UT Austin (WiSTEM) — STEM Girl Day`. **Resume at:** **Campus (tertiary)**, next row: `Women in Business Association (WBA), UT Austin`. Then Closed or dormant.
