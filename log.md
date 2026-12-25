@@ -458,3 +458,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `registry/candidate-details.md`: added US rows 351-400 (`WOW — Women of the Workforce` through `eWomenNetwork — Sonoma County chapter`). Running total 497 of 711 candidate rows.
 - This batch: skipped for no official URL: 2. Skipped for terms/bot flags: 1 (`Triangle Women Entrepreneurs — A Lean In Circle`). Failed to load: 3 (`WOW — Women of the Workforce`, `AnewAmerica Women's Business Center – Oakland`, `Ellevate New York`).
 - **Stopped at:** **United States (US)**, last row: `eWomenNetwork — Sonoma County chapter`. **Resume at:** **United States (US)**, next row: `French-American Chamber of Commerce New York — Women in Business Committee`. After the US section: Campus (tertiary), then Closed or dormant.
+
+## [2026-12-25] backfill | Candidate backfill continued: United States (US), rows 401-450
+- `registry/candidate-details.md`: added US rows 401-450 (`French-American Chamber of Commerce New York — Women in Business Committee` through `Loudoun Chamber — Business Women of Loudoun Committee`). Running total 547 of 711 candidate rows.
+- This batch: skipped for no official URL: 3. Failed to load: 5 (`French-American Chamber of Commerce New York — Women in Business Committee`, `New York Women's Council`, `AFWA East Bay`, `Women In Bio — San Francisco Bay Area`, `Ellevate San Francisco`). No terms skips.
+- **Stopped at:** **United States (US)**, last row: `Loudoun Chamber — Business Women of Loudoun Committee`. **Resume at:** **United States (US)**, next row: `Boolean Girl`. After the US section: Campus (tertiary), then Closed or dormant.
