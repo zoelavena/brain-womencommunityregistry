@@ -585,3 +585,738 @@ events_12m:
 - **Section:** Ontario (CA-ON)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+---
+
+## British Columbia (CA-BC)
+
+### SCWIST (Society for Canadian Women in Science and Technology)
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Sources:** https://scwist.ca/ , https://scwist.ca/get-involved/become-a-member/ , https://scwist.ca/events/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Discounted"
+    kind: dues-tier
+    amount: 25
+    period: year
+    includes: "Students, low income and part-time workers, unemployed and retired; currency not stated"
+    basis: claimed
+  - name: "Professional"
+    kind: dues-tier
+    amount: 80
+    period: year
+    includes: "Working professionals, including post-doctoral researchers and research assistants; currency not stated"
+    basis: claimed
+  - name: "Sustaining"
+    kind: dues-tier
+    amount: 150
+    period: year
+    includes: "Includes a tax-deductible donation of your choosing (minimum $70); currency not stated"
+    basis: claimed
+  - name: "Professional (3yr)"
+    kind: dues-tier
+    amount: 200
+    period: one-time
+    includes: "Three years, discounted rate for working professionals; currency not stated"
+    basis: claimed
+access:
+  join_route: open
+  selective: not-applicable
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: partial
+```
+- **Note:** The events page said "There are no upcoming events" and "0 events found" under past events on 2026-12-25. The homepage says "STEM Expo 2027" and "Register for free!", with no date shown.
+
+### iWIST (Island Women in Science and Technology)
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Sources:** https://www.iwist.ca/ , https://www.iwist.ca/events/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "AGM and Holiday Breakfast, member ticket"
+    kind: event-ticket
+    amount: 12
+    period: per-event
+    basis: claimed
+  - name: "AGM and Holiday Breakfast, non-member ticket"
+    kind: event-ticket
+    amount: 55
+    period: per-event
+    basis: claimed
+  - name: "Join iWIST and secure a member-priced ticket"
+    kind: dues-tier
+    amount: 87
+    period: one-time
+    includes: "Join iWIST and get a member-priced AGM ticket; currency not stated"
+    basis: claimed
+events_12m:
+  count: 11
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-12-11
+      title: "iWIST Annual General Meeting & Holiday Party"
+      url: https://www.iwist.ca/events/2026-iwist-annual-general-meeting
+    - date: 2026-10-14
+      title: "Future Innovators: Empowering Women in STEM"
+      url: https://www.iwist.ca/events/futureinnovators2026
+    - date: 2026-08-11
+      title: "iWIST presents Geeky Girls Patio Party 2026!"
+      url: https://www.iwist.ca/events/geekygirlparty2026
+    - date: 2026-06-25
+      title: "iWIST Members Only Solstice Celebration"
+      url: https://www.iwist.ca/events/membersonlyeventjune2026
+    - date: 2026-05-29
+      title: "Launching Your Canadian STEM Career"
+      url: https://www.iwist.ca/events/
+    - date: 2026-05-07
+      title: "iWIST Book Club: Unlocking Leadership Mindtraps"
+      url: https://www.iwist.ca/events/bookclubmay2026
+    - date: 2026-04-23
+      title: "iWIST Casual Drinks at Grad House"
+      url: https://www.iwist.ca/events/casualdrinksapril2026
+    - date: 2026-03-26
+      title: "iWIST Book Club: Sand Talk"
+      url: https://www.iwist.ca/events/https/bookclubmarch2026
+    - date: 2026-02-10
+      title: "iWIST Casual Drinks at Glo"
+      url: https://www.iwist.ca/events/casualdrinksfeb2026
+    - date: 2026-02-02
+      title: "iWIST Book Club: Playing Big"
+      url: https://www.iwist.ca/events/bookclubfeb2026
+    - date: 2026-01-22
+      title: "Lunch & Learn: When the Media Calls - Own your Story"
+      url: https://www.iwist.ca/events/lunchlearnjan2026
+```
+- **Note:** Ticket prices are from the AGM listing; currency not stated. The October 14 event says "Register for free!". Count covers dated events listed on the events page from 2025-12-25 to 2026-12-25. The May 29 event link was not matched to its own page, so the listing URL is used.
+
+### ZILIUDI
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Source:** https://ziliudi.io/ (official-site, verified_by: assistant; direct request returned 404, read through the page reader)
+```yaml
+price_tiers:
+  - name: "AI Agent Architecture & Hands-On Workshop (Feb 28, 2026)"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "Listed as Free; 100 spots, first come, first served"
+    basis: claimed
+events_12m:
+  count: 4
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-04-11
+      title: "Vibe Coding to Agentic AI Engineering"
+      url: https://ziliudi.io/
+    - date: 2026-03-20
+      title: "Mastering the Tech Job Interview"
+      url: https://ziliudi.io/
+    - date: 2026-02-28
+      title: "AI Agent Architecture & Hands-On Workshop"
+      url: https://ziliudi.io/
+    - date: 2026-01-24
+      title: "System Design Mock Interview"
+      url: https://ziliudi.io/
+```
+- **Note:** "ZILIUDI operates through intentionally small circles of approximately 50 members each." Individual event links were not shown, so the homepage is used.
+
+### VanWIT (Vancouver Women in Technology)
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
+
+### Women in Product — Vancouver chapter
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Source:** https://womenpm.org/join-our-community/vancouver/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapter page points to the newsletter for upcoming events; no prices, access terms or dated events shown.
+
+### WCT — British Columbia chapter
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Source:** https://wct-fct.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** National WCT homepage only; no BC chapter prices, access terms or dated events shown.
+
+### IEEE Thompson Okanagan Section — Women in Engineering
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Source:** http://www.okanagan.ieee.ca/ (official-site, verified_by: assistant)
+- **Status:** The section homepage lists section-wide events and symposia, none identified as Women in Engineering events. No fields filled.
+
+### YYJ Tech Ladies
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`; Tech Ladies is on the terms-ban list).
+
+### PayTech Women — Vancouver Chapter
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (terms/bot flag in `candidates.md`: Cloudflare 403 on paytechwomen.org). Not opened.
+
+### WCE Vancouver (Women in Consulting Engineering)
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Sources:** https://wcecanada.com/ , https://wcecanada.com/membership-vancouver/ , https://wcecanada.com/mentorship-vancouver/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "WCE Vancouver membership"
+    kind: dues-tier
+    amount: 0
+    period: year
+    includes: "\"There is no cost to become a member!\""
+    basis: claimed
+access:
+  join_route: open
+  selective: not-applicable
+offer_schedules:
+  - offer: "Mentorship: annual in-person fall event, annual virtual spring event"
+    schedule: {frequency: annual}
+  - offer: "Mentorship: quarterly group sessions (virtual or in person)"
+    schedule: {frequency: quarterly}
+  - offer: "Continual drop-in mentorship"
+    schedule: {frequency: on-demand}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### DAWEG (Development and Advancement of Women in Engineering and Geosciences), Victoria
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Sources:** https://daweg.ca/ , https://daweg.ca/events/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Victoria meetings"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-06-23
+      title: "Breakfast meeting to celebrate International Women in Engineering Day"
+      url: https://daweg.ca/events/
+```
+- **Note:** Monthly schedule comes from the candidate row's earlier reading of the about page ("meet roughly once per month"), not re-read today.
+
+### Black Women Tech Hub (BWTH)
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Source:** https://bwbntechhub.com/ (official-site, verified_by: assistant; direct request returned 500, read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage describes mentorship programs by career stage, a job board and events; no prices, access terms or dated events shown.
+
+### IEEE Victoria Section — Women in Engineering
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Source:** https://r7.ieee.org/victoria-wie/ (official-site, verified_by: assistant; direct request failed, read through the page reader)
+- **Status:** The page returned only a footer line through the page reader. No fields filled.
+
+### Ladies that UX — Vancouver chapter
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Source:** https://ladiesthatux.com/vancouver/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Chapter events"
+    schedule: {frequency: irregular}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** "We host events about 6 times per year." Events are listed on Meetup, which was not opened (terms ban).
+
+### Megaphone Project
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Source:** https://www.megaphoneproject.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Legacy Builder"
+    kind: dues-tier
+    amount: 947
+    currency: CAD
+    period: year
+    includes: "Approximately $79/month, billed annually; excludes taxes"
+    basis: claimed
+  - name: "Founder Membership"
+    kind: dues-tier
+    amount: 89
+    currency: CAD
+    period: month
+    includes: "Excludes taxes"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "Annual membership renews annually unless cancelled. Monthly memberships have a 3-month minimum commitment."
+  free_trial: not-stated
+  expensable: not-stated
+access:
+  join_route: application
+  selective: not-stated
+offer_schedules:
+  - offer: "Bi-weekly live sessions"
+    schedule: {frequency: biweekly}
+  - offer: "Regional pairing, monthly"
+    schedule: {frequency: monthly}
+```
+
+### Nanaimo Women's Business Network (NWBN)
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Sources:** https://www.nanaimowbn.com/ , https://www.nanaimowbn.com/events (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly themed events"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-12-16
+      title: "Member Displays - Dec 2026"
+      url: https://www.nanaimowbn.com/event-details-registration/member-displays-dec-2026
+```
+- **Note:** Paid membership with member-priced tickets; membership and ticket prices not shown. Upcoming: Marketing Lab (Jan 27, 2027) and IWD2027 (Mar 31, 2027), outside the 12-month window.
+
+### WeBC (Women's enterprise organization of BC)
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Source:** https://we-bc.ca/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Free SMART On-Demand Programs"
+    schedule: {frequency: on-demand}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: partial
+```
+- **Note:** Homepage lists free programs and info sessions ("REGISTER FREE", "ENROLL FREE") and a January 27 session, "Building Business Value", without a year. No dated events in the window could be confirmed.
+
+### Northern BC Women in Business Association
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Source:** https://northernbcwib.ca/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Resilient Women in Business (Nanaimo)
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Source:** https://resilientwomeninbusiness.com/home (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage describes a membership and academy; prices not shown.
+
+### Kootenay Women in Business (KWIB)
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Sources:** https://www.kootenaywomen.com/ , https://www.kootenaywomen.com/events (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Kootenay Connections (online)"
+    schedule: {frequency: biweekly}
+  - offer: "Kootenay Women Summit"
+    schedule: {frequency: annual}
+events_12m:
+  count: 2
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-11-04
+      title: "Know Your Worth Workshops & Retreats"
+      url: https://www.kootenaywomen.com/events
+    - date: 2026-10-22
+      title: "Know Your Worth retreat (October 22-23, 2026)"
+      url: https://www.kootenaywomen.com/events
+```
+- **Note:** Kootenay Connections says "Happens Twice Every Month", filed as `biweekly`.
+
+### Comox Valley Women's Business Network (CVWBN)
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Source:** https://www.cvwbn.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly program (2nd Wednesday of each month)"
+    schedule: {frequency: monthly}
+  - offer: "Winter 2027 Peer Mentorship"
+    schedule: {frequency: cohort-based}
+    program_structure:
+      intake: "Starts mid-January; apply by December 31"
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Vancouver Island Women Connect (VIWC)
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Source:** https://www.viwconnect.com/home (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Annual conference"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: partial
+```
+- **Note:** Listed events are upcoming in 2027 (Jan 10, Jan 29), outside the 12-month window.
+
+### BC Women's Business Network (BCWBN)
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (listed page returned 404; homepage returned 403). No fields filled.
+
+### Penticton Women in Business (PWIB)
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Source:** https://www.penticton.org/pentiction-women-in-business (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Business & Bites Luncheons"
+    schedule: {frequency: not-stated, session_length: "11:30 AM - 1:00 PM"}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Langley Women's Business Network
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Source:** https://business.langleychamber.com/events/details/langley-women-s-business-network-holiday-open-house-7528 (event-listing, verified_by: assistant; direct request returned 403, read through the page reader)
+```yaml
+price_tiers:
+  - name: "Holiday Open House admission (suggested donation)"
+    kind: event-ticket
+    amount: 10
+    period: per-event
+    includes: "Suggested donation of $10, $25 or $50; currency not stated"
+    basis: claimed
+access:
+  join_route: invite-only
+  selective: not-stated
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-12-01
+      title: "Langley Women's Business Network - Holiday Open House"
+      url: https://business.langleychamber.com/events/details/langley-women-s-business-network-holiday-open-house-7528
+```
+- **Note:** `invite-only` reflects the earlier candidate note that the event "is exclusive to Langley Chamber members and invited guests"; not re-seen today.
+
+### Chilliwack Chamber Women's Leadership Collective
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Source:** https://www.chilliwackchamber.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** The homepage lists the Collective and shows a Women in Touch recap without a date. Other dated events on the page are chamber events, not attributed to the Collective.
+
+### Vernon Women in Business (VWIB)
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women in Stem (Burnaby)
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Workable Woman Community (Vancouver)
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Sunshine Coast Business Women's Network
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women in Business – Pitt Meadows & Maple Ridge
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Science World — Girls and STEAM
+- **Section:** British Columbia (CA-BC)
+- **Checked:** 2026-12-25
+- **Source:** https://www.scienceworld.ca/girls-and-steam/girls-and-steam-summit/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+offer_schedules:
+  - offer: "Girls and STEAM Summit"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: partial
+```
+- **Note:** "9th annual" summit for girls; no summit date shown on the page.
+
+---
+
+## National and multi-province
+
+### Women in Communications & Technology (WCT)
+- **Section:** National and multi-province
+- **Checked:** 2026-12-25
+- **Source:** https://wct-fct.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Canada Learning Code (Career Collective)
+- **Section:** National and multi-province
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
+
+### WiCyS Western Canada Affiliate
+- **Section:** National and multi-province
+- **Checked:** 2026-12-25
+- **Source:** https://www.wicys.org/wicys-western-canada-affiliate/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page lists WiCyS-wide conferences and career fairs, none tied to the Western Canada affiliate with a date.
+
+### Women in AI (WAI) Canada
+- **Section:** National and multi-province
+- **Checked:** 2026-12-25
+- **Source:** https://www.womeninai.co/canada (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes the WaiMentorship Canada program and calls for mentors; no prices, dates or program structure details shown.
+
+### Women CyberSecurity Society (WCS2)
+- **Section:** National and multi-province
+- **Checked:** 2026-12-25
+- **Source:** https://womencybersecuritysociety.org/ (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+  selective: not-stated
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Volunteer sign-up says "Someone from our team will review your application"; membership price not shown. Members get 30% off training programs.
+
+### CanWIT (Canadian Women in Technology)
+- **Section:** National and multi-province
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women in Tech® Canada
+- **Section:** National and multi-province
+- **Checked:** 2026-12-25
+- **Source:** https://women-in-tech.org/ca/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Femme Alliance Network (FAN)
+- **Section:** National and multi-province
+- **Checked:** 2026-12-25
+- **Source:** https://www.femmealliancenetwork.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Describes the Reinvention Lab mentorship and career cohort; no intake, size or dates shown.
+
+### Women in Payments — Canadian chapter
+- **Section:** National and multi-province
+- **Checked:** 2026-12-25
+- **Source:** https://womeninpayments.org/canada/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** "Canada 2027 Symposium – More details coming soon."
+
+### CryptoChicks
+- **Section:** National and multi-province
+- **Checked:** 2026-12-25
+- **Source:** https://cryptochicks.ca/ (official-site, verified_by: assistant; direct request returned 403, read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: partial
+```
+- **Note:** Page reader showed dates May 14, 2026 and January 15, 2026 without clear event titles, so they were not counted.
+
+### Women Shaping Data + AI, Canada (Databricks User Groups)
+- **Section:** National and multi-province
+- **Checked:** 2026-12-25
+- **Source:** https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/ (event-listing, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Calgary Edition"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "Listed as Free Edition"
+    basis: claimed
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-09-24
+      title: "Women Shaping Data + AI Calgary Edition"
+      url: https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/
+```
+
+### WomenHack
+- **Section:** National and multi-province
+- **Checked:** 2026-12-25
+- **Source:** https://womenhack.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Candidate profile and event attendance"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "Candidates attend free by invitation"
+    basis: claimed
+access:
+  join_route: invite-only
+  selective: not-stated
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: partial
+```
+- **Note:** Employer seats "from $495" are employer prices, not candidate prices. Listed events (Feb 16, Feb 23) show no year.
+
+### BrainSTEM Alliance
+- **Section:** National and multi-province
+- **Checked:** 2026-12-25
+- **Source:** https://brainstemalliance.com/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Programs for girls and youth in STEM.
+
+### Black Kids Code (Girls)
+- **Section:** National and multi-province
+- **Checked:** 2026-12-25
+- **Source:** https://blackkidscode.com/programs/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+price_tiers:
+  - name: "In-person workshops for girls aged 8-17"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "Cost: FREE"
+    basis: claimed
+offer_schedules:
+  - offer: "Monthly in-person workshops"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 3
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-12-12
+      title: "Creative Coding Lab"
+      url: https://blackkidscode.com/programs/
+    - date: 2026-11-21
+      title: "Python Unlocked"
+      url: https://blackkidscode.com/programs/
+    - date: 2026-10-24
+      title: "In-person workshop (title not captured)"
+      url: https://blackkidscode.com/programs/
+```
+
+### WiSPY (Women in Software & Python)
+- **Section:** National and multi-province
+- **Checked:** 2026-12-25
+- **Source:** https://www.womeninsoftware.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Events are linked on Luma; the Luma page was not opened this session.
+
+### WomenTech Network
+- **Section:** National and multi-province
+- **Checked:** 2026-12-25
+- **Source:** https://www.womentech.net/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: partial
+```
+- **Note:** Lists Professional, Founding and Executive memberships without prices on the homepage. Global Conference 2027 (May 18-21, 2027) is upcoming.

@@ -409,3 +409,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - Live-checked 36 official pages (robots.txt verified, one fetch per page; 32 succeeded, 4 returned HTTP 403/500).
 - Skipped 5 rows for terms/bot flags (`calgary.swe.org`, `paytechwomen.org`, `leanincanada.com`, `toronto.swe.org`, `ottawa.swe.org`) and 8 rows with no official URL (`unverified`).
 - **Stopped at:** end of **Ontario (CA-ON)** (last row: `Women Connect (Barrie), by Beyond Giving`). **Resume at:** **British Columbia (CA-BC)**, first row: `SCWIST (Society for Canadian Women in Science and Technology)`.
+
+## [2026-12-25] backfill | Candidate backfill continued: British Columbia and National and multi-province (48 rows)
+- `registry/candidate-details.md`: added all 32 rows in **British Columbia (CA-BC)** and all 16 rows in **National and multi-province**. Running total 97 of 711 candidate rows.
+- Skipped for terms/bot flags: 1 (`PayTech Women — Vancouver Chapter`). Skipped for no official URL: 7. Failed to load: 4 (`VanWIT`, `IEEE Victoria Section — Women in Engineering`, `BC Women's Business Network (BCWBN)`, `Canada Learning Code (Career Collective)`).
+- **Stopped at:** end of **National and multi-province** (last row: `WomenTech Network`). **Resume at:** **United States (US)**, first row.
