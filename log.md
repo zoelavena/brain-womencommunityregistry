@@ -394,3 +394,7 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-24] decision | One-time backfill of cost and value facts
 - Zoe approved one full backfill of existing records, once; timing pending her answer. `CLAUDE.md` rule and `decisions.md` updated.
+
+## [2026-12-25] schema | Applied Zoe's field-proposal decisions
+- `schema/SCHEMA.md` and `schema/vocabulary.md`: added `price_tiers`, `cost_terms`, `access`, `top_career_stage` (ladder `student < early-career < mid-career < senior < executive`), `events_12m` (with dated event links), `outcomes_claimed`, offer `schedule`, offer `program_structure` (renamed from `program_details`), and offer type `referrals-introductions`. Dropped `led_by_roles`.
+- Updated `field-proposals-2026-12-24.md`, `decisions.md`, and `CLAUDE.md`.

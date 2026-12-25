@@ -125,7 +125,7 @@ who_can_join:
   women-and-gender-diverse: "Open to women and non-binary or gender-diverse people"   # ? one value, or split them
   women-focused-open-to-all: "Centres women, but anyone can join"
 
-career_stage:
+career_stage:   # ladder for top_career_stage: student < early-career < mid-career < senior < executive (founder, career-changer and returner are not on the ladder)
   student: "In school or a bootcamp"
   early-career: "Roughly 0 to 5 years in"
   mid-career: "Roughly 5 to 12 years in"
@@ -188,6 +188,7 @@ offer_type:
   newsletter: "Regular newsletter"
   volunteering: "Ways to volunteer or lead"
   childcare-support: "Childcare at events or caregiver support"
+  referrals-introductions: "Introductions, referrals or warm connections to jobs, clients, investors or people"
 
 delivery:
   verified: "Exists and is accessible as described"
@@ -196,6 +197,87 @@ delivery:
   not-found: "Promised, but no trace of it"
   broken: "The link is dead or the page is empty"
   unchecked: "Not checked yet"
+```
+
+## Cost, access, schedule and outcomes
+
+```yaml
+price_kind:
+  dues-tier: "A dues level, e.g. base, premium, Platinum"
+  initiation-fee: "A one-time fee to join, on top of dues"
+  add-on: "An optional extra bought separately, e.g. a coaching plan"
+  event-ticket: "Price of a single event or ticket type"
+  program-fee: "Price of a course, cohort or program"
+
+fact_basis:
+  claimed: "Stated by the community; not checked beyond that"
+  observed: "Counted or seen on a public page, listing or recap"
+  unverified: "Could not be seen (behind a login or paywall, checkout-only)"
+
+refund_terms:
+  refundable: "Full refund within a stated window"
+  partial: "Partial refund, credit, or refund only in some cases"
+  non-refundable: "No refunds, as stated"
+  not-stated: "No refund or cancellation terms found on public pages"
+
+free_trial:
+  yes: "A free trial or free first event is offered, as stated"
+  no: "The community says there is no free trial"
+  not-stated: "Not mentioned on public pages"
+
+expensable:
+  stated: "The community says the cost can be expensed or claimed as professional development"
+  receipts-only: "Receipts or invoices are offered, with no statement about expensing"
+  not-stated: "Neither is mentioned on public pages"
+
+join_route:
+  open: "Anyone who fits can join right away"
+  application: "You apply and the community decides"
+  invite-only: "You join only by invitation or referral"
+  not-stated: "How you join is not stated"
+
+selectivity:
+  selective: "The community says it reviews or selects applicants"
+  not-selective: "An application exists, but anyone who applies is accepted"
+  not-applicable: "No application"
+  not-stated: "Not stated"
+
+waitlist_status:
+  open: "A waitlist is open now"
+  sometimes: "A waitlist is used when full, as stated"
+  none: "No waitlist, as stated or seen"
+  not-stated: "Not stated"
+
+frequency:
+  weekly: "About once a week"
+  biweekly: "About every two weeks"
+  monthly: "About once a month"
+  quarterly: "About every three months"
+  annual: "Once a year"
+  cohort-based: "Runs in intakes, not on a fixed rhythm"
+  on-demand: "Available any time, e.g. recordings or a library"
+  irregular: "Runs, but with no stated rhythm"
+  not-stated: "How often it runs is not stated"
+
+pairing_method:
+  staff-paired: "The community pairs people"
+  self-selected: "People choose their own mentor, coach or group"
+  group: "Runs as a group, no one-to-one pairing"
+  application-based: "Places are assigned after an application"
+  not-stated: "How people are paired is not stated"
+
+count_coverage:
+  complete: "Every dated event in the window was visible and counted"
+  partial: "Only some events were visible, e.g. public ones only; the count is a minimum"
+  not-visible: "Events are behind a login or not listed publicly"
+
+outcome_kind:
+  promotions: "Promotions or advancement"
+  placements: "Jobs or hires"
+  funding: "Funding, loans or investment raised"
+  skills-confidence: "Skills, confidence or leadership growth"
+  business-growth: "Revenue, clients or business results"
+  other: "Anything else; say what in the claim"
 ```
 
 ## Events

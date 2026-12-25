@@ -187,3 +187,13 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **What it changed:** Breadth first stays. On new first touches, Gigi records cost and value facts the community's own public pages show, in existing fields only (`price_notes`, `offers` claim vs delivered, `sources`, check dates). Existing records are not backfilled. The registry stays independent of GIGY and no schema fields are added; Gigi drafts field proposals for Zoe to review, and nothing in `schema/` changes unless she approves. One rule line added to `CLAUDE.md`.
 
 **Update (Zoe, 2026-12-24, 11:58 PM MT):** "Just for the future researchers you do, then only do a one full backfill of the additional fields that the existing ones today doesn't." "It's just a one backfill". Future first touches collect the cost and value facts; existing records get one full backfill, once, run as its own job outside the daily runs. Sites whose terms ban automated access are skipped (Zoe's hand checks). When it runs, now or after Zoe reviews `field-proposals-2026-12-24.md`, is waiting on her.
+
+## [2026-12-25] Field proposals reviewed: new cost, access, schedule, events and outcomes fields added
+
+**Decision (Zoe, 2026-12-25, 12:03–12:10 AM MT):** Reviewed `field-proposals-2026-12-24.md`:
+- **Approved:** `price_tiers`, `cost_terms`, `schedule` on offers ("how often things run"), `events_12m` (12 months: "long but good"; record each dated event with its link), `outcomes_claimed` (always labelled as the community's own claim), `access`, `top_career_stage`, and the new offer type `referrals-introductions`.
+- **Renamed:** `program_details` becomes `program_structure` ("call it differently so it is distinguishable"), covering intake dates, cohort size, pairing and meeting frequency from the program's own pages.
+- **Dropped:** `led_by_roles`; dated event links in `events_12m` are enough so readers can open those pages themselves.
+- **`top_career_stage` ranking:** ladder runs `student < early-career < mid-career < senior < executive`. `founder`, `career-changer` and `returner` are not on the ladder and do not count toward the top stage. Fill only from what the community states, or from its most senior stated audience.
+
+**What it changed:** Added the approved fields and vocabularies to `schema/SCHEMA.md` and `schema/vocabulary.md`, marked each proposal's status in `field-proposals-2026-12-24.md`, and updated `CLAUDE.md` so new first touches fill these fields when public pages show them. One-time backfill of filed records and candidates runs next, skipping sites whose terms ban automated access.

@@ -33,6 +33,7 @@ Categorical values come from [[vocabulary]]. Add a value there before using it i
 | `enum` | one value from a vocabulary | text with a check constraint (or lookup table) |
 | `wikilink` | `"[[file-name]]"`, Obsidian only | dropped at migration (the `ref` beside it is the real key) |
 | `list<enum>` / `list<string>` / `list<url>` | several values | array column, or a join table |
+| `object` | grouped optional sub-fields on one record | prefixed columns (e.g. `access_join_route`) or a 1:1 child table |
 | `list<object>` | rows of a child table | child table with `<parent>_id` and `position` |
 
 Field options: `required: true`, `required_unless: "field=value"`, `min` (list length), `max_words`, `future_ok` (dates that may be in the future), `const` (fixed value).
@@ -87,13 +88,17 @@ community:
   currency: {type: enum, vocab: currency}
   price_period: {type: enum, vocab: price_period}
   price_notes: {type: string, desc: "Tiers, student rates, scholarships for the fee, as stated by the community"}
+  price_tiers: {type: list<object>, object: price_tier, desc: "Structured list of published prices: tiers, initiation fees, add-ons, tickets. Child table community_price_tiers."}
+  cost_terms: {type: object, object: cost_terms, desc: "Refund and cancellation terms, free trial, and whether it says it can be expensed"}
 
   # Who it's for
   who_can_join: {type: enum, vocab: who_can_join, required: true}
   career_stages: {type: list<enum>, vocab: career_stage, desc: "Leave empty if it's for every stage"}
+  top_career_stage: {type: enum, vocab: career_stage, desc: "Highest stage on the ladder (student < early-career < mid-career < senior < executive) stated by the community; founder, career-changer and returner are not on the ladder"}
   audience_focus: {type: list<enum>, vocab: audience_focus, desc: "Only when the community itself says it centres this group"}
   sectors: {type: list<enum>, vocab: sector, required: true, min: 1}
   focus_areas: {type: list<enum>, vocab: focus_area, required: true, min: 1}
+  access: {type: object, object: access, desc: "How you join (open, application, invite-only), selectivity, capacity, waitlist, and time to first event"}
 
   # Size and reach, as the community claims it
   members_claimed: {type: integer, desc: "Member count the community claims. A claim, not a fact: back it with a source."}
@@ -108,6 +113,8 @@ community:
 
   # What you get: promised vs delivered
   offers: {type: list<object>, object: offer, desc: "One row per thing they promise. Child table community_offers."}
+  events_12m: {type: object, object: events_12m, desc: "Count of dated events found in the last 12 months, with each dated event and its link"}
+  outcomes_claimed: {type: list<object>, object: outcome_claim, desc: "Results the community publishes about itself. Always a claim, never testimonials. Child table community_outcomes."}
 
   # Freshness
   status: {type: enum, vocab: status, required: true}
@@ -192,6 +199,8 @@ offer:
   verified_by: {type: enum, vocab: verified_by, required_unless: "delivered=unchecked"}
   evidence: {type: url, desc: "What shows it exists (or doesn't): the board, the program page, a recap"}
   note: {type: string, desc: "What was found, in plain words, e.g. '3 postings, newest from 2024'"}
+  schedule: {type: object, object: offer_schedule, desc: "How often this offer runs and how long a session lasts"}
+  program_structure: {type: object, object: program_structure, desc: "How a structured program runs: intake, cohort size, pairing, meeting frequency"}
 ```
 
 ### source (community_sources, event_sources)
@@ -205,4 +214,100 @@ source:
   accessed: {type: date, required: true}
   supports: {type: list<field>, desc: "The field names this source backs up, e.g. [founded, members_claimed]"}
   verified_by: {type: enum, vocab: verified_by, required: true, desc: "curator: Zoe checked it herself. assistant: Claude read the live page. none: taken as stated."}
+```
+
+### price_tier (community_price_tiers)
+
+One row per price the community publishes: dues tier, initiation fee, add-on, event ticket or program fee.
+
+```yaml
+price_tier:
+  name: {type: string, required: true, desc: "Tier or fee name as the community states it"}
+  kind: {type: enum, vocab: price_kind, required: true}
+  amount: {type: number, required: true}
+  currency: {type: enum, vocab: currency, required: true}
+  period: {type: enum, vocab: price_period, required: true}
+  includes: {type: string, desc: "What this tier adds, in a few words"}
+  basis: {type: enum, vocab: fact_basis, required: true}
+```
+
+### cost_terms
+
+Refund and cancellation terms, free trial, and whether the community says the cost can be expensed.
+
+```yaml
+cost_terms:
+  refund: {type: enum, vocab: refund_terms}
+  refund_note: {type: string, desc: "Refund or cancellation terms in a few words"}
+  free_trial: {type: enum, vocab: free_trial}
+  expensable: {type: enum, vocab: expensable}
+```
+
+### access
+
+How you get in, whether joining is selective, capacity, waitlist, and stated time to first event or pairing.
+
+```yaml
+access:
+  join_route: {type: enum, vocab: join_route}
+  selective: {type: enum, vocab: selectivity}
+  asks_for: {type: string, desc: "What an application asks for"}
+  capacity: {type: integer, desc: "Stated cap on places"}
+  waitlist: {type: enum, vocab: waitlist_status}
+  time_to_first: {type: string, desc: "Stated time from joining to first event, pairing or program"}
+```
+
+### offer_schedule
+
+How often an offer runs and how long a session lasts.
+
+```yaml
+offer_schedule:
+  frequency: {type: enum, vocab: frequency}
+  session_length: {type: string, desc: "Stated session length, e.g. '90 minutes', 'half day'"}
+```
+
+### program_structure
+
+How a structured program runs, from the program's own public pages.
+
+```yaml
+program_structure:
+  intake: {type: string, desc: "Intake dates or windows, as stated"}
+  cohort_size: {type: integer, desc: "Stated cohort size"}
+  pairing: {type: enum, vocab: pairing_method}
+  meeting_frequency: {type: enum, vocab: frequency}
+```
+
+### events_12m (child table community_events_12m)
+
+Dated events found in the last 12 months, kept separate from claims. Each event includes its date and link.
+
+```yaml
+events_12m:
+  count: {type: integer, required: true, desc: "Dated events found in the last 12 months"}
+  as_of: {type: date, required: true, desc: "When the count was made"}
+  coverage: {type: enum, vocab: count_coverage, required: true}
+  with_recap: {type: integer, desc: "How many of those have a recap, recording or photos"}
+  events: {type: list<object>, object: dated_event, desc: "Each dated event found in the last 12 months, with its link"}
+```
+
+```yaml
+dated_event:
+  date: {type: date, required: true}
+  title: {type: string, required: true}
+  url: {type: url, required: true}
+  recap_url: {type: url, desc: "Recap post, photos or recording, when found"}
+```
+
+### outcome_claim (community_outcomes)
+
+Results the community publishes about itself. Always a claim, never individual testimonials.
+
+```yaml
+outcome_claim:
+  claim: {type: string, required: true, desc: "The community's own words or a short paraphrase"}
+  kind: {type: enum, vocab: outcome_kind, required: true}
+  as_of: {type: date, required: true, desc: "When the claim was published or read"}
+  claimed_at: {type: url, required: true}
 ```
