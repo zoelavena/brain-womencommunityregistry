@@ -38,9 +38,9 @@ offers:
     checked: 2026-12-06
     verified_by: assistant
     note: "Described as free on the official pages. The platform itself was not opened."
-status: unverified
-last_verified: 2026-12-06
-last_verified_by: assistant
+status: active
+last_verified: 2026-12-24
+last_verified_by: curator
 added: 2026-12-06
 found_via: web-search
 found_via_note: Found during the 2026-12-06 three-province sweep; official pages were opened through a page reader after a bot challenge on direct requests, then filed after Zoe's community-identity decision the same day
@@ -60,6 +60,11 @@ sources:
     accessed: 2026-12-06
     supports: [regions, cities, offers, cost_model, price_notes]
     verified_by: assistant
+  - url: https://www.leanincanada.com/toronto/
+    kind: other
+    accessed: 2026-12-24
+    supports: [status, last_verified, last_verified_by]
+    verified_by: curator
 ---
 
 # Lean In Toronto
@@ -77,6 +82,23 @@ Circles are small peer groups. The Join a Circle page says they run through Lean
 The Upcoming Events page, and the Toronto page, listed a next Toronto event: "Beyond the Hustle," 9 December 2026, 6:30–8:30pm ET, in person in Toronto. I haven't filed an event record for it, so the community status stays unverified until that kind of activity is logged.
 
 Direct requests to the site hit a bot check. The three official pages above were opened through a page reader on 2026-12-06.
+
+## Hand check by Zoe (2026-12-24)
+
+Zoe hand-checked this record in her review sheet (row 9, marked green as finished). Her "Hand-checked by and date" cell (Q9) is blank, so the check is dated 2026-12-24, the date in her status cell. Her verdict (R9): "Good". Read as her say-so that the record is fine as filed; nothing was moved or removed. Gigi did not open the Lean In Canada site for this sync; everything below comes from her sheet row and her cell notes.
+
+- **Status:** `unverified` to `active`, per Zoe's standing rule that a community she hand-checks and that is running is `active`. Her status cell (C9) reads "active (2026-12-24)". Her C9 note lists Toronto events dated March 6, June 9, August 11 and December 9, 2026 (https://www.leanincanada.com/all-past-events/), and says the Toronto page shows no upcoming events at the moment. Previous status: `unverified` (filed 2026-12-06). Previous check: `last_verified: 2026-12-06`, `last_verified_by: assistant`. Now `last_verified: 2026-12-24`, `last_verified_by: curator`.
+- **Website and join link:** Zoe recorded https://www.leanincanada.com/toronto/, "Join the network: https://www.leanincanada.com/join-our-networks/" and "Join a Circle: https://www.leanincanada.com/join-a-circle/". The record's `join_url` is https://www.leanincanada.com/join-a-circle/, filed 2026-12-06. Not changed.
+- **Who can join:** Zoe recorded "Women-focused, not women only." and Circles: "tailored for women but are beneficial to anyone". Her D9 note adds that the sign-up form's gender options include Man and Non-binary (https://www.leanincanada.com/join-our-networks/), and the March 2026 event invited "women and allies". `who_can_join: women-only` (filed 2026-12-06) is unchanged; see the question for Zoe.
+- **Career stage:** Zoe recorded All stages: "women at every stage of their working lives" (her E9 note: https://www.leanincanada.com/event/toronto-beyond-the-hustle/). `career_stages: []` is unchanged; the schema says to leave it empty if the community is for every stage.
+- **Focus:** Zoe recorded "Women's leadership and career growth", helping women "navigate bias, build confidence, and strengthen leadership", and workplace gender equity, to "close the gender leadership gap". Industry: "Industry-agnostic (registry category)". `sectors: [tech]` and `focus_areas: [tech-leadership]` are unchanged; see the question for Zoe.
+- **Regions and cities:** Zoe recorded "Toronto, part of a national network" (her G9 note: https://www.leanincanada.com/toronto/). `regions: [CA-ON]`, `cities: [Toronto]` and `reach: local` are unchanged.
+- **Format:** Zoe recorded Hybrid: Circles are "in-person or virtual". Her H9 note: August 11, 2026 was on Zoom; June 9 and December 9, 2026 were at Toronto venues. Matches `format: hybrid`.
+- **Cost:** Zoe recorded "Free memberships", Circles "Offered at no cost", and event ticket prices not stated. Matches `cost_model: free`.
+- **Membership:** Zoe recorded "Free sign-up by form. No application or approval step stated on the pages checked."
+- **Offers:** Zoe recorded Circles, "small groups that meet regularly" (8 to 12 women recommended); speaker events and panels, such as an AI panel on Zoom (August 11, 2026) and a talk on ambition (December 9, 2026); networking evenings, such as Connect & Grow Stronger Together (June 9, 2026); an International Women's Day celebration (March 6, 2026); a free monthly newsletter; and free guides for starting and running your own Circle. The Circles and events match offers already filed. The newsletter and the Circle guides are not separate offers yet; see the question for Zoe.
+- **Terms:** Zoe's N9 note says the terms (updated March 24, 2026) bar reproducing or distributing site content "without express written permission", do not mention robots, scrapers or automated access, and robots.txt allows the pages used (https://www.leanincanada.com/legal).
+- The source row dated 2026-12-24 with `kind: other` and `verified_by: curator` is this hand check by Zoe in her review sheet.
 
 ## Promised vs delivered
 
@@ -123,4 +145,5 @@ FLATTEN sources AS s
 - `org_type` is `chapter`. A Lean In Canada parent record does not exist yet, so `parent_id` is unset.
 - `cost_model` is `free` from the Lean In Connect membership wording. Ticket prices for events were not stated.
 - Status is `unverified` because no event record has been logged, even though an upcoming Toronto event on 2026-12-09 was listed on the official pages.
+- Update 2026-12-24: status is now `active` after Zoe's hand check, per her standing rule (see [[decisions]]). Previous status `unverified` is kept in the hand-check section.
 - Team names on the Toronto page were excluded, on purpose.

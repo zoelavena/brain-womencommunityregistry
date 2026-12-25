@@ -363,3 +363,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `schema/vocabulary.md`: added `AU`, `GB` and `NZ` region codes, per Zoe ("Add the codes"). No other schema change.
 - `registry/communities/com-0007-coralus.md`: `regions` [CA, US] to [CA, US, GB, NZ, AU], sourced to her G8 hand check and the sources in her G8 note. Previous value kept. "Still checking" regions item resolved.
 - `decisions.md`: decision recorded as Zoe's.
+
+## [2026-12-24] sync | Zoe's hand check of sheet row 9 (Lean In Toronto)
+- `registry/communities/com-0008-lean-in-toronto.md`: Zoe's hand check (sheet row 9, verdict "Good"; Q9 blank, dated 2026-12-24) recorded in a new dated section. Status `unverified` to `active`; `last_verified` 2026-12-06 to 2026-12-24; `last_verified_by` assistant to curator. Previous values kept. Source row added. No other field changed; differences in her row (join link, who can join, focus, offers) left for Zoe. `schema/` unchanged. No site opened.

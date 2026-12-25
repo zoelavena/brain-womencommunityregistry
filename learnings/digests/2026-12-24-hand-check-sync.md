@@ -62,3 +62,9 @@ Zoe answered the questions above. Applied to the two records; no website of Mond
 - K8: three offers added.
 
 - Region codes: Zoe said "Add the codes". `AU`, `GB` and `NZ` added to schema/vocabulary.md. Coralus `regions` is now [CA, US, GB, NZ, AU]; previous [CA, US] kept.
+
+### Sheet row 9: Lean In Toronto (2026-12-24)
+
+- com-0008 Lean In Toronto, verdict "Good". Q9 blank; dated 2026-12-24. Her status cell already reads "active (2026-12-24)".
+- Status `unverified` to `active`, `last_verified: 2026-12-24`, `last_verified_by: curator`. Previous values kept.
+- Her row matches career stage (all stages, empty list), regions and cities, format and cost. Left for Zoe: join link (B9) lists both the network sign-up and Join a Circle; who can join (D9) "Women-focused, not women only"; focus (F9) women's leadership, industry-agnostic; offers (K9) adds a newsletter and Circle guides.
