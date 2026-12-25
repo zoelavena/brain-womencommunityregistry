@@ -8,7 +8,7 @@ org_type: professional-association
 regions: [CA-ON, CA-BC]
 cities: [Toronto, Vancouver]
 reach: national
-format: hybrid
+format:
 cost_model: unverified
 price_notes: "No membership fee was stated on the official pages opened on 2026-12-06. Cost model is unverified, not free."
 who_can_join: women-only
@@ -45,7 +45,7 @@ offers:
     claimed_at: https://www.womeninsoftware.ca/
     delivered: unchecked
     note: "The official homepage links to a newsletter signup. Whether issues go out was not checked."
-status: unverified
+status: active
 last_verified: 2026-12-24
 last_verified_by: curator
 added: 2026-12-06
@@ -67,6 +67,26 @@ sources:
     accessed: 2026-12-24
     supports: [who_can_join, cities, join_url, offers, status, last_verified, last_verified_by]
     verified_by: curator
+  - url: https://luma.com/user/usr-Uw8WrKq6dyxKWkW
+    kind: event-listing
+    accessed: 2026-12-24
+    supports: [format]
+    verified_by: assistant
+  - url: https://luma.com/ep2vq98k
+    kind: event-listing
+    accessed: 2026-12-24
+    supports: [format]
+    verified_by: assistant
+  - url: https://luma.com/user/usr-cGQDrkrCpPYw9DU
+    kind: event-listing
+    accessed: 2026-12-24
+    supports: [format]
+    verified_by: assistant
+  - url: https://www.womeninsoftware.ca/Codeofconduct.html
+    kind: official-site
+    accessed: 2026-12-24
+    supports: [who_can_join]
+    verified_by: assistant
 ---
 
 # WiSCA
@@ -99,6 +119,15 @@ Zoe hand-checked this record in her review sheet (row 7, marked green as finishe
 - **Sources Zoe listed as opened 2026-12-24:** https://www.womeninsoftware.ca/, https://www.womeninsoftware.ca/Codeofconduct.html, https://github.com/gravitytrope/wwcode-legacygroups, the Toronto Luma page https://luma.com/user/usr-Uw8WrKq6dyxKWkW and the Vancouver Luma page https://luma.com/user/usr-cGQDrkrCpPYw9DU. Her notes: "No terms of service link found on the site and no robots.txt file (404), checked 2026-12-24. Social and Slack pages not opened."
 - **Career stage:** Zoe recorded that the career stage is not stated, and a skill level of "a beginner looking to improve your skills or an advanced coder".
 - The source row dated 2026-12-24 with `kind: other` and `verified_by: curator` is this hand check by Zoe in her review sheet.
+
+## Follow-up from Zoe's answers (2026-12-24)
+
+After the hand-check sync, Zoe answered the open questions about this record. Her answers are applied below. Earlier values stay visible.
+
+- **Status:** `unverified` to `active`, with `last_verified: 2026-12-24` and `last_verified_by: curator`. Zoe first suggested a separate status, "active-manual", then said it is essentially "active" and asked whether there is a better way to note that she checked it by hand and it is now active. It is filed as `active`, and her hand check is shown by `last_verified_by: curator` ("Zoe checked it herself"). Previous status: `unverified` (filed 2026-12-06, kept at the hand-check sync earlier on 2026-12-24). See [[decisions]].
+- **Who can join:** Zoe said to keep it, verbatim from their website, "maybe worded a little better if we can". `who_can_join: women-only` is unchanged. Who is welcome, in their own words: WiSCA describes itself as "dedicated to women in software development and programming in Canada", and its Code of Conduct says "Our events are intended to inspire women to excel in technology careers, and anyone who is there for this purpose is welcome." So the group centres women in software, and its events are open to anyone who comes to support that purpose, whatever their gender. Sources: https://www.womeninsoftware.ca/ and https://www.womeninsoftware.ca/Codeofconduct.html, read 2026-12-24.
+- **Format:** Zoe said "clear it, it's unknown". `format` is now blank. Previous value: `hybrid` (filed 2026-12-06, inferred from the mix of Slack and events). The schema marks `format` as required, so the blank is flagged for Zoe below.
+- **Past events, as evidence only (format not set from this):** checked 2026-12-24 on public Luma pages, which Zoe's notes list as opened, and on the official site. The Toronto Luma profile (https://luma.com/user/usr-Uw8WrKq6dyxKWkW) shows 1 hosted event: "Women in Software Computing: Summer Kick-Off Social", Thursday, June 27, 2024, 5:30 PM Toronto time, listed as in person (offline) in Toronto, a potluck-style picnic social at High Park (https://luma.com/ep2vq98k). It shows no upcoming events. The Vancouver Luma profile (https://luma.com/user/usr-cGQDrkrCpPYw9DU) shows 0 hosted events, past or upcoming. The official homepage (https://www.womeninsoftware.ca/, robots.txt 404) still says "We are currently coordinating with legacy volunteers on event ideas." So the only past event found was in person in Toronto, in June 2024. No online WiSCA event was found. Slack communities exist for both cities, but they are chat spaces, not events.
 
 ## Promised vs delivered
 
@@ -145,3 +174,6 @@ FLATTEN sources AS s
 - `org_type: professional-association` is the closest existing value. The official pages describe a volunteer group and do not state a legal form. A `volunteer-group` (or similar) value would fit better; legal form is unverified.
 - Membership cost, if any. Filed as `cost_model: unverified`.
 - `curator_relationship` is unset. Zoe should fill it in if she has a tie to WiSCA.
+- Update 2026-12-24: status is now `active` after Zoe's hand check, per her status rule (see [[decisions]]). Previous status `unverified` is kept in the follow-up section. The only dated public event found is from June 27, 2024, which is outside the vocabulary's 6-month window for `active`.
+- `format` is blank at Zoe's direction ("clear it, it's unknown"), but the schema marks `format` as required. Zoe may want an "unknown" format value in the vocabulary; none was added.
+- Format evidence from past events is in the follow-up section: one in-person Toronto social on June 27, 2024. Format stays blank until Zoe decides.

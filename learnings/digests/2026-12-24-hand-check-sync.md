@@ -22,3 +22,20 @@ Zoe hand-checked rows in her review sheet of the registry and marked the finishe
 5. WiSCA: events welcome "anyone who is there for this purpose". Should who can join change from women-only?
 6. WiSCA: format is hybrid, but she recorded format as not stated. Keep hybrid?
 7. Both: she kept status unverified. Should a hand check with no dated recent event stay unverified, or become active?
+
+## Addendum: Zoe's answers to the follow-up questions (2026-12-24)
+
+Zoe answered the questions above. Applied to the two records; no website of Monday Girl's was opened (its terms ban automated access).
+
+- **Status:** both records moved from `unverified` to `active`, with `last_verified: 2026-12-24` and `last_verified_by: curator`. Zoe first suggested "active-manual" as a specific status, then said it is essentially "active" and asked for a better way to note her manual check. Filed as `active` plus `curator`. Recorded in decisions.md. No vocabulary value added.
+- **Monday Girl:** `job-board` offer added ("the job board is an offer"). Montreal, Ottawa and Halifax added to `cities`; `CA-QC` and `CA-NS` added to `regions`. `career_stages: [early-career, mid-career, senior, executive, founder]` filed. Platinum membership described in `price_notes` from search-result snippets of Monday Girl's own Platinum pages: a vetted tier for founders, C-suite executives and senior operators, $2,999 CAD per year, beside Monday Girl Core for early to mid-stage women.
+- **WiSCA:** `who_can_join: women-only` kept; a note quotes the Code of Conduct: "Our events are intended to inspire women to excel in technology careers, and anyone who is there for this purpose is welcome." `format` cleared (was `hybrid`). Past events checked on Luma: one hosted event, "Women in Software Computing: Summer Kick-Off Social", June 27, 2024, in person at High Park, Toronto (https://luma.com/ep2vq98k); Vancouver Luma profile shows no events. Format not set from this.
+- `registry/registry.md`: WiSCA index line updated from unverified to active, previous value noted.
+
+### Still open
+
+1. Status: does Zoe want a separate `active-manual` value in the vocabulary? Not added.
+2. WiSCA `format` is blank, but the schema marks `format` as required. Add an "unknown" value?
+3. Monday Girl: should `founder` stay in `career_stages`?
+4. Monday Girl: the schema describes `cities` as cities with chapters or regular in-person activity; Montreal, Ottawa and Halifax were listed by Zoe as where members are from.
+5. WiSCA: the only dated public event found is June 27, 2024, outside the 6-month window; it is `active` on Zoe's hand check.

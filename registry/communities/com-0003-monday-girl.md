@@ -5,16 +5,17 @@ name: Monday Girl
 aliases: []
 url: https://joinmondaygirl.com/
 org_type: for-profit
-regions: [CA-ON, CA-BC, CA-AB, US]
-cities: [Toronto, Vancouver, Calgary, "New York City", "San Francisco", Chicago]
+regions: [CA-ON, CA-BC, CA-AB, CA-QC, CA-NS, US]
+cities: [Toronto, Vancouver, Calgary, "New York City", "San Francisco", Chicago, Montreal, Ottawa, Halifax]
 reach: international
 format: hybrid
 cost_model: membership
 price: 21
 currency: USD
 price_period: month
-price_notes: "Official homepage, opened by hand on 2026-12-06: USD $21/month, billed annually. A $250 USD coaching plan, billed annually, and a $50 one-time initiation fee were also listed. Membership is by application."
+price_notes: "Official homepage, opened by hand on 2026-12-06: USD $21/month, billed annually. A $250 USD coaching plan, billed annually, and a $50 one-time initiation fee were also listed. Membership is by application. Update 2026-12-24: search-result snippets of Monday Girl's own Platinum pages (not opened, because its terms ban automated access) describe a second tier, Monday Girl Platinum, at $2,999 CAD per year or $862.25 CAD per quarter, for founders, C-suite executives and senior operators; the same snippets call the other tier Monday Girl Core, for early to mid-stage women building toward senior leadership. Sources: https://joinmondaygirl.com/platinum-faq and https://joinmondaygirl.com/platinum. Snippets only, not confirmed on the live pages."
 who_can_join: women-and-gender-diverse
+career_stages: [early-career, mid-career, senior, executive, founder]
 sectors: [tech]
 focus_areas: [tech-leadership]
 join_url: https://joinmondaygirl.com/
@@ -68,7 +69,14 @@ offers:
     checked: 2026-12-06
     verified_by: assistant
     note: "Claimed on the official homepage. No public summit page was opened."
-status: unverified
+  - type: job-board
+    claim: A job board, listed as a menu link labelled "JOB BOARD"
+    claimed_at: https://joinmondaygirl.com/
+    delivered: members-only
+    checked: 2026-12-24
+    verified_by: curator
+    note: "Added 2026-12-24 at Zoe's direction ('the job board is an offer'), from the 'JOB BOARD' menu link she recorded in her hand check. The job board's own URL was not recorded, and its postings were not checked. Delivered is filed as members-only to match the other offers, which sit behind membership; whether the board is public was not checked."
+status: active
 last_verified: 2026-12-24
 last_verified_by: curator
 added: 2026-12-06
@@ -90,6 +98,16 @@ sources:
     accessed: 2026-12-24
     supports: [who_can_join, format, price_notes, offers, status, last_verified, last_verified_by]
     verified_by: curator
+  - url: https://joinmondaygirl.com/platinum-faq
+    kind: official-site
+    accessed: 2026-12-24
+    supports: [price_notes, career_stages, offers]
+    verified_by: none
+  - url: https://joinmondaygirl.com/platinum
+    kind: official-site
+    accessed: 2026-12-24
+    supports: [price_notes, career_stages]
+    verified_by: none
 ---
 
 # Monday Girl
@@ -125,6 +143,16 @@ Zoe hand-checked this record in her review sheet (row 4, marked green as finishe
 - **Regions and cities:** Zoe recorded flagship cities "Toronto, NYC, San Francisco, Vancouver, Chicago, and Calgary", which matches `cities`. She also recorded where members are from: "NYC, Toronto, SF, Vancouver, Montreal, Calgary, Ottawa, Chicago, and Halifax". Montreal, Ottawa and Halifax are not added to `cities`, because she listed them as where members are from, not as flagship cities.
 - **Gaps:** Zoe recorded that gaps are not listed on the page, and kept the registry categories peers, practice, sponsorship, navigation.
 - The source row dated 2026-12-24 with `kind: other` and `verified_by: curator` is this hand check by Zoe in her review sheet. Gigi did not open the Monday Girl site for it.
+
+## Follow-up from Zoe's answers (2026-12-24)
+
+After the hand-check sync, Zoe answered the open questions about this record. Her answers are applied below. Earlier values stay visible.
+
+- **Status:** `unverified` to `active`, with `last_verified: 2026-12-24` and `last_verified_by: curator`. Zoe first suggested a separate status, "active-manual", then said it is essentially "active" and asked whether there is a better way to note that she checked it by hand and it is now active. It is filed as `active`, and her hand check is shown by `last_verified_by: curator` ("Zoe checked it herself"). Previous status: `unverified` (filed 2026-12-06, kept at the hand-check sync earlier on 2026-12-24). See [[decisions]].
+- **Job board:** Zoe said "the job board is an offer". A `job-board` offer was added, from the "JOB BOARD" menu link she recorded, with `checked: 2026-12-24` and `verified_by: curator`.
+- **Cities:** Zoe said to include Montreal, Ottawa and Halifax: "that's what is from their website verbatim". Added to `cities`. Previous `cities` (2026-12-06): Toronto, Vancouver, Calgary, New York City, San Francisco, Chicago. `regions` gained `CA-QC` (Montreal) and `CA-NS` (Halifax), both existing vocabulary codes; Ottawa is in Ontario, already `CA-ON`. Previous `regions`: CA-ON, CA-BC, CA-AB, US. Note: the schema describes `cities` as "Cities with chapters or regular in-person activity", and Zoe's hand check listed these three under where members are from, while the flagship cities she recorded are Toronto, NYC, San Francisco, Vancouver, Chicago and Calgary.
+- **Career stages:** Zoe said "whatever we call from junior to exec" and pointed to the recent "Platinum membership". Filed `career_stages: [early-career, mid-career, senior, executive, founder]`. Previously unset. "Junior" is read as `early-career`, the closest vocabulary value. `founder` is included because the Platinum snippets name founders, and her hand check recorded "building something of your own".
+- **Platinum membership:** Monday Girl's site was not opened, because its terms ban automated access. Search-result snippets of its own Platinum pages say: "Monday Girl Platinum is a private, vetted membership for founders, C-suite executives, and senior operators who want a high-trust peer circle, not another networking group." The core of Platinum is "quarterly dinners, monthly strategy sessions, an annual retreat, a private group chat, and a growing portfolio of member perks." The snippets also say "Monday Girl also runs Monday Girl Core, a membership designed for early to mid-stage women who are building toward senior leadership." Price in the snippets: "$2,999 CAD per year", or "$862.25 CAD per quarter ($3,449 CAD per year)"; "Programming is Toronto-based, with our New York chapter launching in spring." The Platinum waitlist snippet says "Access by invitation only" and "25 spots only · January 2027", and names "founders generating $1M+ in annual revenue and VP+ leaders with 10+ years of experience." Criteria snippets list founders or CEOs with $1M+ revenue or venture backing, C-suite, Partner, Chief of Staff or board members at organizations with 500+ employees, and VP, SVP, EVP, GM or heads of function with 10+ years of senior experience. Sources: https://joinmondaygirl.com/platinum-faq, https://joinmondaygirl.com/platinum, https://joinmondaygirl.com/platinum-criteria. These are search snippets, not live-page reads, so `verified_by: none` on those source rows. No news article found mentioned Platinum. Platinum is recorded in `price_notes`; it was not added as a separate offer.
 
 ## Promised vs delivered
 
@@ -172,3 +200,7 @@ FLATTEN sources AS s
 - `org_type` is `for-profit` because the terms name Monday Girl Ltd. Whether it is instead a social enterprise was not stated.
 - Year founded, a public events calendar, and whether the $21/month plan includes coaching were not on the two pages opened.
 - Status is `unverified` because no dated event from the last six months was checked. A live membership offer was on the homepage on 2026-12-06; Zoe can move this to `active` if that is enough, or after a dated event is confirmed by hand.
+- Update 2026-12-24: status is now `active` after Zoe's hand check, per her status rule (see [[decisions]]). Previous status `unverified` is kept above.
+- Platinum membership details come from search-result snippets only, because Monday Girl's terms ban automated access and its pages were not opened. A hand check by Zoe could confirm the Platinum price, criteria and launch timing on the live pages.
+- Whether `founder` belongs in `career_stages` is Zoe's call; it was added because the Platinum snippets name founders.
+- Whether the job board is public or members-only was not checked.
