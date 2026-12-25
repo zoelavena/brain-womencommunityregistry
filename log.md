@@ -419,3 +419,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `registry/candidate-details.md`: added the first 50 rows of **United States (US)** (`NYC Fintech Women` through `Third Street Community Center — STEM for Latina Girls Initiative`). Running total 147 of 711 candidate rows.
 - Skipped for robots.txt disallow: 1 (`Women's Networking Alliance (WNA)`). Skipped for no official URL: 15. Failed to load: 3 (`Latinas in Tech — New York City chapter`, `Women.NYC`, `WiCyS Silicon Valley Affiliate`).
 - **Stopped at:** **United States (US)**, last row: `Third Street Community Center — STEM for Latina Girls Initiative`. **Resume at:** **United States (US)**, next row: `Women Tech Council (WTC)`.
+
+## [2026-12-25] backfill | Candidate backfill continued: United States (US), rows 51-100
+- `registry/candidate-details.md`: added US rows 51-100 (`Women Tech Council (WTC)` through `Latinas in Tech — Seattle chapter (LiT Seattle)`). Running total 197 of 711 candidate rows.
+- This batch: skipped for no official URL: 15. Failed to load: 7 (`Latinas in Tech — Utah chapter (LiT UT)`, `Society of Women Engineers — Greater Salt Lake (GSL SWE)`, both Point Chamber rows, `Silicon Slopes Women in Leadership`, `Utah Women's Networking Group (UTWNG)`, `Tooele Chamber — Women in Business`). No terms skips.
+- **Stopped at:** **United States (US)**, last row: `Latinas in Tech — Seattle chapter (LiT Seattle)`. **Resume at:** **United States (US)**, next row: `Women in Data Science Puget Sound (WiDS Puget Sound)`. After the US section: Campus (tertiary), then Closed or dormant.

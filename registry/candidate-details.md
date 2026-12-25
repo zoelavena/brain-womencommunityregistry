@@ -1880,3 +1880,499 @@ events_12m:
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women Tech Council (WTC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.womentechcouncil.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage lists programs including Girls in Tech Day and a Tech Innovator Series; no prices or dated events shown.
+
+### SheTech Explorer (Women Tech Council)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.shetechexplorer.com/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Hands-on tech conference for high school girls; no date shown.
+
+### Women's Business Center of Utah (WBCUtah)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.wbcutah.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage describes live in-person and virtual workshops. The '$0' figures on the page are impact counters (combined sales, funding accessed), not prices.
+
+### Code Adventure
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.codeadventure.net/ (official-site, verified_by: assistant; HTTP 404 status, page content returned)
+```yaml
+top_career_stage: student
+price_tiers:
+  - name: "June Camp 2026"
+    kind: program-fee
+    amount: 0
+    period: one-time
+    includes: "'Register — It's Free'; free summer coding camp for girls ages 13-18"
+    basis: claimed
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-06-24
+      title: "June Camp 2026 (June 24-26, 2026, 9am-3pm)"
+      url: https://www.codeadventure.net/
+```
+
+### Latinas in Tech — Utah chapter (LiT UT)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (page body held almost no text, by direct request and page reader). No fields filled.
+
+### WiCyS Utah Affiliate
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.wicysutah.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly newsletter"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Utah Valley Chamber — Women's Business Network (WBN)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://thechamber.org/initiatives/womens-business-network/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Describes leadership events, workshops and members-only events; no prices or dated events shown.
+
+### Ogden-Weber Chamber — Women in Business Committee
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.ogdenweberchamber.com/committees/wib/women-in-business-luncheons/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: partial
+```
+- **Note:** Shows a 2027 lunch schedule (January 26 onward), upcoming and outside the 12-month window.
+
+### Women Who Go Utah
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Business in the City
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Utah County Women in Business (American Fork Chamber)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.americanforkchamber.org/women-in-business (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Cache Valley Women's Networking Group
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Society of Women Engineers — Greater Salt Lake (GSL SWE)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (connection failed from the box; page reader said the site dropped the connection). No fields filled.
+
+### Wasatch Women's Business Alliance (WWBA)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://thewwba.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: partial
+```
+- **Note:** Latest dated meeting shown is March 6, 2025, before the 12-month window.
+
+### Davis Chamber — Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://davischamberofcommerce.com/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chamber homepage; no Women in Business prices or dated events captured.
+
+### The Point Chamber — North Utah County Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (robots.txt returned 403; page reader returned 404). No fields filled.
+
+### The Point Chamber — Women's Business Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (robots.txt returned 403; page reader returned 404). No fields filled.
+
+### Silicon Slopes Women in Leadership
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
+
+### Women in Business Association (Logan)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Cache Valley Chamber — Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://cachechamber.com/wib/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Mentions a WIB Inspired Series in March and April without a year.
+
+### Murray Area Chamber — Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://murraychamber.org/women-in-business/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Weekly Lunch & Learn"
+    schedule: {frequency: weekly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Women Entrepreneurs LIFT
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women's Inspired Network (WIN Park City)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.winparkcity.com/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "WIN Monthly MeetUps (first Tuesday or Wednesday of every month, 5:45pm to 8pm)"
+    schedule: {frequency: monthly, session_length: "5:45pm to 8pm"}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: partial
+```
+- **Note:** Upcoming meetups listed for January to March (no year shown), outside the window or undated.
+
+### Women in Management (Provo)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Duchesne County Chamber — Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.duchesnechamber.org/women-in-business (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Quarterly meetings (February, May, August, November; 3rd Tuesday, 12:00 PM)"
+    schedule: {frequency: quarterly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Salt Lake Chamber — Business Women's Forum
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://slchamber.com/signature-programs/business-womens-forum/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Annual Meeting"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page has a membership 'Application' link; whether joining is selective is not stated.
+
+### Wine Women & Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women Entrepreneurs Realizing Opportunities for Capital (WeROC, Kinect Capital)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://kinectcapital.org/weroc/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: partial
+```
+- **Note:** Describes a mentoring program ending in a pitch event; dated items shown are from September 2023, before the window.
+
+### Brazil-Utah Chamber — Women in Business (Women Entrepreneurs Board)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.brazilutahchamber.org/committees/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### International Women's Forum Utah (IWF Utah)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://iwfutah.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page lists membership levels without prices.
+
+### Women Who Succeed
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.womenwhosucceed.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Program for girls and young women; junior mentee application for 7th-10th graders.
+
+### Womenpreneurs (Utah)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.womenpreneursutah.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Women's Leadership Institute (WLI Utah)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.segoleadership.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Leadership programs for women 'from emerging to the C-suite'.
+
+### South Valley Chamber — Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.southvalleychamber.com/women-in-business/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### South Utah County Chamber — Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Southern Utah Business Women Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Tech-Moms
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.tech-moms.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Tech-Moms cohort (nine-week course)"
+    schedule: {frequency: cohort-based, session_length: "nine weeks"}
+outcomes_claimed:
+  - claim: "63% pursued additional education, 61% accepted a new position, 58% received a pay increase (as of Sept 2026 Annual Report; community's own claim)"
+    kind: other
+    as_of: 2026-12-25
+    claimed_at: https://www.tech-moms.org/
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Utah Women in Tech (WIT)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://wit.irenes-ventures.com/ (official-site, verified_by: assistant; HTTP 404 status, page content returned)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page title reads 'WITT — Women in Tech Throughline, Utah'.
+
+### Utah Women's Forum
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.utahwomensforum.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Shows '2026-27 Member Nominations'; selection process not described.
+
+### Utah Women's Networking Group (UTWNG)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
+
+### Tooele Chamber — Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (direct request failed; page reader returned only the footer). No fields filled.
+
+### ChamberWest — Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.chamberwest.com/women-in-business-networking-and-events/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Annual events"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### HER Collective Utah
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.hercollectiveut.com/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly networking"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Salt Lake City Women Leaders Association
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://slcwomenleaders.org/ (official-site, verified_by: assistant)
+```yaml
+cost_terms:
+  refund: not-stated
+  refund_note: "Site menu offers 'Cancel or Refund'; terms not stated on the homepage"
+  free_trial: not-stated
+  expensable: not-stated
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Women's Executive Alliance (WEA, Utah Pacific Islander Chamber)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### AI, Her Way
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Utah SWENext
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Salt Lake City Women in Machine Learning and Data Science (SLC WiMLDS)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### WiCyS Western Washington Affiliate
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.wicys.org/wicys-western-washington-affiliate-2/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page lists WiCyS-wide conferences; no affiliate-specific dated events captured.
+
+### Latinas in Tech — Seattle chapter (LiT Seattle)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://latinasintech.org/chapter/seattle (official-site, verified_by: assistant; direct request returned almost no text, read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapter events are pointed to a Facebook group and LinkedIn page, which were not opened.
