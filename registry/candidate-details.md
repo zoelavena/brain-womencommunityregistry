@@ -5194,3 +5194,751 @@ events_12m:
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (connection failed from the box; page reader showed the domain now serves an unrelated gambling site). No fields filled.
+
+### Asian Women in Tech Austin
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Ladies Who Vibe Code: Austin
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Lone Star Women's Alliance (LSWA)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://lonestarwoman.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Lotería Night ticket"
+    kind: event-ticket
+    amount: 15
+    period: per-event
+    includes: "Per person for 10 rounds; pre-registration required; currency not stated"
+    basis: claimed
+offer_schedules:
+  - offer: "Annual Gala & Awards Ceremony"
+    schedule: {frequency: annual}
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-11-15
+      title: "Lotería Night — Win Plants!"
+      url: https://lonestarwoman.org/
+```
+
+### Texas Business Women — Austin local organization (Texas Business Women of Austin)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.tbwconnect.com/austin-lo (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Local membership"
+    kind: dues-tier
+    amount: 50
+    period: year
+    includes: "Attend two meetings for free, then $50 per year in addition to State Membership; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  free_trial: yes
+  expensable: not-stated
+offer_schedules:
+  - offer: "Business meeting (4th Tuesday of each month)"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Austin Latinas Unidas (ALU)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.austinlatinasunidas.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage shows no prices, schedules or dated events.
+
+### Cedar Park Chamber — Women's Connection
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.cedarparkchamber.org/womens-connection/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** The $250 amount is a session sponsorship, not a participant price. No dated events shown.
+
+### Greater Austin Asian Chamber of Commerce — GAACC Women's Club
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://austinasianchamber.org/womens-club/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Women's Club event, Associate Members and non-members"
+    kind: event-ticket
+    amount: 15
+    period: per-event
+    includes: "Currency not stated"
+    basis: claimed
+  - name: "Women's Club event, paid Premier, Executive, Professional and Individual members and Community Partners"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    basis: claimed
+offer_schedules:
+  - offer: "Women's Club meetup (every second Tuesday of the month)"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page calls it a 'bi-monthly member meetup' but also says it 'meets on every second Tuesday of the month', so monthly is recorded. No dated events listed.
+
+### Bold Women In Business - Austin Networking
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Professional Women of Williamson County (PWOW)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.pwownetwork.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly luncheons (last Wednesday of most months)"
+    schedule: {frequency: monthly}
+  - offer: "Quarterly networking events"
+    schedule: {frequency: quarterly}
+  - offer: "Annual Scholarship Luncheon"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Members get member pricing on lunches; no amounts shown. Listed luncheon is January 27, 2027, outside the events window. Scholarship totals are awards given, not prices.
+
+### Alliance of Professional Women (APW)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://apwcolorado.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly Networking Luncheons"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Business and Professional Women of Colorado (BPW Colorado)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.bpwcolorado.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-12-28
+      title: "NFBPWC Environment & Sustainable Development Committee (Zoom)"
+      url: https://www.bpwcolorado.org/event-6942412
+```
+- **Note:** The January 29, 2027 lunch and learn is outside the events window.
+
+### eWomenNetwork — Denver chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.ewomennetwork.com/chapters/denver-654 (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Listed chapter events are in January and February 2027, outside the events window. No prices shown.
+
+### ILLUME Collective
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.illume-collective.com/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly events"
+    schedule: {frequency: monthly}
+  - offer: "Annual gala"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page says some experiences are 'included in Membership' (valued at over $700, and Mentorship VIP Day valued at $1000); no membership price shown. Testimonials ignored.
+
+### The Nova — Denver and Boulder Constellations
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://thenovaglobal.com/denver-nova-constellation/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Constellation gatherings (two to three times a month)"
+    schedule: {frequency: irregular}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Members gather two to three times a month; no vocabulary value matches, so irregular is recorded. 'The Nova Experience, live and free, January 14th, 2027' and other January 2027 events (Free - $25.00) are outside the events window. Joining is by application ('Apply Now').
+
+### Golden Women in Business (GWiB)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.goldenwomeninbusiness.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage shows navigation and membership links only; no prices or dated events.
+
+### Business Women's Connection
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://businesswomensconnection.com/ (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+  capacity: 25
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'We limit our membership to only 25 women'. Page says it never asks for money up front; no price shown. It says meetings moved online after Covid-19 disruptions; the sentence is cut off.
+
+### Greater Arvada Chamber — Inspiring Women
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://arvadachamber.org/inspiringwomen/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Inspiring Women meetings (three times a month)"
+    schedule: {frequency: irregular}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Meets three times a month (1st and 3rd Tuesday, plus 4th Tuesday); no vocabulary value matches, so irregular is recorded.
+
+### Mountain Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.mountainwomeninbusiness.com/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly networking meetings"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Women, Work, & Calling — Professional Women's Network (PWN)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.womenworkandcalling.com/in-colorado (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Spring small group"
+    kind: program-fee
+    amount: 0
+    includes: "Groups are free"
+    basis: claimed
+offer_schedules:
+  - offer: "Small groups (5-6 weeks)"
+    schedule: {frequency: cohort-based}
+    program_structure:
+      duration: "5-6 weeks"
+      intake: "Spring 2027, week of February 15th through late March"
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### SHE Leads Group — Colorado region
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.sheleadsgroup.com/womens-leads-groups/colorado-region/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Chapter meetings (twice a month)"
+    schedule: {frequency: irregular}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Each chapter meets only twice a month on the 1st & 3rd or 2nd & 4th days of the week. We do not meet every other week.' No vocabulary value matches twice a month, so irregular is recorded. Chapters are organized so a business category is not already occupied by a member.
+
+### Parker Chamber — Women's Forum
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.parkerchamber.com/wf/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Women's Forum event"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "'Women's Forum events are free'"
+    basis: claimed
+offer_schedules:
+  - offer: "Women's Forum (3rd Wednesday of each month, skips June)"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Guests who are not chamber members may visit but are asked to join the chamber after their first visit.
+
+### Women in Cleantech and Sustainability (WCS) — Colorado Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.womenincleantechsustainability.org/colorado-chapter/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page names FoundHER in Climate 2026, 2026 Reverse Pitch and 2026 Pitch Competition without dates. No prices shown.
+
+### The Women in Programmatic Network (TWIPN) — Denver
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.thewomeninprogrammaticnetwork.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Network signup"
+    kind: dues-tier
+    amount: 0
+    includes: "'The network is free to sign up'"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### HOPE2Women
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://hope2women.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Free webinars"
+    schedule: {frequency: on-demand}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page mentions free webinars and free and low-cost advising at Women's Business Centers. HOPE2Women Founder Summit 2026 is named without a date.
+
+### Diamante Latina
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.diamantelatina.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Spanish-language homepage lists encuentros (gatherings) and a calendar link; no prices or dated events shown.
+
+### Asian Girls Ignite (AGI)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.asiangirlsignite.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Audience is AANHPI girls and gender-expansive youth in grades 6-12. No prices or dated events shown.
+
+### Ladies that UX — Denver chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://ladiesthatux.com/denver/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapter page shows no prices, schedule or dated events.
+
+### YWCA Boulder County — STEM E3
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.ywcaboulder.org/stem (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Audience is middle school girls, primarily girls of color in sixth through eighth grade. Sessions for the 2026-2027 school year are being planned; no dated events shown.
+
+### Stronger Together Collective
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.leslieboyce.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Slack community"
+    kind: dues-tier
+    amount: 0
+    includes: "'free slack community'"
+    basis: claimed
+offer_schedules:
+  - offer: "Weekly newsletter"
+    schedule: {frequency: weekly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** The listed URL is leslieboyce.com. Testimonials ignored.
+
+### WESOS Denver
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (robots.txt disallows all paths: Disallow: /). Not opened.
+
+### Triangle Women's Network (TWN)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.trianglewomensnetwork.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes monthly themes and a monthly newsletter; no prices or dated events shown.
+
+### Women's Entrepreneur Network (WEN)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://womensentrepreneurnetwork.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Joining"
+    kind: dues-tier
+    amount: 0
+    includes: "'Free to join. Paid levels start at $9/month.'; currency not stated"
+    basis: claimed
+  - name: "WEN Round Tables"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "Free through the end of 2027"
+    basis: claimed
+offer_schedules:
+  - offer: "WEN Round Tables (monthly, on Zoom)"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page invites readers to 'Join the founding waitlist'; waitlist status otherwise not stated.
+
+### BPW/Triangle
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://bpwraleigh.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page shows a student membership link and the executive board; no prices or dated events.
+
+### Women Business Owners Network of the Triangle (WBON)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://wbontriangle.com/ (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+offer_schedules:
+  - offer: "Monthly luncheons (second Tuesday of each month)"
+    schedule: {frequency: monthly}
+  - offer: "Quarterly charitable events"
+    schedule: {frequency: quarterly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Fill out your application now.' Nonmembers may attend luncheons by paying the nonmember lunch meeting cost; no amount shown.
+
+### NAWBO Greater Raleigh chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://nawbo-raleigh.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage shows no prices or dated events.
+
+### Startup Women NC (SWNC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.startupwomennc.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Annual Membership"
+    kind: dues-tier
+    amount: 222
+    period: year
+    includes: "Currency not stated"
+    basis: claimed
+offer_schedules:
+  - offer: "Weekly digital calls"
+    schedule: {frequency: weekly}
+  - offer: "Weekly digest"
+    schedule: {frequency: weekly}
+  - offer: "Monthly roundup"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Raleigh Professional Women's Forum (RPWF)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://rpwf.net/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly luncheons"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Listed luncheons are in January, February and March 2027, outside the events window.
+
+### Women Applying AI (WAAI) — North Carolina
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://luma.com/waaiprograms (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "All Access"
+    kind: dues-tier
+    amount: 0
+    includes: "Shown as Free"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Listed events are in January 2027, outside the events window. Page says 'Programs for members only.'
+
+### Women In Product — Raleigh-Durham chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://womenpm.org/join-our-community/raleigh-durham/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapter page points to the newsletter for upcoming events; no prices or dated events shown.
+
+### Data + Women North Carolina (Tableau User Group)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://usergroups.tableau.com/data-women-north-carolina/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 4
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-07-28
+      title: "Ice Cream Social with Data + Women NC"
+      url: https://usergroups.tableau.com/events/details/tableau-data-women-north-carolina-presents-ice-cream-social-with-data-women-nc/
+    - date: 2026-08-20
+      title: "Design Your Next Career Move: From Curiosity to Action"
+      url: https://usergroups.tableau.com/events/details/tableau-data-women-north-carolina-presents-design-your-next-career-move-from-curiosity-to-action/
+    - date: 2026-09-30
+      title: "From Stuck to Standout: A Job Search Evening"
+      url: https://usergroups.tableau.com/events/details/tableau-data-women-north-carolina-presents-from-stuck-to-standout-a-job-search-evening/
+    - date: 2026-12-02
+      title: "Data in Good Company: A Year-End Celebration"
+      url: https://usergroups.tableau.com/events/details/tableau-data-women-north-carolina-presents-data-in-good-company-a-year-end-celebration/cohost-data-women-north-carolina
+```
+- **Note:** Dates are shown in Spanish abbreviations (jul, ago, sept, dic).
+
+### Her Spark
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.herspark.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Audience is teenage and high school girls. Page says it holds events year round; no dates or prices shown. States '70% of girls who entered Her Spark thought a career in STEM wasn't right for them' (community's own claim).
+
+### NC TECH — Lean In Circles and Women in Tech
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.nctech.org/talent/women-in-tech.html (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes NC TECH Lean In Circles for peer mentorship. The Lean In site itself was not opened. No prices or dated events shown.
+
+### Triangle Women Entrepreneurs
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://trianglewomenentrepreneurs.com/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page shows only a short description; no prices or dated events.
+
+### Unruly Women Collective
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (connection failed from the box; page reader said the site dropped the connection). No fields filled.
+
+### Wake County Women Business Owners Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
+
+### Tri-County Women In Business (Greater Durham Chamber)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://members.durhamchamber.org/groups/grouproster/2016-women-in-business-118 (official-site, verified_by: assistant; direct request returned HTTP 403, read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page is a group roster titled '2016 Women In Business' with a short description; no prices or dated events.
+
+### Women's Collaborative Business Network — RDU Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Raleigh Women In Marketing
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://luma.com/raleighwomeninmarketing (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Luma calendar page showed no event listings in the extracted text.
+
+### Castle Rock Chamber — Women of Influence
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://castlerock.org/women-of-influence/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Women of Influence quarterly luncheons"
+    schedule: {frequency: quarterly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Longmont Area Chamber — Connecting Longmont Area Women (CLAW)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://my.longmontchamber.org/calendar/Details/women-s-group-networking-group-1674547?sourceTypeId=Website (official-site, verified_by: assistant; direct request returned HTTP 403, read through the page reader)
+```yaml
+price_tiers:
+  - name: "Group membership, Longmont Chamber members"
+    kind: dues-tier
+    amount: 100
+    period: year
+    includes: "Additional membership fee; first visit free; currency not stated"
+    basis: claimed
+  - name: "Group membership, non-members"
+    kind: dues-tier
+    amount: 350
+    period: year
+    includes: "Currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  free_trial: yes
+  expensable: not-stated
+offer_schedules:
+  - offer: "Women's networking group (2nd and 4th Wednesdays)"
+    schedule: {frequency: irregular}
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-07-22
+      title: "LACC Women's Group, Networking Group"
+      url: https://my.longmontchamber.org/calendar/Details/women-s-group-networking-group-1674547?sourceTypeId=Website
+```
+- **Note:** Meets twice each month; no vocabulary value matches, so irregular is recorded. Open to members and non-members.

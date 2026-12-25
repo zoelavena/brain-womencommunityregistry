@@ -447,3 +447,9 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `registry/candidate-details.md`: added US rows 251-300 (`United Women in Business (UWIB, United Women in Business Foundation)` through `Her Texas`). Running total 397 of 711 candidate rows.
 - This batch: skipped for no official URL: 6. Skipped for terms/bot flags: 1 (`Society of Women Engineers — New York (SWE New York)`). Failed to load: 3 (`Seattle Female Founders`, `YWCA Seattle King Snohomish — Femme2STEM`, `Her Texas`; the Her Texas domain now serves an unrelated gambling site).
 - **Stopped at:** **United States (US)**, last row: `Her Texas`. **Resume at:** **United States (US)**, next row: `Asian Women in Tech Austin`. After the US section: Campus (tertiary), then Closed or dormant.
+
+## [2026-12-25] backfill | Candidate backfill continued: United States (US), rows 301-350
+- `registry/candidate-details.md`: added US rows 301-350 (`Asian Women in Tech Austin` through `Longmont Area Chamber — Connecting Longmont Area Women (CLAW)`). Running total 447 of 711 candidate rows.
+- This batch: skipped for no official URL: 4. Skipped for robots.txt disallow: 1 (`WESOS Denver`). Failed to load: 2 (`Unruly Women Collective`, `Wake County Women Business Owners Network`).
+- GAACC Women's Club calls itself "bi-monthly" but also says it meets every second Tuesday of the month, so `monthly` is recorded and the conflict is noted.
+- **Stopped at:** **United States (US)**, last row: `Longmont Area Chamber — Connecting Longmont Area Women (CLAW)`. **Resume at:** **United States (US)**, next row: `WOW — Women of the Workforce`. After the US section: Campus (tertiary), then Closed or dormant.
