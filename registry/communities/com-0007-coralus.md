@@ -48,9 +48,9 @@ offers:
     checked: 2026-12-06
     verified_by: assistant
     note: "Claimed on the official activate page. Not checkable from outside."
-status: unverified
-last_verified: 2026-12-06
-last_verified_by: assistant
+status: active
+last_verified: 2026-12-24
+last_verified_by: curator
 added: 2026-12-06
 found_via: web-search
 found_via_note: Found during the 2026-12-06 three-province sweep; filed after Zoe's community-identity decision the same day
@@ -75,6 +75,11 @@ sources:
     accessed: 2026-12-06
     supports: [who_can_join, regions, reach, cost_model, price, currency, price_period, price_notes, join_url, offers]
     verified_by: assistant
+  - url: https://coralus.world/
+    kind: other
+    accessed: 2026-12-24
+    supports: [status, last_verified, last_verified_by]
+    verified_by: curator
 ---
 
 # Coralus
@@ -90,6 +95,24 @@ They call members Activators. On 2026-12-06 the official about and join pages sa
 What they say you get: a vote in venture selection, Community Calls, Learning Circles, and a community of Activators and ventures. The loans are described as zero-interest, to women and non-binary-led ventures. Their own impact numbers, from the homepage and about page: 260+ ventures, $21 million CAD or $21M+ in non-extractive funding, a 90% repayment rate, and 45% of founders funded from historically excluded groups. Those are claims. I couldn't check the loans or the member spaces from the outside.
 
 I filed the status as unverified because no dated event from the last six months was logged. The open join window is activity, but it isn't an event record.
+
+## Hand check by Zoe (2026-12-24)
+
+Zoe hand-checked this record in her review sheet (row 8, marked green as finished). Her "Hand-checked by and date" cell (Q8) is blank, so the check is dated 2026-12-24, the date in her status cell and the date she checked the other rows. Her verdict (R8): "Good". Read as her say-so that the record is fine as filed; nothing was moved or removed. Gigi did not open the Coralus site for this sync; everything below comes from her sheet row.
+
+- **Status:** `unverified` to `active`, per Zoe's standing rule that a community she hand-checks and that is running is `active`. Previous status: `unverified` (filed 2026-12-06). Previous check: `last_verified: 2026-12-06`, `last_verified_by: assistant`. Now `last_verified: 2026-12-24`, `last_verified_by: curator`. Her own status cell (C8) reads "unverified (2026-12-24)".
+- **Website and join link:** Zoe recorded https://coralus.world/ and "Join: https://coralus.world/join". The record's `join_url` is https://plus.coralus.world/activate, filed 2026-12-06. Not changed; see the question for Zoe.
+- **Who can join:** Zoe recorded invites to "women and non-binary folks", and "The join page states no gender requirement." `who_can_join: women-and-gender-diverse` is unchanged.
+- **Career stage:** Zoe recorded "Career stage not stated on the pages checked." and, for ventures only, "people who are already well underway creating something we need for the future". `career_stages: [founder]` is unchanged.
+- **Focus:** Zoe recorded "World-changing ventures selected and supported by the Coralus community" and "Industry-agnostic (Zoe's category)". `sectors: [tech]` and `focus_areas: [tech-entrepreneurship]` are unchanged; there is no industry-agnostic value in the vocabulary.
+- **Regions:** Zoe recorded "global community" and, from the activate page, "Canada", "US", "UK", "New Zealand", "Australia". `regions: [CA, US]` and `reach: international` are unchanged. The vocabulary has `global` ("Open to members anywhere, no regional home"), but no values for the UK, New Zealand or Australia.
+- **Format:** Zoe recorded Hybrid: "we met in virtual and physical rooms, across continents", which matches `format: hybrid`.
+- **Cost:** Zoe recorded "$92/month", "$1,100" ("One payment for the entire annual cycle") and "Payment will be charged in Canadian dollars (CAD).", which matches `price`, `price_period` and `price_notes`.
+- **Membership:** Zoe recorded "Join our one-year cycle", "The annual window to join our community is OPEN" and "Closes December 15", which matches `price_notes`.
+- **Offers:** Zoe recorded, for members: a vote on which ventures get support ("We read, ask, vote."); community calls, "full-moon calls" and a December "New Moon Call"; founder talks, "four half days of our Illuminate gatherings" (online, October 2026); in-person retreats and gatherings, such as "two days on the land near Ottawa"; small groups, "pod conversations"; and "Learning Circles" (named, not explained). For selected ventures: "zero-interest loans" with "no collateral, no ownership diluted". The vote, community calls, Learning Circles and loans match offers already filed. Illuminate gatherings, the retreats and gatherings, and pod conversations are not separate offers yet; see the question for Zoe.
+- **Gaps:** Zoe recorded a funding gap and a connection gap for founders, and no gap stated for members who are not founders. The schema has no gaps field.
+- **Sources Zoe listed as opened 2026-12-24:** coralus.world (home, join, explore, about, ventures, impact, contact, privacy), https://plus.coralus.world/activate, and current.coralus.world (home, about, practices, newsletters, and five articles). Her notes: "No terms of service link found on the site, checked 2026-12-24. FAQ answers are videos and were not watched. Venture articles and checkout pages not opened."
+- The source row dated 2026-12-24 with `kind: other` and `verified_by: curator` is this hand check by Zoe in her review sheet.
 
 ## Promised vs delivered
 
@@ -137,3 +160,4 @@ FLATTEN sources AS s
 - `regions` are `[CA, US]`, which are in the vocabulary. The activate page also lists the UK, New Zealand and Australia; those have no vocabulary values yet, so they are not filed. `format: hybrid` is a holding value: digital Community Calls and Learning Circles are listed, but in-person gatherings were not checked on these pages.
 - An exact rename date of 25 July 2022 was not on the official pages opened; only the 2020–2022 timeline entry was.
 - Status is `unverified` because no dated event was logged. The join window was open on 2026-12-06.
+- Update 2026-12-24: status is now `active` after Zoe's hand check, per her standing rule (see [[decisions]]). Previous status `unverified` is kept in the hand-check section.

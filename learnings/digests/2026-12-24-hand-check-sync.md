@@ -47,3 +47,9 @@ Zoe answered the questions above. Applied to the two records; no website of Mond
 - WiSCA: "Yes, my hand check is enough to call it active." Added to the hand-check rule in decisions.md. Still open: whether Zoe wants a separate `active-manual` value.
 - WiSCA format: "yes file it as in person for wisca". `format: in-person`; history kept (hybrid, then cleared).
 - Sheet note "Zoe has not yet decided on this record." removed from O4 at Zoe's request ("Yes remove that note"). Not present in the repo.
+
+### Sheet row 8: Coralus (2026-12-24)
+
+- com-0007 Coralus, verdict "Good". Q8 (hand-checked by and date) blank; dated 2026-12-24.
+- Status `unverified` to `active`, `last_verified: 2026-12-24`, `last_verified_by: curator`. Previous values kept.
+- Her row matches format, cost and membership. Left for Zoe: join link (B8) differs from `join_url`; who can join (D8) says the join page states no gender requirement; career stage (E8) not stated; focus (F8) "Industry-agnostic"; regions (G8) global, plus UK, New Zealand, Australia; offers (K8) adds Illuminate gatherings, retreats and gatherings, and pod conversations.
