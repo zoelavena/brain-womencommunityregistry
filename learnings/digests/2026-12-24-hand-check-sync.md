@@ -60,3 +60,5 @@ Zoe answered the questions above. Applied to the two records; no website of Mond
 - D8, E8, F8: kept as filed, with her confirmations noted.
 - G8: exact countries recorded. UK, New Zealand and Australia have no vocabulary codes, so `regions` stays [CA, US].
 - K8: three offers added.
+
+- Region codes: Zoe said "Add the codes". `AU`, `GB` and `NZ` added to schema/vocabulary.md. Coralus `regions` is now [CA, US, GB, NZ, AU]; previous [CA, US] kept.

@@ -136,3 +136,11 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **Update (Zoe, 2026-12-24, later the same day):** Zoe's hand check is enough for `active`, even when the last dated public event is older than 6 months. Asked about WiSCA, whose only dated public event found is from June 27, 2024, she said "Yes, my hand check is enough to call it active." [[com-0006-wisca]] stays `status: active` with `last_verified_by: curator`.
 
 **Update (Zoe, 2026-12-24, later the same day):** WiSCA's format. Zoe said "yes file it as in person for wisca". [[com-0006-wisca]] is now `format: in-person`, based on the only past event found, the High Park picnic in Toronto on June 27, 2024. History: `hybrid` (2026-12-06), then blank after she said "clear it, it's unknown" earlier on 2026-12-24.
+
+## [2026-12-24] Region codes for the United Kingdom, New Zealand and Australia
+
+**Decision (Zoe, 2026-12-24):** "Add the codes". Region codes for the United Kingdom, New Zealand and Australia are added to [[vocabulary]].
+
+**Reason:** Zoe's hand check of Coralus (sheet row 8, G8) lists the exact countries from the site: "Canada", "US", "UK", "New Zealand", "Australia". She asked to list the exact countries rather than `global`. The UK, New Zealand and Australia had no codes.
+
+**What it changed:** [[vocabulary]] gained `AU: "Australia, country-wide"`, `GB: "United Kingdom, country-wide"` and `NZ: "New Zealand, country-wide"`, placed after `US` and before `global`. This was a one-time exception to the rule that Gigi does not change `schema/`, made on Zoe's say-so. Nothing else in `schema/` changed; the rollout list in SCHEMA.md is a research order and was left as is. [[com-0007-coralus]] is now `regions: [CA, US, GB, NZ, AU]`; previous value `[CA, US]` kept.

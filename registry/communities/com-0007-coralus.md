@@ -6,7 +6,7 @@ aliases: [SheEO]
 url: https://coralus.world/
 org_type: social-enterprise
 founded: 2015
-regions: [CA, US]
+regions: [CA, US, GB, NZ, AU]
 reach: international
 format: hybrid
 cost_model: membership
@@ -197,3 +197,9 @@ FLATTEN sources AS s
 - Status is `unverified` because no dated event was logged. The join window was open on 2026-12-06.
 - Update 2026-12-24: status is now `active` after Zoe's hand check, per her standing rule (see [[decisions]]). Previous status `unverified` is kept in the hand-check section.
 - Update 2026-12-24, later: regions. Zoe asked to list the exact countries from the site: "Canada", "US", "UK", "New Zealand", "Australia" (her G8 note; sources https://coralus.world/ and https://plus.coralus.world/activate). Filed as `regions: [CA, US]`. "UK", "New Zealand" and "Australia" have no codes in the vocabulary, so they are not filed as codes. Adding codes for them is Zoe's decision.
+
+## Region codes added (2026-12-24, later the same day)
+
+- Zoe said "Add the codes". Region codes `GB` (United Kingdom), `NZ` (New Zealand) and `AU` (Australia) were added to [[vocabulary]] on her say-so. See [[decisions]].
+- `regions` is now `[CA, US, GB, NZ, AU]`, listing the exact countries from her G8 hand check: "Canada", "US", "UK", "New Zealand", "Australia". Sources named in her G8 note: https://coralus.world/ and https://plus.coralus.world/activate, checked 2026-12-24. Previous value: `[CA, US]` (filed 2026-12-06).
+- Update 2026-12-24, later: resolved. Zoe said "Add the codes"; `GB`, `NZ` and `AU` are now in the vocabulary, and `regions` is `[CA, US, GB, NZ, AU]`. Previous value `[CA, US]` kept in the section above.

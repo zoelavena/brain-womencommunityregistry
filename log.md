@@ -358,3 +358,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-24] sync | Zoe's answers on the Coralus row 8 questions
 - `registry/communities/com-0007-coralus.md`: `join_url` changed to https://coralus.world/join per Zoe ("use the join"); previous https://plus.coralus.world/activate kept. `who_can_join`, `career_stages` and `focus_areas` unchanged, with her confirmations noted; who-can-join note quotes "women and non-binary folks" from the Coralus article of October 1, 2026 named in her D8 note. Regions: exact countries Canada, US, UK, New Zealand, Australia recorded; `regions` stays [CA, US] because UK, New Zealand and Australia have no vocabulary codes. Three offers added from K8: Illuminate gatherings and in-person retreats and gatherings (networking-events), pod conversations (peer-circles). `schema/` unchanged.
+
+## [2026-12-24] sync | Region codes GB, NZ and AU added on Zoe's say-so; Coralus regions updated
+- `schema/vocabulary.md`: added `AU`, `GB` and `NZ` region codes, per Zoe ("Add the codes"). No other schema change.
+- `registry/communities/com-0007-coralus.md`: `regions` [CA, US] to [CA, US, GB, NZ, AU], sourced to her G8 hand check and the sources in her G8 note. Previous value kept. "Still checking" regions item resolved.
+- `decisions.md`: decision recorded as Zoe's.
