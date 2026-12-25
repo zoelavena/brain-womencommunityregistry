@@ -463,3 +463,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `registry/candidate-details.md`: added US rows 401-450 (`French-American Chamber of Commerce New York — Women in Business Committee` through `Loudoun Chamber — Business Women of Loudoun Committee`). Running total 547 of 711 candidate rows.
 - This batch: skipped for no official URL: 3. Failed to load: 5 (`French-American Chamber of Commerce New York — Women in Business Committee`, `New York Women's Council`, `AFWA East Bay`, `Women In Bio — San Francisco Bay Area`, `Ellevate San Francisco`). No terms skips.
 - **Stopped at:** **United States (US)**, last row: `Loudoun Chamber — Business Women of Loudoun Committee`. **Resume at:** **United States (US)**, next row: `Boolean Girl`. After the US section: Campus (tertiary), then Closed or dormant.
+
+## [2026-12-25] backfill | Candidate backfill continued: United States (US), rows 451-500
+- `registry/candidate-details.md`: added US rows 451-500 (`Boolean Girl` through `PyLadies`). Running total 597 of 711 candidate rows.
+- This batch: skipped for no official URL: 1. Skipped for terms/bot flags: 4 (two Meetup rows, `TechLadies (hiretechladies.com)`, `Systers (AnitaB.org)`). Skipped for robots.txt disallow: 1 (`WESOS Chicago`). Failed to load: 9 (`Watermark`, `CLAIRE`, `Girls in Tech`, `Women in Wireless`, `Write/Speak/Code`, `Ladies, Wine & Design`, `Women Who Go`, `Elpha`, `Mother Coders`).
+- **Stopped at:** **United States (US)**, last row: `PyLadies`. **Resume at:** **United States (US)**, next row: `R-Ladies+ (formerly R-Ladies)`. After the US section: Campus (tertiary), then Closed or dormant.

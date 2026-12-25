@@ -7294,3 +7294,613 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** All guests are welcome. No prices shown.
+
+### Boolean Girl
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://booleangirl.org/clubhouse (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+cost_terms:
+  refund: not-stated
+  free_trial: yes
+  expensable: not-stated
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Audience is girls and other underrepresented youth. 'At the Arlington Clubhouse you can always try the first week for free'; a Free Trial Offer is available at checkout. No prices shown.
+
+### Design Like a Girl Mentor Program (Washington Architectural Foundation / AIA DC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://dcarchcenter.org/program/design-girl-program (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+price_tiers:
+  - name: "Design Like a Girl Mentor Program"
+    kind: program-fee
+    amount: 125
+    includes: "'The cost of the program is $125.'; currency not stated"
+    basis: claimed
+access:
+  join_route: application
+  capacity: 12
+offer_schedules:
+  - offer: "Design Like a Girl Mentor Program"
+    schedule: {frequency: cohort-based}
+    program_structure:
+      duration: "Four full mentoring days on Fridays during DCPS days off, 2026-2027 school year"
+      cohort_size: 12
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Students ages 11-14 identifying as girls. Registration deadline extended to October 26, 2026.
+
+### Girls Inc. of the Washington, DC Metropolitan Area
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.girlsincdc.org/programs/summer-programs (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Summer programs page; no prices or dated events shown.
+
+### Women in Technology (WiT, LA), Los Angeles County
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://wit.lacounty.gov/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "PM training for government employees"
+    kind: program-fee
+    amount: 0
+    includes: "Free PM training; 11 classes"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Culver City Chamber of Commerce — Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.culvercitychamber.com/home/women-in-business/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Annual Women In Business event"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page names the 9th Annual Women In Business event without a date.
+
+### DemoChicks
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://demochicks.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page names Build Girls Up, Scholarship Program 2026 and Breaking Barriers 2026; no prices or dated events.
+
+### Long Beach Women for Good
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.grapevine.org/join/long-beach (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Amounts shown relate to charitable giving, not prices. Testimonials ignored.
+
+### Burbank BPW Club
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://bpwcal.org/burbank-club/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Club meetings (usually 2nd Thursday of every month)"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Mentions Beverly Hills, Sunday May 3rd, 2026, without an event title or link, so it is not counted.
+
+### ABWA Wind Song Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.abwa-windsong.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page shows 2026 award recognitions; no prices or dated events.
+
+### WESOS Chicago
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (robots.txt disallows all paths: Disallow: /). Not opened.
+
+### HER Founders Circle (Chicago Women Entrepreneurs Community)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (terms/bot flag in `candidates.md`: Meetup bans automated access). Not opened.
+
+### Chicagoland Women in Technology Meetup
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (terms/bot flag in `candidates.md`: Meetup bans automated access). Not opened.
+
+### Women's Business League — Atlanta Brookhaven/Chamblee
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://womensbusinessleague.com/chapters/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapters page lists member profiles; no prices or dated events.
+
+### DCFemTech (The D.C. Women in Tech Collective)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.dcfemtech.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page shows no prices or dated events.
+
+### Greater Washington Women's Network (GWWN)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.gwwn.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage shows navigation only; no prices or dated events.
+
+### Women Who Do Data (W2D2)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.w2d2.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Membership"
+    kind: dues-tier
+    amount: 0
+    includes: "'No membership dues or paywalls'"
+    basis: claimed
+access:
+  join_route: application
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-12-27
+      title: "PRISM 2027 Research Project Spotlights + Q&A Session 2"
+      url: https://www.w2d2.org/all-events/prism-2027a-qa2
+```
+- **Note:** 'Apply to our flagship PRISM AI Safety Research Fellowship.'
+
+### Inclusive Tech Coalition
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://inclusivetechcoalition.com (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage shows mission only; no prices or dated events.
+
+### UpWiSE (Upstate Women in Software Engineering)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://upwisesc.org (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes workshops, projects and mentorship; no prices or dated events.
+
+### Women Coders Inclusive Org (WCIO), San Diego
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://womencoders.tech (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes regular meetups, workshops and speaker events; no prices or dated events.
+
+### REFACTR.TECH
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://refactr.tech/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly meetups"
+    schedule: {frequency: monthly}
+  - offer: "Monthly code-reading session"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Listed events are in January 2027, outside the events window.
+
+### Thrive-WiSE (formerly CodeChix)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.thrive-wise.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes group and 1:1 mentorship; no prices or dated events.
+
+### Dreamers & Doers
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.dreamersdoers.com/ (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+  selective: selective
+offer_schedules:
+  - offer: "Membership cohorts (four times a year)"
+    schedule: {frequency: quarterly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Only admits a select number of new members four times a year.' No prices shown.
+
+### Women in Technology Slack group (WiT Chat)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://witchat.github.io/ (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: invite-only
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'The Slack is currently invite-only while we make some changes to how we do things.'
+
+### Girl Develop It (GDI)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://girldevelopit.com/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Annual Virtual Hackathon"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Describes programs as affordable; no prices shown. Dated items are articles.
+
+### Girl Geek X (formerly Bay Area Girl Geek Dinners)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://girlgeek.io/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Joining Girl Geek X"
+    kind: dues-tier
+    amount: 0
+    includes: "'Join Girl Geek X – it's FREE!'"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Dated items are articles and posts, not events.
+
+### Women 2.0
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://women2.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes weekly founder pitches to investors, stated for 2020. No prices or dated events shown.
+
+### She's Geeky
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://shesgeeky.org/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes a Human + Tech Week partner event without a date. No prices shown.
+
+### Double Union
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://doubleunion.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Membership dues (sliding scale)"
+    kind: dues-tier
+    includes: "Sliding scale between $0-100 per month; currency not stated"
+    basis: claimed
+access:
+  join_route: application
+  selective: selective
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Members join through an application and voting process.' Visitors outside public events must be the invited guest of a member.
+
+### Leading Women in Technology (LWT)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://lwtleadership.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "WILpower Program"
+    schedule: {frequency: annual}
+    program_structure:
+      duration: "Eight monthly workshops"
+      meeting_frequency: monthly
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Techtonica
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://techtonica.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Intro workshops"
+    kind: program-fee
+    amount: 0
+    includes: "'Techtonica conducts free intro workshops.'"
+    basis: claimed
+access:
+  join_route: application
+  selective: selective
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Participants go through a 'rigorous application process'. Listed date January 19, 2027 is outside the events window. Testimonials ignored.
+
+### TechLadies (hiretechladies.com)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (terms/bot flag in `candidates.md`: Tech Ladies bans automated access). Not opened.
+
+### Systers (AnitaB.org)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (terms/bot flag in `candidates.md`: AnitaB.org is on the ban list). Not opened.
+
+### Watermark
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (robots.txt returned 403; page reader could not read the site). No fields filled.
+
+### Women in Hardware
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** http://www.womeninhardware.io/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes the community; no prices or dated events shown.
+
+### Frontend Queens
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.frontendqueens.com/ (official-site, verified_by: assistant; direct request returned almost no text, read through the page reader)
+```yaml
+offer_schedules:
+  - offer: "Online bi-weekly challenges"
+    schedule: {frequency: biweekly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page says 'Join our bi-weekly challenges'. No prices or dated events shown.
+
+### CLAIRE (Cloud and AI Resource Exchange for Women in Technology)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (connection failed from the box; page reader could not read the site). No fields filled.
+
+### Women Who <Software> (Boulder/Denver)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://github.com/women-who-software (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly Tech Night"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** GitHub organization page lists a monthly-tech-night repository.
+
+### Girls in Tech
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
+
+### Women in Wireless
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (the domain now serves unrelated content, not the community). No fields filled.
+
+### Write/Speak/Code
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (the listed URL redirects to an unrelated login page; page reader could not read the site). No fields filled.
+
+### Ladies, Wine & Design
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (HTTP 503, by direct request and page reader). No fields filled.
+
+### Women Who Go
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (HTTP 503, by direct request and page reader). No fields filled.
+
+### Elpha
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (connection failed from the box; page reader timed out). No fields filled.
+
+### Mother Coders
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (the domain now shows a hosting default page, not the community). No fields filled.
+
+### HealthTechWomen (SF)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Rewriting the Code (RTC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://rewritingthecode.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: early-career
+price_tiers:
+  - name: "Membership"
+    kind: dues-tier
+    amount: 0
+    includes: "'Join Now For Free'"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes students and early-career professionals.
+
+### TechGirlz
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.techgirlz.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+price_tiers:
+  - name: "Workshop materials"
+    kind: program-fee
+    amount: 0
+    includes: "Free technology workshop materials for girls"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Audience is middle school girls. Claims more than 41,000 girls reached (community's own claim).
+
+### Step Up
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.suwn.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+price_tiers:
+  - name: "Mentorship for high school girls"
+    kind: program-fee
+    amount: 0
+    includes: "'Free mentorship for high school girls'"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### WiDS Worldwide (Women in Data Science)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.widsworldwide.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes programs from students to professionals; dated items are videos and posts. No prices shown.
+
+### PyLadies
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://pyladies.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Dated items are award announcements and posts. No prices or dated events shown.
