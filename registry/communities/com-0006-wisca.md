@@ -14,6 +14,10 @@ price_notes: "No membership fee was stated on the official pages opened on 2026-
 who_can_join: women-only
 sectors: [tech]
 focus_areas: [software-engineering]
+access:
+  join_route: open
+  selective: not-applicable
+  waitlist: none
 join_url: https://github.com/gravitytrope/wwcode-legacygroups
 newsletter_url: https://womeninsoftwarecomputingca.kit.com/9d415eef49
 socials:
@@ -45,6 +49,10 @@ offers:
     claimed_at: https://www.womeninsoftware.ca/
     delivered: unchecked
     note: "The official homepage links to a newsletter signup. Whether issues go out was not checked."
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: partial
 status: active
 last_verified: 2026-12-24
 last_verified_by: curator
@@ -86,6 +94,16 @@ sources:
     kind: official-site
     accessed: 2026-12-24
     supports: [who_can_join]
+    verified_by: assistant
+  - url: https://luma.com/user/usr-Uw8WrKq6dyxKWkW
+    kind: event-listing
+    accessed: 2026-12-25
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/user/usr-cGQDrkrCpPYw9DU
+    kind: event-listing
+    accessed: 2026-12-25
+    supports: [events_12m]
     verified_by: assistant
 ---
 

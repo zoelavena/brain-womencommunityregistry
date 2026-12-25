@@ -14,10 +14,47 @@ price: 21
 currency: USD
 price_period: month
 price_notes: "Official homepage, opened by hand on 2026-12-06: USD $21/month, billed annually. A $250 USD coaching plan, billed annually, and a $50 one-time initiation fee were also listed. Membership is by application. Update 2026-12-24: search-result snippets of Monday Girl's own Platinum pages (not opened, because its terms ban automated access) describe a second tier, Monday Girl Platinum, at $2,999 CAD per year or $862.25 CAD per quarter, for founders, C-suite executives and senior operators; the same snippets call the other tier Monday Girl Core, for early to mid-stage women building toward senior leadership. Sources: https://joinmondaygirl.com/platinum-faq and https://joinmondaygirl.com/platinum. Snippets only, not confirmed on the live pages."
+price_tiers:
+  - name: "Core"
+    kind: dues-tier
+    amount: 21
+    currency: USD
+    period: month
+    includes: "Billed annually; base membership"
+    basis: claimed
+  - name: "Initiation fee"
+    kind: initiation-fee
+    amount: 50
+    currency: USD
+    period: one-time
+    basis: claimed
+  - name: "Coaching plan"
+    kind: add-on
+    amount: 250
+    currency: USD
+    period: year
+    includes: "1:1 executive coaching credits, billed annually"
+    basis: claimed
+  - name: "Platinum"
+    kind: dues-tier
+    amount: 2999
+    currency: CAD
+    period: year
+    includes: "Search snippet only ($862.25 CAD/quarter option); not confirmed on live page due to terms ban"
+    basis: unverified
+cost_terms:
+  refund: not-stated
+  free_trial: not-stated
+  expensable: not-stated
 who_can_join: women-and-gender-diverse
 career_stages: [early-career, mid-career, senior, executive, founder]
+top_career_stage: executive
 sectors: [cross-industry]
 focus_areas: [tech-leadership]
+access:
+  join_route: application
+  selective: not-stated
+  waitlist: not-stated
 join_url: https://joinmondaygirl.com/
 offers:
   - type: networking-events
@@ -76,6 +113,10 @@ offers:
     checked: 2026-12-24
     verified_by: curator
     note: "Added 2026-12-24 at Zoe's direction ('the job board is an offer'), from the 'JOB BOARD' menu link she recorded in her hand check. The job board's own URL was not recorded, and its postings were not checked. Delivered is filed as members-only to match the other offers, which sit behind membership; whether the board is public was not checked."
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
 status: active
 last_verified: 2026-12-24
 last_verified_by: curator

@@ -11,10 +11,21 @@ cost_model: free
 price_notes: "Lean In Circles page, read once on 2026-12-24 at Zoe's request: \"Lean In Circles are free to start and join.\" Earlier: Lean In Connect membership is described as free on Lean In Canada's Join a Circle and Upcoming Events pages, as recorded in [[com-0008-lean-in-toronto]] on 2026-12-06."
 who_can_join: women-focused-open-to-all
 career_stages: [student, early-career, mid-career, senior, executive, founder, career-changer, returner]
+top_career_stage: executive
 sectors: [cross-industry]
 focus_areas: [tech-leadership]
+access:
+  join_route: open
+  selective: not-applicable
+  waitlist: none
 offers:
   - type: peer-circles
+    schedule:
+      frequency: monthly
+    program_structure:
+      cohort_size: 12
+      pairing: self-selected
+      meeting_frequency: monthly
     claim: Lean In Circles, small peer groups, typically 8 to 12 people, meeting monthly or twice a month
     claimed_at: https://leanin.org/circles/
     delivered: unchecked
@@ -50,11 +61,17 @@ offers:
     note: "Moved here from [[com-0008-lean-in-toronto]] on 2026-12-24, where it was filed on 2026-12-06. Described as free on the official Lean In Canada pages. The platform itself was not opened."
   - type: newsletter
     claim: Free monthly newsletter
+    schedule:
+      frequency: monthly
     claimed_at: https://www.leanincanada.com/join-our-networks/
     delivered: unchecked
     checked: 2026-12-24
     verified_by: curator
     note: "Added 2026-12-24 at Zoe's direction (K9), from her hand check of Lean In Toronto's row, item 5. Source per her K9 note. The vocabulary has a newsletter offer type."
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
 status: unverified
 added: 2026-12-24
 found_via: another-community

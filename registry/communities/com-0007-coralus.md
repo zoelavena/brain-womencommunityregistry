@@ -14,10 +14,33 @@ price: 92
 currency: CAD
 price_period: month
 price_notes: "Official about, join and activate pages, opened on 2026-12-06: $92/month or $1,100/year. The join page says payment is charged in Canadian dollars (CAD). The annual window to join was listed as OPEN, closing December 15 (the page did not state the year). The activate page also lists UK, New Zealand and Australia prices, which are not filed here."
+price_tiers:
+  - name: "Monthly contribution"
+    kind: dues-tier
+    amount: 92
+    currency: CAD
+    period: month
+    includes: "Automatic monthly payment for one-year cycle"
+    basis: claimed
+  - name: "Annual contribution"
+    kind: dues-tier
+    amount: 1100
+    currency: CAD
+    period: year
+    includes: "One-year cycle; join by Nov 16 to participate in voting"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  free_trial: not-stated
+  expensable: not-stated
 who_can_join: women-and-gender-diverse
 career_stages: [founder]
 sectors: [cross-industry]
 focus_areas: [tech-entrepreneurship]
+access:
+  join_route: open
+  selective: not-applicable
+  waitlist: not-stated
 join_url: https://coralus.world/join
 offers:
   - type: grants-funding
@@ -69,6 +92,19 @@ offers:
     checked: 2026-12-24
     verified_by: curator
     note: "Added 2026-12-24 at Zoe's direction ('yes add it as offer'), from her hand check (K8). Source per her K8 note. How often pods meet is not stated."
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-10-06
+      title: "Illuminate gatherings (Oct 6, 8, 13, 14, 2026)"
+      url: https://www.current.coralus.world/the-season-ahead-in-four-movements/
+outcomes_claimed:
+  - claim: "Over 260 ventures backed; more than $21 million CAD moved in zero-interest loans with no collateral, no ownership diluted, and a 90% repayment rate; 45% of funded founders historically excluded from traditional capital"
+    kind: funding
+    as_of: 2026-12-25
+    claimed_at: https://coralus.world/about
 status: active
 last_verified: 2026-12-24
 last_verified_by: curator
@@ -106,6 +142,16 @@ sources:
     accessed: 2026-12-24
     supports: [who_can_join]
     verified_by: curator
+  - url: https://coralus.world/join
+    kind: official-site
+    accessed: 2026-12-25
+    supports: [price_tiers, cost_terms, access]
+    verified_by: assistant
+  - url: https://coralus.world/about
+    kind: official-site
+    accessed: 2026-12-25
+    supports: [outcomes_claimed]
+    verified_by: assistant
 ---
 
 # Coralus

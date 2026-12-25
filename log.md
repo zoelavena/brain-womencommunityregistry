@@ -398,3 +398,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-25] schema | Applied Zoe's field-proposal decisions
 - `schema/SCHEMA.md` and `schema/vocabulary.md`: added `price_tiers`, `cost_terms`, `access`, `top_career_stage` (ladder `student < early-career < mid-career < senior < executive`), `events_12m` (with dated event links), `outcomes_claimed`, offer `schedule`, offer `program_structure` (renamed from `program_details`), and offer type `referrals-introductions`. Dropped `led_by_roles`.
 - Updated `field-proposals-2026-12-24.md`, `decisions.md`, and `CLAUDE.md`.
+
+## [2026-12-25] backfill | Backfilled new schema fields on all 11 filed community records
+- Live public pages checked (robots.txt verified, one fetch per page): [[com-0004-the-thread]], [[com-0005-wake-collective]], [[com-0006-wisca]], [[com-0007-coralus]], [[com-0009-winsett-centre]], [[com-0010-toast]] (including 28 dated event links in `events_12m`).
+- Terms-banned sites skipped (filled from existing record only, zero live fetches): [[com-0003-monday-girl]], [[com-0008-lean-in-toronto]], [[com-0011-lean-in]].
+- Closed records filled from existing record only: [[com-0001-chic-geek]], [[com-0002-women-who-code]].

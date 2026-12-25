@@ -15,6 +15,11 @@ price_notes: "No membership fee was stated on the official pages opened on 2026-
 who_can_join: women-and-gender-diverse
 sectors: [tech]
 focus_areas: [general-tech]
+access:
+  join_route: application
+  selective: selective
+  asks_for: "Full name, email, LinkedIn profile link (required; missing or incorrect links are declined), city/location"
+  waitlist: sometimes
 join_url: https://form.threadwomentech.com/join
 socials:
   - https://www.linkedin.com/company/the-thread-vancouver/
@@ -48,6 +53,10 @@ offers:
     claimed_at: https://threadwomentech.com/
     delivered: unchecked
     note: "The official homepage invites people to join the volunteer circle and links to a volunteer form. The form itself was not opened."
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
 status: active
 last_verified: 2026-12-06
 last_verified_by: assistant
@@ -64,6 +73,11 @@ sources:
     kind: official-site
     accessed: 2026-12-06
     supports: [format, who_can_join, socials, offers]
+    verified_by: assistant
+  - url: https://form.threadwomentech.com/join
+    kind: official-site
+    accessed: 2026-12-25
+    supports: [access]
     verified_by: assistant
 ---
 

@@ -45,6 +45,10 @@ offers:
     checked: 2026-12-06
     verified_by: assistant
     note: "Claimed in the closing announcement. Upcoming events were cancelled at closure."
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: complete
 status: dead
 last_verified: 2026-12-06
 last_verified_by: assistant

@@ -14,9 +14,40 @@ price: 29
 currency: CAD
 price_period: month
 price_notes: "Official join page, opened 2026-12-07: 'All prices are listed in Canadian dollars (CAD).' Three plans: Talent Pool, free ('Membership is free. Join the Talent Pool, get access to the Portal'); Monthly Member, $29/month; Annual Member, $313.20/year. Coaching is no longer included for new monthly members who sign up after February 2, 2026; legacy monthly members keep it."
+price_tiers:
+  - name: "Talent Pool"
+    kind: dues-tier
+    amount: 0
+    currency: CAD
+    period: year
+    includes: "Free account; job board, application tracking, AI resume feedback, Toast Talent Marketplace"
+    basis: claimed
+  - name: "Monthly Member"
+    kind: dues-tier
+    amount: 29
+    currency: CAD
+    period: month
+    includes: "Live workshops and events, 80+ hours workshop recordings, Slack, member directories"
+    basis: claimed
+  - name: "Annual Member"
+    kind: dues-tier
+    amount: 313.2
+    currency: CAD
+    period: year
+    includes: "Everything in Monthly plus Champions program eligibility and annual coaching per portal post"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "Self-service cancellation on profile page; refund policy not stated on join page"
+  free_trial: not-stated
+  expensable: not-stated
 who_can_join: women-and-gender-diverse
 sectors: [tech]
 focus_areas: [general-tech]
+access:
+  join_route: open
+  selective: not-applicable
+  waitlist: none
 members_claimed: 35000
 members_claimed_as_of: 2026-12-07
 join_url: https://www.trytoast.ca/jointoast
@@ -35,6 +66,8 @@ offers:
     note: "The join page lists the Talent Pool as a free account. The portal is behind a login, so the job board itself was not checked."
   - type: networking-events
     claim: Monthly IRL meetups in major cities, where you can connect with women from across the tech industries
+    schedule:
+      frequency: monthly
     claimed_at: https://www.trytoast.ca/membership
     delivered: verified
     checked: 2026-12-07
@@ -51,6 +84,8 @@ offers:
     note: "The official summit page says 'THANK YOU FOR ATTENDING' and 'SEE YOU IN 2027', and its page description says 'Join us October 1, 2026 in Calgary'. The Get Involved page invites speaker interest for 'the 2027 Calgary Toast Summit'."
   - type: workshops
     claim: Monthly live workshops, with a library of workshop recordings (80+ hours on the join page)
+    schedule:
+      frequency: monthly
     claimed_at: https://www.trytoast.ca/jointoast
     delivered: members-only
     checked: 2026-12-07
@@ -65,6 +100,10 @@ offers:
     note: "The official portal blog post (May 14, 2026) says annual members get 3:1 career coaching sessions. The join page FAQ says coaching is no longer included for new monthly members who sign up after February 2, 2026. Not checkable from outside."
   - type: sponsorship
     claim: The Champions Program, a 12-month initiative pairing high-potential women with senior leaders trained to actively advocate for their advancement
+    program_structure:
+      intake: "Stay tuned for key dates (12-month initiative; apply through Toast Portal)"
+      pairing: staff-paired
+      meeting_frequency: not-stated
     claimed_at: https://www.trytoast.ca/champions-program
     delivered: members-only
     checked: 2026-12-07
@@ -85,6 +124,113 @@ offers:
     verified_by: assistant
     evidence: https://trytoast-newsletter.beehiiv.com/
     note: "The homepage links recent newsletter issues, and the newsletter's public sitemap lists its posts."
+events_12m:
+  count: 28
+  as_of: 2026-12-25
+  coverage: partial
+  with_recap: 0
+  events:
+    - date: 2026-12-15
+      title: "Toast x L'Oreal Canada: Toast to 2026 Unfiltered"
+      url: https://luma.com/toast-54a8
+    - date: 2026-12-14
+      title: "Toronto Women in Tech Meetup: Holiday Joy Edition"
+      url: https://luma.com/toast-8yfb
+    - date: 2026-12-10
+      title: "Calgary Women in Tech Meetup: Toast Holiday Party"
+      url: https://luma.com/toast-kt5z
+    - date: 2026-11-24
+      title: "Toast Dash 2026"
+      url: https://www.trytoast.ca/toast-dash
+    - date: 2026-11-18
+      title: "Victoria Women in Tech Meetup: Imposter Syndrome Talk & Discussion"
+      url: https://luma.com/toast-8tpm
+    - date: 2026-10-01
+      title: "Toast Summit 2026"
+      url: https://www.trytoast.ca/toast-summit
+    - date: 2026-08-19
+      title: "Vancouver Women in Tech Meetup: Sauna & Cold Plunge"
+      url: https://luma.com/5cudvhyf
+    - date: 2026-08-11
+      title: "Saskatoon Women in Tech Meetup: Tech Girl Walk + Coffee"
+      url: https://luma.com/ik10dz7w
+    - date: 2026-07-21
+      title: "Calgary Women in Tech Meetup"
+      url: https://luma.com/pobrvlwq
+    - date: 2026-07-18
+      title: "Ottawa Women in Tech Meetup: Beach Day"
+      url: https://luma.com/j5ultjn2
+    - date: 2026-07-08
+      title: "Toronto Women in Tech Meetup: Crafts in the Park"
+      url: https://luma.com/sjlagn3e
+    - date: 2026-06-17
+      title: "Vancouver Women in Tech Meetup: Beach Picnic"
+      url: https://luma.com/fb9k2bl7
+    - date: 2026-05-20
+      title: "Vancouver Women in Tech Meetup: Tech Girl Walk"
+      url: https://luma.com/gglkcph1
+    - date: 2026-05-19
+      title: "Guelph Women Doing Cool $h!t: A Toast Fireside Panel"
+      url: https://luma.com/azwh6shh
+    - date: 2026-05-19
+      title: "LA Women in Tech: Cafe Meetup"
+      url: https://luma.com/vdvsq5oy
+    - date: 2026-05-15
+      title: "Ottawa Women in Tech: Cafe Meetup"
+      url: https://luma.com/aysixp0g
+    - date: 2026-05-14
+      title: "NYC Women in Tech: Cafe Meetup"
+      url: https://luma.com/e320xfxo
+    - date: 2026-05-13
+      title: "Saskatoon Women in Tech Meetup: Craft & Chat"
+      url: https://luma.com/s8kx65i7
+    - date: 2026-05-09
+      title: "Montreal Women in Tech Cafe Meetup"
+      url: https://luma.com/cyd5qqgs
+    - date: 2026-04-25
+      title: "Edmonton Women in Tech Cafe Meetup"
+      url: https://luma.com/rui5vidu
+    - date: 2026-04-21
+      title: "SF Women in Tech Meetup: Design & Dine"
+      url: https://luma.com/6nfwwfew
+    - date: 2026-04-20
+      title: "Ottawa Women in Tech Cafe Meetup"
+      url: https://luma.com/oh48bh6n
+    - date: 2026-04-16
+      title: "Vancouver Women in Tech Meetup: Tacos & Tech"
+      url: https://luma.com/mu893n09
+    - date: 2026-04-15
+      title: "LA Women in Tech Cafe Meetup"
+      url: https://luma.com/y8wn31sb
+    - date: 2026-04-11
+      title: "Montreal Women in Tech Cafe Meetup"
+      url: https://luma.com/wxmr8iuu
+    - date: 2026-04-09
+      title: "NYC Women in Tech: Cafe Meetup"
+      url: https://luma.com/m9l9m90z
+    - date: 2026-02-07
+      title: "Edmonton Women in Tech Cafe Meetup"
+      url: https://luma.com/jvwkkbf5
+    - date: 2026-01-09
+      title: "Ottawa Women in Tech Meetup"
+      url: https://luma.com/np9eycng
+outcomes_claimed:
+  - claim: "47% of Toast members received a raise this year (over half were 10%+)"
+    kind: promotions
+    as_of: 2026-12-25
+    claimed_at: https://www.trytoast.ca/jointoast
+  - claim: "1 in 5 members stepped into a leadership or management role in the last year"
+    kind: promotions
+    as_of: 2026-12-25
+    claimed_at: https://www.trytoast.ca/jointoast
+  - claim: "1 in 12 transitioned into tech from another industry"
+    kind: placements
+    as_of: 2026-12-25
+    claimed_at: https://www.trytoast.ca/jointoast
+  - claim: "Champions Program early outcomes: 30% promoted or moved into a new role within 9 months, 90% measurable progress toward career goals, 41% new opportunities via Champion advocacy"
+    kind: promotions
+    as_of: 2026-12-25
+    claimed_at: https://www.trytoast.ca/champions-program
 status: active
 last_verified: 2026-12-07
 last_verified_by: assistant
@@ -221,6 +367,16 @@ sources:
     kind: event-listing
     accessed: 2026-12-07
     supports: [cities, regions, reach]
+    verified_by: assistant
+  - url: https://www.trytoast.ca/jointoast
+    kind: official-site
+    accessed: 2026-12-25
+    supports: [price_tiers, cost_terms, access, outcomes_claimed, offers]
+    verified_by: assistant
+  - url: https://www.trytoast.ca/champions-program
+    kind: official-site
+    accessed: 2026-12-25
+    supports: [outcomes_claimed, offers]
     verified_by: assistant
 ---
 

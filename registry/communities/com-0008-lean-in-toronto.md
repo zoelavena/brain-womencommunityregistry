@@ -12,10 +12,18 @@ reach: local
 format: hybrid
 cost_model: free
 price_notes: "The official Join a Circle and Upcoming Events pages, opened on 2026-12-06, describe Lean In Connect membership as free. Event or Circle fees, if any, were not stated on the pages opened."
+cost_terms:
+  refund: not-stated
+  free_trial: not-stated
+  expensable: not-stated
 who_can_join: women-focused-open-to-all
 career_stages: []
 sectors: [cross-industry]
 focus_areas: [tech-leadership]
+access:
+  join_route: open
+  selective: not-applicable
+  waitlist: not-stated
 join_url: https://www.leanincanada.com/join-a-circle/
 offers:
   - type: networking-events
@@ -25,6 +33,10 @@ offers:
     checked: 2026-12-06
     verified_by: assistant
     note: "The Toronto page describes speaker events and Circle-based connection. The Upcoming Events page listed an in-person Toronto event, 'Beyond the Hustle,' on 2026-12-09, 6:30-8:30pm ET. No event record has been filed yet, so this is not counted as logged activity for status."
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
 status: active
 last_verified: 2026-12-24
 last_verified_by: curator

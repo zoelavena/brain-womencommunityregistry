@@ -12,10 +12,18 @@ reach: national
 format: hybrid
 cost_model: paid
 price_notes: "No individual membership path was found on the official about, contact or Leadership Program pages opened on 2026-12-06. The site sells programs through a cart, and the Leadership Program page offers a price list download; dollar amounts were not recorded from a public page."
+cost_terms:
+  refund: not-stated
+  free_trial: not-stated
+  expensable: not-stated
 who_can_join: women-focused-open-to-all
 career_stages: []
 sectors: [stem, tech]
 focus_areas: [tech-leadership, engineering, science-research]
+access:
+  join_route: not-stated
+  selective: not-stated
+  waitlist: not-stated
 contact_url: https://winsett.ca/contact/
 offers:
   - type: leadership-program
@@ -25,6 +33,10 @@ offers:
     checked: 2026-12-06
     verified_by: assistant
     note: "Described on the official about page (since 2010, flagship Leadership Program to leaders across Canada) and in more detail on the Leadership Program page. Upcoming session dates and prices were not taken from a public listing; a price-list download was offered but not opened."
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
 status: unverified
 last_verified: 2026-12-06
 last_verified_by: assistant
@@ -46,6 +58,11 @@ sources:
     kind: official-site
     accessed: 2026-12-06
     supports: [reach, who_can_join, sectors, focus_areas, cost_model, price_notes, offers]
+    verified_by: assistant
+  - url: https://winsett.ca/leadership-program/
+    kind: official-site
+    accessed: 2026-12-25
+    supports: [cost_terms, access, offers]
     verified_by: assistant
 ---
 

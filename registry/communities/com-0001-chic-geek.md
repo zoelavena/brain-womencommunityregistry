@@ -14,6 +14,7 @@ cost_model: unverified
 price_notes: "No membership or program fee was stated on the official pages opened on 2026-12-06. Cost model is unverified."
 who_can_join: women-only
 career_stages: [mid-career]
+top_career_stage: mid-career
 sectors: [tech]
 focus_areas: [general-tech]
 contact_url: https://thechicgeek.ca/contact
@@ -52,6 +53,17 @@ offers:
     claimed_at: https://thechicgeek.ca/our-why
     delivered: unchecked
     note: "Our Why mentions subscribing to monthly newsletters. No newsletter sign-up URL was verified, and operations have been discontinued."
+    schedule:
+      frequency: monthly
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: complete
+outcomes_claimed:
+  - claim: "59% of Career Pathing mentees advanced their careers during 12 months of participation (255 mentors, 1,435 connections for 250 mentees)"
+    kind: promotions
+    as_of: 2026-12-06
+    claimed_at: https://thechicgeek.ca/sunset-announcement
 status: dead
 last_verified: 2026-12-06
 last_verified_by: assistant
