@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Method learnings
@@ -8,6 +8,76 @@ updated: 2026-12-23
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-24, Tech Week calendar leads
+
+### What worked
+- The Tech Week MCP is a clean event-first source: one theme key, Women-focused, returned 148 events across SF and LA, and host names come with each event, so tracing an event to its host took no extra page reads. → [[2026-12-24-tech-week]]
+- Text searches added 11 women-focused events that the theme missed (Women X Foundation, Wonder Women Tech, Women's AI Collective, the LA Women in AI dinner and others), so the theme alone is not complete. → [[2026-12-24-tech-week]]
+- `get_event` descriptions often say what the host is ("EchoHer is a non-profit organization...", "Black Women Build is a community for..."), which helped separate communities from companies before any site was opened. → [[2026-12-24-tech-week]]
+
+### What didn't
+- The Women-focused theme is broad: many tagged events are wellness, beauty, fertility or consumer brands with no women's community behind them. → [[2026-12-24-tech-week]]
+- Searches for "her" and "she" mostly matched other words ("Here's", "she" inside text), so they need checking by hand. → [[2026-12-24-tech-week]]
+- Tech Week covers only two cities this year (SF and LA) and one past week each (October 2026), so it cannot feed the other US cities or Canada. → [[2026-12-24-tech-week]]
+- Many Tech Week hosts are companies, funds or law firms running a single women's event; the yield of new communities was 14 candidates and 12 leads from 159 women-focused events. Several smaller hosts have no site of their own (Luma, Substack or Instagram only), so they stay leads. → [[2026-12-24-tech-week]]
+
+### Known communities resurfacing
+- Sisters Female Founders, Women Defining AI, Women + AI, Women X Foundation, Women in AI, Women in Cleantech and Sustainability, Financial Women of San Francisco and Oasis Collective came up again. Women In Bio, Women In Product and WCS came back as new LA or SF chapters. → [[2026-12-24-tech-week]]
+
+### Changed for next time
+- Use the Women-focused theme first, then text searches for women, female, girls, moms and black women, and check "her" and "she" hits by hand.
+- Treat Tech Week as a one-time source for SF and LA unless it adds cities or a new year.
+
+## 2026-12-24, morning: Long Island and Hudson Valley names in the New York directory
+
+### What worked
+- The New York directory (nywomenleaders.org) again gave the suburb layer: most new Long Island and Hudson Valley candidates came from its names, and each name could be traced to its own site by search even though the directory table shows no links. → [[2026-12-24-morning]]
+- Searching for a directory name can surface a different but related organization: the Moxxie Network name led to the Moxxie Mentoring Foundation, which now carries the brand, and the She Wins Hudson Valley name led to She Wins chapter pages, including a Long Island chapter. → [[2026-12-24-morning]]
+- Girls' STEM searches found local girls' programs the business directory does not list: Girls Inc. of Long Island, the Long Island Explorium's Girls do STEAM, and NYSCATE's girls' STEAM camp, which led to NYSCATE Women in Technology. → [[2026-12-24-morning]]
+- The page reader opened pages that plain fetch could not: nywomenleaders.org (HTTP 406 firewall), rbwn.org and the Moxxie foundation (Cloudflare). → [[2026-12-24-morning]]
+
+### What didn't
+- Long Island women-in-tech event searches returned a Meetup group and event companies, not community sites; the one local women-in-tech site found (Long Island Women in Tech) has been quiet since 2020. → [[2026-12-24-morning]]
+- Some directory names have no site of their own to find (Her Long Island Influence, Hamptons Women's Network), so they stay leads. → [[2026-12-24-morning]]
+- News results can be about a different organization than the search name: the Patch article found while searching for the Long Island Women's Chamber of Commerce was about Ladies of LIAACC. → [[2026-12-24-morning]]
+- Some pages are served gzip-compressed to curl, so text extraction needs decompression first (Patch). → [[2026-12-24-morning]]
+
+### Known communities resurfacing
+- LIFE, Ellevate Long Island, SCWBEC, SWE New York, WEDC and HERA came up again. eWomenNetwork, NANBPWC, Girls Inc. and She Wins came back as new local chapters or listings. → [[2026-12-24-morning]]
+
+### Blocked sources
+- nywomenleaders.org plain fetch HTTP 406. Cloudflare: rbwn.org, moxxiementoringfoundation.com, moxxiementoring.org, business.dcrcoc.org conference page. Meetup and LinkedIn were not opened. No browser pass this run. Later the same morning the business.dcrcoc.org WLA conference page was read in a browser after its Cloudflare check cleared itself. wlahv.org loaded on plain fetch and redirects to the chamber's own WLA Leadership page, so a domain named on an event page can lead back to a site already read. → [[2026-12-24-morning]]
+
+### Recurring scope questions
+- Paid networking businesses and paid chapter networks came up again (Babes In Business, She Wins). New this run: a women's social club (Societelle), an economic-development network that includes real estate (WEDLI), a statewide educator association's women's group (NYSCATE), and a one-day volunteer girls' STEAM event (Girls Rock STEAM). → [[2026-12-24-morning]]
+
+### Changed for next time
+- Check news results name the organization searched for before using them as a lead.
+- Next, unless Zoe decides otherwise: upstate New York names in the New York directory, or the GitHub-sweep leads whose pages failed if a browser pass is available.
+
+### Timing and effort
+- Box clock. Run started about 7:51am; work began 7:51am. Clone and reading conventions, decisions, candidates, the 2026-12-24 and 2026-12-23 digests and method log: 7:51am to about 7:52am.
+- Directory, event searches, tracing and first touch: about 7:52am to 7:57am. 39 web searches; about 65 page opens, counting failures, repeats and about 6 page-reader opens; robots.txt requested for about 30 domains.
+- Filing, write-up and hand check: from about 7:57am. No Sankey, no Figma.
+
+## 2026-12-24, GitHub directory sweep
+
+### What worked
+- Open-source GitHub directories found a layer the city-by-city event searches missed: national tech-stack and learning communities (PyLadies, R-Ladies+, Django Girls, Rails Girls, Girl Develop It, Rewriting the Code), data and AI groups, and national girls' programs. Event searches find local chapters and events; curated lists find the national organizations behind them.
+- The Women Who Code legacy spinoff list is small (5 tracks, 27 cities) but precise: it names successor communities and their own sites. Two of its Canadian entries are WiSCA, already a record.
+- Regional guides hosted on GitHub (the Bay Area list, LAFemTech, DCFemTech's member list) and erinjerri/women-in-tech-groups (2024) added LA and DC names and newer web3 and AI groups.
+- GitHub's repository search works best with `in:name` and short phrases; broad searches ranked unrelated huge "awesome" lists first.
+
+### What didn't
+- Many directory links are old. Several domains now show gambling or unrelated content (Women in Wireless, Write/Speak/Code, OS4W, Ada's List, Girls Go CyberStart), redirect elsewhere (Hackbright, TechWomen, Built by Girls), or are parked. Old lists are still useful for names, but every link needs a first touch.
+- Several sites failed with TLS errors from the box (girlsintech.org, elpha.com and others). Headless Chrome loaded only one of them.
+- Lists of people (speaker lists such as fempire) are not community sources, because the registry keeps no people.
+
+### How the method changed
+- Added a directory-sweep source type, "GitHub directory sweep", in the Found via column. International names went to future-reach as on hold, grouped where a list named many from one country.
+
+→ [[2026-12-24-github-sweep]]
 
 ## 2026-12-23, morning: thin suburbs depth in Los Angeles, Chicago, Atlanta and Washington DC
 

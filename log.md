@@ -318,6 +318,25 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `registry/candidates.md`: 54 new US rows (42 candidates, 12 leads); 7 Out of scope rows; one Terms flags row (notes that www.wesosnetwork.com disallows general agents); a dated directory note under the US section header.
 - `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
 
+## [2026-12-24] learn | GitHub directory sweep (off-schedule, asked for by Zoe)
+- Read the five GitHub directories Zoe shared and ran a wider GitHub repository sweep for similar lists. About 150 plain page opens including robots.txt; Meetup, LinkedIn, Facebook, Instagram and X not opened.
+- `registry/candidates.md`: 67 new rows (44 candidates: 42 US and 2 national; 19 leads: 18 US and 1 Alberta, Women in Agile and Tech Calgary; 2 campus; 2 closed or dormant); one Terms flags row (devchix.com disallows all general agents); a dated GitHub directory sweep note under the US section header.
+- `registry/future-reach.md`: new section "Other regions, noted from the GitHub directory sweep (2026-12-24)" with 17 rows of international names, on hold.
+- `learnings/digests/2026-12-24-github-sweep.md`: new digest. `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
+
+## [2026-12-24] learn | Morning digest, Long Island and Hudson Valley names in the New York directory
+- `learnings/digests/2026-12-24-morning.md`: new digest. Long Island and Hudson Valley names in nywomenleaders.org checked with event and girls' STEM searches. 39 searches, about 65 page opens, robots.txt requested for about 30 domains.
+- `registry/candidates.md`: 24 new US rows (16 candidates, 8 leads); 1 Closed or dormant row (Moxxie Network); 1 Out of scope row (Women's Council of Realtors Long Island, Hudson Valley, Dutchess County); one Terms flags row; a dated directory note under the US section header.
+- `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
+
+## [2026-12-24] learn | Browser follow-up on the blocked WLA conference page from the morning run
+- `registry/candidates.md`: Dutchess County Regional Chamber Women's Leadership Alliance candidate row updated with facts from its 2026 conference page (read in a browser after its Cloudflare check cleared itself) and from wlahv.org (plain fetch; redirects to the chamber's WLA Leadership page).
+- `learnings/digests/2026-12-24-morning.md`, `learnings/method-learnings.md`: browser read of the conference page noted in place of "not read" and "No browser pass"; event row and candidate summary updated. No new rows, no records created, no listed records edited, nothing in `schema/` changed.
+
+## [2026-12-24] scout | Tech Week calendar leads (SF and LA Tech Week, October 2026)
+- `registry/candidates.md`: 26 new rows in the United States (US) section: 14 candidates (EchoHer, Vibe Code Mama, Female Founder Collective, AI After 5, Our Third Place, Retail Women in Tech, WIB-Los Angeles, Women In Product — Los Angeles chapter, WCS Los Angeles Chapter, WCS San Francisco Bay Area Chapter, Blackbird House, Brown Girl Angels, Ayana Foundation, Yooop) and 12 leads (GLITCHED — Women in Game Dev, The Investment Committee, BrazenEra, SheFundraises, Black Women Build (Los Angeles), Glow Girl Social Club, Chief, Women's AI Collective, EmpowHer — Female Entrepreneurs Community, RoamHer, Light Her Way, The Thoughtful Society). 9 grouped rows added under Out of scope, kept for reference. No records created, no listed rows edited, nothing in `schema/` changed.
+- `learnings/digests/2026-12-24-tech-week.md`: new digest. `learnings/digests/digests.md`: index row added. `learnings/method-learnings.md`: dated entry on Tech Week as a source.
+
 ## [2026-12-24] build | Yellow pages directory, first version
 - `yellow-pages/`: a web directory of the registry. `build.py` reads `registry/communities/` and `registry/candidates.md`, applies `curation.json` (heading, cost, one-line description, exclusions) and writes `listings.json`; `index.html` shows it. 591 open listings (8 full records, 406 first look, 177 not checked yet) and 4 closed. No records, candidates, schema or vocabulary changed.
 
