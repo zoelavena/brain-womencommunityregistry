@@ -388,3 +388,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-24] decision | Cost and value facts on new first touches only
 - Zoe: collect on new first touches, no backfill, no new fields; Gigi drafts field proposals for review. Rule added to `CLAUDE.md`; entry in `decisions.md`.
+
+## [2026-12-24] proposal | Field proposals drafted for Zoe's review
+- Added `field-proposals-2026-12-24.md` at the repo root: which cost, time, value and access facts existing fields already cover, and ten proposals, each marked "Proposed — needs Zoe's approval". No change to `schema/` or any record.
