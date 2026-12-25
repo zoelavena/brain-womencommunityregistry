@@ -375,3 +375,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-24] decision | Spot offshoots on every new find
 - Zoe: "use that as a sign on new learnings in the future so that we can file them accordingly". Rule line added to `CLAUDE.md`; entry added to `decisions.md`. Offshoots get a "likely chapter of ..." note on candidates and `org_type: chapter` + `parent_id` when filed.
+
+## [2026-12-24] decision | Lean In offshoots kept for now; inclusion added as an open question
+- Zoe may drop offshoots later; existing Lean In entries kept, no Network directory rows added. Open question recorded in `decisions.md`.

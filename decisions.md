@@ -163,3 +163,7 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 
 **What it changed:** One rule line added to `CLAUDE.md` next to the Lean In groups line. Candidate rows that show these signs get a "likely chapter of ..." note; filed offshoots use the existing `org_type: chapter` and `parent_id`. No vocabulary change.
 
+
+**Update (Zoe, 2026-12-24, later):** "I'm thinking of not including the 'off shoot' Lean In, but for now keep them, I'll decide in the future if we see another example of this type". Existing Lean In entries stay as filed. The Lean In Network directory (https://community.leanin.org/topics, read once at Zoe's request on 2026-12-24; it lists 33 private Networks, including Canada, Toronto, Vancouver, Edmonton, Women of Color in Seattle and Together in Minneapolis-St. Paul) was not added as rows.
+
+**Open question for Zoe (added at her request, 2026-12-24):** Should offshoots like the Lean In Networks and Circles be included in the registry at all? Kept for now; Zoe will decide when another example of this type comes up. Each digest's "Borderline / needs Zoe" section carries this until it is answered.
