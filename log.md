@@ -424,3 +424,9 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `registry/candidate-details.md`: added US rows 51-100 (`Women Tech Council (WTC)` through `Latinas in Tech — Seattle chapter (LiT Seattle)`). Running total 197 of 711 candidate rows.
 - This batch: skipped for no official URL: 15. Failed to load: 7 (`Latinas in Tech — Utah chapter (LiT UT)`, `Society of Women Engineers — Greater Salt Lake (GSL SWE)`, both Point Chamber rows, `Silicon Slopes Women in Leadership`, `Utah Women's Networking Group (UTWNG)`, `Tooele Chamber — Women in Business`). No terms skips.
 - **Stopped at:** **United States (US)**, last row: `Latinas in Tech — Seattle chapter (LiT Seattle)`. **Resume at:** **United States (US)**, next row: `Women in Data Science Puget Sound (WiDS Puget Sound)`. After the US section: Campus (tertiary), then Closed or dormant.
+
+## [2026-12-25] backfill | Candidate backfill continued: United States (US), rows 101-150
+- `registry/candidate-details.md`: added US rows 101-150 (`Women in Data Science Puget Sound (WiDS Puget Sound)` through `Metro Boston Data Ladies`). Running total 247 of 711 candidate rows.
+- This batch: skipped for no official URL: 13. Skipped for terms/bot flags: 1 (`SWE Boston (Society of Women Engineers, Boston section)`). Failed to load: 0.
+- Langley Women's Business Network: the `invite-only` note now cites the earlier `registry/candidates.md` note and its date (event page opened 2026-12-09 morning), and says it was not re-seen on 2026-12-25.
+- **Stopped at:** **United States (US)**, last row: `Metro Boston Data Ladies`. **Resume at:** **United States (US)**, next row: `Womenx Innovators`. After the US section: Campus (tertiary), then Closed or dormant.

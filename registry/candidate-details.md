@@ -1042,7 +1042,7 @@ events_12m:
       title: "Langley Women's Business Network - Holiday Open House"
       url: https://business.langleychamber.com/events/details/langley-women-s-business-network-holiday-open-house-7528
 ```
-- **Note:** `invite-only` reflects the earlier candidate note that the event "is exclusive to Langley Chamber members and invited guests"; not re-seen today.
+- **Note:** `invite-only` comes from the earlier note on this row in `registry/candidates.md` (event page opened 2026-12-09 morning): "Event is exclusive to Langley Chamber members and invited guests." Not re-seen on 2026-12-25.
 
 ### Chilliwack Chamber Women's Leadership Collective
 - **Section:** British Columbia (CA-BC)
@@ -2376,3 +2376,663 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Chapter events are pointed to a Facebook group and LinkedIn page, which were not opened.
+
+### Women in Data Science Puget Sound (WiDS Puget Sound)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://luma.com/widsps2026 (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "STANDARD TICKETS"
+    kind: event-ticket
+    amount: 125
+    period: per-event
+    includes: "Admission to the full day of talks and panels; currency not stated"
+    basis: claimed
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-05-08
+      title: "Women in Data Science Puget Sound 2026 Conference"
+      url: https://luma.com/widsps2026
+```
+- **Note:** Page says registration is closed and "Our events are open to all, regardless of gender."
+
+### Seattle Women's Network (SWN)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.seattlewomensnetwork.com/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly gatherings"
+    schedule: {frequency: monthly}
+  - offer: "Signature galas and summits (flagship experiences)"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** No dated events or prices listed on the homepage. Testimonials ignored.
+
+### The SWELL (Seattle women entrepreneurs leading and lifting)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://swellincubator.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Thursday Drop-in"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "Every Thursday, 9:30 to 11:30 AM, at SURF Incubator"
+    basis: claimed
+offer_schedules:
+  - offer: "Thursday Drop-in"
+    schedule: {frequency: weekly}
+  - offer: "Rhythm Accelerator"
+    schedule: {frequency: cohort-based}
+    program_structure:
+      duration: "Eight working weeks, Monday and Friday sessions by video"
+      intake: "Applications by December 29, 2026; cohort starts Monday, January 11, 2027"
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Membership tiers "Rise" and "Belong" are named, with no prices shown. The Women in Tech Regatta week, March 22 to 26, 2027, is outside the events window.
+
+### TiE Seattle — TiE Women Entrepreneur's Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://seattle.tie.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage shows no prices, access terms or dated events for TiE Women. A footer line reads "only 59$," with no stated item, so it is not recorded as a price.
+
+### The CEO Society
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://ceosocietyseattle.com/ (official-site, verified_by: assistant; HTTP 404 status, page content returned)
+```yaml
+offer_schedules:
+  - offer: "Monthly networking and workshops (Seattle and Tacoma)"
+    schedule: {frequency: monthly}
+  - offer: "Monthly virtual coffee and coworking (first Friday of every month, Zoom)"
+    schedule: {frequency: monthly}
+  - offer: "Quarterly networking soirees"
+    schedule: {frequency: quarterly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page says guests can "register as a guest for our next meeting"; no prices shown. Testimonials ignored.
+
+### Women in Cloud (WIC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://womenincloud.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Free digital network"
+    kind: dues-tier
+    amount: 0
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Confidence Circle membership is offered with no price shown. Summit and awards pages are named without dates on the homepage.
+
+### Ada Developers Academy
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://adadevelopersacademy.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Cohort-based software developer training"
+    kind: program-fee
+    amount: 0
+    includes: "Tuition-free, cohort-based coding school"
+    basis: claimed
+offer_schedules:
+  - offer: "Cohort-based software developer training"
+    schedule: {frequency: cohort-based}
+outcomes_claimed:
+  - claim: "1200+ graduates, 96% graduation rate, 201% average post-grad salary change (community's own claim)"
+    kind: other
+    as_of: 2026-12-25
+    claimed_at: https://adadevelopersacademy.org/
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Testimonials ignored.
+
+### STEM Like a Girl
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://stemlikeagirl.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+price_tiers:
+  - name: "Workshop"
+    kind: program-fee
+    amount: 30
+    includes: "Shown on most workshop listings; currency not stated"
+    basis: claimed
+  - name: "3rd Annual Innovation Day at OMSI"
+    kind: event-ticket
+    amount: 45
+    period: per-event
+    includes: "Currency not stated"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Audience is 3rd-5th grade girls with a parent or caregiver. Listed 2027 workshops (for example 4.18.27 and 4.25.27) are outside the events window. The Innovation Day listing shows both "5.23.27" and "Sunday, May 31st", so no date is recorded.
+
+### Washington Center for Women in Business (WCWB)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.wcwb.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "One-on-one business advising"
+    kind: program-fee
+    amount: 0
+    includes: "No cost and no up-front commitment"
+    basis: claimed
+  - name: "Intro to Business course"
+    kind: program-fee
+    amount: 0
+    includes: "Free self-paced course"
+    basis: claimed
+offer_schedules:
+  - offer: "Recorded webinars"
+    schedule: {frequency: on-demand}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page says BEST is a paid course package with scholarships available; its price is not shown. Quick Startup: E-Commerce Accelerator is covered by a $2,500 scholarship for selected businesses (currency not stated).
+
+### Ladies that UX — Seattle chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://ladiesthatux.com/seattle/ (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: open
+  selective: not-applicable
+offer_schedules:
+  - offer: "Monthly book club"
+    schedule: {frequency: monthly}
+  - offer: "Mentorship program"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page says "Our events are open to everyone." Upcoming events are pointed to a Meetup page, which was not opened.
+
+### Hexagon UX — Seattle chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.hexagonux.com/seattle (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Chapter events"
+    schedule: {frequency: quarterly}
+  - offer: "Seattle Mentorship Program"
+    schedule: {frequency: cohort-based}
+    program_structure:
+      duration: "3-month program"
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Young Women Empowered (Y-WE) — Y-WE Tech
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Washington Women's Business Center (Business Impact NW)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### HERMVMT
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Seattle Women in Machine Learning and Data Science (Seattle WiMLDS)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Ladies in Seattle Tech
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Bold Women In Business Redmond Networking
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### eWomenNetwork — Greater Seattle Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Seattle Women Leaders Association
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://seattlewomenleaders.org/ (official-site, verified_by: assistant; direct request failed, read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page is mostly daily news articles; no prices, access terms or dated community events shown.
+
+### Bellevue Chamber — Women's Leadership Conference
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.bellevuechamber.org/news/equipped-to-rise-empowered-to-elevate-highlights-from-the-2026-womens-leadership-conference (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Recap of the 2026 Women's Leadership Conference, posted February 26, 2026; the conference date itself is not stated ("On Tuesday"), so it is not counted.
+
+### The Riveter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Female Founders Alliance
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### NEW Women's Business Center (NEW-WBC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.new-wbc.org/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+price_tiers:
+  - name: "Remote webinars and on-demand courses"
+    kind: program-fee
+    amount: 0
+    includes: "Free remote webinars and registrations for on-demand courses for members"
+    basis: claimed
+offer_schedules:
+  - offer: "On-demand courses"
+    schedule: {frequency: on-demand}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Upcoming events listed are in January 2027, outside the events window. Testimonials ignored.
+
+### Seattle AWIS (Association for Women in Science, Seattle chapter)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://seattleawis.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Monthly Events Series"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    basis: claimed
+offer_schedules:
+  - offer: "Monthly Events Series"
+    schedule: {frequency: monthly}
+  - offer: "Group Mentoring Program"
+    program_structure:
+      pairing: group
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page says the monthly events series is free and "Events are open to all!" Dated events are on a calendar that was not opened.
+
+### AAUW Seattle Branch — Tech Trek
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://aauw-seattle.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-12-19
+      title: "Holiday Meeting honoring our Tech Trek campers (register for free by Dec. 11)"
+      url: https://aauw-seattle.org/calendar/filter-by/event/278/2026/12/19
+```
+- **Note:** Advocacy Day with AAUW WA, January 25, 2027, is outside the events window. The December 19 date is shown without a year; the calendar link gives 2026.
+
+### Rooftop Global
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://rooftop.global/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes local events, learning cohorts and founder and funder events, with no dates or prices. Event announcements go out on LinkedIn, which was not opened.
+
+### Bloom Society (PNW)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.bloomsocietypnw.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 3
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-06-09
+      title: "Bloom Society Sisterhood Gathering"
+      url: https://www.bloomsocietypnw.com/event-details/bloom-society-sisterhood-gathering-1
+    - date: 2026-11-10
+      title: "November Sisterhood Gathering"
+      url: https://www.bloomsocietypnw.com/event-details/november-sisterhood-gathering
+    - date: 2026-12-08
+      title: "December Sisterhood Gathering"
+      url: https://www.bloomsocietypnw.com/event-details/december-sisterhood-gathering
+```
+- **Note:** A "Load More" control suggests more events may be listed.
+
+### Eastside EntrepreneuHERs and SnoCo EntrepreneuHERs
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.entrepreneuhers.com/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly networking meetings"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### WEbiz Collective
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.webizcollective.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Membership is offered with no price shown. Some events are reserved for members, with free and discounted access for members; others are open to the public.
+
+### Sunbeam Seattle (Hack Club)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Key4Women (Washington Secretary of State)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Center for Women & Enterprise (CWE)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://cweonline.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage lists "The Business Summit 2026" and the "Celebrating Women Who Lift Up the World 2027 Gala" without dates.
+
+### Women Entrepreneurs Boston (WE BOS), City of Boston
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.boston.gov/departments/womens-advancement/women-entrepreneurs-boston (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page lists "2026 WEBOS Summit Details" with session times but no summit date; "2026 Events" says there are no related events.
+
+### Greater Boston Chamber of Commerce — Women's Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://bostonchamber.com/networks/womens-network/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes Women's Network events and the annual Pinnacle Awards; the 2027 Pinnacle Awards Luncheon (January 29, 2027) is outside the events window.
+
+### Boston Business Women (BBW)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://bostonbusinesswomen.com/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+offer_schedules:
+  - offer: "Weekly Business Support Sessions for Members"
+    schedule: {frequency: weekly}
+  - offer: "Quarterly Marketing Strategy Calls (VIP Only)"
+    schedule: {frequency: quarterly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page claims "We host hundreds of events each year" (community's own claim); no dated events or prices shown. Testimonials ignored.
+
+### MassRobotics Women and Women in Robotics — Boston Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.massrobotics.org/women-in-robotics/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes the Boston chapter and the high school girls Jumpstart Program; no dated chapter events or prices shown.
+
+### MassRobotics Jumpstart Fellowship
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.massrobotics.org/stem/jumpstart-fellowship/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+offer_schedules:
+  - offer: "Jumpstart Fellowship"
+    schedule: {frequency: annual}
+    program_structure:
+      duration: "January to May, weekly on Saturdays at the MassRobotics facility in Boston"
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Audience is diverse Massachusetts high school girls. The program includes a paid summer internship; no fee is stated.
+
+### Science Club for Girls (SCFG)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.scienceclubforgirls.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Audience is girls and gender-expansive youth. No prices or dated events on the homepage.
+
+### WIB-Greater Boston (Women In Bio)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Greater-Boston.aspx (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** "WIB-Greater Boston: Holiday Party 2026" is listed under latest news without a date. Upcoming events listed are in January and February 2027, outside the events window.
+
+### MASS AWIS (Association for Women in Science, Massachusetts chapter)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.massawis.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage has an events calendar link; no dated events or prices shown.
+
+### Latinas in Tech — Boston chapter (LiT Boston)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://latinasintech.org/chapter/boston (official-site, verified_by: assistant; direct request returned almost no text, read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapter says to follow LinkedIn and Instagram for upcoming events; those were not opened.
+
+### Women In Product — Boston chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://womenpm.org/join-our-community/boston/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapter page points to the newsletter for upcoming events; no prices or dated events shown.
+
+### Cambridge Women's Commission — Women's Entrepreneurship Network (WEN)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.cambridgema.gov/departments/womenscommission (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page does not mention the Women's Entrepreneurship Network (WEN). It lists Cambridge Girls in Sports Night, a free event, with a day but no month or year visible, so it is not counted.
+
+### Startup Boston — She Builds Boston
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.startupbos.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage does not mention She Builds Boston; it describes the annual Startup Boston Week conference without a date.
+
+### Women X Foundation
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://luma.com/dd29yl9o (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Boston AI Impact Summit 2026 session ticket"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "Free to attend; each themed session needs a separate free ticket"
+    basis: claimed
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-12-11
+      title: "Boston AI Impact Summit 2026"
+      url: https://luma.com/dd29yl9o
+```
+
+### Girlstart
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://girlstart.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Audience is girls in STEM. Amounts shown ($150, $100, $75, $50, monthly) are donation options, not prices.
+
+### SWE Boston (Society of Women Engineers, Boston section)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (terms/bot flag in `candidates.md`: Cloudflare challenge and AI-crawler block on SWE affiliate sites). Not opened.
+
+### WiDS Cambridge
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.widscambridge.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** WiDS Cambridge 2027 is Friday, March 5, 2027, outside the events window. The 2026 conference date is not shown on the homepage.
+
+### Boston Women in Machine Learning and Data Science (Boston WiMLDS)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Metro Boston Data Ladies
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
