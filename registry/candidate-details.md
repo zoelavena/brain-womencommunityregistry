@@ -7904,3 +7904,724 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Dated items are award announcements and posts. No prices or dated events shown.
+
+### R-Ladies+ (formerly R-Ladies)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://rladies.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Dated items on the homepage are news and blog posts (Mar 29, 2026 and Apr 8, 2026), not events. No prices shown.
+
+### Django Girls
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://djangogirls.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Django Girls workshop"
+    kind: event-ticket
+    amount: 0
+    includes: "'Django Girls organize free Python and Django workshops'"
+    basis: claimed
+offer_schedules:
+  - offer: "One-day programming workshop"
+    schedule: {frequency: irregular}
+    program_structure:
+      duration: "one-day"
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Upcoming events listed are all in 2027, outside the events window. Impact figures on the page are the community's own claim and are not recorded as outcomes. Patreon amounts are donations, not prices.
+
+### Rails Girls
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://railsgirls.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Upcoming Events section lists no dated events. No prices shown.
+
+### RailsBridge
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** http://www.railsbridge.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "RailsBridge workshop"
+    kind: event-ticket
+    amount: 0
+    includes: "'RailsBridge workshops are a free and fun way to get started or level up with Rails, Ruby, and other web technologies.'"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Upcoming events are on Bridge Troll, which was not opened. No dated events on this page.
+
+### ACM-W
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://women.acm.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page states 'ACM-W has 51,277 global members and 179 global chapters as of December 2026' (community's own claim). Dated items are newsletter archive months and posts, not events. No prices shown.
+
+### Technovation
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.technovation.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+price_tiers:
+  - name: "Technovation programs"
+    kind: program-fee
+    amount: 0
+    includes: "'Technovation is free for every builder who joins'"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Audience starts with young builders; page says the path runs from a first prototype at 12. '$250 puts a young builder through our fl...' is a donation appeal, not a price. Impact figures are the community's own claim.
+
+### DIY Girls
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://diygirls.org/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Programs named: Summer Camp for youth ages 10-13, Invent Girls (high school), and GANAS for alumni moving into higher education and early careers. Fundraising text says it aims to 'keep STEM opportunities free'; that is not a stated program price, so no price is recorded. No dated events shown.
+
+### blackcomputeHER
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://blackcomputeher.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "CEO Series, all four workshops, early registration"
+    kind: program-fee
+    amount: 100
+    includes: "'$100 for all four through Jan 3 (then $200)'; currency not stated; series is in 2027"
+    basis: claimed
+  - name: "CEO Series, all four workshops, after early registration"
+    kind: program-fee
+    amount: 200
+    includes: "'then $200'; currency not stated"
+    basis: claimed
+  - name: "CEO Series, one workshop, early rate"
+    kind: event-ticket
+    amount: 25
+    includes: "'or $25 per workshop'; currency not stated"
+    basis: claimed
+  - name: "CEO Series, one workshop"
+    kind: event-ticket
+    amount: 50
+    includes: "'or $50 per workshop'; currency not stated. The banner also says '$50 each'."
+    basis: claimed
+offer_schedules:
+  - offer: "blackcomputeHER Conference"
+    schedule: {frequency: irregular}
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-11-06
+      title: "(Ended) 2026 Leadership Intensive, November 6-8, Atlanta"
+      url: https://blackcomputeher.org/
+```
+- **Note:** Conference is 'now held every two years', which has no frequency value, so irregular is recorded. '(Ended) Pivot Playbook Workshop, November 14, Virtual' has no year, so it is not counted. CEO Series dates are in 2027, outside the window. Membership opens to everyone in 2027; no membership price is shown. Banner says '$50 each' while the rates text says '$25 per workshop' early and '$50 per workshop' later; both amounts are recorded.
+
+### Black Women in Computational Biology (BWCB)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.blackwomencompbio.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "BWCB membership"
+    kind: dues-tier
+    amount: 0
+    includes: "'FREE MEMBERSHIP'"
+    basis: claimed
+access:
+  join_route: open
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Open to Black women in the field.' Member highlights name individuals; names ignored. No dated events shown.
+
+### Girl Security
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://girlsecurity.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Audience is girls and young women. Latest news items are announcements (November 3, 2026 and July 31, 2026), not events. Impact figures are the community's own claim. No prices shown.
+
+### Technolochicas
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://technolochicas.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Focus is mainly Latina women and young minds in STEM. No prices or dated events shown.
+
+### Kansas City Women in Technology
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://kcwomenintech.org (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Site has a Membership Application link. Testimonials ignored. No prices or dated events shown.
+
+### Women in Machine Learning (WiML)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.wiml.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Mentorship Program"
+    schedule: {frequency: annual}
+    program_structure:
+      duration: "yearlong"
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'We run yearlong mentorship programs'. No prices or dated events shown.
+
+### Women in Big Data (WiBD)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.womeninbigdata.org/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes a global mentoring program and 50 chapters. No prices or dated events shown.
+
+### Women in HPC (WHPC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://womeninhpc.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Currently we have no events planned'. Latest news includes Dec 15, 2026 partnership news, not an event. No prices shown.
+
+### XR Women
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.xrwomen.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Become a supporter with a minimum $50 donation' is a donation, not a price. Testimonials ignored. No dated events shown.
+
+### she256
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://she256.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Mentorship is described for 'a professional and young student or ear...' participant. Discord invite is a community link, not an invite-only join rule. Upcoming Events section lists no dated events. No prices shown.
+
+### SheFi
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.shefi.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Digital Assets Cohort"
+    schedule: {frequency: cohort-based}
+access:
+  waitlist: open
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Join the AI Cohort waitlist' is shown. Free AI Class is named, but no price is stated for the cohorts. No dated events shown.
+
+### All Raise
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.allraise.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Donation amounts ($10, $20, $50, $100) are not prices. Page names All Raise VC Summit 2026 without a date. No prices shown.
+
+### Women Who Test
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.womenwhotest.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Events widget says 'Current Month' and 'No Events'. Testimonials ignored. No prices shown.
+
+### Association for Women in Computing (AWC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** http://www.awc-hq.org/home.html (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Copyright 2011. No prices or dated events shown.
+
+### SWITCH (formerly Women 2.0)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://switchthefuture.com/about/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes founder coaching and angel investing, and a fully virtual accelerator in its history. No prices or dated events shown.
+
+### Long Beach Women in Tech
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
+
+### Athena.LA
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (connection failed from the box; page reader timed out). No fields filled.
+
+### Black Women in Technology LA; Pasadena Women in Technology; WomenCode in SoCal; Women in Software Engineering (LA)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Long Island Center for Business & Professional Women (LI Center)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.licenter.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 3
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-11-19
+      title: "Resilience & the AI Muscle: A Hands-On Workshop for Women Business Owners and Professionals"
+      url: https://www.licenter.org/
+    - date: 2026-10-29
+      title: "Monster Mash Networking Cocktail Party"
+      url: https://www.licenter.org/
+    - date: 2026-09-16
+      title: "What Sales Winners Do Differently Featuring Barbara Fonti"
+      url: https://www.licenter.org/
+```
+- **Note:** Page says '20+ Annual Events'. January 28, 2027 event is outside the window. A Refund Policy link is present; terms were not on this page. No prices shown.
+
+### Babes In Business Long Island
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.babesinbusinessli.com (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Trailblazer yearly membership"
+    kind: dues-tier
+    amount: 400
+    period: year
+    includes: "'400$' and 'Every year'; currency not stated; 20% off Babes In Business events"
+    basis: claimed
+  - name: "Empire Builder yearly membership"
+    kind: dues-tier
+    amount: 750
+    period: year
+    includes: "'750$' and 'Every year'; currency not stated; 30% off all Babes ticketed events"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Listed ticketed events run from January through November 2027, outside the events window. Babes University is for female students; 'NEW DATES coming soon.'
+
+### eWomenNetwork — Long Island Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.ewomennetwork.com/chapters/713 (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Upcoming local events listed are January 13, January 21, February 23, May 12 and August 4, 2027, outside the events window. No chapter prices shown.
+
+### Moxxie Mentoring Foundation
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://moxxiementoringfoundation.com/ (official-site, verified_by: assistant; direct request returned HTTP 403, read through the page reader; the page served was moxxiementoring.org)
+```yaml
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-10-30
+      title: "Emerald Summit"
+      url: https://moxxiementoringfoundation.com/
+```
+- **Note:** Programs named: From College to Career, Rising Talent Lasting Impact, and Career Transition with Confidence. Impact counts are the community's own claim. No prices shown.
+
+### She Wins — Long Island Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://shewinswomensnetwork.com/find-a-chapter/united-states/new-york/long-island-chapter/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+price_tiers:
+  - name: "She Wins membership"
+    kind: dues-tier
+    amount: 87
+    period: month
+    includes: "'Join Now for $87/Month'; currency not stated"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** No dated events shown.
+
+### Mid-Island Club, NANBPWC
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://midislandclub-nanbpwc.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-04-18
+      title: "68th Founder's Day Luncheon"
+      url: https://midislandclub-nanbpwc.org/
+```
+- **Note:** Youth Division serves ages 12 through 18. Scholarship total is the community's own claim. No prices shown.
+
+### Farmingdale Chamber of Commerce — Mind Your Business (MYB) Women in Business group
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.farmingdalenychamber.org/groups (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'We welcome all women who are current members in good standing of the Farmingdale Chamber of Commerce.' The chamber offers at least one networking opportunity each month; that is the chamber, not stated as this group's schedule. No prices or dated group events shown.
+
+### WEDLI — Women Economic Developers of Long Island
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://wedli.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Meetings, generally the second Thursday of each month, September through June"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** January 14, 2027 networking breakfast is outside the events window. Membership Dues is a menu link; no amount on this page.
+
+### Long Island Explorium — Girls do STEAM
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.longislandexplorium.org/programs (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Girls do STEAM is 'meant to reach elementary-school aged girls'. No prices or dated events for this program shown.
+
+### Girls Inc. of Long Island
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.girlsincli.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Monthly Giving Circle is a donation program, not a price. No prices or dated events shown.
+
+### Hudson Valley Women in Business (HVWiB)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.hudsonvalleywomeninbusiness.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** No prices or dated events shown.
+
+### Rockland Business Women's Network (RBWN)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://rbwn.org/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+offer_schedules:
+  - offer: "Monthly meetings"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'join us at one of our monthly meetings'. Upcoming event 'Put Yourself First: A Fresh Approach to Women's Well-Being' has no date on the page, so it is not counted. No prices shown.
+
+### Dutchess County Regional Chamber of Commerce — Women's Leadership Alliance (WLA)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.dcrcoc.org/womens-leadership-alliance/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** WLA Events section lists no dated events. No prices shown.
+
+### Middletown Business and Professional Women's Club (BPW Middletown NY)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://bpwmiddletownny.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** No prices or dated events shown.
+
+### NYSCATE Women in Technology
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.nyscate.org/women-in-technology.html (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 4
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-11-22
+      title: "NYSCATE Annual Conference (Fall Events listing)"
+      url: https://www.nyscate.org/women-in-technology.html
+    - date: 2026-10-09
+      title: "Hudson Valley"
+      url: https://www.nyscate.org/women-in-technology.html
+    - date: 2026-10-01
+      title: "North Country"
+      url: https://www.nyscate.org/women-in-technology.html
+    - date: 2026-09-29
+      title: "Capital District"
+      url: https://www.nyscate.org/women-in-technology.html
+```
+- **Note:** Long Island is listed under Fall Events with no date. January 22, 2027 virtual meeting is outside the window. A Refund / Privacy Policy link is present; terms were not on this page. No prices shown.
+
+### Societelle
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.societelle.com/ (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+offer_schedules:
+  - offer: "Curated monthly events"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'NOW ON LONG ISLAND · CURATED MONTHLY EVENTS · MEMBERS & GUESTS WELCOME · APPLICATION BASED'. Select experiences are opened to guests. Testimonials ignored. No prices or dated events shown.
+
+### Long Island Women's Chamber of Commerce
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.eventbrite.com/o/long-island-womens-chamber-of-commerce-120805093352 (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Organizer page says 'Nothing planned right now'. No prices shown.
+
+### Long Island Women in Tech (LIWiT)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://liwomenintech.com/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+price_tiers:
+  - name: "Membership"
+    kind: dues-tier
+    amount: 0
+    includes: "'Membership is free and open to people of all genders.'"
+    basis: claimed
+offer_schedules:
+  - offer: "Monthly local and online training meet ups"
+    schedule: {frequency: monthly}
+access:
+  join_route: open
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** No dated events shown.
+
+### LI Women in Tech (Meetup)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (terms/bot flag in `candidates.md`: Meetup bans automated access). Not opened.
+
+### She Wins — Hudson Valley Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://shewinswomensnetwork.com/find-a-chapter/united-states/new-york/hudson-valley-chapter/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+price_tiers:
+  - name: "She Wins membership"
+    kind: dues-tier
+    amount: 87
+    period: month
+    includes: "'Join Now for $87/Month'; currency not stated"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** The chapter page is recruiting a leader for Hudson Valley and says members can use virtual benefits and attend other chapters' events. No dated events shown.
+
+### Her Long Island Influence
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Hamptons Women's Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### NANBPWC clubs on Long Island (Central Nassau Club, Westbury Club)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://ned-nanbpwc.org/clubs-of-the-northeast-district-2/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** District clubs page lists Central Nassau Club and Westbury Club, both Westbury, NY. No prices or dated events shown.
+
+### Ladies of LIAACC "Women Who Shine"
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://liaacc.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** The chamber homepage does not name Ladies of LIAACC or Women Who Shine. Dated items are chamber news. No prices shown.
+
+### EchoHer
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://echoher.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Community"
+    kind: dues-tier
+    amount: 0
+    includes: "'Join the free community'"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Founder Fellowship grants of $3,000-$10,000 are grants, not prices. EchoHer Gala 2027 early bird tickets are on sale; no amount or date on this page. No dated events in the window.

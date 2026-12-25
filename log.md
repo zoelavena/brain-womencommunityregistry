@@ -468,3 +468,9 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `registry/candidate-details.md`: added US rows 451-500 (`Boolean Girl` through `PyLadies`). Running total 597 of 711 candidate rows.
 - This batch: skipped for no official URL: 1. Skipped for terms/bot flags: 4 (two Meetup rows, `TechLadies (hiretechladies.com)`, `Systers (AnitaB.org)`). Skipped for robots.txt disallow: 1 (`WESOS Chicago`). Failed to load: 9 (`Watermark`, `CLAIRE`, `Girls in Tech`, `Women in Wireless`, `Write/Speak/Code`, `Ladies, Wine & Design`, `Women Who Go`, `Elpha`, `Mother Coders`).
 - **Stopped at:** **United States (US)**, last row: `PyLadies`. **Resume at:** **United States (US)**, next row: `R-Ladies+ (formerly R-Ladies)`. After the US section: Campus (tertiary), then Closed or dormant.
+
+## [2026-12-25] backfill | Candidate backfill continued: United States (US), rows 501-550
+- `registry/candidate-details.md`: added US rows 501-550 (`R-Ladies+ (formerly R-Ladies)` through `EchoHer`). Running total 647 of 711 candidate rows.
+- This batch: skipped for no official URL: 3. Skipped for terms/bot flags: 1 (`LI Women in Tech (Meetup)`). Failed to load: 2 (`Long Beach Women in Tech`, `Athena.LA`).
+- Quarterly prices: none in this batch. Quarter price period is still unanswered, so any quarterly price stays without a period and the note says it is billed per quarter.
+- **Stopped at:** **United States (US)**, last row: `EchoHer`. **Resume at:** **United States (US)**, next row: `Vibe Code Mama`. After the US section: Campus (tertiary), then Closed or dormant.
