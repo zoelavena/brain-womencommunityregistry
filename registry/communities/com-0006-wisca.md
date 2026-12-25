@@ -46,8 +46,8 @@ offers:
     delivered: unchecked
     note: "The official homepage links to a newsletter signup. Whether issues go out was not checked."
 status: unverified
-last_verified: 2026-12-06
-last_verified_by: assistant
+last_verified: 2026-12-24
+last_verified_by: curator
 added: 2026-12-06
 found_via: web-search
 found_via_note: Found during the 2026-12-06 three-province sweep. Official homepage names legacy volunteers from Women Who Code Toronto and Women Who Code Vancouver.
@@ -62,6 +62,11 @@ sources:
     accessed: 2026-12-06
     supports: [name]
     verified_by: assistant
+  - url: https://www.womeninsoftware.ca/
+    kind: other
+    accessed: 2026-12-24
+    supports: [who_can_join, cities, join_url, offers, status, last_verified, last_verified_by]
+    verified_by: curator
 ---
 
 # WiSCA
@@ -77,6 +82,23 @@ They're for women in software development and programming in Canada. The site ta
 Here's the honest part: I cannot tell you yet whether they're active. Upcoming events are on Luma, and we don't open Luma. The official homepage has no dated events, and it still says they are "currently coordinating with legacy volunteers on event ideas." The site is up, and the footer says 2024–2026, but that's not the same as a recent event I could verify. So status is unverified, not stale and not active.
 
 No membership fee was stated, so cost is unverified, not free. There's a GitHub "legacy spinoff community list" linked as a way to become a member or add yourself, which I used as the join URL; I didn't treat that list as a legal org. Same vocabulary flags as the other volunteer-run records: no tier field, and professional-association is only the closest org type we have.
+
+## Hand check by Zoe (2026-12-24)
+
+Zoe hand-checked this record in her review sheet (row 7, marked green as finished) and dated the check "Dec 24, 2026". She gave no keep, remove or scope verdict; her verdict cell is a description of how to join WiSCA and the other Women Who Code spinoff groups. Nothing was moved or removed.
+
+- **Status:** stays `unverified`. Zoe's status cell reads "unverified (2026-12-24)". Previous check: `last_verified: 2026-12-06`, `last_verified_by: assistant`. Now `last_verified: 2026-12-24`, `last_verified_by: curator`.
+- **Website and join link:** Zoe kept https://www.womeninsoftware.ca/ and the join link https://github.com/gravitytrope/wwcode-legacygroups, which match `url` and `join_url`.
+- **Who can join:** Zoe recorded the group as "dedicated to women in software development and programming in Canada" and, for events, "anyone who is there for this purpose is welcome". `who_can_join: women-only` (filed 2026-12-06) is unchanged; see the question below.
+- **Regions and cities:** Zoe recorded "Canada", "Toronto" and "Vancouver", which matches `regions` and `cities`.
+- **Focus:** Zoe recorded "software development and programming", which matches `focus_areas: [software-engineering]`.
+- **Format:** Zoe recorded "Not stated on the pages checked". `format: hybrid` (filed 2026-12-06, inferred from the mix of Slack and events) is unchanged and kept as the previous value.
+- **Cost:** Zoe recorded "Not listed", and her notes say "Cost not stated on the site." This matches `cost_model: unverified`.
+- **Membership:** Zoe recorded "Become a member or add yourself to our legacy spinoff community list on Github". Her verdict cell says there is no formal application or membership fee listed for WiSCA, and that joining works through each group's open channels: Slack, and the Toronto and Vancouver Luma event pages and newsletter.
+- **Offers:** Zoe recorded "hands-on workshops, collaborative coding sessions, and networking opportunities with like-minded women in the tech community.", which matches the offers already filed.
+- **Sources Zoe listed as opened 2026-12-24:** https://www.womeninsoftware.ca/, https://www.womeninsoftware.ca/Codeofconduct.html, https://github.com/gravitytrope/wwcode-legacygroups, the Toronto Luma page https://luma.com/user/usr-Uw8WrKq6dyxKWkW and the Vancouver Luma page https://luma.com/user/usr-cGQDrkrCpPYw9DU. Her notes: "No terms of service link found on the site and no robots.txt file (404), checked 2026-12-24. Social and Slack pages not opened."
+- **Career stage:** Zoe recorded that the career stage is not stated, and a skill level of "a beginner looking to improve your skills or an advanced coder".
+- The source row dated 2026-12-24 with `kind: other` and `verified_by: curator` is this hand check by Zoe in her review sheet.
 
 ## Promised vs delivered
 
