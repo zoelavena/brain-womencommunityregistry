@@ -5942,3 +5942,643 @@ events_12m:
       url: https://my.longmontchamber.org/calendar/Details/women-s-group-networking-group-1674547?sourceTypeId=Website
 ```
 - **Note:** Meets twice each month; no vocabulary value matches, so irregular is recorded. Open to members and non-members.
+
+### WOW — Women of the Workforce
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (page body was empty; page reader got an empty page that needs JavaScript). No fields filled.
+
+### Business and Professional Women Boulder (BPW Boulder)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified (directory link ... returned 404 on 2026-12-20)`).
+
+### Greater Raleigh Chamber — Chamber Professional Women's Luncheon
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://web.raleighchamber.org/events/Chamber-Professional-Womens-Luncheon-Lead-BOLDly-Part-2-Ownership-2958/details (official-site, verified_by: assistant; direct request returned a loading page, read through the page reader)
+```yaml
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-01-29
+      title: "Chamber Professional Women's Luncheon - Lead BOLDly, Part 2: Ownership"
+      url: https://web.raleighchamber.org/events/Chamber-Professional-Womens-Luncheon-Lead-BOLDly-Part-2-Ownership-2958/details
+```
+- **Note:** Event is sold out. Page mentions Women's Leadership Conference 2026 on March 17 without a ticket price.
+
+### The Successful Business Women (SBW)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.thesuccessfulbusinesswomen.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Lists 'Wednesday, Nov 4' with '(Last one of 2026!)' but no year on the date itself, so it is not counted. No prices shown.
+
+### Triangle Women Entrepreneurs — A Lean In Circle
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (terms/bot flag: Lean In / leanin.org bans automated access). Not opened.
+
+### Women's Enterprise Development Center (WEDC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://wedcbiz.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 2
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-09-15
+      title: "Laboratorio para el Crecimiento Emprendedor (Westchester)"
+      url: https://wedcbiz.org/
+    - date: 2026-09-29
+      title: "Entrepreneur Growth Lab (Westchester)"
+      url: https://wedcbiz.org/
+```
+- **Note:** January and March 2027 programs are outside the events window. No prices shown.
+
+### Business Council of Westchester — Women in Business Council
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://thebcw.org/membership/bcw-councils/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Council meetings"
+    schedule: {frequency: quarterly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Each council meets quarterly either in person or on Zoom.' No prices shown.
+
+### New Rochelle Club, NANBPWC
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://nrc-nanbpwc.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage shows no prices or dated events.
+
+### NANBPWC clubs in the Bronx and Westchester (Bronx Club, Williamsbridge Club, Westchester County Club)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://ned-nanbpwc.org/clubs-of-the-northeast-district-2/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** District clubs page; no prices or dated events for these clubs.
+
+### eWomenNetwork — Westchester chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.ewomennetwork.com/chapters/726 (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapter page shows network-wide items; PLATINUM Summit 2027 is outside the events window. No chapter prices or dated chapter events shown.
+
+### WEN (Women Entrepreneurs' Network – Westchester)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Wednesday Women
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.wednesdaywomen.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes dinners, coffee gatherings and online conversations, and a weekly spotlight; no prices or dated events shown.
+
+### Thursday Women of Westchester
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://luma.com/j8cwf7fl (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Event ticket"
+    kind: event-ticket
+    amount: 15
+    period: per-event
+    includes: "Currency not stated"
+    basis: claimed
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-12-17
+      title: "Thursday Women of Westchester (past event, Dobbs Ferry)"
+      url: https://luma.com/j8cwf7fl
+```
+
+### Marin Women at Work (Marin & Sonoma Women at Work)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.marinwomenatwork.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage shows resource posts; no prices or dated events.
+
+### NEWofMarin (Networking Entrepreneurial Women of Marin)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.newofmarin.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Listed meetings are in January through April 2027, outside the events window. 'Early Bird Pricing Ends One Week Before the Event' is shown without an amount.
+
+### Peninsula Women's Business Connections (PWBC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://pwbconnections.com/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Weekly Zoom meetings (Thursday mornings)"
+    schedule: {frequency: weekly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Professional BusinessWomen of California (PBWC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://pbwc.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Dated items are news posts, not events. No prices shown.
+
+### Women Entrepreneurs Launch (WELA)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.thewela.com/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "WE Mix Happy Hour ('every other First Tuesday of the Month')"
+    schedule: {frequency: irregular}
+  - offer: "Monthly events"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** The WE Mix wording is ambiguous, so irregular is recorded. A 'Free Lunch Workshop' is named without a date. Calendar says 'No event found!'
+
+### ABWA Cities by the Bay Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.abwacitiesbythebay.org (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly newsletter"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Berkeley BPW Club
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://bpwcal.org/berkeley-club/ (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+offer_schedules:
+  - offer: "Club meetings (4th Monday of the month, Zoom)"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Membership application form for 2026-2027 is linked; no price shown. Dated items are past club news.
+
+### AnewAmerica Women's Business Center – Oakland
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (HTTP 404 Page not found, by direct request and page reader). No fields filled.
+
+### Marin Women in Branding
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://luma.com/8wekxcdb (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-10-14
+      title: "Marin Women in Branding backyard hang"
+      url: https://luma.com/8wekxcdb
+```
+- **Note:** Registration shows 'Request to Join'. Event start is 2026-10-15 00:30 UTC, which is October 14, 2026 in Pacific time. No ticket price shown.
+
+### NAWBO New York City (NAWBO NYC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://nawbonyc.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page mixes NAWBO NYC text with unrelated gambling content. Only the NAWBO NYC text was used; it shows no prices or dated events.
+
+### New York Women in Business (NYWIB)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://nywib.org/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page mentions free expert mentoring through SCORE NYC and alliance members. No prices or dated events shown.
+
+### The NY Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://thenynetwork.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** A testimonial says meetings are twice a month; testimonials are not used, so no schedule is recorded. No prices or dated events shown.
+
+### Women's Forum of New York
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.womensforumny.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Amounts $25 to $100 appear to be donation options. No dated events shown.
+
+### NextUp — New York region
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.nextupisnow.org/regions/new-york/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Listed member orientations are in 2027, outside the events window; some are marked Free.
+
+### Business and Professional Women of New York (NFBPWC/NYC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.nfbpwc.org/New-York (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Member application and student membership are linked; no prices or dated events shown.
+
+### Women's Empowerment Networking Group (WENG)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://wengnyc.com/about/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** About page shows no prices or dated events.
+
+### Queens Women's Business Center (Queens Economic Development Corporation)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://queenswbc.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "One-on-one counseling"
+    kind: program-fee
+    amount: 0
+    includes: "'We offer free one-on-one counseling sessions.'"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### NYS ACE Women's Network (New York State ACE Women's Network)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.nyacenet.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Annual State and Regional Conferences"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Audience is women higher education leaders. No prices or dated events shown.
+
+### Brooklyn Women's Business Circle
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.brooklynwomensbusinesscircle.com/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly meeting (second Thursday of every month)"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Ellevate — Long Island Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://ellevatenetwork.com/events/310207 (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Listed event 'Sip, Sparkle, Connect- Happy New Year!!' is January 13, 2027, outside the events window. Its tickets: Guest $35, Pro $15, Executive Free (currency not stated).
+
+### NAWBO Silicon Valley
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.nawbo-sv.org/ (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+  waitlist: open
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** A 12-month program for women business owners generating $250,000 to $999,999 in annual revenue invites readers to 'Join the 2027 Waitlist' and 'Submit Application'. Listed events are in January 2027, outside the events window.
+
+### Silicon Valley Chamber — Women in Business (WIB)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.svcentralchamber.com/where-do-you-fit-in/wib-2/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "WIB Inspiration Gatherings (1st Wednesdays of even-numbered months)"
+    schedule: {frequency: irregular}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Non-chamber attendees are welcome 'for a nominal individual fee'; no amount shown.
+
+### The Women's CLUB of Silicon Valley (The CLUB)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://theclubsv.org/ (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Apply today to join'. No prices or dated events shown.
+
+### ABWA Enterprising Women Networking SF Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://enterprisingwomennetworking.com (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly Meet-Ups (last Saturday every month, Zoom)"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Women in Revenue
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://womeninrevenue.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page says joining mentorship is 'easy (and free)'. No dated events shown.
+
+### AnewAmerica Women's Business Center – San Jose
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.anewamerica.org/services/anewamerica-women-s-business-center-san-jose (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Mentions free online training offered to Women's Business Centers. No dated events shown.
+
+### Scientific Adventures for Girls (SAfG)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.scientificadventures.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Audience is TK-6th grade students, with a focus on girls of color. Claims '80% of girls who have been to our afterschool STEM classes can't wait to come back' (community's own claim). No prices or dated events shown.
+
+### Polka Dot Powerhouse — San Mateo chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.polkadotpowerhouse.com/chapters/san-mateo-ca (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Listed chapter events are in January through March 2027, outside the events window.
+
+### San Rafael Chamber — Women's Empowerment in Business (Women of Industry Committee)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://srchamber.com/womens-empowerment-copy (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes an annual recognition of a businesswoman; no prices or dated events shown.
+
+### East Bay Chamber of Commerce (Rhode Island) — WEBOND
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.eastbaychamberri.org/webond.html (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Meeting admission"
+    kind: event-ticket
+    amount: 5
+    period: per-event
+    includes: "'Admission: $5 each meeting.'; currency not stated"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Meetings: Scheduled Tuesday's 9:00 am - 10 am'; how often is not stated.
+
+### Ellevate New York
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (HTTP 404, by direct request and page reader; only site navigation returned). No fields filled.
+
+### Network for Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.networkforwomeninbusiness.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Online membership"
+    kind: dues-tier
+    amount: 0
+    includes: "'Membership is FREE!'"
+    basis: claimed
+offer_schedules:
+  - offer: "Weekly coaching sessions"
+    schedule: {frequency: weekly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### New York Club, NANBPWC
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://thenewyorkclub.org/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page says the club is creating a website; no prices or dated events.
+
+### NANBPWC clubs in Brooklyn, Manhattan and Queens (Brooklyn Club, Bedford-Stuyvesant Club, Riverside Club, Laurelton Club)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://ned-nanbpwc.org/clubs-of-the-northeast-district-2/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Same district clubs page as the Bronx and Westchester row. No prices or dated events for these clubs.
+
+### eWomenNetwork — New York City chapter and Brooklyn chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.ewomennetwork.com/chapters/new-york-city-569 (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapter page shows network-wide items; PLATINUM Summit 2027 is outside the events window. No chapter prices or dated chapter events shown.
+
+### eWomenNetwork — San Francisco Bay Area chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.ewomennetwork.com/chapters/san-francisco-bay-area-577 (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapter page shows network-wide items; PLATINUM Summit 2027 is outside the events window. No chapter prices or dated chapter events shown.
+
+### eWomenNetwork — Sonoma County chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.ewomennetwork.com/chapters/599 (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapter page shows network-wide items; PLATINUM Summit 2027 is outside the events window. No chapter prices or dated chapter events shown.

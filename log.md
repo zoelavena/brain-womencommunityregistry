@@ -453,3 +453,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - This batch: skipped for no official URL: 4. Skipped for robots.txt disallow: 1 (`WESOS Denver`). Failed to load: 2 (`Unruly Women Collective`, `Wake County Women Business Owners Network`).
 - GAACC Women's Club calls itself "bi-monthly" but also says it meets every second Tuesday of the month, so `monthly` is recorded and the conflict is noted.
 - **Stopped at:** **United States (US)**, last row: `Longmont Area Chamber — Connecting Longmont Area Women (CLAW)`. **Resume at:** **United States (US)**, next row: `WOW — Women of the Workforce`. After the US section: Campus (tertiary), then Closed or dormant.
+
+## [2026-12-25] backfill | Candidate backfill continued: United States (US), rows 351-400
+- `registry/candidate-details.md`: added US rows 351-400 (`WOW — Women of the Workforce` through `eWomenNetwork — Sonoma County chapter`). Running total 497 of 711 candidate rows.
+- This batch: skipped for no official URL: 2. Skipped for terms/bot flags: 1 (`Triangle Women Entrepreneurs — A Lean In Circle`). Failed to load: 3 (`WOW — Women of the Workforce`, `AnewAmerica Women's Business Center – Oakland`, `Ellevate New York`).
+- **Stopped at:** **United States (US)**, last row: `eWomenNetwork — Sonoma County chapter`. **Resume at:** **United States (US)**, next row: `French-American Chamber of Commerce New York — Women in Business Committee`. After the US section: Campus (tertiary), then Closed or dormant.
