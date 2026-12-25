@@ -403,3 +403,9 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - Live public pages checked (robots.txt verified, one fetch per page): [[com-0004-the-thread]], [[com-0005-wake-collective]], [[com-0006-wisca]], [[com-0007-coralus]], [[com-0009-winsett-centre]], [[com-0010-toast]] (including 28 dated event links in `events_12m`).
 - Terms-banned sites skipped (filled from existing record only, zero live fetches): [[com-0003-monday-girl]], [[com-0008-lean-in-toronto]], [[com-0011-lean-in]].
 - Closed records filled from existing record only: [[com-0001-chic-geek]], [[com-0002-women-who-code]].
+
+## [2026-12-25] backfill | Started candidate backfill in registry/candidate-details.md (Alberta + Ontario: 49 rows)
+- Created `registry/candidate-details.md` covering all 21 rows in **Alberta (CA-AB)** and all 28 rows in **Ontario (CA-ON)** (49 rows done; 654 remain).
+- Live-checked 36 official pages (robots.txt verified, one fetch per page; 32 succeeded, 4 returned HTTP 403/500).
+- Skipped 5 rows for terms/bot flags (`calgary.swe.org`, `paytechwomen.org`, `leanincanada.com`, `toronto.swe.org`, `ottawa.swe.org`) and 8 rows with no official URL (`unverified`).
+- **Stopped at:** end of **Ontario (CA-ON)** (last row: `Women Connect (Barrie), by Beyond Giving`). **Resume at:** **British Columbia (CA-BC)**, first row: `SCWIST (Society for Canadian Women in Science and Technology)`.
