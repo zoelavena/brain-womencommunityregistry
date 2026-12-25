@@ -442,3 +442,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - This batch: skipped for no official URL: 4. Skipped for terms/bot flags: 4 (`SWE Los Angeles`, `LA Women in Tech (a Lean In Circle)`, `Women Built: Innovators in Tech & AI` on Meetup, `Women and Gender eXpansive Coders DC (WGXC DC)` on Meetup). Failed to load: 1 (`Women's Business Development Center (WBDC), Chicago`).
 - Willa's quarterly membership is billed per quarter; `price_period` has no quarter value, so `period` is left out and the note says it is billed per quarter.
 - **Stopped at:** **United States (US)**, last row: `Her Tech Community`. **Resume at:** **United States (US)**, next row: `United Women in Business (UWIB, United Women in Business Foundation)`. After the US section: Campus (tertiary), then Closed or dormant.
+
+## [2026-12-25] backfill | Candidate backfill continued: United States (US), rows 251-300
+- `registry/candidate-details.md`: added US rows 251-300 (`United Women in Business (UWIB, United Women in Business Foundation)` through `Her Texas`). Running total 397 of 711 candidate rows.
+- This batch: skipped for no official URL: 6. Skipped for terms/bot flags: 1 (`Society of Women Engineers — New York (SWE New York)`). Failed to load: 3 (`Seattle Female Founders`, `YWCA Seattle King Snohomish — Femme2STEM`, `Her Texas`; the Her Texas domain now serves an unrelated gambling site).
+- **Stopped at:** **United States (US)**, last row: `Her Texas`. **Resume at:** **United States (US)**, next row: `Asian Women in Tech Austin`. After the US section: Campus (tertiary), then Closed or dormant.
