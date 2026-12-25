@@ -372,3 +372,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `registry/communities/com-0008-lean-in-toronto.md`: `parent_id: com-0011` added; `org_type: chapter` unchanged. Join link kept as Join a Circle, confirmed by Zoe. Status stays `active`, curator.
 - `registry/candidates.md`: dated Lean In chapter notes on Lean In Calgary, LA Women in Tech (a Lean In Circle), NC TECH — Lean In Circles and Women in Tech, and Triangle Women Entrepreneurs — A Lean In Circle. None promoted.
 - `decisions.md`: decision recorded with Zoe's quotes. `CLAUDE.md`: one scope line added. `schema/` unchanged.
+
+## [2026-12-24] decision | Spot offshoots on every new find
+- Zoe: "use that as a sign on new learnings in the future so that we can file them accordingly". Rule line added to `CLAUDE.md`; entry added to `decisions.md`. Offshoots get a "likely chapter of ..." note on candidates and `org_type: chapter` + `parent_id` when filed.

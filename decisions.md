@@ -154,3 +154,12 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **Reason:** This settles how Lean In Calgary is filed, which was left "Unsure yet for lean in" on 2026-12-10. Whether Lean In Calgary is listed is not changed here.
 
 **What it changed:** New parent record [[com-0011-lean-in]] for Lean In (LeanIn.Org). [[com-0008-lean-in-toronto]] keeps `org_type: chapter` and gains `parent_id: com-0011`; its `join_url` stays the Join a Circle link. In [[candidates]], dated notes were added to Lean In Calgary, LA Women in Tech (a Lean In Circle), NC TECH — Lean In Circles and Women in Tech, and Triangle Women Entrepreneurs — A Lean In Circle; none was promoted. One line added to the scope in `CLAUDE.md`. `schema/` unchanged.
+
+## [2026-12-24] Spot offshoots on every new find
+
+**Decision (Zoe, 2026-12-24):** "use that as a sign on new learnings in the future so that we can file them accordingly". Future runs check each new find for signs that it is an offshoot of a bigger organization and file it as a chapter of that parent.
+
+**Signs:** the group's page sits under the parent's site (for example `leanin.org/circles/...`, `leanincanada.com/calgary`); its name or tagline says so ("A Lean In Circle", "powered by Lean In", "a chapter of"); joining goes through the parent's sign-up; it uses the parent's branding, curriculum or guides.
+
+**What it changed:** One rule line added to `CLAUDE.md` next to the Lean In groups line. Candidate rows that show these signs get a "likely chapter of ..." note; filed offshoots use the existing `org_type: chapter` and `parent_id`. No vocabulary change.
+
