@@ -179,3 +179,9 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **Decision (Zoe, 2026-12-24):** "add those as offers for 'Lean In' not for this 'off shoot' tho. the only offer for the off shoots are the regular meet ups and networking". Offshoot chapters list only their regular meetups and networking as offers; program offers belong to the Lean In parent.
 
 **What it changed:** [[com-0008-lean-in-toronto]] now lists only its `networking-events` offer. Its Circles (`peer-circles`) and Lean In Connect (`online-community`) offers, filed 2026-12-06, moved to [[com-0011-lean-in]] and are kept as history in the Toronto record. The free monthly newsletter (`newsletter`) and the free guides for starting and running a Circle (`resource-library`) were added to [[com-0011-lean-in]], with `verified_by: curator`. Also on row 9, Zoe said "yes open to all": [[com-0008-lean-in-toronto]] `who_can_join` changed from `women-only` to `women-focused-open-to-all`. One line added to the Lean In rule in `CLAUDE.md`.
+
+## [2026-12-24] Cost and value facts on new first touches only
+
+**Decision (Zoe, 2026-12-24, 11:56 PM MT, answering Gigi's questions via Head of Strategy GIGY):** 1. "Collect the new fields only on new first touches; no backfill" 2. "Keep GIGY fully out of the registry for now; no new fields" 3. "Yes, Gigi drafts the field proposals for my review"
+
+**What it changed:** Breadth first stays. On new first touches, Gigi records cost and value facts the community's own public pages show, in existing fields only (`price_notes`, `offers` claim vs delivered, `sources`, check dates). Existing records are not backfilled. The registry stays independent of GIGY and no schema fields are added; Gigi drafts field proposals for Zoe to review, and nothing in `schema/` changes unless she approves. One rule line added to `CLAUDE.md`.

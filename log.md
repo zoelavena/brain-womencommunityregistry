@@ -385,3 +385,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - [[com-0008-lean-in-toronto]]: `who_can_join` `women-only` to `women-focused-open-to-all` (D9, "yes open to all"). Offers reduced to `networking-events`; Circles and Lean In Connect offers moved to the parent and kept as history.
 - [[com-0011-lean-in]]: filled from the two leanin.org pages Gigi read once each on 2026-12-24 at Zoe's request despite the terms: `who_can_join`, `regions`, `reach`, `format`, `career_stages`, `sectors`, `focus_areas`, offers including newsletter and Circle guides. Status stays `unverified`. `org_type` unset. No Network directory entries added as candidates.
 - `decisions.md`: two entries. `CLAUDE.md`: Lean In line extended with the offers rule.
+
+## [2026-12-24] decision | Cost and value facts on new first touches only
+- Zoe: collect on new first touches, no backfill, no new fields; Gigi drafts field proposals for review. Rule added to `CLAUDE.md`; entry in `decisions.md`.
