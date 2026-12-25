@@ -18,7 +18,7 @@ who_can_join: women-and-gender-diverse
 career_stages: [founder]
 sectors: [tech]
 focus_areas: [tech-entrepreneurship]
-join_url: https://plus.coralus.world/activate
+join_url: https://coralus.world/join
 offers:
   - type: grants-funding
     claim: Members (Activators) take part in venture selection, and the community makes zero-interest loans to women and non-binary-led ventures
@@ -48,6 +48,27 @@ offers:
     checked: 2026-12-06
     verified_by: assistant
     note: "Claimed on the official activate page. Not checkable from outside."
+  - type: networking-events
+    claim: Founder talks, "four half days of our Illuminate gatherings" (online, October 2026)
+    claimed_at: https://www.current.coralus.world/illuminating-the-reef-new-rhythms/
+    delivered: unchecked
+    checked: 2026-12-24
+    verified_by: curator
+    note: "Added 2026-12-24 at Zoe's direction ('yes add it as offer'), from her hand check (K8). Her K8 note gives the online dates October 6, 8, 13 and 14 (https://www.current.coralus.world/the-season-ahead-in-four-movements/). Filed as networking-events, the closest existing offer type for gatherings; the vocabulary has no 'other' offer type. Not checked beyond her hand check."
+  - type: networking-events
+    claim: In-person retreats and gatherings, such as "two days on the land near Ottawa"
+    claimed_at: https://www.current.coralus.world/the-season-ahead-in-four-movements/
+    delivered: unchecked
+    checked: 2026-12-24
+    verified_by: curator
+    note: "Added 2026-12-24 at Zoe's direction ('yes add it as offer'), from her hand check (K8). Source per her K8 note. Not checked beyond her hand check."
+  - type: peer-circles
+    claim: Small groups, "pod conversations"
+    claimed_at: https://www.current.coralus.world/a-season-of-re-membering/
+    delivered: unchecked
+    checked: 2026-12-24
+    verified_by: curator
+    note: "Added 2026-12-24 at Zoe's direction ('yes add it as offer'), from her hand check (K8). Source per her K8 note. How often pods meet is not stated."
 status: active
 last_verified: 2026-12-24
 last_verified_by: curator
@@ -78,7 +99,12 @@ sources:
   - url: https://coralus.world/
     kind: other
     accessed: 2026-12-24
-    supports: [status, last_verified, last_verified_by]
+    supports: [status, last_verified, last_verified_by, join_url, who_can_join, regions, offers]
+    verified_by: curator
+  - url: https://www.current.coralus.world/stewarding-new-futures-coralus/
+    kind: official-site
+    accessed: 2026-12-24
+    supports: [who_can_join]
     verified_by: curator
 ---
 
@@ -113,6 +139,15 @@ Zoe hand-checked this record in her review sheet (row 8, marked green as finishe
 - **Gaps:** Zoe recorded a funding gap and a connection gap for founders, and no gap stated for members who are not founders. The schema has no gaps field.
 - **Sources Zoe listed as opened 2026-12-24:** coralus.world (home, join, explore, about, ventures, impact, contact, privacy), https://plus.coralus.world/activate, and current.coralus.world (home, about, practices, newsletters, and five articles). Her notes: "No terms of service link found on the site, checked 2026-12-24. FAQ answers are videos and were not watched. Venture articles and checkout pages not opened."
 - The source row dated 2026-12-24 with `kind: other` and `verified_by: curator` is this hand check by Zoe in her review sheet.
+
+## Zoe's answers on the row 8 questions (2026-12-24, later the same day)
+
+- **Join link (B8):** Zoe said "use the join". `join_url` is now https://coralus.world/join. Previous value: https://plus.coralus.world/activate (filed 2026-12-06). Her B8 note says the "Join Now" and "JOIN" links on coralus.world go to https://coralus.world/join, and that the earlier link still loads and shows the same Canadian prices.
+- **Who can join (D8):** Zoe said "keep it as women and non-binary folks, see the note on that cell on where it came from". `who_can_join: women-and-gender-diverse` stays; the vocabulary defines it as "Open to women and non-binary or gender-diverse people". The invitation wording "women and non-binary folks" comes from the Coralus article of October 1, 2026, https://www.current.coralus.world/stewarding-new-futures-coralus/, as named in her D8 note. Her note also says the activate page says contributions fund "women + non-binary entrepreneurs", and that the join page states no gender requirement.
+- **Career stage (E8):** Zoe said "Yes, keep it founder". `career_stages: [founder]` is unchanged.
+- **Focus (F8):** Zoe said "Keep it as tech entrepreneurship". `focus_areas: [tech-entrepreneurship]` and `sectors: [tech]` are unchanged.
+- **Regions (G8):** Zoe said "no, list the exact countries, it's from the site see the notes on that cell". Her G8 cell lists "Canada", "US", "UK", "New Zealand", "Australia", from https://coralus.world/ and https://plus.coralus.world/activate (her G8 note, checked 2026-12-24). `regions` stays `[CA, US]`, the only two of these countries with codes in the vocabulary. Previous value: `[CA, US]` (2026-12-06), unchanged. Not `global`. The UK, New Zealand and Australia have no region codes in `schema/vocabulary.md`, so they are recorded here verbatim and not filed as codes: "UK", "New Zealand", "Australia". `reach: international` is unchanged.
+- **Offers (K8):** Zoe said "yes add it as offer". Three offers added: the Illuminate gatherings (online, October 2026) and the in-person retreats and gatherings, both as `networking-events`, and the pod conversations as `peer-circles`. Each has `checked: 2026-12-24` and `verified_by: curator`, and `delivered: unchecked`, because they were not checked beyond her hand check.
 
 ## Promised vs delivered
 
@@ -161,3 +196,4 @@ FLATTEN sources AS s
 - An exact rename date of 25 July 2022 was not on the official pages opened; only the 2020–2022 timeline entry was.
 - Status is `unverified` because no dated event was logged. The join window was open on 2026-12-06.
 - Update 2026-12-24: status is now `active` after Zoe's hand check, per her standing rule (see [[decisions]]). Previous status `unverified` is kept in the hand-check section.
+- Update 2026-12-24, later: regions. Zoe asked to list the exact countries from the site: "Canada", "US", "UK", "New Zealand", "Australia" (her G8 note; sources https://coralus.world/ and https://plus.coralus.world/activate). Filed as `regions: [CA, US]`. "UK", "New Zealand" and "Australia" have no codes in the vocabulary, so they are not filed as codes. Adding codes for them is Zoe's decision.

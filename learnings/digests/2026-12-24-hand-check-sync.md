@@ -53,3 +53,10 @@ Zoe answered the questions above. Applied to the two records; no website of Mond
 - com-0007 Coralus, verdict "Good". Q8 (hand-checked by and date) blank; dated 2026-12-24.
 - Status `unverified` to `active`, `last_verified: 2026-12-24`, `last_verified_by: curator`. Previous values kept.
 - Her row matches format, cost and membership. Left for Zoe: join link (B8) differs from `join_url`; who can join (D8) says the join page states no gender requirement; career stage (E8) not stated; focus (F8) "Industry-agnostic"; regions (G8) global, plus UK, New Zealand, Australia; offers (K8) adds Illuminate gatherings, retreats and gatherings, and pod conversations.
+
+#### Zoe's answers on row 8 (2026-12-24, later the same day)
+
+- B8: join link now https://coralus.world/join; previous activate link kept.
+- D8, E8, F8: kept as filed, with her confirmations noted.
+- G8: exact countries recorded. UK, New Zealand and Australia have no vocabulary codes, so `regions` stays [CA, US].
+- K8: three offers added.
