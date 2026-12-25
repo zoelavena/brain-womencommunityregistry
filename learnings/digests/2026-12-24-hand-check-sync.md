@@ -68,3 +68,10 @@ Zoe answered the questions above. Applied to the two records; no website of Mond
 - com-0008 Lean In Toronto, verdict "Good". Q9 blank; dated 2026-12-24. Her status cell already reads "active (2026-12-24)".
 - Status `unverified` to `active`, `last_verified: 2026-12-24`, `last_verified_by: curator`. Previous values kept.
 - Her row matches career stage (all stages, empty list), regions and cities, format and cost. Left for Zoe: join link (B9) lists both the network sign-up and Join a Circle; who can join (D9) "Women-focused, not women only"; focus (F9) women's leadership, industry-agnostic; offers (K9) adds a newsletter and Circle guides.
+
+### Zoe's Lean In decision (2026-12-24)
+
+- Lean In city networks and Circles are chapters "powered by" Lean In, filed as `org_type: chapter` under new parent [[com-0011-lean-in]].
+- Lean In Toronto: `parent_id: com-0011`; join link kept as Join a Circle (B9).
+- Candidate rows noted, not promoted: Lean In Calgary, LA Women in Tech (a Lean In Circle), NC TECH — Lean In Circles and Women in Tech, Triangle Women Entrepreneurs — A Lean In Circle.
+- leanin.org terms ban automated access; parent record is minimal and unverified.

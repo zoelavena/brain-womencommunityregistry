@@ -144,3 +144,13 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **Reason:** Zoe's hand check of Coralus (sheet row 8, G8) lists the exact countries from the site: "Canada", "US", "UK", "New Zealand", "Australia". She asked to list the exact countries rather than `global`. The UK, New Zealand and Australia had no codes.
 
 **What it changed:** [[vocabulary]] gained `AU: "Australia, country-wide"`, `GB: "United Kingdom, country-wide"` and `NZ: "New Zealand, country-wide"`, placed after `US` and before `global`. This was a one-time exception to the rule that Gigi does not change `schema/`, made on Zoe's say-so. Nothing else in `schema/` changed; the rollout list in SCHEMA.md is a research order and was left as is. [[com-0007-coralus]] is now `regions: [CA, US, GB, NZ, AU]`; previous value `[CA, US]` kept.
+
+## [2026-12-24] Lean In groups are chapters "powered by" Lean In
+
+**Decision (Zoe, 2026-12-24):** Lean In groups, meaning city networks such as Toronto and Calgary and named Lean In Circles, are chapters "powered by" Lean In, not standalone communities. They are filed with `org_type: chapter` and `parent_id` pointing to a single Lean In parent record.
+
+**Zoe's words:** "This kind is actually a part of 'Lean In' it's self created circles not a community." "keep them but not as a 'business' kind of community or not as a standalone community because they're an 'off shoot' from a bigger one." "No, all of those are 'powered by' Lean In; Calgary, Toronto.. etc the person who creates it can name it however they want." On Lean In Toronto's join link (B9): "Keep it join a circle."
+
+**Reason:** This settles how Lean In Calgary is filed, which was left "Unsure yet for lean in" on 2026-12-10. Whether Lean In Calgary is listed is not changed here.
+
+**What it changed:** New parent record [[com-0011-lean-in]] for Lean In (LeanIn.Org). [[com-0008-lean-in-toronto]] keeps `org_type: chapter` and gains `parent_id: com-0011`; its `join_url` stays the Join a Circle link. In [[candidates]], dated notes were added to Lean In Calgary, LA Women in Tech (a Lean In Circle), NC TECH — Lean In Circles and Women in Tech, and Triangle Women Entrepreneurs — A Lean In Circle; none was promoted. One line added to the scope in `CLAUDE.md`. `schema/` unchanged.

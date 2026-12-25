@@ -366,3 +366,9 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-24] sync | Zoe's hand check of sheet row 9 (Lean In Toronto)
 - `registry/communities/com-0008-lean-in-toronto.md`: Zoe's hand check (sheet row 9, verdict "Good"; Q9 blank, dated 2026-12-24) recorded in a new dated section. Status `unverified` to `active`; `last_verified` 2026-12-06 to 2026-12-24; `last_verified_by` assistant to curator. Previous values kept. Source row added. No other field changed; differences in her row (join link, who can join, focus, offers) left for Zoe. `schema/` unchanged. No site opened.
+
+## [2026-12-24] sync | Zoe's Lean In decision: chapters under a Lean In parent
+- `registry/communities/com-0011-lean-in.md`: new parent record for Lean In. leanin.org robots.txt allows general agents, but its terms (connect.leanin.org/terms, updated December 3, 2026) ban robots, spiders and automatic access, so its pages were not used; built from repo facts and Zoe's row 9 notes. Unverified required fields left out and flagged. Not hand-checked by Zoe.
+- `registry/communities/com-0008-lean-in-toronto.md`: `parent_id: com-0011` added; `org_type: chapter` unchanged. Join link kept as Join a Circle, confirmed by Zoe. Status stays `active`, curator.
+- `registry/candidates.md`: dated Lean In chapter notes on Lean In Calgary, LA Women in Tech (a Lean In Circle), NC TECH — Lean In Circles and Women in Tech, and Triangle Women Entrepreneurs — A Lean In Circle. None promoted.
+- `decisions.md`: decision recorded with Zoe's quotes. `CLAUDE.md`: one scope line added. `schema/` unchanged.

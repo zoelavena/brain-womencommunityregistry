@@ -5,6 +5,7 @@ name: Lean In Toronto
 aliases: ["Lean In Canada Toronto", "Toronto Network of Lean In Canada"]
 url: https://www.leanincanada.com/toronto/
 org_type: chapter
+parent_id: com-0011
 regions: [CA-ON]
 cities: [Toronto]
 reach: local
@@ -100,6 +101,12 @@ Zoe hand-checked this record in her review sheet (row 9, marked green as finishe
 - **Terms:** Zoe's N9 note says the terms (updated March 24, 2026) bar reproducing or distributing site content "without express written permission", do not mention robots, scrapers or automated access, and robots.txt allows the pages used (https://www.leanincanada.com/legal).
 - The source row dated 2026-12-24 with `kind: other` and `verified_by: curator` is this hand check by Zoe in her review sheet.
 
+
+## Zoe's Lean In decision (2026-12-24, later the same day)
+
+- **Join link (B9):** Zoe said "Keep it join a circle." `join_url` stays https://www.leanincanada.com/join-a-circle/, confirmed by Zoe.
+- **Chapter:** Zoe said "This kind is actually a part of 'Lean In' it's self created circles not a community." and "keep them but not as a 'business' kind of community or not as a standalone community because they're an 'off shoot' from a bigger one." She also said "all of those are 'powered by' Lean In; Calgary, Toronto.. etc the person who creates it can name it however they want." This record is filed as a Lean In chapter: `org_type: chapter` (already `chapter` since 2026-12-06, unchanged) and `parent_id: com-0011`, the new Lean In parent record [[com-0011-lean-in]]. `parent_id` was unset before. See [[decisions]].
+
 ## Promised vs delivered
 
 ```dataview
@@ -143,6 +150,7 @@ FLATTEN sources AS s
 - Not tech-specific. `sectors: [tech]` and `focus_areas: [tech-leadership]` are the closest existing vocabulary values, not a true fit. This is a professional women's network, not a tech community.
 - `who_can_join` is `women-only` from "community of professional women" and "Circles are small groups where women come together." The Toronto page also says it wants a world "where people of every gender can pursue their dreams." That reads as a mission line, not a membership rule, but it should be confirmed.
 - `org_type` is `chapter`. A Lean In Canada parent record does not exist yet, so `parent_id` is unset.
+- Update 2026-12-24: per Zoe's Lean In decision, `parent_id: com-0011` (Lean In) is set. `org_type: chapter` unchanged.
 - `cost_model` is `free` from the Lean In Connect membership wording. Ticket prices for events were not stated.
 - Status is `unverified` because no event record has been logged, even though an upcoming Toronto event on 2026-12-09 was listed on the official pages.
 - Update 2026-12-24: status is now `active` after Zoe's hand check, per her standing rule (see [[decisions]]). Previous status `unverified` is kept in the hand-check section.
