@@ -3630,3 +3630,836 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Same site as the earlier row "NEW Women's Business Center (NEW-WBC)". Upcoming events listed are in January 2027, outside the events window.
+
+### API SBC Women's Business Center
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.apisbp.org/about-us (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes Women's Business Center services in 11 languages; no prices or dated events shown.
+
+### California Women's Business Centers Network (CA WBC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://californiawbc.org/ (official-site, verified_by: assistant; direct request returned almost no text, read through the page reader)
+```yaml
+price_tiers:
+  - name: "Women's Business Center services"
+    kind: program-fee
+    amount: 0
+    includes: "'21 centers · No-cost services'; no-cost business advising and training"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** California Women's Economic Summit 2027 (May 20-21, 2027) and listed January 2027 events are outside the events window.
+
+### Vermont Slauson Women's Business Center
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Pasadena Women's Business Center
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### SWE Los Angeles (Society of Women Engineers, Los Angeles section)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (terms/bot flag in `candidates.md`: Cloudflare challenge and AI-crawler block on SWE affiliate sites). Not opened.
+
+### LA Women in Tech (a Lean In Circle)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (terms/bot flag: Lean In / leanin.org bans automated access). Not opened.
+
+### YWCA Glendale & Pasadena — TechGYRLS
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://ywcagp.org/techgyrls (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Audience is girls, with coding and robotics camps tailored toward girls in grades 3-8. Registering students for the 2026-2027 school year and the Winter 2026 semester; no prices or dated events shown.
+
+### Chicagoland Chamber of Commerce — Women's Business Council
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.chicagolandchamber.org/womens-business-council/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes networking and mentorship programs; no prices or dated council events shown.
+
+### FemCity — Chicago chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://femcity.com/chicago (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Local Membership"
+    kind: dues-tier
+    amount: 15.99
+    currency: USD
+    period: month
+    includes: "Free 30-day trial, then $15.99/month USD; events included"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  free_trial: yes
+  expensable: not-stated
+offer_schedules:
+  - offer: "Monthly chapter events"
+    schedule: {frequency: monthly}
+  - offer: "Online programming (every Monday)"
+    schedule: {frequency: weekly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Trial can be cancelled from the dashboard at least 72 hours before it ends. No dated events listed.
+
+### Girls Set Go
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://girlssetgo.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+offer_schedules:
+  - offer: "Tech Bootcamp"
+    schedule: {frequency: cohort-based}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Audience is girls in grades 7-12. Fall 2026 Tech Bootcamp announced without dates. No prices shown.
+
+### WiDS Chicago
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://widschicago.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Event ticket"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "'Ticket Cost: Free!'"
+    basis: claimed
+offer_schedules:
+  - offer: "Annual in-person event"
+    schedule: {frequency: annual}
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-10-27
+      title: "WiDS Chicago event (October 27, 2026)"
+      url: https://widschicago.org/
+```
+
+### Women Built: Innovators in Tech & AI
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (terms/bot flag in `candidates.md`: Meetup bans automated access). Not opened.
+
+### Women's Business Development Center (WBDC), Chicago
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (robots.txt returned 403; page reader returned 307). No fields filled.
+
+### Women in Technology (WIT), Atlanta
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.mywit.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Membership"
+    kind: dues-tier
+    amount: 0
+    includes: "'No membership fees required.'"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Listed forum is January 20, 2027, outside the events window. Testimonials ignored.
+
+### Atlanta Women in AI
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.atlantawomeninai.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Monthly meeting admission"
+    kind: event-ticket
+    amount: 10
+    period: per-event
+    includes: "Currency not stated"
+    basis: claimed
+offer_schedules:
+  - offer: "Monthly meetings (Alpharetta)"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-11-12
+      title: "The Rise of the AI-Enabled Facilitator (next meeting)"
+      url: https://www.atlantawomeninai.com/
+```
+- **Note:** Amounts $25, $50 and $100 are donation options, not prices.
+
+### ACE Women's Business Center Atlanta
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://aceloans.org/wbc-atlanta/ (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+  capacity: 30
+offer_schedules:
+  - offer: "Monthly Coffee Power Hour"
+    schedule: {frequency: monthly}
+  - offer: "On-demand webinars"
+    schedule: {frequency: on-demand}
+  - offer: "Women-Owned Small Business Cohort Series"
+    schedule: {frequency: annual}
+  - offer: "ACE Annual Speed Coaching"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Launch HER: From Vision to LLC: selected participants get guidance "at no cost"; "Space is limited to 30 participants." Listed events are in January 2027, outside the events window. A "Bi-Annual" series is named; its meaning (twice a year or every two years) is not stated.
+
+### Cobb Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://cobbwomen.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Networking meeting ticket"
+    kind: event-ticket
+    amount: 18
+    period: per-event
+    includes: "Marietta, Smyrna, Roswell and Austell networking; currency not stated"
+    basis: claimed
+  - name: "Growth Group - Online Networking ticket"
+    kind: event-ticket
+    amount: 10
+    period: per-event
+    includes: "Currency not stated"
+    basis: claimed
+  - name: "Content Creation Day ticket"
+    kind: event-ticket
+    amount: 97
+    period: per-event
+    includes: "Currency not stated"
+    basis: claimed
+access:
+  waitlist: sometimes
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Listed events are in January 2027, outside the events window. Insider members get a meeting discount and priority registration; non-members register from the 1st of the month. Page says "Occasionally, we do fill up and have to start a waitlist."
+
+### ATL Femtech Salon
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://luma.com/ATLFemtechSalon (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "ATL Femtech Salon ticket"
+    kind: event-ticket
+    amount: 20
+    period: per-event
+    includes: "Currency not stated"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** The listed event is a past event dated 2022-12-08, outside the events window.
+
+### Women in Technology (WIT), DC area
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.womenintechnology.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Listed Mentor Protege session is January 12, 2027, outside the events window. No prices shown.
+
+### STEM for Her
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.stemforher.org/programs (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Audience is girls and young women in STEM. No prices or dated events shown.
+
+### The Agora Initiative
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://luma.com/r32bv71i (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Agora Spring Showcase 2026 ticket"
+    kind: event-ticket
+    amount: 300
+    period: per-event
+    includes: "Currency not stated"
+    basis: claimed
+access:
+  join_route: application
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-05-13
+      title: "Agora Spring Showcase 2026"
+      url: https://luma.com/r32bv71i
+```
+- **Note:** Registration shows "Request to Join".
+
+### FemCity — Washington, DC chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://femcity.com/washington-dc (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Local Membership"
+    kind: dues-tier
+    amount: 15.99
+    currency: USD
+    period: month
+    includes: "Free 30-day trial, then $15.99/month USD"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  free_trial: yes
+  expensable: not-stated
+offer_schedules:
+  - offer: "Monthly chapter events"
+    schedule: {frequency: monthly}
+  - offer: "Virtual programming (Mondays)"
+    schedule: {frequency: weekly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page says chapter events are designed for members. Trial can be cancelled at least 72 hours before it ends.
+
+### Women and Gender eXpansive Coders DC (WGXC DC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (terms/bot flag in `candidates.md`: Meetup bans automated access). Not opened.
+
+### WiCyS Los Angeles Affiliate
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.wicys.org/organizer/wicys-los-angeles/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page lists WiCyS-wide conferences; no affiliate-specific dated events or prices captured.
+
+### #LatinaGeeks — Los Angeles Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://latinageeks.com/chapters/los-angeles/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 3
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-06-04
+      title: "Unlocking Your Digital Assistant | Simple Tools for Work & Everyday Life"
+      url: https://latinageeks.com/event/unlocking-your-digital-assistant-for-work-and-life/?event_date=2026-06-04
+    - date: 2026-07-10
+      title: "2026 #LatinaGeeks Day Celebration: Los Angeles"
+      url: https://latinageeks.com/event/2026-latinageeks-day-celebration-los-angeles/?event_date=2026-07-10
+    - date: 2026-12-16
+      title: "Money Moves 2027: Own Your Worth, Build Your Wealth"
+      url: https://latinageeks.com/event/money-moves-2027-financial-empowerment/?event_date=2026-12-16
+```
+- **Note:** January 2027 events are outside the events window.
+
+### Latinas in Tech — Los Angeles chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://latinasintech.org/chapter/los-angeles (official-site, verified_by: assistant; direct request returned almost no text, read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapter page describes past events at host companies; no prices or dated events shown.
+
+### No Code Girl
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://luma.com/t8h0130t (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-11-20
+      title: "No Code Girl: November Coworking Session (IRL)"
+      url: https://luma.com/t8h0130t
+```
+- **Note:** Registration shows "Request to Join". No ticket price shown. Describes itself as a community for girls building with AI.
+
+### Black Women's Network (BWN)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://blackwomensnetwork.net/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Monthly meetup ticket (December 12, 2026 holiday brunch)"
+    kind: event-ticket
+    amount: 45
+    period: per-event
+    includes: "Brunch, entertainment, shopping, raffle; currency not stated"
+    basis: claimed
+offer_schedules:
+  - offer: "Monthly meet-up (second Saturday)"
+    schedule: {frequency: monthly}
+  - offer: "Annual Networking Forum (4th Saturday in October)"
+    schedule: {frequency: annual}
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-12-12
+      title: "BWN's Sparkle Sis Holiday Brunch & Bazaar (monthly meetup)"
+      url: https://blackwomensnetwork.net/
+```
+
+### Women's Society of Cyberjutsu — SoCal Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### WiCyS Chicago Affiliate
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.wicys.org/wicys-chicago-affiliate/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page lists WiCyS-wide conferences; no affiliate-specific dated events or prices captured.
+
+### Evanston Chamber of Commerce — Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.evchamber.com/ (official-site, verified_by: assistant; direct request returned almost no text, read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage does not mention Women in Business. It describes a monthly Coffee & Connections series for 2027; no prices shown.
+
+### Chicago Women in AI
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://chicagowomeninai.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Joining"
+    kind: dues-tier
+    amount: 0
+    includes: "'joining is currently FREE'"
+    basis: claimed
+  - name: "Community meetups and open workshops"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "Currently free to attend; registration required via Luma"
+    basis: claimed
+access:
+  join_route: application
+  selective: selective
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Member Hub: "Apply through the application form on this page. Once approved by our team...". Listed event is January 21, 2027, outside the events window.
+
+### Womxn Built
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.eventbrite.com/e/build-your-tech-portfolio-create-publish-your-first-project-tickets-2005605640460 (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Workshop, Standard"
+    kind: program-fee
+    amount: 99
+    includes: "Sliding-scale tuition; currency not stated"
+    basis: claimed
+  - name: "Workshop, REDUCED"
+    kind: program-fee
+    amount: 79
+    includes: "20% off; currency not stated"
+    basis: claimed
+  - name: "Workshop, ACCESS"
+    kind: program-fee
+    amount: 59
+    includes: "40% off; currency not stated"
+    basis: claimed
+access:
+  capacity: 10
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** "Each workshop is limited to 10 students." The listed workshop is Saturday, January 16, 2027, outside the events window.
+
+### Latinas in Tech — Chicago chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://latinasintech.org/chapter/chicago (official-site, verified_by: assistant; direct request returned almost no text, read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapter page describes networking, mentoring and career advancement; no prices or dated events shown.
+
+### The Latina Speaking Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.latinaspeakingnetwork.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Hermanas community"
+    kind: dues-tier
+    amount: 0
+    includes: "'FREE hermanas community'"
+    basis: claimed
+offer_schedules:
+  - offer: "Group coaching cohort"
+    schedule: {frequency: cohort-based}
+    program_structure:
+      intake: "Cohort begins September 2026; virtual sessions September 18, October 16 and November 13, 2026"
+events_12m:
+  count: 3
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-09-18
+      title: "Virtual group coaching session"
+      url: https://www.latinaspeakingnetwork.com/
+    - date: 2026-10-16
+      title: "Virtual group coaching session"
+      url: https://www.latinaspeakingnetwork.com/
+    - date: 2026-11-13
+      title: "Virtual group coaching session"
+      url: https://www.latinaspeakingnetwork.com/
+```
+- **Note:** Group coaching price not shown. Testimonials ignored.
+
+### Tech Women of ATL
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.techwomenofatl.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes educational events, workshops and programs; no prices or dated events shown. Testimonials ignored.
+
+### Gwinnett Chamber — Gwinnett Leadership Organization for Women (GLOW)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://gwinnettchamber.org/glow/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Dates shown (December 4, October 26, October 1, June 17, 2026) sit beside related articles and are not confirmed as event dates, so none are counted. Dollar amounts are sponsorship levels, not prices.
+
+### Atlanta Tech Village — Women + Tech
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://atlantatechvillage.com/programs/women-and-tech (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page says "No upcoming events related to this program." Village membership is by application ("Apply for Membership"); no price shown.
+
+### ElevateHER Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://elevatehernetwork.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** ElevateHER AI Summit listed as Saturday March 28th, 10am to 3pm, with no year, so it is not counted. No prices shown.
+
+### Greater Perimeter Chamber — Women's Business Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://business.greaterperimeterchamber.com/events/details/women-s-business-network-lunch-the-strategic-power-of-no-16739 (official-site, verified_by: assistant; direct request returned HTTP 403, read through the page reader)
+```yaml
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-02-12
+      title: "Women's Business Network Lunch | The Strategic Power of 'No'"
+      url: https://business.greaterperimeterchamber.com/events/details/women-s-business-network-lunch-the-strategic-power-of-no-16739
+```
+- **Note:** Fees/Admission section lists sponsorship benefits, not a ticket price.
+
+### Black Women in Data (BWD)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.blackwomenindata.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Foundation"
+    kind: dues-tier
+    amount: 0
+    includes: "Free"
+    basis: claimed
+  - name: "Blueprint"
+    kind: dues-tier
+    amount: 20
+    period: month
+    includes: "Currency not stated"
+    basis: claimed
+  - name: "Legacy"
+    kind: dues-tier
+    amount: 60
+    period: month
+    includes: "Currency not stated"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Summit 2026 and Summit 2027 are linked without dates on the homepage.
+
+### The Chamber ALX — Professional Women's Network (PWN)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://thechamberalx.com/program/professional-womens-network (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Coffee & Connections, member ticket"
+    kind: event-ticket
+    amount: 25
+    period: per-event
+    includes: "Currency not stated"
+    basis: claimed
+  - name: "Coffee & Connections, prospective member ticket"
+    kind: event-ticket
+    amount: 35
+    period: per-event
+    includes: "Currency not stated"
+    basis: claimed
+offer_schedules:
+  - offer: "Coffee & Connections"
+    schedule: {frequency: quarterly}
+  - offer: "Women's Leadership Forum (every March)"
+    schedule: {frequency: annual}
+  - offer: "Year-end celebration"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** The listed Coffee & Connections is January 28, 2027, outside the events window.
+
+### Entreprenista (Entreprenista League)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.entreprenista.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Upcoming events listed are in January 2027, outside the events window. No prices shown.
+
+### Cyber Ladies
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.cyberladies.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 2
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-11-10
+      title: "Cyber Ladies & WIIT Happy Hour (Washington, DC)"
+      url: https://www.cyberladies.org/
+    - date: 2026-12-02
+      title: "Cyber Ladies Holiday Reception (Washington, DC)"
+      url: https://www.cyberladies.org/
+```
+
+### Audacious AF (Audacious AI Friends)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.audaciousaf.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes small workshops, salons and meetups in NYC and membership; no prices or dated events shown.
+
+### 3percentclub
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.3percentclub.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "AI classes"
+    kind: program-fee
+    amount: 0
+    includes: "Free, hands-on AI classes in NYC and online"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Winter 2027 AI Fellowship is named; no dates shown. Hackathon recap is from October 2026, without an event date.
+
+### Women Defining AI (WDAI)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.womendefiningai.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Quarterly AI strategy sessions"
+    schedule: {frequency: quarterly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** A testimonial says membership is "just $10/month"; testimonials are not used, and no price is stated elsewhere on the page, so no price is recorded.
+
+### Willa
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.joinwilla.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Annual membership"
+    kind: dues-tier
+    amount: 299
+    period: year
+    includes: "Live events, workshops, replay vault, member directory and introductions; free for 14 days; currency not stated"
+    basis: claimed
+  - name: "Quarterly membership"
+    kind: dues-tier
+    amount: 99
+    includes: "Billed per quarter; price_period has no quarter value; live events, workshops and replay vault; free for 7 days; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: non-refundable
+  refund_note: "Cancel any time before the trial ends and pay nothing. No refunds after a paid period begins."
+  free_trial: yes
+  expensable: not-stated
+offer_schedules:
+  - offer: "Replay vault"
+    schedule: {frequency: on-demand}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Table Stakes Media
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://tablestakesmedia.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-10-28
+      title: "AI Table Stakes: Women's Executive Dinner"
+      url: https://tablestakesmedia.com/
+```
+
+### Her Tech Community
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified (no site of its own found)`).

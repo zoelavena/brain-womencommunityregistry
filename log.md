@@ -436,3 +436,9 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - This batch: skipped for no official URL: 22. Failed to load: 0. No terms skips.
 - Zoe approved a bi-monthly frequency value ("Yes bi monthly"): added `bi-monthly: "Every two months"` to `frequency` in `schema/vocabulary.md` and recorded the decision in `decisions.md`. Women in Data Calgary (a YYC Data Society stream) schedule changed from `irregular` to `bi-monthly`, with the old value kept in its note.
 - **Stopped at:** **United States (US)**, last row: `NEW Women's Business Center (New Economics for Women)`. **Resume at:** **United States (US)**, next row: `API SBC Women's Business Center`. After the US section: Campus (tertiary), then Closed or dormant.
+
+## [2026-12-25] backfill | Candidate backfill continued: United States (US), rows 201-250
+- `registry/candidate-details.md`: added US rows 201-250 (`API SBC Women's Business Center` through `Her Tech Community`). Running total 347 of 711 candidate rows.
+- This batch: skipped for no official URL: 4. Skipped for terms/bot flags: 4 (`SWE Los Angeles`, `LA Women in Tech (a Lean In Circle)`, `Women Built: Innovators in Tech & AI` on Meetup, `Women and Gender eXpansive Coders DC (WGXC DC)` on Meetup). Failed to load: 1 (`Women's Business Development Center (WBDC), Chicago`).
+- Willa's quarterly membership is billed per quarter; `price_period` has no quarter value, so `period` is left out and the note says it is billed per quarter.
+- **Stopped at:** **United States (US)**, last row: `Her Tech Community`. **Resume at:** **United States (US)**, next row: `United Women in Business (UWIB, United Women in Business Foundation)`. After the US section: Campus (tertiary), then Closed or dormant.
