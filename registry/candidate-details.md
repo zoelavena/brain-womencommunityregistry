@@ -1320,3 +1320,563 @@ events_12m:
   coverage: partial
 ```
 - **Note:** Lists Professional, Founding and Executive memberships without prices on the homepage. Global Conference 2027 (May 18-21, 2027) is upcoming.
+
+---
+
+## United States (US)
+
+### NYC Fintech Women
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.nycfintechwomen.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Membership"
+    kind: dues-tier
+    amount: 0
+    period: year
+    includes: "'Free to join'; billing period not stated"
+    basis: claimed
+access:
+  join_route: open
+  selective: not-applicable
+offer_schedules:
+  - offer: "Annual Summit"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Women in Security and Privacy (WISP)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.wisporg.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage describes mentorship, events and workshops; no prices, access terms or dated events shown.
+
+### WiCyS NY Metro Affiliate
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.wicys.org/event/financial-services-ai-security-forum/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** The listed page is a WiCyS event page showing WiCyS-wide conference navigation; no affiliate-specific prices or dated events captured.
+
+### getWITit (NY & NJ chapter)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://getwitit.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage describes mentorship programs, networking events and workshops; no prices or dated events shown.
+
+### Women In Product — New York City chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://womenpm.org/join-our-community/new-york-city/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapter page points to the newsletter for upcoming events.
+
+### Latinas in Tech — New York City chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (HTTP 200, but the page body held only 'New York City'). No fields filled.
+
+### New York Women's Chamber of Commerce (NYWCC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.nywcc.org/home (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: partial
+```
+- **Note:** Upcoming listings on Dec 29, 2026 and Jan 6, 2027 are outside the 12-month window. Mailing list described as weekly news.
+
+### Intrepid Museum — Girls in Science & Engineering Day
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://intrepidmuseum.org/2026-02-24/intrepid-museum-hosts-12th-annual-girls-science-engineering-day-saturday-march-14th (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+offer_schedules:
+  - offer: "Girls in Science & Engineering Day"
+    schedule: {frequency: annual}
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-03-14
+      title: "12th Annual Girls in Science & Engineering Day"
+      url: https://intrepidmuseum.org/2026-02-24/intrepid-museum-hosts-12th-annual-girls-science-engineering-day-saturday-march-14th
+```
+- **Note:** Date read as March 14, 2026 from the post dated Feb 24, 2026.
+
+### Data + Women NYC (Tableau User Group)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://usergroups.tableau.com/data-women-nyc/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Quarterly meetings"
+    schedule: {frequency: quarterly}
+events_12m:
+  count: 2
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-12-02
+      title: "Salesforce World Tour Eve Celebration"
+      url: https://usergroups.tableau.com/events/details/tableau-data-women-nyc-presents-salesforce-world-tour-eve-celebration/
+    - date: 2026-03-25
+      title: "The (AI) Future of Tableau Public: Roadmap & Community Discussion"
+      url: https://usergroups.tableau.com/events/details/tableau-data-women-nyc-presents-the-ai-future-of-tableau-public-roadmap-amp-community-discussion/
+```
+- **Note:** Dates were shown in Spanish abbreviations ('2 dic 2026', '25 mar 2026').
+
+### WE NYC (Women Entrepreneurs NYC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://we.nyc/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Weekly sessions with women entrepreneurs"
+    schedule: {frequency: weekly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: partial
+```
+- **Note:** Homepage mentions free guides and tools and weekly sessions; no dated events in the window captured.
+
+### SheXTech NYC
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### HERA (women's career-transition network)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women In Deep Tech (NYC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### NYC Women in Machine Learning & Data Science (NYC WiMLDS)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women in Software Engineering NYC
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women in Cybersecurity — Cyberjutsu — NY
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women.NYC (NYC Economic Development Corporation)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (browser-verification page returned instead of content). No fields filled.
+
+### Girls Who Code
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://girlswhocode.com/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+price_tiers:
+  - name: "Programs"
+    kind: program-fee
+    amount: 0
+    period: one-time
+    includes: "'Girls Who Code programs are free'; period not stated"
+    basis: claimed
+outcomes_claimed:
+  - claim: "Has served 860,000 girls, women, and nonbinary individuals (community's own claim)"
+    kind: other
+    as_of: 2026-12-25
+    claimed_at: https://girlswhocode.com/
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Black Girls Code
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.wearebgc.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Homepage describes workshops and free coding lessons on YouTube; no dated events shown.
+
+### Girls Inc. of New York City
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.girlsincnyc.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Queens Women's Chamber of Commerce (QWCC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://qwcc.nyc/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Annual awards and recognition programs"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Lesbians Who Tech & Allies (LWT)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://lwtsquad.com/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: partial
+```
+- **Note:** Homepage promotes LWTSUMMIT, June 7-9, 2027 (upcoming), with ticket options shown at $2000, $3000 and $800*; currency not stated. Summit tickets are not recorded as tiers because the ticket types were not clear.
+
+### AIANY Women in Architecture Committee — Girls Build!
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://calendar.aiany.org/2026/06/20/2026-girls-build/ (event-listing, verified_by: assistant)
+```yaml
+top_career_stage: student
+offer_schedules:
+  - offer: "Girls Build!"
+    schedule: {frequency: annual, session_length: "11:00 AM - 1:00 PM"}
+events_12m:
+  count: 1
+  as_of: 2026-12-25
+  coverage: partial
+  events:
+    - date: 2026-06-20
+      title: "Girls Build! 2026"
+      url: https://calendar.aiany.org/2026/06/20/2026-girls-build/
+```
+- **Note:** 5th annual event for girls aged 11-15.
+
+### Brooklyn Women's Business Center (BWBC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://brooklynwomen.org/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page invites readers to register as a member of the center; no prices or dated events shown.
+
+### BOC Women's Business Centers (BOC Network)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://bocwbc.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### She Means Business: Long Island
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### North Brooklyn Women Collective
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Products by Women (Women in Product Hub)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://productsbywomen.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Women In Product — San Francisco chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://womenpm.org/join-our-community/san-francisco/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Chapter page points to the newsletter for upcoming events.
+
+### NAWBO San Francisco Bay Area chapter (NAWBO-SFBA)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://nawbo.org/events/category/chapter/san-francisco-bay-area (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly meetings"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: partial
+```
+- **Note:** Chapter events listing; no dated events in the window captured.
+
+### Techbridge Girls
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.techbridgegirls.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Silicon Valley Women Leaders Association
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://svwomenleaders.org/ (official-site, verified_by: assistant)
+```yaml
+cost_terms:
+  refund: not-stated
+  refund_note: "Site menu offers 'Cancel or Refund' and 'View Receipt or Invoice'; terms not stated on the homepage"
+  free_trial: not-stated
+  expensable: receipts-only
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Women in AI (San Francisco Luma calendar)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### CoCo Noir Labs
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### National Coalition of 100 Black Women — Oakland Bay Area Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### WiCyS Silicon Valley Affiliate
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (direct request returned 404; page reader showed only a short description). No fields filled.
+
+### #LatinaGeeks — Silicon Valley Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://latinageeks.com/chapters/silicon-valley/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly newsletter"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Mentions the 2026 Latina Leaders in Tech: Essential Skills Cohort Program, without dates or size.
+
+### AI Snack Club
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://aisnackclub.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Yearly Membership"
+    kind: dues-tier
+    amount: 216
+    period: year
+    includes: "Shown with '20% off yearly' at $172.80/year; 14-day free trial; currency not stated"
+    basis: claimed
+  - name: "Monthly Membership"
+    kind: dues-tier
+    amount: 18
+    period: month
+    includes: "7-day free trial; currency not stated"
+    basis: claimed
+  - name: "I Can Expense This"
+    kind: dues-tier
+    amount: 500
+    period: year
+    includes: "For company Learning & Development budgets; 14-day free trial; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  free_trial: yes
+  expensable: stated
+offer_schedules:
+  - offer: "Weekly Bites live sessions (45-60 min)"
+    schedule: {frequency: weekly, session_length: "45-60 min"}
+  - offer: "Monthly Cohorts"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### WOMEN x AI (WxAI)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.womenxai.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Free membership"
+    kind: dues-tier
+    amount: 0
+    period: year
+    includes: "'Free membership for women shaping the future of AI'; period not stated"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### Women in Big Data (WiBD) — Bay Area chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.womeninbigdata.org/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page describes a global mentoring program and 50 chapters; no Bay Area dated events captured.
+
+### Renaissance Women's Business Center (San Francisco SoMa)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://rencenter.org/san-francisco-soma-wbc/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: partial
+```
+- **Note:** Listed classes (Jan 12 and Feb 18, 2027) are upcoming, outside the 12-month window.
+
+### Women's Networking Alliance (WNA)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (robots.txt disallows all general agents: 'Disallow: /'). Not opened.
+
+### Self-eSTEM
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://selfestem.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+outcomes_claimed:
+  - claim: "197 Innovators, 731 hours of programming (community's own claim)"
+    kind: other
+    as_of: 2026-12-25
+    claimed_at: https://selfestem.org/
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page has an 'Apply To Join' link; what it applies to was not clear, so access is not recorded.
+
+### Girls Inc. of the Island City
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Source:** https://www.girlsincislandcity.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+
+### ASIS International San Francisco Bay Area Chapter — Women in Security (WIS) Committee
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Bay Area Women in Machine Learning & Data Science (Bay Area WiMLDS)
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### EntrepreneuHER
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Business Women's Community (BWC) — Silicon Valley, Campbell Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Women in Business & Tech – Silicon Valley
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+
+### Third Street Community Center — STEM for Latina Girls Initiative
+- **Section:** United States (US)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).

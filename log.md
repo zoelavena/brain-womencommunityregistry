@@ -414,3 +414,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `registry/candidate-details.md`: added all 32 rows in **British Columbia (CA-BC)** and all 16 rows in **National and multi-province**. Running total 97 of 711 candidate rows.
 - Skipped for terms/bot flags: 1 (`PayTech Women — Vancouver Chapter`). Skipped for no official URL: 7. Failed to load: 4 (`VanWIT`, `IEEE Victoria Section — Women in Engineering`, `BC Women's Business Network (BCWBN)`, `Canada Learning Code (Career Collective)`).
 - **Stopped at:** end of **National and multi-province** (last row: `WomenTech Network`). **Resume at:** **United States (US)**, first row.
+
+## [2026-12-25] backfill | Candidate backfill continued: United States (US), first 50 rows
+- `registry/candidate-details.md`: added the first 50 rows of **United States (US)** (`NYC Fintech Women` through `Third Street Community Center — STEM for Latina Girls Initiative`). Running total 147 of 711 candidate rows.
+- Skipped for robots.txt disallow: 1 (`Women's Networking Alliance (WNA)`). Skipped for no official URL: 15. Failed to load: 3 (`Latinas in Tech — New York City chapter`, `Women.NYC`, `WiCyS Silicon Valley Affiliate`).
+- **Stopped at:** **United States (US)**, last row: `Third Street Community Center — STEM for Latina Girls Initiative`. **Resume at:** **United States (US)**, next row: `Women Tech Council (WTC)`.
