@@ -480,3 +480,9 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - This batch: skipped for no official URL: 13. Skipped for terms/bot flags: 1 (`Chief`; the fetch saved the page before the ban was noticed, and the content was not used). Failed to load: 4 (`Women In Product — Los Angeles chapter`, `SheFundraises`, `WISE UCalgary (Women in Science and Engineering)`, `HerAI: Women in AI/ML (University of Calgary)`).
 - Quarterly prices: none in this batch. Quarter price period is still unanswered.
 - **Stopped at:** **Campus (tertiary)**, last row: `Women in STEM at UT Austin (WiSTEM) — STEM Girl Day`. **Resume at:** **Campus (tertiary)**, next row: `Women in Business Association (WBA), UT Austin`. Then Closed or dormant.
+
+## [2026-12-25] backfill | Candidate backfill finished: Campus (tertiary) rows 26-31 and Closed or dormant
+- `registry/candidate-details.md`: added Campus rows 26-31 (`Women in Business Association (WBA), UT Austin` through `XR Women student chapter, Ringling College`) and all 8 Closed or dormant rows (`Canada Learning Code — regional chapters in Alberta, Ontario and BC` through `Moxxie Network (Long Island)`). Running total 711 of 711 candidate rows.
+- This batch: skipped for robots.txt disallow: 1 (`Carolina Women in Business (UNC Kenan-Flagler)`). Failed to load: 3 (`Canada Learning Code — regional chapters in Alberta, Ontario and BC`, `#movethedial, Toronto`, `Women Powering Technology (Ottawa, Waterloo)`). No terms skips. No rows without an official URL.
+- Quarterly prices: none in this batch. The quarter price period is still unanswered, so quarterly prices stay without a period and the note says they are billed per quarter.
+- **Stopped at:** **Closed or dormant**, last row: `Moxxie Network (Long Island)`. **Resume at:** none. The candidate backfill is complete: 711 of 711.

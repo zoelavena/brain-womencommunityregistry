@@ -9259,3 +9259,173 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** STEM Girl Day at UT Austin 2027 is Saturday, February 27, 2027, outside the events window. For elementary and middle school students.
+
+### Women in Business Association (WBA), UT Austin
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://www.texaswba.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** For undergraduates at the University of Texas at Austin. Mentorship program pairs members with upperclassmen. No prices or dated events shown.
+
+### Women in CyberSecurity (WiCyS) — MSU Denver Student Chapter
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://www.msudenver.edu/criminal-justice-criminology/wicys/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Student chapter at Metropolitan State University of Denver. Album captions name 2026 events without dates. No prices shown.
+
+### CU Science Discovery — InnovateHER (Grades 7-8)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://www.colorado.edu/sciencediscovery/innovate-HER-grades-7-8 (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+price_tiers:
+  - name: "InnovateHER summer camp"
+    kind: program-fee
+    amount: 595
+    period: per-event
+    includes: "'$595'; currency not stated; 2027 summer camp, sessions June 8-12 and July 13-17"
+    basis: claimed
+cost_terms:
+  refund: partial
+  refund_note: "Cancellations more than 30 days before the start incur a $35 administrative fee. No refunds within 30 days. Full refund if Science Discovery cancels the camp."
+  free_trial: not-stated
+  expensable: not-stated
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Open to rising 7th and 8th grade students. Session dates have no year on the page; the page heading says 2027 SUMMER HUB, and those dates are outside the events window.
+
+### Carolina Women in Business (UNC Kenan-Flagler)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Status:** Skipped (robots.txt disallows all paths: Disallow: /). Not opened.
+
+### MIT Women's Technology Program (WTP)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://wtp.mit.edu/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+offer_schedules:
+  - offer: "Women's Technology Program summer program"
+    schedule: {frequency: cohort-based}
+    program_structure:
+      duration: "four-week summer academic experience"
+access:
+  join_route: application
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** For high-school rising seniors. WTP-ME Summer 2027 is June 26 - July 24, 2027, outside the events window. Applications for Summer 2027 are closed. No price shown.
+
+### XR Women student chapter, Ringling College
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-25
+- **Source:** https://www.xrwomen.com/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** The listed URL is the XR Women homepage, which announces the first student chapter at Ringling College. The same page was used for the United States row XR Women. A minimum $50 supporter donation is not a price. No dated chapter events shown.
+
+### Canada Learning Code — regional chapters in Alberta, Ontario and BC
+- **Section:** Closed or dormant, noted but not filed as records
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
+
+### Dames Making Games (DMG), Toronto
+- **Section:** Closed or dormant, noted but not filed as records
+- **Checked:** 2026-12-25
+- **Source:** https://dmg.to/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page is headed 'Dames Making Games Toronto 2012-2024' and describes an archive. No closure statement beyond that heading. No prices or dated events shown.
+
+### #movethedial, Toronto
+- **Section:** Closed or dormant, noted but not filed as records
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (robots.txt returned 403; page reader received HTTP 403). No fields filled.
+
+### Women Powering Technology (Ottawa, Waterloo)
+- **Section:** Closed or dormant, noted but not filed as records
+- **Checked:** 2026-12-25
+- **Status:** Failed to load (the domain now serves unrelated content, not the community). No fields filled.
+
+### Technolgap, Ottawa
+- **Section:** Closed or dormant, noted but not filed as records
+- **Checked:** 2026-12-25
+- **Source:** https://technolgap.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Organizational Update: Technolgap is currently inactive and is in the process of formally concluding its operations.' The page also says the community went dormant in 2022 and was later revived. No prices or dated events shown.
+
+### ChickTech
+- **Section:** Closed or dormant, noted but not filed as records
+- **Checked:** 2026-12-25
+- **Source:** https://www.chicktech.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** Page titled 'CLOSURE NOTICE': 'after 12 incredible years, ChickTech has closed its doors.' No prices or dated events shown.
+
+### Hear Me Code (Washington, DC)
+- **Section:** Closed or dormant, noted but not filed as records
+- **Checked:** 2026-12-25
+- **Source:** https://hearmecode.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Hear Me Code classes"
+    kind: program-fee
+    amount: 0
+    includes: "'Hear Me Code is free and always will be'"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Classes are no longer held in person, but the curriculum and materials are freely available'. Page says classes were offered from 2013-2019.
+
+### Moxxie Network (Long Island)
+- **Section:** Closed or dormant, noted but not filed as records
+- **Checked:** 2026-12-25
+- **Source:** https://www.moxxienetwork.com/ (official-site, verified_by: assistant; robots.txt returned 403, page read through the page reader)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+```
+- **Note:** 'Earlier this year, Moxxie Network ... concluded its operations.' Moxxie Mentoring Foundation is described as carrying the brand forward. No prices or dated events shown.
