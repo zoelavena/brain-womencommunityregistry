@@ -24,6 +24,11 @@ join_url: https://form.threadwomentech.com/join
 socials:
   - https://www.linkedin.com/company/the-thread-vancouver/
   - https://www.instagram.com/threadwomentech
+event_platforms:
+  - platform: Luma
+    url: https://lu.ma/threadwomentech
+  - platform: own-site
+    url: https://form.threadwomentech.com/community-calendar
 offers:
   - type: networking-events
     claim: Curated in-person gatherings in Greater Vancouver, including brunches, walks, workshops and meetups
@@ -57,6 +62,11 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+next_event:
+  date: 2027-01-06
+  city: "Vancouver"
+  url: https://luma.com/phyfp3a0
+  title: "Wins & Breakthroughs | A New Year Leadership Lab for Women"
 status: active
 last_verified: 2026-12-06
 last_verified_by: assistant
@@ -78,6 +88,16 @@ sources:
     kind: official-site
     accessed: 2026-12-25
     supports: [access]
+    verified_by: assistant
+  - url: https://threadwomentech.com/
+    kind: official-site
+    accessed: 2026-12-27
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://lu.ma/threadwomentech
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [event_platforms, next_event]
     verified_by: assistant
 ---
 

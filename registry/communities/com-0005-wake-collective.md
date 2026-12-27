@@ -22,6 +22,9 @@ access:
   waitlist: not-stated
 socials:
   - https://www.linkedin.com/company/wake-collective/
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/user/wakecollective
 offers:
   - type: networking-events
     claim: Community meetups and a flagship annual gathering during Web Summit Vancouver
@@ -48,6 +51,11 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+next_event:
+  date: 2027-05-24
+  city: "Vancouver"
+  url: https://wakecollective.ca/web-summit
+  title: "The Big Picture"
 status: active
 last_verified: 2026-12-06
 last_verified_by: assistant
@@ -69,6 +77,16 @@ sources:
     kind: official-site
     accessed: 2026-12-25
     supports: [access, events_12m]
+    verified_by: assistant
+  - url: https://wakecollective.ca/
+    kind: official-site
+    accessed: 2026-12-27
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://wakecollective.ca/web-summit
+    kind: official-site
+    accessed: 2026-12-27
+    supports: [next_event]
     verified_by: assistant
 ---
 

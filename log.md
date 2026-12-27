@@ -514,3 +514,9 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-27] schema | Event platforms, next events and event cities added
 - `schema/SCHEMA.md`: added `event_platforms`, `next_event` and optional `city` on `dated_event`, as approved by Zoe on 2026-12-27.
 - `decisions.md`, `CLAUDE.md`: recorded the approval and the deliberate check of published cancellation steps and notice windows in `cost_terms` for paid communities.
+
+## [2026-12-27] backfill | Event platforms, next events, event cities and cancellation on filed community records
+- Live public pages checked (robots.txt verified): [[com-0004-the-thread]], [[com-0005-wake-collective]], [[com-0006-wisca]], [[com-0007-coralus]], [[com-0009-winsett-centre]], [[com-0010-toast]]. Added event_platforms to The Thread, WAKE Collective, WiSCA and Toast; next_event to The Thread, WAKE Collective and Toast; city to 27 of Toast's 28 dated events (Toast Dash 2026 was online).
+- Cancellation: Toast already records self-service cancellation on its profile page; no notice window was found on the Toast pages opened. No published cancellation steps were found on the Coralus or WinSETT Centre pages opened; left for Zoe's hand check.
+- Terms-banned sites skipped, zero live fetches: [[com-0003-monday-girl]], [[com-0008-lean-in-toronto]], [[com-0011-lean-in]]. Lean In Toronto gained the Upcoming Events page already cited in its record; Monday Girl and Lean In are left for Zoe's hand check.
+- Closed records left unchanged: [[com-0001-chic-geek]], [[com-0002-women-who-code]].

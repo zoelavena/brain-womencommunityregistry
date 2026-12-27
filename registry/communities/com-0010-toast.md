@@ -58,6 +58,9 @@ socials:
   - https://www.linkedin.com/company/trytoast/
   - https://www.tiktok.com/@try.toast
   - https://luma.com/toast-events
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/toast-events
 offers:
   - type: job-board
     claim: A free Toast Talent Pool and job board with application tracking and AI resume feedback, so companies can find you
@@ -133,87 +136,119 @@ events_12m:
     - date: 2026-12-15
       title: "Toast x L'Oreal Canada: Toast to 2026 Unfiltered"
       url: https://luma.com/toast-54a8
+      city: "Montréal"
     - date: 2026-12-14
       title: "Toronto Women in Tech Meetup: Holiday Joy Edition"
       url: https://luma.com/toast-8yfb
+      city: "Toronto"
     - date: 2026-12-10
       title: "Calgary Women in Tech Meetup: Toast Holiday Party"
       url: https://luma.com/toast-kt5z
+      city: "Calgary"
     - date: 2026-11-24
       title: "Toast Dash 2026"
       url: https://www.trytoast.ca/toast-dash
     - date: 2026-11-18
       title: "Victoria Women in Tech Meetup: Imposter Syndrome Talk & Discussion"
       url: https://luma.com/toast-8tpm
+      city: "Victoria"
     - date: 2026-10-01
       title: "Toast Summit 2026"
       url: https://www.trytoast.ca/toast-summit
+      city: "Calgary"
     - date: 2026-08-19
       title: "Vancouver Women in Tech Meetup: Sauna & Cold Plunge"
       url: https://luma.com/5cudvhyf
+      city: "Vancouver"
     - date: 2026-08-11
       title: "Saskatoon Women in Tech Meetup: Tech Girl Walk + Coffee"
       url: https://luma.com/ik10dz7w
+      city: "Saskatoon"
     - date: 2026-07-21
       title: "Calgary Women in Tech Meetup"
       url: https://luma.com/pobrvlwq
+      city: "Calgary"
     - date: 2026-07-18
       title: "Ottawa Women in Tech Meetup: Beach Day"
       url: https://luma.com/j5ultjn2
+      city: "Ottawa"
     - date: 2026-07-08
       title: "Toronto Women in Tech Meetup: Crafts in the Park"
       url: https://luma.com/sjlagn3e
+      city: "Toronto"
     - date: 2026-06-17
       title: "Vancouver Women in Tech Meetup: Beach Picnic"
       url: https://luma.com/fb9k2bl7
+      city: "Vancouver"
     - date: 2026-05-20
       title: "Vancouver Women in Tech Meetup: Tech Girl Walk"
       url: https://luma.com/gglkcph1
+      city: "Vancouver"
     - date: 2026-05-19
       title: "Guelph Women Doing Cool $h!t: A Toast Fireside Panel"
       url: https://luma.com/azwh6shh
+      city: "Guelph"
     - date: 2026-05-19
       title: "LA Women in Tech: Cafe Meetup"
       url: https://luma.com/vdvsq5oy
+      city: "Marina del Rey"
     - date: 2026-05-15
       title: "Ottawa Women in Tech: Cafe Meetup"
       url: https://luma.com/aysixp0g
+      city: "Ottawa"
     - date: 2026-05-14
       title: "NYC Women in Tech: Cafe Meetup"
       url: https://luma.com/e320xfxo
+      city: "New York"
     - date: 2026-05-13
       title: "Saskatoon Women in Tech Meetup: Craft & Chat"
       url: https://luma.com/s8kx65i7
+      city: "Saskatoon"
     - date: 2026-05-09
       title: "Montreal Women in Tech Cafe Meetup"
       url: https://luma.com/cyd5qqgs
+      city: "Montreal"
     - date: 2026-04-25
       title: "Edmonton Women in Tech Cafe Meetup"
       url: https://luma.com/rui5vidu
+      city: "Edmonton"
     - date: 2026-04-21
       title: "SF Women in Tech Meetup: Design & Dine"
       url: https://luma.com/6nfwwfew
+      city: "San Francisco"
     - date: 2026-04-20
       title: "Ottawa Women in Tech Cafe Meetup"
       url: https://luma.com/oh48bh6n
+      city: "Ottawa"
     - date: 2026-04-16
       title: "Vancouver Women in Tech Meetup: Tacos & Tech"
       url: https://luma.com/mu893n09
+      city: "Vancouver"
     - date: 2026-04-15
       title: "LA Women in Tech Cafe Meetup"
       url: https://luma.com/y8wn31sb
+      city: "Marina del Rey"
     - date: 2026-04-11
       title: "Montreal Women in Tech Cafe Meetup"
       url: https://luma.com/wxmr8iuu
+      city: "Montreal"
     - date: 2026-04-09
       title: "NYC Women in Tech: Cafe Meetup"
       url: https://luma.com/m9l9m90z
+      city: "New York"
     - date: 2026-02-07
       title: "Edmonton Women in Tech Cafe Meetup"
       url: https://luma.com/jvwkkbf5
+      city: "Edmonton"
     - date: 2026-01-09
       title: "Ottawa Women in Tech Meetup"
       url: https://luma.com/np9eycng
+      city: "Ottawa"
+next_event:
+  date: 2027-01-16
+  city: "Victoria"
+  url: https://luma.com/toast-95o2
+  title: "Victoria Women in Tech: A Goal-Setting Workshop for 2027"
 outcomes_claimed:
   - claim: "47% of Toast members received a raise this year (over half were 10%+)"
     kind: promotions
@@ -378,6 +413,151 @@ sources:
     accessed: 2026-12-25
     supports: [outcomes_claimed, offers]
     verified_by: assistant
+  - url: https://www.trytoast.ca/
+    kind: official-site
+    accessed: 2026-12-27
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://luma.com/toast-events
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [event_platforms, next_event]
+    verified_by: assistant
+  - url: https://luma.com/toast-54a8
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/toast-8yfb
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/toast-kt5z
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/toast-8tpm
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://www.trytoast.ca/toast-summit
+    kind: official-site
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/5cudvhyf
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/ik10dz7w
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/pobrvlwq
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/j5ultjn2
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/sjlagn3e
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/fb9k2bl7
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/gglkcph1
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/azwh6shh
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/vdvsq5oy
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/aysixp0g
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/e320xfxo
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/s8kx65i7
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/cyd5qqgs
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/rui5vidu
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/6nfwwfew
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/oh48bh6n
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/mu893n09
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/y8wn31sb
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/wxmr8iuu
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/m9l9m90z
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/jvwkkbf5
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
+  - url: https://luma.com/np9eycng
+    kind: event-listing
+    accessed: 2026-12-27
+    supports: [events_12m]
+    verified_by: assistant
 ---
 
 # Toast
@@ -470,3 +650,8 @@ FLATTEN sources AS s
 - **`members_claimed: 35000`** is from the join page's "Join 35,000 women in tech." It reads as the talent pool, not paid members.
 - **Coaching on the annual plan.** The portal blog post (May 14, 2026) says annual members get 3:1 coaching. The join page FAQ only addresses monthly members.
 - **Founded year** of Toast Consulting Inc. was not on the pages opened. The Institute's incorporation date (October 5, 2025) is not a founding year for Toast.
+
+## Event backfill notes (2026-12-27)
+
+- The Luma page https://luma.com/toast-8yfb ("Toronto Women in Tech Meetup: Holiday Joy Edition") showed 2026-12-18 on 2026-12-27; this record and [[evt-0005-toronto-women-in-tech-meetup-holiday-joy-edition]] keep the earlier recorded date, 2026-12-14. Left for Zoe to check.
+- The Luma pages for the two LA Women in Tech cafe meetups (2026-05-14 and 2026-04-15) give the venue city as Marina del Rey. The dated events in this record now say Marina del Rey; the separate event records keep Los Angeles.

@@ -26,6 +26,11 @@ socials:
   - https://www.instagram.com/womeninsoftwarecatoronto/
   - https://www.instagram.com/womeninsoftwarecavancouver/
   - http://www.github.com/womeninsoftwareca
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/user/usr-Uw8WrKq6dyxKWkW
+  - platform: Luma
+    url: https://lu.ma/u/usr-cGQDrkrCpPYw9DU
 offers:
   - type: networking-events
     claim: Networking opportunities, with Toronto and Vancouver events listed on Luma
@@ -104,6 +109,11 @@ sources:
     kind: event-listing
     accessed: 2026-12-25
     supports: [events_12m]
+    verified_by: assistant
+  - url: https://www.womeninsoftware.ca/
+    kind: official-site
+    accessed: 2026-12-27
+    supports: [event_platforms]
     verified_by: assistant
 ---
 

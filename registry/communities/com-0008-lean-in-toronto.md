@@ -25,6 +25,9 @@ access:
   selective: not-applicable
   waitlist: not-stated
 join_url: https://www.leanincanada.com/join-a-circle/
+event_platforms:
+  - platform: own-site
+    url: https://www.leanincanada.com/upcoming-events/
 offers:
   - type: networking-events
     claim: Speaker events, discussion panels, networking and workshops for the Toronto network
@@ -64,6 +67,11 @@ sources:
     accessed: 2026-12-24
     supports: [status, last_verified, last_verified_by]
     verified_by: curator
+  - url: https://www.leanincanada.com/upcoming-events/
+    kind: official-site
+    accessed: 2026-12-06
+    supports: [event_platforms]
+    verified_by: assistant
 ---
 
 # Lean In Toronto
