@@ -498,3 +498,7 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `registry/candidates.md`: 81 new US rows (52 candidates, 29 leads); 2 Campus rows (NJIT GirlHacks, Hudson County Community College Girls in Technology Symposium); 6 Out of scope rows; one Terms flags row; a dated directory note under the US section header.
 - `registry/candidate-details.md`: cost and value details for the 83 new rows. Two quarterly prices recorded without a period, because price_period has no quarter value.
 - `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries for 2026-12-27, and the missing 2026-12-26 entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.
+
+## [2026-12-27] learn | Research requests page, for the next research run (Grok Bot, Gigi)
+- `learnings/research-requests.md`: new page. Zoe asked for a note on the average number of mentorship sessions a person gets in a year, because the registry doesn't have it. Two more missing numbers added: a newer share of women speakers, and what members get in numbers. Stand-ins are listed with their sources.
+- No records, candidates, schema or vocabulary changed.

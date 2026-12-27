@@ -1,0 +1,30 @@
+---
+type: learning
+updated: 2026-12-27
+---
+
+# Research requests
+
+Numbers this brain doesn't have yet, for whoever picks up the next research run (**Grok Bot**, Gigi or anyone else). Zoe asked for the mentorship one on 2026-12-27. The others came up in the same pass.
+
+**How to fill one in:** name the source, its year, who was surveyed and how many. Say if it's a vendor survey. If no source answers it, write that down instead of estimating. Move a request to **Answered** with a date when it's done.
+
+## Open
+
+### 1. How many mentorship sessions does a woman get in a year?
+- **Needed:** the real average number of mentorship meetings one person has in a year, ideally for women in tech, split by formal programs and informal mentors.
+- **What the registry has:** which communities offer mentorship and how often it's scheduled. Nothing on how many sessions a member actually gets.
+- **Best stand-in so far:** "Protégés most often engaged about once a month with their mentor (39%), followed by about once a week (26%)." Women met weekly less often than men (20% and 30%). It covers higher-education IT staff only, and it's how often, not an average for the year. Source: [EDUCAUSE, Mentoring in Higher Education IT, 2019](https://www.educause.edu/ecar/research-publications/mentoring-in-higher-education-it/2019/how-often-do-we-meet-be-flexible), opened 2026-12-27.
+- **Also worth finding:** the same number from inside women's communities, from their own pages or member reviews.
+
+### 2. A newer number for women on stage
+- **Needed:** the share of tech conference speakers or keynotes who are women, 2023 or later.
+- **Best so far:** 32% of keynote speakers at 18 major tech conferences in 2019 (18% white women, 14% women of color). Source: [Ensono, Speak Up 2020](https://www.ensono.com/sites/default/files/Ensono_SpeakUp2020_Full_FINAL.pdf), opened 2026-12-27.
+
+### 3. What members get, in numbers
+- **Needed:** for each community, any published count of members mentored, members featured or put on stage, jobs or referrals shared, funding members raised, and hours members volunteered.
+- **What the registry has:** the offers, with few counts. Record a count as `claimed` when it's the community's own.
+
+## Answered
+
+*None yet.*
