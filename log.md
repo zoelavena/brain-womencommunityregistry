@@ -523,3 +523,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-27] backfill | Event and cancellation backfill: Canada (Alberta, Ontario, British Columbia, National)
 - registry/candidate-details.md: 97 candidate entries checked. Added event_platforms to 50, next_event to 9, city to 10 dated events across 7 entries, and cancellation details to 2. Skipped for terms: 7; robots.txt: 0; unreachable: 13; no official URL: 14.
+
+## [2026-12-27] backfill | Event and cancellation backfill: United States, batch 1
+- registry/candidate-details.md: 150 candidate entries checked. Added event_platforms to 67, next_event to 17, city to 8 dated events across 5 entries, and cancellation details to 5. Skipped for terms: 2; robots.txt: 0; unreachable: 15; no official URL: 43.
