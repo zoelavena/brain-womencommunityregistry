@@ -520,3 +520,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - Cancellation: Toast already records self-service cancellation on its profile page; no notice window was found on the Toast pages opened. No published cancellation steps were found on the Coralus or WinSETT Centre pages opened; left for Zoe's hand check.
 - Terms-banned sites skipped, zero live fetches: [[com-0003-monday-girl]], [[com-0008-lean-in-toronto]], [[com-0011-lean-in]]. Lean In Toronto gained the Upcoming Events page already cited in its record; Monday Girl and Lean In are left for Zoe's hand check.
 - Closed records left unchanged: [[com-0001-chic-geek]], [[com-0002-women-who-code]].
+
+## [2026-12-27] backfill | Event and cancellation backfill: Canada (Alberta, Ontario, British Columbia, National)
+- registry/candidate-details.md: 97 candidate entries checked. Added event_platforms to 50, next_event to 9, city to 10 dated events across 7 entries, and cancellation details to 2. Skipped for terms: 7; robots.txt: 0; unreachable: 13; no official URL: 14.

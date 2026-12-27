@@ -6,6 +6,8 @@ type: doc
 
 Companion to [[candidates]]. Holds the newly approved schema fields (`price_tiers`, `cost_terms`, `top_career_stage`, `access`, `events_12m`, `outcomes_claimed`, offer `schedule`, offer `program_structure`) for candidate rows, without changing the table columns in `registry/candidates.md`.
 
+A second one-time backfill on 2026-12-27 added event_platforms, next_event, city on dated events in events_12m, and published cancellation details in cost_terms. Each entry records that pass in its Event backfill (2026-12-27) line.
+
 Each section is keyed by the exact candidate name and section from `registry/candidates.md`. Only facts seen on the community's own public pages are recorded; unknown fields are omitted. Sites whose terms or bot challenges block automated access are skipped.
 
 ---
@@ -28,40 +30,52 @@ events_12m:
     - date: 2026-10-17
       title: "WinSTEM Week Expo 2026 (ticket by donation)"
       url: https://www.awsn.org/
+      city: "Calgary"
 offer_schedules:
   - offer: "WinSTEM Week"
     schedule: {frequency: annual}
+event_platforms:
+  - platform: Eventbrite
+    url: https://www.eventbrite.ca/e/1988710931932
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
+- **Source:** https://www.awsn.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 
 ### IEEE Southern Alberta Section — Women in Engineering
 - **Section:** Alberta (CA-AB)
 - **Checked:** 2026-12-25
 - **Status:** Fetch returned HTTP 403 on https://southern-alberta.ieeecanada.org/about/affinity-groups/; no fields filled.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### YYC Women Techmakers
 - **Section:** Alberta (CA-AB)
 - **Checked:** 2026-12-25
 - **Status:** Fetch returned HTTP 500 on https://www.womentechmakerscalgary.com/; no fields filled.
+- **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://www.womentechmakerscalgary.com/; no new fields filled.
 
 ### YEGWIT
 - **Section:** Alberta (CA-AB)
 - **Checked:** 2026-12-25
 - **Status:** Fetch returned HTTP 500 on https://yegwit.com/; no fields filled.
+- **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://yegwit.com/; no new fields filled.
 
 ### SWE Calgary Affiliate Chapter
 - **Section:** Alberta (CA-AB)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (terms/bot flag in `candidates.md`: Cloudflare challenge and AI-crawler block on calgary.swe.org).
+- **Event backfill (2026-12-27):** terms-skip (swe.org). Site not opened; only facts already in the registry were used.
 
 ### Women in Tech World (WiTWorld)
 - **Section:** Alberta (CA-AB)
 - **Checked:** 2026-12-25
 - **Status:** Fetch returned HTTP 500 on https://womenintechworld.com/; no fields filled.
+- **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://womenintechworld.com/; no new fields filled.
 
 ### PayTech Women — Calgary, AB, Canada Chapter
 - **Section:** Alberta (CA-AB)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (terms/bot flag in `candidates.md`: Cloudflare 403 on paytechwomen.org).
+- **Event backfill (2026-12-27):** terms-skip (paytechwomen.org). Site not opened; only facts already in the registry were used.
 
 ### WCE Calgary (Women in Consulting Engineering)
 - **Section:** Alberta (CA-AB)
@@ -72,8 +86,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Eventbrite
+    url: https://www.eventbrite.ca/o/18821494620
+  - platform: Eventbrite
+    url: https://www.eventbrite.ca/o/54689655423
 ```
 - **Note:** Homepage gives only mission statement and core values; no pricing, access terms, or dated events shown on the homepage.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://wcecanada.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Edmonton Unlimited — Women in Tech & Innovation series and Wired for Potential
 - **Section:** Alberta (CA-AB)
@@ -102,13 +123,26 @@ events_12m:
     - date: 2026-05-01
       title: "Wired for Potential 2026–2027 cohort (May 2026–April 2027)"
       url: https://edmontonunlimited.com/programs/wired-for-potential/
+event_platforms:
+  - platform: own-site
+    url: https://edmontonunlimited.com/events/
+  - platform: Meetup
+    url: https://www.meetup.com/edmontonunlimited/
+next_event:
+  date: 2027-01-06
+  url: https://edmontonunlimited.com/events/community-coffee-jan-6/
+  title: "Community Coffee"
 ```
 - **Note:** Cohort size stated as 10–14 participants (upper bound 14 recorded); designed for "women tech founders and senior leaders" (`top_career_stage: senior`; founder is not on the ladder).
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://edmontonunlimited.com/programs/wired-for-potential/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://edmontonunlimited.com/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### Lean In Calgary (Lean In Canada city network)
 - **Section:** Alberta (CA-AB)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (terms/bot flag: Lean In / leanincanada.com bans automated access / bot challenge).
+- **Event backfill (2026-12-27):** terms-skip (leanincanada.com). Site not opened; only facts already in the registry were used.
 
 ### SheLeadsTech Calgary (ISACA Calgary Chapter)
 - **Section:** Alberta (CA-AB)
@@ -126,8 +160,16 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://www.isaca.org/training-and-events/online-training/webinars
+  - platform: own-site
+    url: https://engage.isaca.org/events/calendar
 ```
 - **Note:** Page states "All are welcome. ISACA members earn 1 FREE CPE." Lists on-demand webinars available into 2027, no dated Calgary chapter events on the global page.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.isaca.org/membership/sheleadstech (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://engage.isaca.org/events/calendar (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Tech Connect Alberta
 - **Section:** Alberta (CA-AB)
@@ -140,11 +182,13 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Homepage describes programs and mentorship under AMG Foundation (registered Alberta nonprofit); no pricing, access terms, or dated events on homepage. Testimonials ignored.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### HER Tech Connect (Calgary)
 - **Section:** Alberta (CA-AB)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Women in Data Calgary (a YYC Data Society stream)
 - **Section:** Alberta (CA-AB)
@@ -158,13 +202,19 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Meetup
+    url: https://www.meetup.com/calgary-ai/
 ```
 - **Note:** Page states "Held bi-monthly at Platform Calgary" (every two months). Schedule changed from `irregular` to `bi-monthly` on 2026-12-25 after Zoe approved the `bi-monthly` value; previously recorded as `irregular`. No pricing or dated events on this page.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.yycdata.ca/services-and-programs/yyc-data-meetup (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Edmonton Women in Machine Learning & Data Science
 - **Section:** Alberta (CA-AB)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Southern Alberta Women in Business (SAWIB)
 - **Section:** Alberta (CA-AB)
@@ -175,8 +225,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.sawib.ca/events
 ```
 - **Note:** Homepage states "ALL women across southern Alberta, regardless of the stage of business or industry" and lists events and mentorship; no prices or dated events shown on the homepage.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.sawib.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Alberta Women Entrepreneurs (AWE)
 - **Section:** Alberta (CA-AB)
@@ -187,8 +242,20 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.awebusiness.com/events
+  - platform: own-site
+    url: https://www.awebusiness.com/calendar
+next_event:
+  date: 2027-01-06
+  url: https://www.awebusiness.com/calendar
+  title: "Unlocking Opportunity: How AWE Supports Alberta Women Entrepreneurs"
 ```
 - **Note:** Homepage describes 30 years of operation, coaching, mentorship, financing, podcast and blog for women entrepreneurs; no prices, refund terms or dated events on homepage.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://www.awebusiness.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.awebusiness.com/calendar (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### Women in Business Medicine Hat
 - **Section:** Alberta (CA-AB)
@@ -206,13 +273,19 @@ events_12m:
 offer_schedules:
   - offer: "Networking lunches"
     schedule: {frequency: irregular, session_length: "1 hour"}
+event_platforms:
+  - platform: own-site
+    url: https://wibmedicinehat.com/events
 ```
 - **Note:** Also references a March 20 event without year stated; November 20, 2026 (12–1 PM) is explicitly dated.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://wibmedicinehat.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### YMM STEMWomen (Fort McMurray)
 - **Section:** Alberta (CA-AB)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### aspiHer Women's Club (AspiHer)
 - **Section:** Alberta (CA-AB)
@@ -223,8 +296,19 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://aspiher.ca/events/
+next_event:
+  date: 2027-01-10
+  city: "Calgary"
+  url: https://aspiher.ca/event/bend-brunch-with-yogi-joey-complimentary-member-only/
+  title: "Bend & Brunch – Complimentary Member Only"
 ```
 - **Note:** Homepage describes networking, mentorship and workshops open to women and male allies; no pricing, access terms or dated events on homepage.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://aspiher.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://aspiher.ca/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### Women in Agile and Tech Calgary
 - **Section:** Alberta (CA-AB)
@@ -232,6 +316,7 @@ events_12m:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 
 ---
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ## Ontario (CA-ON)
 
@@ -256,7 +341,12 @@ events_12m:
     - date: 2026-10-30
       title: "The Power of Mentorship in Building a Successful Career"
       url: https://womenintechcommunity.org/
+event_platforms:
+  - platform: own-site
+    url: https://womenintechcommunity.org/upcoming-events/
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://womenintechcommunity.org/join-us-at-our-event/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### WSTEM TO (Women in STEM Toronto)
 - **Section:** Ontario (CA-ON)
@@ -270,17 +360,26 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://wstemto.com/events
+  - platform: Meetup
+    url: https://www.meetup.com/WSTEM-TO/
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://wstemto.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### SWE Toronto Affiliate
 - **Section:** Ontario (CA-ON)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (terms/bot flag in `candidates.md`: Cloudflare challenge and AI-crawler block on toronto.swe.org).
+- **Event backfill (2026-12-27):** terms-skip (swe.org). Site not opened; only facts already in the registry were used.
 
 ### SWE Ottawa Affiliate
 - **Section:** Ontario (CA-ON)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (terms/bot flag in `candidates.md`: Cloudflare challenge and AI-crawler block on ottawa.swe.org).
+- **Event backfill (2026-12-27):** terms-skip (swe.org). Site not opened; only facts already in the registry were used.
 
 ### The Firehood
 - **Section:** Ontario (CA-ON)
@@ -293,6 +392,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Homepage mentions 2026 launch of Prosperity Platform, networking, jobs, funding and mentors; no pricing or dated events on homepage.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Women in Product — Toronto chapter
 - **Section:** Ontario (CA-ON)
@@ -305,6 +405,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Chapter page invites newsletter subscription for upcoming events; no pricing or dated events on page.
+- **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://womenpm.org/join-our-community/toronto/; no new fields filled.
 
 ### WCT — Greater Toronto Area, National Capital Region, Waterloo Region and London chapters
 - **Section:** Ontario (CA-ON)
@@ -317,11 +418,13 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Homepage mentions Early Career and leadership pipeline programs across three decades; no pricing or dated events on homepage.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Tech2Step Ottawa
 - **Section:** Ontario (CA-ON)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Woven (community for women in data and AI)
 - **Section:** Ontario (CA-ON)
@@ -333,8 +436,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.joinwoven.com/events
 ```
 - **Note:** Homepage states "From senior practitioners to leaders building AI teams" and lists pitch competitions, awards and networking events; no pricing or dated events on homepage.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.joinwoven.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women Who Network (WWN)
 - **Section:** Ontario (CA-ON)
@@ -345,8 +453,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.womenwhonetwork.co/events
 ```
 - **Note:** Homepage shows 2027 teaser only; no pricing, access terms or dated events.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.womenwhonetwork.co/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### WoSEC Ottawa (Women of Security)
 - **Section:** Ontario (CA-ON)
@@ -357,8 +470,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Meetup
+    url: https://www.meetup.com/WIST-Ottawa/
 ```
 - **Note:** No pricing, access terms or dated events shown on the homepage.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.womenofsecurity.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Leading Cyber Ladies — Toronto chapter
 - **Section:** Ontario (CA-ON)
@@ -369,8 +487,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Meetup
+    url: https://www.meetup.com/Cyber-Ladies-Toronto/
 ```
 - **Note:** Chapters page directs Toronto events to Meetup (skipped due to Meetup terms ban).
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://leadingcyberladies.github.io/leadingcyebrladies/chapters.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Ladies that UX — Toronto chapter
 - **Section:** Ontario (CA-ON)
@@ -383,6 +506,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Chapter page notes Toronto chapter established July 2023 and invites UX mentors and hosts; no pricing or dated events on page.
+- **Event backfill (2026-12-27):** Failed to load (ReadTimeout) on https://ladiesthatux.com/toronto/; no new fields filled.
 
 ### Tech x Women (Communitech)
 - **Section:** Ontario (CA-ON)
@@ -393,8 +517,16 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.communitech.ca/community/events/
+  - platform: Luma
+    url: https://luma.com/user/Communitech
 ```
 - **Note:** Fierce Founders / Tech x Women page describes Intensive Track for founders and builders toward $1M revenue; no pricing or dated events on page.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.communitech.ca/programs/fierce-founders/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://luma.com/iwd2027?utm_campaign=iwd2027&utm_medium=website&utm_source=event_calendar (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women on Site (WOS)
 - **Section:** Ontario (CA-ON)
@@ -408,7 +540,20 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.womenonsite.ca/events
+  - platform: own-site
+    url: https://www.womenonsite.ca/meetups
+next_event:
+  date: 2027-01-23
+  url: https://www.womenonsite.ca/ticketed-events
+  title: "Winter Gala"
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://www.womenonsite.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.womenonsite.ca/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.womenonsite.ca/ticketed-events (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### FutureHer (Adelois Consulting)
 - **Section:** Ontario (CA-ON)
@@ -420,13 +565,19 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://adelois.com/events/?ical=1
 ```
 - **Note:** Hybrid STEM mentorship and hands-on workshops for girls; no pricing or dated events on page.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://adelois.com/futureher/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### The Galhood (Toronto)
 - **Section:** Ontario (CA-ON)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Guelph-Wellington Women in Networking (GWWIN)
 - **Section:** Ontario (CA-ON)
@@ -440,7 +591,12 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.gwwin.ca/event-list
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.gwwin.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### The Glow Collective (GLOW), Guelph
 - **Section:** Ontario (CA-ON)
@@ -455,6 +611,7 @@ events_12m:
   as_of: 2026-12-25
   coverage: not-visible
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### All Women Entrepreneurship Circuit (AWEC Canada), Kingston
 - **Section:** Ontario (CA-ON)
@@ -472,7 +629,13 @@ events_12m:
     - date: 2026-10-17
       title: "Second Annual Kingston Women Entrepreneurs Expo 2026"
       url: https://www.awecca.com/
+      city: "Kingston"
+event_platforms:
+  - platform: own-site
+    url: https://www.awecca.com/events
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
+- **Source:** https://www.awecca.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 
 ### WISE Sudbury (Women in Science, Engineering, Trades and Technology)
 - **Section:** Ontario (CA-ON)
@@ -483,8 +646,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://wisesudbury.com/events
 ```
 - **Note:** Homepage describes social/outreach events and board/volunteer roles; no pricing or dated events on homepage.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://wisesudbury.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### EmpowHER Niagara (EmpowHER Niagara Business Club)
 - **Section:** Ontario (CA-ON)
@@ -506,7 +674,12 @@ events_12m:
     - date: 2026-09-29
       title: "EmpowHER Niagara Networking Event"
       url: https://www.empowherniagara.com/
+event_platforms:
+  - platform: own-site
+    url: https://www.empowherniagara.com/event
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.empowherniagara.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Future Black Female (FBF), St. Catharines
 - **Section:** Ontario (CA-ON)
@@ -517,8 +690,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.futureblackfemale.com/events
 ```
 - **Note:** Homepage notes $500 scholarship for Black students going to Brock University; no membership fees or dated events on homepage.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.futureblackfemale.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### BVZ Women Who Build (Brampton Venture Zone by TMU)
 - **Section:** Ontario (CA-ON)
@@ -531,6 +709,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Event series for women entrepreneurs, founders, innovators and leaders; no pricing or dated 2026 events on page.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### WEtech Alliance — InnovateHER event series, Windsor
 - **Section:** Ontario (CA-ON)
@@ -552,7 +731,20 @@ events_12m:
     - date: 2026-10-01
       title: "InnovateHER: Art & AI Event (October 2026; exact day not stated on page)"
       url: https://www.wetech-alliance.com/event/innovateher-art-ai-event/
+      city: "Windsor"
+event_platforms:
+  - platform: own-site
+    url: https://www.wetech-alliance.com/events/
+  - platform: Eventbrite
+    url: https://www.eventbrite.ca/o/wetech-alliance-8544424203
+next_event:
+  date: 2027-01-07
+  url: https://www.wetech-alliance.com/event/we-spark-after-dark-networking-4/
+  title: "WE-SPARK After Dark Networking"
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event, event city. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.wetech-alliance.com/event/innovateher-art-ai-event/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
+- **Source:** https://www.wetech-alliance.com/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### IEEE Hamilton Section — Women in Engineering (WIE)
 - **Section:** Ontario (CA-ON)
@@ -575,11 +767,13 @@ events_12m:
       title: "IEEE Women in Engineering (WIE) Hamilton Section Monthly Meeting"
       url: https://events.vtools.ieee.org/m/595031
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Niagara Women in STEM (St. Catharines)
 - **Section:** Ontario (CA-ON)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Women Connect (Barrie), by Beyond Giving
 - **Section:** Ontario (CA-ON)
@@ -587,6 +781,7 @@ events_12m:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 
 ---
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ## British Columbia (CA-BC)
 
@@ -627,8 +822,16 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://scwist.ca/events
+  - platform: Eventbrite
+    url: https://www.eventbrite.ca/o/scwist-8100918242
 ```
 - **Note:** The events page said "There are no upcoming events" and "0 events found" under past events on 2026-12-25. The homepage says "STEM Expo 2027" and "Register for free!", with no date shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://scwist.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://scwist.ca/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### iWIST (Island Women in Science and Technology)
 - **Section:** British Columbia (CA-BC)
@@ -660,15 +863,19 @@ events_12m:
     - date: 2026-12-11
       title: "iWIST Annual General Meeting & Holiday Party"
       url: https://www.iwist.ca/events/2026-iwist-annual-general-meeting
+      city: "Victoria"
     - date: 2026-10-14
       title: "Future Innovators: Empowering Women in STEM"
       url: https://www.iwist.ca/events/futureinnovators2026
+      city: "Victoria"
     - date: 2026-08-11
       title: "iWIST presents Geeky Girls Patio Party 2026!"
       url: https://www.iwist.ca/events/geekygirlparty2026
+      city: "Victoria"
     - date: 2026-06-25
       title: "iWIST Members Only Solstice Celebration"
       url: https://www.iwist.ca/events/membersonlyeventjune2026
+      city: "Victoria"
     - date: 2026-05-29
       title: "Launching Your Canadian STEM Career"
       url: https://www.iwist.ca/events/
@@ -690,8 +897,17 @@ events_12m:
     - date: 2026-01-22
       title: "Lunch & Learn: When the Media Calls - Own your Story"
       url: https://www.iwist.ca/events/lunchlearnjan2026
+event_platforms:
+  - platform: own-site
+    url: https://www.iwist.ca/events
 ```
 - **Note:** Ticket prices are from the AGM listing; currency not stated. The October 14 event says "Register for free!". Count covers dated events listed on the events page from 2025-12-25 to 2026-12-25. The May 29 event link was not matched to its own page, so the listing URL is used.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.iwist.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.iwist.ca/events/2026-iwist-annual-general-meeting (official-site, verified_by: assistant; checked 2026-12-27; supports: events_12m)
+- **Source:** https://www.iwist.ca/events/futureinnovators2026 (official-site, verified_by: assistant; checked 2026-12-27; supports: events_12m)
+- **Source:** https://www.iwist.ca/events/geekygirlparty2026 (official-site, verified_by: assistant; checked 2026-12-27; supports: events_12m)
+- **Source:** https://www.iwist.ca/events (official-site, verified_by: assistant; checked 2026-12-27; supports: events_12m)
 
 ### ZILIUDI
 - **Section:** British Columbia (CA-BC)
@@ -716,19 +932,27 @@ events_12m:
     - date: 2026-03-20
       title: "Mastering the Tech Job Interview"
       url: https://ziliudi.io/
+      city: "Vancouver"
     - date: 2026-02-28
       title: "AI Agent Architecture & Hands-On Workshop"
       url: https://ziliudi.io/
     - date: 2026-01-24
       title: "System Design Mock Interview"
       url: https://ziliudi.io/
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/user/usr-Np0MT2r8jE2EJMR
 ```
 - **Note:** "ZILIUDI operates through intentionally small circles of approximately 50 members each." Individual event links were not shown, so the homepage is used.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
+- **Source:** https://luma.com/b1tamswd (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://luma.com/ye1ueohw (event-listing, verified_by: assistant; checked 2026-12-27; supports: events_12m)
 
 ### VanWIT (Vancouver Women in Technology)
 - **Section:** British Columbia (CA-BC)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
+- **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://vanwit.ca/; no new fields filled.
 
 ### Women in Product — Vancouver chapter
 - **Section:** British Columbia (CA-BC)
@@ -741,6 +965,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Chapter page points to the newsletter for upcoming events; no prices, access terms or dated events shown.
+- **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://womenpm.org/join-our-community/vancouver/; no new fields filled.
 
 ### WCT — British Columbia chapter
 - **Section:** British Columbia (CA-BC)
@@ -753,22 +978,32 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** National WCT homepage only; no BC chapter prices, access terms or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### IEEE Thompson Okanagan Section — Women in Engineering
 - **Section:** British Columbia (CA-BC)
 - **Checked:** 2026-12-25
 - **Source:** http://www.okanagan.ieee.ca/ (official-site, verified_by: assistant)
 - **Status:** The section homepage lists section-wide events and symposia, none identified as Women in Engineering events. No fields filled.
+```yaml
+event_platforms:
+  - platform: Eventbrite
+    url: https://www.eventbrite.com/e/pcb-design-soldering-workshop-tickets-2003442351003
+```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** http://www.okanagan.ieee.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### YYJ Tech Ladies
 - **Section:** British Columbia (CA-BC)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`; Tech Ladies is on the terms-ban list).
+- **Event backfill (2026-12-27):** terms-skip (no official URL in `candidates.md`, listed as `unverified`; Tech Ladies is on the terms-ban list). Site not opened; only facts already in the registry were used.
 
 ### PayTech Women — Vancouver Chapter
 - **Section:** British Columbia (CA-BC)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (terms/bot flag in `candidates.md`: Cloudflare 403 on paytechwomen.org). Not opened.
+- **Event backfill (2026-12-27):** terms-skip (paytechwomen.org). Site not opened; only facts already in the registry were used.
 
 ### WCE Vancouver (Women in Consulting Engineering)
 - **Section:** British Columbia (CA-BC)
@@ -796,7 +1031,14 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Eventbrite
+    url: https://www.eventbrite.ca/o/18821494620
+  - platform: Eventbrite
+    url: https://www.eventbrite.ca/o/54689655423
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://wcecanada.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### DAWEG (Development and Advancement of Women in Engineering and Geosciences), Victoria
 - **Section:** British Columbia (CA-BC)
@@ -814,8 +1056,15 @@ events_12m:
     - date: 2026-06-23
       title: "Breakfast meeting to celebrate International Women in Engineering Day"
       url: https://daweg.ca/events/
+event_platforms:
+  - platform: own-site
+    url: https://daweg.ca/calendar/
+  - platform: own-site
+    url: https://daweg.ca/events/
 ```
 - **Note:** Monthly schedule comes from the candidate row's earlier reading of the about page ("meet roughly once per month"), not re-read today.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://daweg.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Black Women Tech Hub (BWTH)
 - **Section:** British Columbia (CA-BC)
@@ -828,12 +1077,20 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Homepage describes mentorship programs by career stage, a job board and events; no prices, access terms or dated events shown.
+- **Event backfill (2026-12-27):** Failed to load (robots HTTP 500) on https://bwbntechhub.com/; no new fields filled.
 
 ### IEEE Victoria Section — Women in Engineering
 - **Section:** British Columbia (CA-BC)
 - **Checked:** 2026-12-25
 - **Source:** https://r7.ieee.org/victoria-wie/ (official-site, verified_by: assistant; direct request failed, read through the page reader)
 - **Status:** The page returned only a footer line through the page reader. No fields filled.
+```yaml
+event_platforms:
+  - platform: own-site
+    url: https://r7.ieee.org/victoria-wie/events/
+```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://r7.ieee.org/victoria-wie/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Ladies that UX — Vancouver chapter
 - **Section:** British Columbia (CA-BC)
@@ -847,8 +1104,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Meetup
+    url: https://www.meetup.com/Ladies-that-UX/
 ```
 - **Note:** "We host events about 6 times per year." Events are listed on Meetup, which was not opened (terms ban).
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://ladiesthatux.com/vancouver/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Megaphone Project
 - **Section:** British Columbia (CA-BC)
@@ -883,7 +1145,12 @@ offer_schedules:
     schedule: {frequency: biweekly}
   - offer: "Regional pairing, monthly"
     schedule: {frequency: monthly}
+event_platforms:
+  - platform: own-site
+    url: https://www.megaphoneproject.com/events
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.megaphoneproject.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Nanaimo Women's Business Network (NWBN)
 - **Section:** British Columbia (CA-BC)
@@ -901,8 +1168,17 @@ events_12m:
     - date: 2026-12-16
       title: "Member Displays - Dec 2026"
       url: https://www.nanaimowbn.com/event-details-registration/member-displays-dec-2026
+      city: "Nanaimo"
+event_platforms:
+  - platform: own-site
+    url: https://www.nanaimowbn.com/events
+cost_terms:
+  refund_note: "Event tickets: full refund if cancelled more than 72 hours before the event; no refund within 72 hours. Cancel a reservation by emailing the organization."
 ```
 - **Note:** Paid membership with member-priced tickets; membership and ticket prices not shown. Upcoming: Marketing Lab (Jan 27, 2027) and IWD2027 (Mar 31, 2027), outside the 12-month window.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city, cost_terms.
+- **Source:** https://www.nanaimowbn.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
+- **Source:** https://www.nanaimowbn.com/general-5 (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
 
 ### WeBC (Women's enterprise organization of BC)
 - **Section:** British Columbia (CA-BC)
@@ -916,8 +1192,18 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://we-bc.ca/events
+next_event:
+  date: 2027-01-27
+  url: https://events.we-bc.ca/event/building-business-value-grow-a-business-thats-worth-more-and-relies-less-on-you/
+  title: "Building Business Value: Grow a Business That’s Worth More and Relies Less on You"
 ```
 - **Note:** Homepage lists free programs and info sessions ("REGISTER FREE", "ENROLL FREE") and a January 27 session, "Building Business Value", without a year. No dated events in the window could be confirmed.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://we-bc.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://we-bc.ca/events (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### Northern BC Women in Business Association
 - **Section:** British Columbia (CA-BC)
@@ -928,7 +1214,12 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://northernbcwib.ca/events
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://northernbcwib.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Resilient Women in Business (Nanaimo)
 - **Section:** British Columbia (CA-BC)
@@ -939,8 +1230,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Eventbrite
+    url: https://www.eventbrite.ca/o/resilient-women-in-business-18411879244
 ```
 - **Note:** Homepage describes a membership and academy; prices not shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://resilientwomeninbusiness.eventbrite.ca (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Kootenay Women in Business (KWIB)
 - **Section:** British Columbia (CA-BC)
@@ -963,8 +1259,13 @@ events_12m:
     - date: 2026-10-22
       title: "Know Your Worth retreat (October 22-23, 2026)"
       url: https://www.kootenaywomen.com/events
+event_platforms:
+  - platform: own-site
+    url: https://www.kootenaywomen.com/events
 ```
 - **Note:** Kootenay Connections says "Happens Twice Every Month", filed as `biweekly`.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.kootenaywomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Comox Valley Women's Business Network (CVWBN)
 - **Section:** British Columbia (CA-BC)
@@ -982,7 +1283,14 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.cvwbn.org/events-calendar
+  - platform: own-site
+    url: https://www.cvwbn.org/upcoming-events
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.cvwbn.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Vancouver Island Women Connect (VIWC)
 - **Section:** British Columbia (CA-BC)
@@ -996,13 +1304,19 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://www.viwconnect.com/event-list
 ```
 - **Note:** Listed events are upcoming in 2027 (Jan 10, Jan 29), outside the 12-month window.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.viwconnect.com/home (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### BC Women's Business Network (BCWBN)
 - **Section:** British Columbia (CA-BC)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (listed page returned 404; homepage returned 403). No fields filled.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://www.bcwomensbusinessnetwork.com/community/public; no new fields filled.
 
 ### Penticton Women in Business (PWIB)
 - **Section:** British Columbia (CA-BC)
@@ -1016,7 +1330,12 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.penticton.org/events
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.penticton.org/pentiction-women-in-business (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Langley Women's Business Network
 - **Section:** British Columbia (CA-BC)
@@ -1043,6 +1362,7 @@ events_12m:
       url: https://business.langleychamber.com/events/details/langley-women-s-business-network-holiday-open-house-7528
 ```
 - **Note:** `invite-only` comes from the earlier note on this row in `registry/candidates.md` (event page opened 2026-12-09 morning): "Event is exclusive to Langley Chamber members and invited guests." Not re-seen on 2026-12-25.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://business.langleychamber.com/events/details/langley-women-s-business-network-holiday-open-house-7528; no new fields filled.
 
 ### Chilliwack Chamber Women's Leadership Collective
 - **Section:** British Columbia (CA-BC)
@@ -1053,33 +1373,43 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.chilliwackchamber.com/events/
 ```
 - **Note:** The homepage lists the Collective and shows a Women in Touch recap without a date. Other dated events on the page are chamber events, not attributed to the Collective.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.chilliwackchamber.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Vernon Women in Business (VWIB)
 - **Section:** British Columbia (CA-BC)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Women in Stem (Burnaby)
 - **Section:** British Columbia (CA-BC)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Workable Woman Community (Vancouver)
 - **Section:** British Columbia (CA-BC)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Sunshine Coast Business Women's Network
 - **Section:** British Columbia (CA-BC)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Women in Business – Pitt Meadows & Maple Ridge
 - **Section:** British Columbia (CA-BC)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Science World — Girls and STEAM
 - **Section:** British Columbia (CA-BC)
@@ -1098,6 +1428,7 @@ events_12m:
 - **Note:** "9th annual" summit for girls; no summit date shown on the page.
 
 ---
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ## National and multi-province
 
@@ -1110,12 +1441,17 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+cost_terms:
+  refund_note: "Cancellation requires 14 days' notice on the monthly plan and 30 days' notice on the annual plan."
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added cost_terms.
+- **Source:** https://wct-fct.com/membership/ (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
 
 ### Canada Learning Code (Career Collective)
 - **Section:** National and multi-province
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
+- **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://www.canadalearningcode.ca/; no new fields filled.
 
 ### WiCyS Western Canada Affiliate
 - **Section:** National and multi-province
@@ -1126,8 +1462,18 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.wicys.org/events/
+next_event:
+  date: 2027-01-07
+  url: https://www.wicys.org/event/webinar-reskilling-cybersecurity-roles-and-teams-in-the-ai-era/
+  title: "Webinar | Reskilling Cybersecurity Roles and Teams in the AI Era"
 ```
 - **Note:** Page lists WiCyS-wide conferences and career fairs, none tied to the Western Canada affiliate with a date.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://www.wicys.org/wicys-western-canada-affiliate/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.wicys.org/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### Women in AI (WAI) Canada
 - **Section:** National and multi-province
@@ -1140,6 +1486,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Page describes the WaiMentorship Canada program and calls for mentors; no prices, dates or program structure details shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Women CyberSecurity Society (WCS2)
 - **Section:** National and multi-province
@@ -1155,11 +1502,13 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Volunteer sign-up says "Someone from our team will review your application"; membership price not shown. Members get 30% off training programs.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### CanWIT (Canadian Women in Technology)
 - **Section:** National and multi-province
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Women in Tech® Canada
 - **Section:** National and multi-province
@@ -1171,6 +1520,7 @@ events_12m:
   as_of: 2026-12-25
   coverage: not-visible
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Femme Alliance Network (FAN)
 - **Section:** National and multi-province
@@ -1181,8 +1531,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.femmealliancenetwork.com/event-list
 ```
 - **Note:** Describes the Reinvention Lab mentorship and career cohort; no intake, size or dates shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.femmealliancenetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women in Payments — Canadian chapter
 - **Section:** National and multi-province
@@ -1195,6 +1550,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** "Canada 2027 Symposium – More details coming soon."
+- **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://womeninpayments.org/canada/; no new fields filled.
 
 ### CryptoChicks
 - **Section:** National and multi-province
@@ -1207,6 +1563,7 @@ events_12m:
   coverage: partial
 ```
 - **Note:** Page reader showed dates May 14, 2026 and January 15, 2026 without clear event titles, so they were not counted.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://cryptochicks.ca/; no new fields filled.
 
 ### Women Shaping Data + AI, Canada (Databricks User Groups)
 - **Section:** National and multi-province
@@ -1228,7 +1585,13 @@ events_12m:
     - date: 2026-09-24
       title: "Women Shaping Data + AI Calgary Edition"
       url: https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/
+      city: "Calgary"
+event_platforms:
+  - platform: own-site
+    url: https://usergroups.databricks.com/events/
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
+- **Source:** https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 
 ### WomenHack
 - **Section:** National and multi-province
@@ -1249,8 +1612,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://womenhack.com/events/
 ```
 - **Note:** Employer seats "from $495" are employer prices, not candidate prices. Listed events (Feb 16, Feb 23) show no year.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://womenhack.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### BrainSTEM Alliance
 - **Section:** National and multi-province
@@ -1262,8 +1630,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://brainstemalliance.com/calendar/
 ```
 - **Note:** Programs for girls and youth in STEM.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://brainstemalliance.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Black Kids Code (Girls)
 - **Section:** National and multi-province
@@ -1295,7 +1668,16 @@ events_12m:
     - date: 2026-10-24
       title: "In-person workshop (title not captured)"
       url: https://blackkidscode.com/programs/
+event_platforms:
+  - platform: own-site
+    url: https://blackkidscode.com/workshops/
+next_event:
+  date: 2027-01-30
+  url: https://blackkidscode.com/programs/artificial-intelligence-unleashed/
+  title: "Artificial Intelligence Unleashed"
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://blackkidscode.com/programs/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 
 ### WiSPY (Women in Software & Python)
 - **Section:** National and multi-province
@@ -1306,8 +1688,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/user/usr-6rgWnnHYHjPCnX0
 ```
 - **Note:** Events are linked on Luma; the Luma page was not opened this session.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** http://www.womeninsoftware.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### WomenTech Network
 - **Section:** National and multi-province
@@ -1318,10 +1705,21 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://www.womentech.net/women-in-tech-events
+  - platform: own-site
+    url: https://www.womentech.net/events
+next_event:
+  date: 2027-01-27
+  url: https://www.womentech.net/events/careers-in-tech-stories-and-possibilities
+  title: "Careers in Tech: Stories and Possibilities"
 ```
 - **Note:** Lists Professional, Founding and Executive memberships without prices on the homepage. Global Conference 2027 (May 18-21, 2027) is upcoming.
 
 ---
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://www.womentech.net/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 
 ## United States (US)
 
