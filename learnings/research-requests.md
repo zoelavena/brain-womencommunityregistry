@@ -25,6 +25,12 @@ Numbers this brain doesn't have yet, for whoever picks up the next research run 
 - **Needed:** for each community, any published count of members mentored, members featured or put on stage, jobs or referrals shared, funding members raised, and hours members volunteered.
 - **What the registry has:** the offers, with few counts. Record a count as `claimed` when it's the community's own.
 
+### 4. How many events does a women's community really hold in a year?
+- **Needed:** the real average, and the typical (middle) number, of events held per community in a year. Ideally counted from a sample of communities with full 12-month calendars, and split into one-city groups and groups in many cities.
+- **What the registry has:** two partial views. 83 communities have at least one dated event in the last 12 months, but all 83 counts are partial, so most are far too low to average. 154 communities state how often they gather. Adding up those stated schedules gives a middle of 12 a year and an average of 14, and 109 of the 154 gather at least monthly. That is what they plan, not what was counted.
+- **Published figures:** none found on 2026-12-27. The CMX community industry report (2025) gives event types but no yearly count, and the Teleskope ERG benchmark (2025) covers all employee groups together at seven Fortune 500 companies ("between 50 and 200 ERG events a year").
+- **How the 154 were counted:** `offer_schedules` in [[candidate-details]], gatherings only. Newsletters, digests, cohorts, mentorship programs and grants were left out. Weekly counts as 52, twice monthly 26, monthly 12, every two months 6, quarterly 4, yearly 1.
+
 ## Answered
 
 *None yet.*

@@ -502,3 +502,7 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-27] learn | Research requests page, for the next research run (Grok Bot, Gigi)
 - `learnings/research-requests.md`: new page. Zoe asked for a note on the average number of mentorship sessions a person gets in a year, because the registry doesn't have it. Two more missing numbers added: a newer share of women speakers, and what members get in numbers. Stand-ins are listed with their sources.
 - No records, candidates, schema or vocabulary changed.
+
+## [2026-12-27] learn | Research request added: events held per community in a year
+- `learnings/research-requests.md`: request 4 added. The registry holds partial event counts and stated schedules, so it can't give a real yearly average yet. The stand-in and how it was worked out are written down.
+- No records, candidates, schema or vocabulary changed.
