@@ -110,10 +110,12 @@ community:
   contact_url: {type: url, desc: "Contact page or general inbox page. No personal emails."}
   newsletter_url: {type: url}
   socials: {type: list<url>, desc: "Official public social accounts"}
+  event_platforms: {type: list<object>, object: event_platform, desc: "Where the community posts events and sells or gives out tickets, separate from socials. Child table community_event_platforms."}
 
   # What you get: promised vs delivered
   offers: {type: list<object>, object: offer, desc: "One row per thing they promise. Child table community_offers."}
   events_12m: {type: object, object: events_12m, desc: "Count of dated events found in the last 12 months, with each dated event and its link"}
+  next_event: {type: object, object: next_event, desc: "The earliest upcoming dated event published when the record was checked"}
   outcomes_claimed: {type: list<object>, object: outcome_claim, desc: "Results the community publishes about itself. Always a claim, never testimonials. Child table community_outcomes."}
 
   # Freshness
@@ -298,6 +300,29 @@ dated_event:
   title: {type: string, required: true}
   url: {type: url, required: true}
   recap_url: {type: url, desc: "Recap post, photos or recording, when found"}
+  city: {type: string, desc: "City where this event took place, only when the event page, its link or its title states it. Leave out for online events or when unknown."}
+```
+
+### event_platform (community_event_platforms)
+
+Where the community posts events and tickets: a Luma or Eventbrite organizer page, or its own events page or calendar. Kept separate from `socials`.
+
+```yaml
+event_platform:
+  platform: {type: string, required: true, desc: "Platform name as commonly written, e.g. Luma, Eventbrite, Meetup, or own-site for the community's own events page or calendar"}
+  url: {type: url, required: true, desc: "Organizer page, events page or calendar"}
+```
+
+### next_event
+
+The earliest upcoming dated event published when checked. A snapshot, not kept current by recurring re-checks.
+
+```yaml
+next_event:
+  date: {type: date, future_ok: true}
+  city: {type: string, desc: "City where the event takes place, when stated. Leave out for online events or when unknown."}
+  url: {type: url, desc: "Event listing or registration page"}
+  title: {type: string, desc: "Event title as published. No names of individual people."}
 ```
 
 ### outcome_claim (community_outcomes)

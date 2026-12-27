@@ -510,3 +510,7 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-27] learn | Research request added: typical yearly price
 - `learnings/research-requests.md`: request 5 added. Most posted prices have no stated currency, so the middle price is only a stand-in.
 - No records, candidates, schema or vocabulary changed.
+
+## [2026-12-27] schema | Event platforms, next events and event cities added
+- `schema/SCHEMA.md`: added `event_platforms`, `next_event` and optional `city` on `dated_event`, as approved by Zoe on 2026-12-27.
+- `decisions.md`, `CLAUDE.md`: recorded the approval and the deliberate check of published cancellation steps and notice windows in `cost_terms` for paid communities.

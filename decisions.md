@@ -203,3 +203,11 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **Decision (Zoe, 2026-12-25):** "Yes bi monthly". Asked whether to add a bi-monthly value to the `frequency` vocabulary, Zoe approved it.
 
 **What it changed:** `schema/vocabulary.md` gained `bi-monthly: "Every two months"` under `frequency`. Women in Data Calgary (a YYC Data Society stream), whose page states "Held bi-monthly at Platform Calgary", changed from `irregular` to `bi-monthly` in `registry/candidate-details.md`; the old value is kept in its note. From now on, `bi-monthly` is used wherever a page says bi-monthly.
+
+## [2026-12-27] Event platforms, next events, event cities and cancellation terms
+
+**Decision (Zoe, 2026-12-27):** Approved adding `event_platforms`, `next_event`, and an optional `city` on each dated event in `events_12m`. Also approved deliberately checking published cancellation steps and notice windows for paid communities in the existing `cost_terms` field. Collect these on new first touches and run a one-time backfill of existing full records and candidates. Whenever the registry is missing data it needs, tell Zoe, start collecting it, and do a one-time backfill.
+
+**Reason:** The registry needs to hold the data needed to describe communities. Later the same day Zoe said: "Only breadth first for now. No recurring re-check, just the one time on each trigger of when we need to collect new data". No price history field is added; git history already keeps old prices.
+
+**What it changed:** `schema/SCHEMA.md` gained `event_platforms`, `next_event` and `city` on `dated_event`. Cancellation steps and notice windows go in the existing `cost_terms.refund_note`, keeping any earlier text. `CLAUDE.md` gained one rule line. No vocabulary values were added. The one-time backfill skips sites whose terms ban automated access.
