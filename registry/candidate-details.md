@@ -4016,16 +4016,19 @@ next_event:
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Female Founders of Boston
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Cambridge Women Business Accelerator Meetup Group
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Austin Women in Technology (AWT)
 - **Section:** United States (US)
@@ -4036,8 +4039,18 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://awtaustin.org/events
+next_event:
+  date: 2027-01-26
+  city: "Austin"
+  url: https://awtaustin.org/event-6969395
+  title: "January Tactic Tuesday"
 ```
 - **Note:** Upcoming events listed are in January 2027, outside the events window. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://awtaustin.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 
 ### NAWBO Austin chapter
 - **Section:** United States (US)
@@ -4051,8 +4064,18 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://nawbo.org/events
+next_event:
+  date: 2027-01-05
+  url: https://nawbo.org/event/ai-learning-lab-exploring-muse-ai-for-your-business-jan-2027/
+  title: "AI Learning Lab: Exploring AI for Your Business (Jan 2027)"
 ```
 - **Note:** The listed monthly luncheon is January 13, 2027, outside the events window. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://nawbo.org/events/category/chapter/austin (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://nawbo.org/events (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### She Means Business (Foundation for Better Business, Austin)
 - **Section:** United States (US)
@@ -4067,8 +4090,13 @@ events_12m:
     - date: 2026-03-06
       title: "She Means Business conference: Building a Buzzworthy Business (members-only)"
       url: https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business
+event_platforms:
+  - platform: own-site
+    url: https://www.austinchamber.com/events
 ```
 - **Note:** Described as a yearlong leadership and entrepreneurship community, with up to 125 women leaders in 2026. Membership is "affordably priced"; no amount shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.austinchamber.com/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Austin Women in Tech Impactors Network (WGU)
 - **Section:** United States (US)
@@ -4090,7 +4118,14 @@ events_12m:
     - date: 2026-04-09
       title: "Austin Women in Tech Impactors Network meeting (fireside chat)"
       url: https://www.austinchamber.com/events/austin-women-in-tech-impactors-network-meeting-fireside-chat
+      city: "Austin"
+event_platforms:
+  - platform: own-site
+    url: https://www.austinchamber.com/events
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.austinchamber.com/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.austinchamber.com/events/austin-women-in-tech-impactors-network-meeting-fireside-chat (official-site, verified_by: assistant; checked 2026-12-27; supports: events_12m)
 
 ### Luminary
 - **Section:** United States (US)
@@ -4104,28 +4139,40 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.weareluminary.com/events
+  - platform: Tickettailor
+    url: https://www.tickettailor.com/events/luminary
 ```
 - **Note:** Page says "There's no application, no gatekeeping" and "No Applications". Memberships are offered with no prices shown on the homepage.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.weareluminary.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.weareluminary.com/faq (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Austin Women in Machine Learning & Data Science (Austin WiMLDS)
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Women in Data Science and AI – ATX
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### WiCyS Austin
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Women in AI + Security + Data Governance (Austin)
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Women In Product — Austin chapter
 - **Section:** United States (US)
@@ -4138,6 +4185,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Chapter page gives a welcome and chapter leads only; no prices, access terms or dated events shown.
+- **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://womenpm.org/join-our-community/austin/; no new fields filled.
 
 ### Georgetown Chamber — Women in Business Alliance (Georgetown, Texas)
 - **Section:** United States (US)
@@ -4157,6 +4205,7 @@ events_12m:
       url: https://business.georgetownchamber.org/events/details/wib-women-in-business-alliance-9672
 ```
 - **Note:** Page calls it "an exclusive, members-only program" for Chamber members. Fees/Admission gives no amount; attendees were asked to bring a wrapped gift valued at $25 for the gift exchange (currency not stated).
+- **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://business.georgetownchamber.org/events/details/wib-women-in-business-alliance-9672; no new fields filled.
 
 ### Texas Girls Collaborative Project
 - **Section:** United States (US)
@@ -4169,16 +4218,19 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Page says TxGCP "has been on a temporary hiatus. Activities will return in 2027." Audience is educators and advocates for women and girls in STEM.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Round Rock Womens Networking Group
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Austin Women Software Engineers
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Colorado Women's Chamber of Commerce (CWCC)
 - **Section:** United States (US)
@@ -4192,8 +4244,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://cwcc.org/events-programs/
+  - platform: own-site
+    url: https://members.cwcc.org/events
 ```
 - **Note:** Membership levels mention discounted pricing on programs and networking events; no amounts shown. Dated items on the homepage are news posts.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://cwcc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Colorado Business Women (CBW)
 - **Section:** United States (US)
@@ -4207,8 +4266,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.coloradobizwomen.com/resource_redirect/landing_pages/2152038635
 ```
 - **Note:** Page shows "Join Our Free Trial" with no terms. Testimonials ignored.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.coloradobizwomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Mi Casa Women's Business Center (Mi Casa Resource Center)
 - **Section:** United States (US)
@@ -4219,8 +4283,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://micasaresourcecenter.org/calendar
 ```
 - **Note:** Amounts shown are funding figures, not prices. No dated events on the page. Testimonials ignored.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://micasaresourcecenter.org/business-pathways/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Girls Inc. of Metro Denver — Eureka!
 - **Section:** United States (US)
@@ -4243,6 +4312,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Page says girls "are eligible to apply to join Eureka!" through an interest form, and programming is "for low to no cost"; no amount shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### South Metro Denver Chamber — Women in Business Program
 - **Section:** United States (US)
@@ -4260,8 +4330,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.bestchamber.com/smdcevents.html
+  - platform: own-site
+    url: https://web.bestchamber.com/events?oe=true
 ```
 - **Note:** Page says "MEN ARE ALWAYS INVITED!" The annual conference is a ticketed event; no price shown. No dated events listed.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.bestchamber.com/women-in-business.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Boulder Chamber — Business Women's Leadership Group (BWLG)
 - **Section:** United States (US)
@@ -4296,6 +4373,7 @@ events_12m:
       title: "BWLG Women's Night of Connection 2026"
       url: https://business.boulderchamber.com/events-calendar/Details/bwlg-women-s-night-of-connection-1573136?sourceTypeId=Website
 ```
+- **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://business.boulderchamber.com/events-calendar/Details/bwlg-women-s-night-of-connection-1573136?sourceTypeId=Website; no new fields filled.
 
 ### Women R.I.S.E. (Women Rising In Success & Entrepreneurship)
 - **Section:** United States (US)
@@ -4311,7 +4389,12 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.womenrise.co/events
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.womenrise.co/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women In Product — Denver chapter
 - **Section:** United States (US)
@@ -4324,6 +4407,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Chapter page points to the newsletter for upcoming events; no prices or dated events shown.
+- **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://womenpm.org/join-our-community/denver/; no new fields filled.
 
 ### Colorado Technology Association — Women in Technology (WIT-CO) and the WIT Conference
 - **Section:** United States (US)
@@ -4338,8 +4422,14 @@ events_12m:
     - date: 2026-09-09
       title: "2026 WIT Conference"
       url: https://coloradotechnology.org/wit-conference/
+      city: "Denver"
+event_platforms:
+  - platform: own-site
+    url: https://members.coloradotechnology.org/eventscalendar
 ```
 - **Note:** Registration is closed. The ticket prices section describes the 2021 conference and shows no 2026 prices, so no price is recorded.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
+- **Source:** https://coloradotechnology.org/wit-conference/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 
 ### SCORE Denver & WY — Women's Networking Group
 - **Section:** United States (US)
@@ -4355,6 +4445,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Page says a sponsor is hosting the 2026 quarterly events and providing food and beverages; no price stated. Testimonials ignored.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://www.score.org/co/denver-wy/denver-wy-scores-womens-networking-group/; no new fields filled.
 
 ### Denver Women Leaders Association
 - **Section:** United States (US)
@@ -4389,8 +4480,12 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+cost_terms:
+  refund_note: "Members can give notice of cancellation at any time; it takes effect at the end of the current subscription period."
 ```
 - **Note:** Page says "You will LOVE It or Your Money Back"; no refund window stated. Testimonials ignored.
+- **Event backfill (2026-12-27):** Checked official public pages; added cost_terms.
+- **Source:** https://denverwomenleaders.org/subscriberagreement.html (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
 
 ### Latinas in Tech — Denver chapter
 - **Section:** United States (US)
@@ -4401,43 +4496,61 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/user/usr-lWU0EB8iqJjyIrc
+next_event:
+  date: 2026-12-31
+  city: "Denver"
+  url: https://luma.com/3yse5c9l
+  title: "Fever Dream: NYE at Urban Cowboy"
 ```
 - **Note:** The listed event, "Celebración de la Mujer", is dated Wednesday, March 27 (page text says 2024; event data gives 2024-03-28 UTC), outside the events window.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://luma.com/zufxausw (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://luma.com/denver?k=p (event-listing, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### Women in AI Colorado
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Women&TECH Colorado
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Women in Tech Colorado
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Women in Big Data — Denver chapter
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Girl Develop It Boulder/Denver
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### LIFT – Women of CSA Colorado
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### WITI Denver
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Carolina Women+ in Tech — Raleigh chapter
 - **Section:** United States (US)
@@ -4450,6 +4563,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Chapter page mentions membership options and lists the leadership team; no prices or dated events shown.
+- **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://carolinawomenintech.org/raleigh-women-in-tech-carolina-women-in-tech-raleigh/; no new fields filled.
 
 ### Women's Business Center of North Carolina (WBCNC)
 - **Section:** United States (US)
@@ -4460,8 +4574,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://theinstitutenc.org/calendar/
 ```
 - **Note:** Upcoming events are listed in a client portal, which was not opened. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://theinstitutenc.org/cepe/wbcnc (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women In Networking (WIN)
 - **Section:** United States (US)
@@ -4474,16 +4593,19 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Page lists chapters and says visitors can attend a meeting; no prices or dated events shown. Testimonials ignored.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Durham Women in Tech
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### NC Women in Machine Learning and Data Science
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Women In Bio — RTP chapter (WIB-RTP)
 - **Section:** United States (US)
@@ -4511,8 +4633,11 @@ events_12m:
     - date: 2026-12-10
       title: "WIB-RTP: Holiday Celebration"
       url: https://engage.womeninbio.org/Web/Shared_Content/Web/Events/Event_Display.aspx?EventKey=RT121026
+      city: "Holly Springs"
 ```
 - **Note:** Page links a refund policy; its terms were not read.
+- **Event backfill (2026-12-27):** Checked official public pages; added event city. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Events/Event_Display.aspx?EventKey=RT121026 (official-site, verified_by: assistant; checked 2026-12-27; supports: events_12m)
 
 ### Chapel Hill-Carrboro Chamber — Women's Networking
 - **Section:** United States (US)
@@ -4526,28 +4651,39 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://business.carolinachamber.org/chamber-hosted-events-calendar
+  - platform: own-site
+    url: https://business.carolinachamber.org/calendar/
 ```
 - **Note:** The 2026 series lists Wednesday, March 18, Wednesday, May 13, a summer seminar and social, and a November 2026 luncheon, but no individual event links or full dates for all, so none are counted.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.carolinachamber.org/women-networking-events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Chapel Hill-Carrboro Women CONNECT
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### 100 Women Who Give a Hoot
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Cary Chamber of Commerce — Business of Women
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Triangle Women in STEM (TriWiSTEM)
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### FoundHER & FundHER
 - **Section:** United States (US)
@@ -4570,8 +4706,19 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/6q91k5l2
+next_event:
+  date: 2027-01-13
+  city: "Los Angeles"
+  url: https://luma.com/cvl624hl
+  title: "Reset, Refocus & Rise Los Angeles FoundHER & FundHER Lunch"
 ```
 - **Note:** Registration says "Approval Required" and "Your registration is subject to host approval." The listed lunch is in February 2027, outside the events window. Events are "intentionally limited in size"; no capacity number shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://luma.com/6q91k5l2 (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://luma.com/femalefounderandfunder?k=c (event-listing, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### PACE Women's Business Center (Los Angeles)
 - **Section:** United States (US)
@@ -4582,8 +4729,17 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://pacelabdc.org/community-events/
+  - platform: own-site
+    url: https://pacelabdc.org/calendar/
+  - platform: Eventbrite
+    url: https://www.eventbrite.com/o/pace-womens-business-center-12158612658
 ```
 - **Note:** Amounts shown are program funding figures, not prices. No dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://pacelabdc.org/pacewbc/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### NEW Women's Business Center (New Economics for Women)
 - **Section:** United States (US)
@@ -4605,6 +4761,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Same site as the earlier row "NEW Women's Business Center (NEW-WBC)". Upcoming events listed are in January 2027, outside the events window.
+- **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://www.new-wbc.org/; no new fields filled.
 
 ### API SBC Women's Business Center
 - **Section:** United States (US)
@@ -4615,8 +4772,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.apisbp.org/events
 ```
 - **Note:** Page describes Women's Business Center services in 11 languages; no prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.apisbp.org/about-us (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### California Women's Business Centers Network (CA WBC)
 - **Section:** United States (US)
@@ -4635,26 +4797,31 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** California Women's Economic Summit 2027 (May 20-21, 2027) and listed January 2027 events are outside the events window.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Vermont Slauson Women's Business Center
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Pasadena Women's Business Center
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### SWE Los Angeles (Society of Women Engineers, Los Angeles section)
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (terms/bot flag in `candidates.md`: Cloudflare challenge and AI-crawler block on SWE affiliate sites). Not opened.
+- **Event backfill (2026-12-27):** terms-skip (swe.org). Site not opened; only facts already in the registry were used.
 
 ### LA Women in Tech (a Lean In Circle)
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (terms/bot flag: Lean In / leanin.org bans automated access). Not opened.
+- **Event backfill (2026-12-27):** terms-skip (leanin.org). Site not opened; only facts already in the registry were used.
 
 ### YWCA Glendale & Pasadena — TechGYRLS
 - **Section:** United States (US)
@@ -4666,8 +4833,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://ywcagp.org/events
 ```
 - **Note:** Audience is girls, with coding and robotics camps tailored toward girls in grades 3-8. Registering students for the 2026-2027 school year and the Winter 2026 semester; no prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://ywcagp.org/techgyrls (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Chicagoland Chamber of Commerce — Women's Business Council
 - **Section:** United States (US)
@@ -4678,8 +4850,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.chicagolandchamber.org/events/
 ```
 - **Note:** Page describes networking and mentorship programs; no prices or dated council events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.chicagolandchamber.org/womens-business-council/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### FemCity — Chicago chapter
 - **Section:** United States (US)
@@ -4698,6 +4875,7 @@ cost_terms:
   refund: not-stated
   free_trial: yes
   expensable: not-stated
+  refund_note: "Cancel in the FemCity account at least 72 hours before renewal."
 offer_schedules:
   - offer: "Monthly chapter events"
     schedule: {frequency: monthly}
@@ -4707,8 +4885,16 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://femcity.com/events-1
+  - platform: own-site
+    url: https://femcity.com/chicago
 ```
 - **Note:** Trial can be cancelled from the dashboard at least 72 hours before it ends. No dated events listed.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, cost_terms.
+- **Source:** https://femcity.com/chicago (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://femcity.com/online-memberships (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
 
 ### Girls Set Go
 - **Section:** United States (US)
@@ -4725,6 +4911,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Audience is girls in grades 7-12. Fall 2026 Tech Bootcamp announced without dates. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### WiDS Chicago
 - **Section:** United States (US)
@@ -4749,17 +4936,30 @@ events_12m:
     - date: 2026-10-27
       title: "WiDS Chicago event (October 27, 2026)"
       url: https://widschicago.org/
+event_platforms:
+  - platform: Eventbrite
+    url: https://www.eventbrite.com/o/women-in-data-science-chicago-18485710470
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://widschicago.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women Built: Innovators in Tech & AI
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (terms/bot flag in `candidates.md`: Meetup bans automated access). Not opened.
+```yaml
+event_platforms:
+  - platform: Meetup
+    url: https://www.meetup.com/women-ai-innovation/
+```
+- **Event backfill (2026-12-27):** terms-skip (meetup.com). Site not opened; only facts already in the registry were used.
+- **Source:** https://www.meetup.com/women-ai-innovation/ (event-listing, verified_by: none; checked 2026-12-25; supports: event_platforms)
 
 ### Women's Business Development Center (WBDC), Chicago
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (robots.txt returned 403; page reader returned 307). No fields filled.
+- **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://www.wbdc.org/; no new fields filled.
 
 ### Women in Technology (WIT), Atlanta
 - **Section:** United States (US)
@@ -4776,8 +4976,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://mywit.org/events/
 ```
 - **Note:** Listed forum is January 20, 2027, outside the events window. Testimonials ignored.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.mywit.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Atlanta Women in AI
 - **Section:** United States (US)
@@ -4802,8 +5007,13 @@ events_12m:
     - date: 2026-11-12
       title: "The Rise of the AI-Enabled Facilitator (next meeting)"
       url: https://www.atlantawomeninai.com/
+event_platforms:
+  - platform: TicketSpice
+    url: https://beckyberrycoach.ticketspice.com/atlanta-women-in-ai-november-12-2026-meeting
 ```
 - **Note:** Amounts $25, $50 and $100 are donation options, not prices.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.atlantawomeninai.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### ACE Women's Business Center Atlanta
 - **Section:** United States (US)
@@ -4826,8 +5036,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://aceloans.org/wbc-atlanta/
 ```
 - **Note:** Launch HER: From Vision to LLC: selected participants get guidance "at no cost"; "Space is limited to 30 participants." Listed events are in January 2027, outside the events window. A "Bi-Annual" series is named; its meaning (twice a year or every two years) is not stated.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://aceloans.org/wbc-atlanta/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Cobb Women in Business
 - **Section:** United States (US)
@@ -4859,8 +5074,20 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://cobbwomen.com/all-events/
+next_event:
+  date: 2027-01-11
+  city: "Marietta"
+  url: https://cobbwomen.com/event/marietta-2027-01/
+  title: "Marietta Networking"
+cost_terms:
+  refund_note: "Meeting cancellations requested 48 hours ahead receive a credit valid for 180 days; send the cancellation request to the organization. No refunds less than 2 days before the meeting."
 ```
 - **Note:** Listed events are in January 2027, outside the events window. Insider members get a meeting discount and priority registration; non-members register from the 1st of the month. Page says "Occasionally, we do fill up and have to start a waitlist."
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event, cost_terms.
+- **Source:** https://cobbwomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event, cost_terms)
 
 ### ATL Femtech Salon
 - **Section:** United States (US)
@@ -4878,8 +5105,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/ATLFemtechSalon
 ```
 - **Note:** The listed event is a past event dated 2022-12-08, outside the events window.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://luma.com/ATLFemtechSalon (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women in Technology (WIT), DC area
 - **Section:** United States (US)
@@ -4892,6 +5124,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Listed Mentor Protege session is January 12, 2027, outside the events window. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### STEM for Her
 - **Section:** United States (US)
@@ -4905,6 +5138,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Audience is girls and young women in STEM. No prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### The Agora Initiative
 - **Section:** United States (US)
@@ -4928,8 +5162,20 @@ events_12m:
     - date: 2026-05-13
       title: "Agora Spring Showcase 2026"
       url: https://luma.com/r32bv71i
+      city: "Washington, DC"
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/r32bv71i
+next_event:
+  date: 2026-12-29
+  city: "Washington, DC"
+  url: https://luma.com/reading-4pam
+  title: "WRITING RHYTHMS DC PARTY"
 ```
 - **Note:** Registration shows "Request to Join".
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event, event city. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://luma.com/r32bv71i (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
+- **Source:** https://luma.com/dc?k=p (event-listing, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### FemCity — Washington, DC chapter
 - **Section:** United States (US)
@@ -4948,6 +5194,7 @@ cost_terms:
   refund: not-stated
   free_trial: yes
   expensable: not-stated
+  refund_note: "Cancel in the FemCity account at least 72 hours before renewal."
 offer_schedules:
   - offer: "Monthly chapter events"
     schedule: {frequency: monthly}
@@ -4957,13 +5204,26 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://femcity.com/events-1
 ```
 - **Note:** Page says chapter events are designed for members. Trial can be cancelled at least 72 hours before it ends.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, cost_terms.
+- **Source:** https://femcity.com/washington-dc (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://femcity.com/online-memberships (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
 
 ### Women and Gender eXpansive Coders DC (WGXC DC)
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (terms/bot flag in `candidates.md`: Meetup bans automated access). Not opened.
+```yaml
+event_platforms:
+  - platform: Meetup
+    url: https://www.meetup.com/women-and-gender-expansive-coders-dc-wgxc-dc/
+```
+- **Event backfill (2026-12-27):** terms-skip (meetup.com). Site not opened; only facts already in the registry were used.
+- **Source:** https://www.meetup.com/women-and-gender-expansive-coders-dc-wgxc-dc/ (event-listing, verified_by: none; checked 2026-12-25; supports: event_platforms)
 
 ### WiCyS Los Angeles Affiliate
 - **Section:** United States (US)
@@ -4974,8 +5234,18 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.wicys.org/events/
+next_event:
+  date: 2027-01-07
+  url: https://www.wicys.org/event/webinar-reskilling-cybersecurity-roles-and-teams-in-the-ai-era/
+  title: "Webinar | Reskilling Cybersecurity Roles and Teams in the AI Era"
 ```
 - **Note:** Page lists WiCyS-wide conferences; no affiliate-specific dated events or prices captured.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://www.wicys.org/organizer/wicys-los-angeles/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.wicys.org/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### #LatinaGeeks — Los Angeles Chapter
 - **Section:** United States (US)
@@ -4993,11 +5263,18 @@ events_12m:
     - date: 2026-07-10
       title: "2026 #LatinaGeeks Day Celebration: Los Angeles"
       url: https://latinageeks.com/event/2026-latinageeks-day-celebration-los-angeles/?event_date=2026-07-10
+      city: "Pomona"
     - date: 2026-12-16
       title: "Money Moves 2027: Own Your Worth, Build Your Wealth"
       url: https://latinageeks.com/event/money-moves-2027-financial-empowerment/?event_date=2026-12-16
+event_platforms:
+  - platform: own-site
+    url: https://latinageeks.com/events/
 ```
 - **Note:** January 2027 events are outside the events window.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
+- **Source:** https://latinageeks.com/chapters/los-angeles/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://latinageeks.com/event/2026-latinageeks-day-celebration-los-angeles/?event_date=2026-07-10 (official-site, verified_by: assistant; checked 2026-12-27; supports: events_12m)
 
 ### Latinas in Tech — Los Angeles chapter
 - **Section:** United States (US)
@@ -5010,6 +5287,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Chapter page describes past events at host companies; no prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### No Code Girl
 - **Section:** United States (US)
@@ -5026,8 +5304,20 @@ events_12m:
     - date: 2026-11-20
       title: "No Code Girl: November Coworking Session (IRL)"
       url: https://luma.com/t8h0130t
+      city: "Santa Monica"
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/t8h0130t
+next_event:
+  date: 2027-01-09
+  city: "Santa Monica"
+  url: https://luma.com/mfjh2irx
+  title: "No Code Girl: Sunset & Vision Set (Plan Your 2027)"
 ```
 - **Note:** Registration shows "Request to Join". No ticket price shown. Describes itself as a community for girls building with AI.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event, event city.
+- **Source:** https://luma.com/t8h0130t (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
+- **Source:** https://luma.com/nocodegirl?k=c (event-listing, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### Black Women's Network (BWN)
 - **Section:** United States (US)
@@ -5054,12 +5344,19 @@ events_12m:
     - date: 2026-12-12
       title: "BWN's Sparkle Sis Holiday Brunch & Bazaar (monthly meetup)"
       url: https://blackwomensnetwork.net/
+      city: "Inglewood"
+event_platforms:
+  - platform: own-site
+    url: https://blackwomensnetwork.net/calendar
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://blackwomensnetwork.net/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 
 ### Women's Society of Cyberjutsu — SoCal Chapter
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### WiCyS Chicago Affiliate
 - **Section:** United States (US)
@@ -5070,8 +5367,18 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.wicys.org/events/
+next_event:
+  date: 2027-01-07
+  url: https://www.wicys.org/event/webinar-reskilling-cybersecurity-roles-and-teams-in-the-ai-era/
+  title: "Webinar | Reskilling Cybersecurity Roles and Teams in the AI Era"
 ```
 - **Note:** Page lists WiCyS-wide conferences; no affiliate-specific dated events or prices captured.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://www.wicys.org/wicys-chicago-affiliate/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.wicys.org/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### Evanston Chamber of Commerce — Women in Business
 - **Section:** United States (US)
@@ -5084,6 +5391,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Homepage does not mention Women in Business. It describes a monthly Coffee & Connections series for 2027; no prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Chicago Women in AI
 - **Section:** United States (US)
@@ -5109,8 +5417,22 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://chicagowomeninai.com/events
+  - platform: Luma
+    url: https://luma.com/i6w40xyc
+  - platform: Luma
+    url: https://luma.com/eeabpepi
+next_event:
+  date: 2027-01-21
+  url: https://luma.com/i6w40xyc
+  title: "Chicago Women in AI Presents Loop Her In: Build with Lovable"
 ```
 - **Note:** Member Hub: "Apply through the application form on this page. Once approved by our team...". Listed event is January 21, 2027, outside the events window.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://chicagowomeninai.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://luma.com/i6w40xyc (event-listing, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### Womxn Built
 - **Section:** United States (US)
@@ -5139,8 +5461,18 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Eventbrite
+    url: https://www.eventbrite.com/o/119382501431
+next_event:
+  date: 2027-01-16
+  city: "Chicago"
+  url: https://www.eventbrite.com/e/build-your-tech-portfolio-create-publish-your-first-project-tickets-2005605640460
+  title: "Build Your Tech Portfolio: Create & Publish Your First Project"
 ```
 - **Note:** "Each workshop is limited to 10 students." The listed workshop is Saturday, January 16, 2027, outside the events window.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.eventbrite.com/e/build-your-tech-portfolio-create-publish-your-first-project-tickets-2005605640460 (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 
 ### Latinas in Tech — Chicago chapter
 - **Section:** United States (US)
@@ -5153,6 +5485,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Chapter page describes networking, mentoring and career advancement; no prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### The Latina Speaking Network
 - **Section:** United States (US)
@@ -5184,8 +5517,13 @@ events_12m:
     - date: 2026-11-13
       title: "Virtual group coaching session"
       url: https://www.latinaspeakingnetwork.com/
+event_platforms:
+  - platform: Eventbrite
+    url: https://www.eventbrite.com/cc/the-latina-speaking-network-4756393/
 ```
 - **Note:** Group coaching price not shown. Testimonials ignored.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.latinaspeakingnetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Tech Women of ATL
 - **Section:** United States (US)
@@ -5196,8 +5534,16 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.techwomenofatl.com/events
+cost_terms:
+  refund_note: "Monthly membership can be canceled at any time; no refunds or prorated credits for the current billing period."
 ```
 - **Note:** Page describes educational events, workshops and programs; no prices or dated events shown. Testimonials ignored.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, cost_terms.
+- **Source:** https://www.techwomenofatl.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.techwomenofatl.com/forward (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
 
 ### Gwinnett Chamber — Gwinnett Leadership Organization for Women (GLOW)
 - **Section:** United States (US)
@@ -5208,8 +5554,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://web.gwinnettchamber.org/events
+  - platform: own-site
+    url: https://web.gwinnettchamber.org/events?OE=True
 ```
 - **Note:** Dates shown (December 4, October 26, October 1, June 17, 2026) sit beside related articles and are not confirmed as event dates, so none are counted. Dollar amounts are sponsorship levels, not prices.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://gwinnettchamber.org/glow/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Atlanta Tech Village — Women + Tech
 - **Section:** United States (US)
@@ -5220,8 +5573,18 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://atlantatechvillage.com/events
+next_event:
+  date: 2027-01-19
+  url: https://atlantatechvillage.com/events/pitch-practice-atv-sylvan-20270119
+  title: "Pitch Practice- ATV Sylvan"
 ```
 - **Note:** Page says "No upcoming events related to this program." Village membership is by application ("Apply for Membership"); no price shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://atlantatechvillage.com/programs/women-and-tech (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://atlantatechvillage.com/events (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### ElevateHER Network
 - **Section:** United States (US)
@@ -5232,8 +5595,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://elevatehernetwork.org/events/
 ```
 - **Note:** ElevateHER AI Summit listed as Saturday March 28th, 10am to 3pm, with no year, so it is not counted. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://elevatehernetwork.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Greater Perimeter Chamber — Women's Business Network
 - **Section:** United States (US)
@@ -5250,6 +5618,7 @@ events_12m:
       url: https://business.greaterperimeterchamber.com/events/details/women-s-business-network-lunch-the-strategic-power-of-no-16739
 ```
 - **Note:** Fees/Admission section lists sponsorship benefits, not a ticket price.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://business.greaterperimeterchamber.com/events/details/women-s-business-network-lunch-the-strategic-power-of-no-16739; no new fields filled.
 
 ### Black Women in Data (BWD)
 - **Section:** United States (US)
@@ -5280,6 +5649,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Summit 2026 and Summit 2027 are linked without dates on the homepage.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed. No additional published cancellation steps confirmed on the pages opened.
 
 ### The Chamber ALX — Professional Women's Network (PWN)
 - **Section:** United States (US)
@@ -5310,8 +5680,18 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://thechamberalx.com/programs-events
+next_event:
+  date: 2027-01-28
+  city: "Alexandria"
+  url: https://web.alexchamber.com/events/The-Chamber-ALX-s-Professional-Women-s-Network-January-Coffee-Connections-9232/details
+  title: "COFFEE & CONNECTIONS"
 ```
 - **Note:** The listed Coffee & Connections is January 28, 2027, outside the events window.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://thechamberalx.com/program/professional-womens-network (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 
 ### Entreprenista (Entreprenista League)
 - **Section:** United States (US)
@@ -5322,8 +5702,21 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.entreprenista.com/events
+  - platform: Luma
+    url: https://luma.com/user/entreprenista
+next_event:
+  date: 2027-01-07
+  city: "Atlanta"
+  url: https://luma.com/xkozj06l
+  title: "Local Meetup in Atlanta, GA!"
 ```
 - **Note:** Upcoming events listed are in January 2027, outside the events window. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.entreprenista.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://luma.com/xkozj06l (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 
 ### Cyber Ladies
 - **Section:** United States (US)
@@ -5338,10 +5731,17 @@ events_12m:
     - date: 2026-11-10
       title: "Cyber Ladies & WIIT Happy Hour (Washington, DC)"
       url: https://www.cyberladies.org/
+      city: "Washington, DC"
     - date: 2026-12-02
       title: "Cyber Ladies Holiday Reception (Washington, DC)"
       url: https://www.cyberladies.org/
+      city: "Washington, DC"
+event_platforms:
+  - platform: own-site
+    url: https://www.cyberladies.org/events
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
+- **Source:** https://www.cyberladies.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 
 ### Audacious AF (Audacious AI Friends)
 - **Section:** United States (US)
@@ -5352,8 +5752,24 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.audaciousaf.com/events
+  - platform: Luma
+    url: https://luma.com/audaciousaf
+  - platform: Luma
+    url: https://luma.com/user/audaciousaf
+next_event:
+  date: 2027-01-07
+  city: "New York"
+  url: https://luma.com/audacious-wuz3
+  title: "January New Member Kick Off"
 ```
 - **Note:** Page describes small workshops, salons and meetups in NYC and membership; no prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://www.audaciousaf.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://luma.com/audacious-wuz3 (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://luma.com/audaciousaf (event-listing, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### 3percentclub
 - **Section:** United States (US)
@@ -5370,8 +5786,20 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.3percentclub.org/calendar
+  - platform: own-site
+    url: https://www.3percentclub.org/events
+  - platform: Luma
+    url: https://luma.com/3percentclub
+  - platform: Luma
+    url: https://luma.com/9971y3ja
 ```
 - **Note:** Winter 2027 AI Fellowship is named; no dates shown. Hackathon recap is from October 2026, without an event date.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.3percentclub.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.3percentclub.org/calendar (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women Defining AI (WDAI)
 - **Section:** United States (US)
@@ -5385,8 +5813,16 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Zeffy
+    url: https://www.zeffy.com/en-US/donation-form/donate-to-enable-more-accessible-ai-learning-for-everyone
+cost_terms:
+  refund_note: "Cancel membership at any time through account settings or by contacting the organization; access continues until the end of the current billing period."
 ```
 - **Note:** A testimonial says membership is "just $10/month"; testimonials are not used, and no price is stated elsewhere on the page, so no price is recorded.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, cost_terms.
+- **Source:** https://www.womendefiningai.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.womendefiningai.org/terms (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
 
 ### Willa
 - **Section:** United States (US)
@@ -5417,7 +5853,12 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.joinwilla.com/events
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.joinwilla.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Table Stakes Media
 - **Section:** United States (US)
@@ -5432,12 +5873,21 @@ events_12m:
     - date: 2026-10-28
       title: "AI Table Stakes: Women's Executive Dinner"
       url: https://tablestakesmedia.com/
+event_platforms:
+  - platform: own-site
+    url: https://tablestakesmedia.com/events
+  - platform: Luma
+    url: https://luma.com/tablestakes
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://tablestakesmedia.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://tablestakesmedia.com/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Her Tech Community
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified (no site of its own found)`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### United Women in Business (UWIB, United Women in Business Foundation)
 - **Section:** United States (US)
@@ -5448,13 +5898,19 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.uwibfoundation.org/events
 ```
 - **Note:** Homepage highlights 2027 Board of Director Elections; no prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.uwibfoundation.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Society of Women Engineers — New York (SWE New York)
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (terms/bot flag in `candidates.md`: Cloudflare challenge and AI-crawler block on SWE affiliate sites). Not opened.
+- **Event backfill (2026-12-27):** terms-skip (swe.org). Site not opened; only facts already in the registry were used.
 
 ### Staten Island Chamber of Commerce — Leading Ladies Collective
 - **Section:** United States (US)
@@ -5476,8 +5932,16 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.sichamber.com/events
+  - platform: own-site
+    url: https://www.sichamber.com/events/bota-supper-club-grand-opening-ribbon-cutting
 ```
 - **Note:** Program selects twelve Staten Island women business owners. "Applications that pass the initial screening will be evaluated based on selection criteria." Applications for 2027 are open until 12/27/2026. No price shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.sichamber.com/leadingladies (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.sichamber.com/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Suffolk County Women's Business Enterprise Coalition (SCWBEC)
 - **Section:** United States (US)
@@ -5495,18 +5959,25 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://scwbec.org/event/
 ```
 - **Note:** No prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://scwbec.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Long Island Female Entrepreneurs (LIFE)
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified (no site of its own found)`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Ladies That UX NYC
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Creative Women Entrepreneurs (NYC)
 - **Section:** United States (US)
@@ -5517,8 +5988,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Meetup
+    url: https://www.meetup.com/creativesnyc/
 ```
 - **Note:** Page describes an NYC community for women running creative businesses; no prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.sampoppshoots.com/creative-women-entrepreneurs-events-and-community-in-nyc (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Sisters Female Founders
 - **Section:** United States (US)
@@ -5539,8 +6015,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://femsf.com/events
 ```
 - **Note:** Members-only community. "We review: Every Monday, a real person reads every application." Membership price not shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://femsf.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women Tech Meetup
 - **Section:** United States (US)
@@ -5556,6 +6037,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Page is a newsletter archive; post dates are newsletter dates, not event dates, so no events are counted.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Powered by Women
 - **Section:** United States (US)
@@ -5587,8 +6069,22 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://poweredbywomen.com/events/
+next_event:
+  date: 2026-12-27
+  city: "Denver"
+  url: https://poweredbywomen.com/events/matcha-meetup-denver-entrepreneur-speed-networking-roulette-denver-cp24ck4fj1/
+  title: "Matcha + Meetup: Denver | Entrepreneur Speed Networking Roulette"
+cost_terms:
+  refund_note: "Members may cancel their membership at any time."
 ```
 - **Note:** Testimonials ignored.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event, cost_terms.
+- **Source:** https://poweredbywomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://poweredbywomen.com/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
+- **Source:** https://poweredbywomen.com/terms/ (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
 
 ### Girls Make Games (GMG)
 - **Section:** United States (US)
@@ -5608,6 +6104,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Summer camps run 3 weeks; camp prices not shown. Audience is girls.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### coderGirls
 - **Section:** United States (US)
@@ -5619,8 +6116,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://codergirls.wixsite.com/home/workshops
 ```
 - **Note:** Audience is female K-12 students. No prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://codergirls.wixsite.com/home (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### San Francisco Chamber of Commerce — Spark Conference
 - **Section:** United States (US)
@@ -5634,8 +6136,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://sfchamber.com/events/
+  - platform: own-site
+    url: https://business.sfchamber.com/events/calendar/
 ```
 - **Note:** Page recaps the 8th annual Spark Conference without a date.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://sfchamber.com/spark-conference-2025/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### She Leads AI
 - **Section:** United States (US)
@@ -5663,8 +6172,18 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://sheleadsai.ai/events/
+next_event:
+  date: 2026-12-30
+  url: https://sheleadsai.ai/society/
+  title: "The Build, Launch, Scale Lab - Get Clarity Before You Build"
 ```
 - **Note:** Membership (She Leads AI Society) price not shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://sheleadsai.ai/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://sheleadsai.ai/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### Women&TECH — Utah chapter
 - **Section:** United States (US)
@@ -5681,7 +6200,12 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Luma
+    url: https://lu.ma/womenandtech
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://womenandtech.carrd.co/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Ladies that UX — Salt Lake City chapter
 - **Section:** United States (US)
@@ -5694,6 +6218,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Chapter page shows no prices, schedule or dated events.
+- **Event backfill (2026-12-27):** Failed to load (ReadTimeout) on https://ladiesthatux.com/salt-lake-city/; no new fields filled.
 
 ### BioHive — Women in Technology & Science (WITS)
 - **Section:** United States (US)
@@ -5704,8 +6229,26 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.biohive.com/events/
+  - platform: Google Calendar
+    url: https://calendar.google.com/calendar/u/0?cid=Y181NThmOWZkNDA1OWZhMzU5MjgxNjQxMTk1YmQ3MzNiZGUxNzc5YjQwNjczNzk4ZjA1ZTQ2OTdlYzdlOWRkNzBmQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
+  - platform: Google Calendar
+    url: https://calendar.google.com/calendar/ical/c_558f9fd4059fa359281641195bd733bde1779b40673798f05e4697ec7e9dd70f%40group.calendar.google.com/public/basic.ics
+  - platform: Luma
+    url: https://luma.com/biohive
+next_event:
+  date: 2027-01-27
+  city: "South Salt Lake"
+  url: https://luma.com/biohive-puov
+  title: "Founder Fellowship"
 ```
 - **Note:** Programs page does not name Women in Technology & Science (WITS) in the extracted text. Newsletter is bi-weekly. No prices or dated WITS events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://www.biohive.com/programs/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.biohive.com/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://luma.com/biohive (event-listing, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### GeekGirlCon
 - **Section:** United States (US)
@@ -5723,8 +6266,11 @@ events_12m:
     - date: 2026-10-24
       title: "GeekGirlCon '26 (October 24 & 25, 2026, Seattle Convention Center)"
       url: https://geekgirlcon.com/
+      city: "Seattle"
 ```
 - **Note:** 2026 passes are available; no pass prices shown on the homepage.
+- **Event backfill (2026-12-27):** Checked official public pages; added event city.
+- **Source:** https://geekgirlcon.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: events_12m)
 
 ### WIB-Seattle (Women In Bio)
 - **Section:** United States (US)
@@ -5742,8 +6288,14 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+next_event:
+  date: 2027-01-08
+  url: https://engage.womeninbio.org/EventDetail?EventKey=NA010827
+  title: "WIB-National: Power Connect – Exclusive Members-Only Speed Networking"
 ```
 - **Note:** eMAPS is for "emerging executives (directors), VPs, and C-level executives". Upcoming events listed are in January and February 2027, outside the events window.
+- **Event backfill (2026-12-27):** Checked official public pages; added next_event.
+- **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Seattle.aspx (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### RISE2GETHER
 - **Section:** United States (US)
@@ -5761,8 +6313,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.rise2gether.co/event
+  - platform: Google Calendar
+    url: https://calendar.google.com/calendar/u/2?cid=Y18xZjM4NmIzNjZhOWEzODZjYzEwMGE0YTJkYTkxM2U1NWQyNTUxMGU4NjA2YmM3N2ZmNmFiZmU5NjIxMWQzZDkxQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
 ```
 - **Note:** "Our in-person and online cohorts are fully booked. Applications are now closed." Asian Women Summit 2026 is named without a date.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.rise2gether.co/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### ASIS International Puget Sound Chapter — Women in Security (WIS) Committee
 - **Section:** United States (US)
@@ -5773,8 +6332,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://asispugetsound.com/meetinginfo.php
 ```
 - **Note:** Committee page describes goals and mentorship; no prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://asispugetsound.com/Women_in_Security (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Her Workplace
 - **Section:** United States (US)
@@ -5813,28 +6377,45 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.herworkplace.com/events
+  - platform: Luma
+    url: https://luma.com/herworkplace
+next_event:
+  date: 2027-03-05
+  city: "New York City"
+  url: https://www.herworkplace.com/elevatehersummit
+  title: "The Mentor Summit"
 ```
 - **Note:** Page says members can "pay your own way or expense it through your company's L&D budget." "For women 5–15 years into their careers." DEC Cohort applications close DEC 11 (year not stated).
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.herworkplace.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
+- **Source:** https://www.herworkplace.com/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### PNW Female Founders in Tech
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### South Asian Women Entrepreneurs (SAWE)
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Seattle Female Founders
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
+- **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://seattlefemalefounders.org/; no new fields filled.
 
 ### YWCA Seattle King Snohomish — Femme2STEM
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (connection failed from the box; page reader could not read the site). No fields filled.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://www.ywcaworks.org/programs/femme2stem; no new fields filled.
 
 ### Utah Hispanic Chamber of Commerce — Latinas in business events
 - **Section:** United States (US)
@@ -5845,13 +6426,19 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Eventbrite
+    url: https://www.eventbrite.com/o/utah-hispanic-chamber-of-commerce-63896203273
 ```
 - **Note:** Homepage does not describe Latinas in business events. Dollar amounts shown are sponsorship or advertising rates and economic statistics, not community prices.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://utahhcc.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women in Information Security - Puget Sound (WISPS)
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### WEST (Women in the Enterprise of Science and Technology)
 - **Section:** United States (US)
@@ -5862,8 +6449,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.westorg.org/upcoming-events
+  - platform: own-site
+    url: https://www.westorg.org/past-events
 ```
 - **Note:** Page claims "over 40 annual events, attracting 3,500 participants" (community's own claim); no dated events or prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.westorg.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women Of Color Entrepreneurs (WOCE)
 - **Section:** United States (US)
@@ -5888,6 +6482,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Page says "Apply to Our Cohort Program". No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Ladies that UX — Boston chapter
 - **Section:** United States (US)
@@ -5898,8 +6493,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/user/usr-WvT0MjA6Hc73MBw
+  - platform: Eventbrite
+    url: https://www.eventbrite.com/o/17450046215
 ```
 - **Note:** Chapter page shows no prices, schedule or dated events.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://ladiesthatux.com/boston/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### MKTG WMN
 - **Section:** United States (US)
@@ -5920,6 +6522,7 @@ events_12m:
   as_of: 2026-12-25
   coverage: not-visible
 ```
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed. No additional published cancellation steps confirmed on the pages opened.
 
 ### Women's Business League (WBL) — Boston and Massachusetts chapters
 - **Section:** United States (US)
@@ -5933,8 +6536,17 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://womensbusinessleague.com/events
+next_event:
+  date: 2027-01-04
+  url: https://womensbusinessleague.com/event/wbl-monday-morning-meeting-11/
+  title: "WBL Monday Morning Meeting"
 ```
 - **Note:** Listed events (January and February 2027) are outside the events window: Monday Morning Meeting and Visitor Day free, "New Year, New Connections!" $55.00 - $69.00 (currency not stated). Testimonials ignored.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://womensbusinessleague.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 
 ### North Shore Women Connect (NSWC)
 - **Section:** United States (US)
@@ -5956,8 +6568,21 @@ events_12m:
     - date: 2026-12-28
       title: "Monthly Monday Mixer - December 28, 2026"
       url: https://www.northshorewomenconnect.org/event-6813654
+      city: "Middleton"
+event_platforms:
+  - platform: own-site
+    url: https://www.northshorewomenconnect.org/events
+  - platform: own-site
+    url: https://www.northshorewomenconnect.org/Calendar
+next_event:
+  date: 2026-12-28
+  url: https://www.northshorewomenconnect.org/event-6813654
+  title: "Monthly Monday Mixer - December 28, 2026"
 ```
 - **Note:** Other listed events are in 2027, outside the events window.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event, event city. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.northshorewomenconnect.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
+- **Source:** https://www.northshorewomenconnect.org/events (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### South Shore Women's Business Network (SSWBN)
 - **Section:** United States (US)
@@ -5968,8 +6593,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://sswbn.org/events/
 ```
 - **Note:** Listed items dated December 31, 2026 are labelled "TEMPLATE - COPY to CREATE EVENT", so they are not counted as events.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://sswbn.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### WBG Connects (Women's Business Group Connects)
 - **Section:** United States (US)
@@ -5983,8 +6613,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.wbgconnects.org/upcoming-events
 ```
 - **Note:** Listed event "Events 2027 Kick Off Meeting" is January 11, 2027, outside the events window.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.wbgconnects.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### International Women's Forum Massachusetts (IWF/MA)
 - **Section:** United States (US)
@@ -5998,6 +6633,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Described as a community of top women leaders. Listed events are in 2027, outside the events window. No prices shown.
+- **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://www.iwfma.org/; no new fields filled.
 
 ### HUMN
 - **Section:** United States (US)
@@ -6009,8 +6645,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/humn
 ```
 - **Note:** Describes itself as "a founder circle for Gen Z women students and recent grads in Boston building for-profit startups"; recorded as early-career from "recent grads". Calendar shows no dated events.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://luma.com/humn (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women in AI Club
 - **Section:** United States (US)
@@ -6021,13 +6662,22 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/womeninaiorg
+cost_terms:
+  refund_note: "Cancel by emailing the organization; cancellation takes effect at the end of the current billing cycle."
 ```
 - **Note:** Page describes a global network for women in AI; no prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, cost_terms.
+- **Source:** https://womeninai.club/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://womeninai.club/membership (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
 
 ### HerSpace Community
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Ladies that UX — Austin chapter
 - **Section:** United States (US)
@@ -6040,6 +6690,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Chapter page shows no prices, schedule or dated events.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Creative Collective
 - **Section:** United States (US)
@@ -6050,8 +6701,24 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/creativecollectiveatx
+  - platform: own-site
+    url: https://creativecollectiveatx.com/events
+  - platform: Google Calendar
+    url: https://calendar.google.com/calendar/appointments/schedules/AcZssZ1EoU-ZedexmH7QME-lhC-lM4DyNvzhMpDQz_19_WX-vUS7yKlKInnzuAmP04M5cqozsuSMzht6
+next_event:
+  date: 2027-01-04
+  city: "Austin"
+  url: https://luma.com/m5aflk41
+  title: "Community Coworking"
 ```
 - **Note:** Page describes a community space and events calendar for women founders; no prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://creativecollectiveatx.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://creativecollectiveatx.com/membership (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://luma.com/creativecollectiveatx (event-listing, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### The Latina Foundation — Jefas on the Move
 - **Section:** United States (US)
@@ -6062,8 +6729,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.thelatinafoundation.org/events
 ```
 - **Note:** Page describes community, development and entrepreneurship programs; Jefas on the Move is not named in the extracted text. No prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.thelatinafoundation.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Ladies Who Launch
 - **Section:** United States (US)
@@ -6079,8 +6751,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.ladieswholaunch.org/events
 ```
 - **Note:** Page mentions free access to business tools; no prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.ladieswholaunch.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women + AI
 - **Section:** United States (US)
@@ -6098,6 +6775,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Page says a February 2026 cafe gathering sold out with a waitlist; no exact date. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Austin Indian Women in Business (AIWB)
 - **Section:** United States (US)
@@ -6118,8 +6796,13 @@ events_12m:
     - date: 2026-10-04
       title: "AIWB Utsav Mela Event 2026- 4th Oct"
       url: https://www.aiwbcommunity.com/
+event_platforms:
+  - platform: own-site
+    url: https://www.aiwbcommunity.com/event
 ```
 - **Note:** Event titles are listed as shown; no separate event links found.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.aiwbcommunity.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Hispanic Women's Network of Texas — Austin Chapter
 - **Section:** United States (US)
@@ -6132,6 +6815,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Chapter page gives a short description of Austin only; no prices or dated events shown.
+- **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://www.hwnt.org/austin/; no new fields filled.
 
 ### Texas Women in Business — Austin Chapter (TWIB)
 - **Section:** United States (US)
@@ -6142,8 +6826,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.texaswomeninbusiness.org/events
 ```
 - **Note:** Page shows no prices or dated events.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.texaswomeninbusiness.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### DivInc — Women in Tech Accelerator
 - **Section:** United States (US)
@@ -6164,11 +6853,13 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Applications are closed. No price or equity terms shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Her Texas
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (connection failed from the box; page reader showed the domain now serves an unrelated gambling site). No fields filled.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Asian Women in Tech Austin
 - **Section:** United States (US)
