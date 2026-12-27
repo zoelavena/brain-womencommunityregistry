@@ -14134,8 +14134,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.su.ualberta.ca/events/
 ```
 - **Note:** Programs named include Choices Conference, SET Conference, Summer Research Program and mentoring. The $20,000 figure is a fundraising goal, not a price. No dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.ualberta.ca/en/events/index.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### WiSER (Women in Science, Engineering & Research)
 - **Section:** Campus (tertiary)
@@ -14153,8 +14158,13 @@ events_12m:
     - date: 2026-11-14
       title: "WiSER's Annual Industry Mixer 2026"
       url: https://wiseredmonton.com/
+event_platforms:
+  - platform: own-site
+    url: https://wiseredmonton.com/programs/
 ```
 - **Note:** Aimed at graduate students and early-career professionals. A September 28 financial literacy workshop is mentioned without a year, so it is not counted. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://wiseredmonton.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### UA-WiSE (University of Alberta Women in Science and Engineering)
 - **Section:** Campus (tertiary)
@@ -14166,13 +14176,19 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.uawise.com/events
 ```
 - **Note:** 'empowering all undergraduate students underrepresented in STEM fields'. BTA 2026 is named without a date. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.uawise.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### WISE UCalgary (Women in Science and Engineering)
 - **Section:** Campus (tertiary)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
+- **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://www.uofcwise.com/; no new fields filled.
 
 ### WiCS — University of Waterloo (Women in Computer Science)
 - **Section:** Campus (tertiary)
@@ -14184,13 +14200,24 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://uwaterloo.ca/women-in-computer-science/programs-events
+next_event:
+  date: 2027-01-21
+  url: https://uwaterloo.ca/women-in-computer-science/events/wics-x-okta-leveraging-ai-build-security-tooling-and-staying
+  title: "WiCS x Okta: Leveraging AI to Build Security Tooling —and Staying Employed in the Process"
 ```
 - **Note:** December Newsletter 2026 is dated Tuesday, December 8, 2026; it is a newsletter, not an event. WiCS CON 2026 and other programs are named without dates. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://uwaterloo.ca/women-in-computer-science/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://uwaterloo.ca/women-in-computer-science/events?type[26]=26 (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### UofT WiCS (Women in Computer Science, University of Toronto)
 - **Section:** Campus (tertiary)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### UBC WiCS
 - **Section:** Campus (tertiary)
@@ -14204,11 +14231,13 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Listed events: WiCS Intro to Agentic Coding Workshop January 12, WiCS x Tri-Mentorship: LeetCode Jam January 26, WiCS Black History Month Event February 4, and WiCS Valentine's Social February 11. No year is shown, so none are counted. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### SFU WiCS
 - **Section:** Campus (tertiary)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### WWEST (Westcoast Women in Engineering, Science & Technology)
 - **Section:** Campus (tertiary)
@@ -14219,8 +14248,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.ubc.ca/landing/events.html
 ```
 - **Note:** The listed page says it is an archive of WWEST 2010-2015 and points to www.wwest.ca for current information. That other site was not opened. No prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://wwest.mech.ubc.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### CybHER MRU
 - **Section:** Campus (tertiary)
@@ -14232,8 +14266,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.cybher.ca/events
 ```
 - **Note:** 'Upcoming Events' says 'Stay tuned!' No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.cybher.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### WiCS — University of Windsor
 - **Section:** Campus (tertiary)
@@ -14245,8 +14284,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://wics-uwindsor.ca/events
 ```
 - **Note:** Recent events listed are August 2nd, 2025 and April 4th, 2025, both before the events window. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://wics-uwindsor.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Ada's Team (University of Alberta)
 - **Section:** Campus (tertiary)
@@ -14260,6 +14304,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Page title is 'AdaHacks 2027'. The page description calls it a student-led hackathon for women and gender-diverse individuals. No visible page text beyond the title, and no prices or dates shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### SAIT Women in Trades & Technology (WITT)
 - **Section:** Campus (tertiary)
@@ -14274,18 +14319,33 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.sait.ca/events?efilter-0=currentStudentsDomesticOnly%C2%A4tInternationalOnly&indigenousStudents=&internationalStudents=
+  - platform: own-site
+    url: https://www.sait.ca/events/index
+  - platform: Google Calendar
+    url: https://calendar.google.com/calendar/r/eventedit?text=WITT+Monthly+Meet-Up+&dates=20270118T1530-0600%2F20270118T1730-0600&details=
+next_event:
+  date: 2027-01-18
+  url: https://www.sait.ca/about-sait/campus/campus-map
+  title: "WITT Monthly Meet-up"
 ```
 - **Note:** The listed event is January 18, 2027, outside the events window. Described as casual drop-in gatherings. No price shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://www.sait.ca/events/2027/01/witt-monthly-meet-up (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 
 ### HerAI: Women in AI/ML (University of Calgary)
 - **Section:** Campus (tertiary)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
+- **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://herai.ca/; no new fields filled.
 
 ### WiCyS student chapters, University of Calgary and University of Alberta
 - **Section:** Campus (tertiary)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Algonquin College Women in Tech & Trades (WiTT)
 - **Section:** Campus (tertiary)
@@ -14299,6 +14359,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Program for women students in tech and trades, with mentorship and events. No prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### The Ada Sisterhood (Algonquin College)
 - **Section:** Campus (tertiary)
@@ -14314,8 +14375,14 @@ events_12m:
     - date: 2026-03-21
       title: "Hack the Barriers"
       url: https://luma.com/nfkcc4gq
+      city: "Ottawa"
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/nfkcc4gq
 ```
 - **Note:** Organized by The Ada Sisterhood, a student-led club at Algonquin College. A team-building event on Thursday, March 19 has no year, so it is not counted. No price shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
+- **Source:** https://luma.com/nfkcc4gq (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 
 ### Queen's Women in Computing (QWIC)
 - **Section:** Campus (tertiary)
@@ -14327,28 +14394,37 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://qwic.org/events
 ```
 - **Note:** '$2000+ in Prizes' is a prize pool, not a price. HackHer is named without a date. No dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://qwic.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### McMaster Women in Engineering Society (WES)
 - **Section:** Campus (tertiary)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Ontario Tech ACM-W Student Chapter
 - **Section:** Campus (tertiary)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Women in Computer Science, Lakehead University
 - **Section:** Campus (tertiary)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### UBCO Girls in Tech
 - **Section:** Campus (tertiary)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### Texas Woman's University — Center for Women Entrepreneurs (CWE Accelerator – Austin)
 - **Section:** Campus (tertiary)
@@ -14362,8 +14438,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://events.twu.edu/calendar
 ```
 - **Note:** The page lists CWE Accelerator locations, including Austin, and Saturday and Quarterly Workshops. No prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://webapps.twu.edu/calendar/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Girls Who Code at UIC Club
 - **Section:** Campus (tertiary)
@@ -14392,8 +14473,13 @@ events_12m:
     - date: 2026-10-31
       title: "In-person Halloween celebration"
       url: https://wiep.uic.edu/communityoutreach/gwcuic/
+event_platforms:
+  - platform: own-site
+    url: https://today.uic.edu/events
 ```
 - **Note:** For 9th-12th grade students. Program application was due Sept. 19, 2026. Most sessions are virtual.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://wiep.uic.edu/communityoutreach/gwcuic/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women in STEM at UT Austin (WiSTEM) — STEM Girl Day
 - **Section:** Campus (tertiary)
@@ -14414,8 +14500,20 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://girlday.utexas.edu/events
+  - platform: own-site
+    url: https://girlday.utexas.edu/events?page=0
+next_event:
+  date: 2027-02-27
+  url: https://girlday.utexas.edu/
+  title: "Celebrate #UTGirlDay with @UTWiSTEM"
 ```
 - **Note:** STEM Girl Day at UT Austin 2027 is Saturday, February 27, 2027, outside the events window. For elementary and middle school students.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://girlday.utexas.edu/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
+- **Source:** https://girlday.utexas.edu/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women in Business Association (WBA), UT Austin
 - **Section:** Campus (tertiary)
@@ -14429,6 +14527,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** For undergraduates at the University of Texas at Austin. Mentorship program pairs members with upperclassmen. No prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Women in CyberSecurity (WiCyS) — MSU Denver Student Chapter
 - **Section:** Campus (tertiary)
@@ -14442,6 +14541,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Student chapter at Metropolitan State University of Denver. Album captions name 2026 events without dates. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### CU Science Discovery — InnovateHER (Grades 7-8)
 - **Section:** Campus (tertiary)
@@ -14467,11 +14567,13 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Open to rising 7th and 8th grade students. Session dates have no year on the page; the page heading says 2027 SUMMER HUB, and those dates are outside the events window.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed. No additional published cancellation steps confirmed on the pages opened.
 
 ### Carolina Women in Business (UNC Kenan-Flagler)
 - **Section:** Campus (tertiary)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (robots.txt disallows all paths: Disallow: /). Not opened.
+- **Event backfill (2026-12-27):** terms-skip (robots.txt disallows all paths: Disallow: /). Site not opened; only facts already in the registry were used.
 
 ### MIT Women's Technology Program (WTP)
 - **Section:** Campus (tertiary)
@@ -14492,6 +14594,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** For high-school rising seniors. WTP-ME Summer 2027 is June 26 - July 24, 2027, outside the events window. Applications for Summer 2027 are closed. No price shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### XR Women student chapter, Ringling College
 - **Section:** Campus (tertiary)
@@ -14505,6 +14608,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** The listed URL is the XR Women homepage, which announces the first student chapter at Ringling College. The same page was used for the United States row XR Women. A minimum $50 supporter donation is not a price. No dated chapter events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### NJIT GirlHacks (Women in Computing Society at NJIT)
 - **Section:** Campus (tertiary)
@@ -14524,6 +14628,7 @@ events_12m:
       url: https://www.njitgirlhacks.com/
 ```
 - **Note:** Student-run hackathon hosted by NJIT WiCS.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Hudson County Community College — Girls in Technology Symposium
 - **Section:** Campus (tertiary)
@@ -14549,13 +14654,20 @@ events_12m:
     - date: 2026-03-26
       title: "13th Annual Girls in Technology Symposium 2026"
       url: https://www.hccc.edu/programs-courses/continuing-education/programs/events/girls-intechnology.html
+      city: "Jersey City"
+event_platforms:
+  - platform: own-site
+    url: https://www.hccc.edu/calendar
 ```
 - **Note:** College program for middle and high school girls.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
+- **Source:** https://www.hccc.edu/programs-courses/continuing-education/programs/events/girls-intechnology.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 
 ### Canada Learning Code — regional chapters in Alberta, Ontario and BC
 - **Section:** Closed or dormant, noted but not filed as records
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
+- **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://www.canadalearningcode.ca/end-chapter-new-chapter/; no new fields filled.
 
 ### Dames Making Games (DMG), Toronto
 - **Section:** Closed or dormant, noted but not filed as records
@@ -14568,16 +14680,19 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Page is headed 'Dames Making Games Toronto 2012-2024' and describes an archive. No closure statement beyond that heading. No prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### #movethedial, Toronto
 - **Section:** Closed or dormant, noted but not filed as records
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (robots.txt returned 403; page reader received HTTP 403). No fields filled.
+- **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://movethedial.com/; no new fields filled.
 
 ### Women Powering Technology (Ottawa, Waterloo)
 - **Section:** Closed or dormant, noted but not filed as records
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (the domain now serves unrelated content, not the community). No fields filled.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Technolgap, Ottawa
 - **Section:** Closed or dormant, noted but not filed as records
@@ -14588,8 +14703,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://technolgap.org/events
 ```
 - **Note:** 'Organizational Update: Technolgap is currently inactive and is in the process of formally concluding its operations.' The page also says the community went dormant in 2022 and was later revived. No prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://technolgap.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### ChickTech
 - **Section:** Closed or dormant, noted but not filed as records
@@ -14602,6 +14722,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Page titled 'CLOSURE NOTICE': 'after 12 incredible years, ChickTech has closed its doors.' No prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Hear Me Code (Washington, DC)
 - **Section:** Closed or dormant, noted but not filed as records
@@ -14620,6 +14741,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** 'Classes are no longer held in person, but the curriculum and materials are freely available'. Page says classes were offered from 2013-2019.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Moxxie Network (Long Island)
 - **Section:** Closed or dormant, noted but not filed as records
@@ -14632,3 +14754,5 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** 'Earlier this year, Moxxie Network ... concluded its operations.' Moxxie Mentoring Foundation is described as carrying the brand forward. No prices or dated events shown.
+- **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://www.moxxienetwork.com/; no new fields filled.
+
