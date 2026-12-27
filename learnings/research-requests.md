@@ -31,6 +31,12 @@ Numbers this brain doesn't have yet, for whoever picks up the next research run 
 - **Published figures:** none found on 2026-12-27. The CMX community industry report (2025) gives event types but no yearly count, and the Teleskope ERG benchmark (2025) covers all employee groups together at seven Fortune 500 companies ("between 50 and 200 ERG events a year").
 - **How the 154 were counted:** `offer_schedules` in [[candidate-details]], gatherings only. Newsletters, digests, cohorts, mentorship programs and grants were left out. Weekly counts as 52, twice monthly 26, monthly 12, every two months 6, quarterly 4, yearly 1.
 
+### 5. What does a year in a women's community usually cost?
+- **Needed:** the typical (middle) and average yearly price of a regular individual membership, in one currency, plus the share of communities that are free.
+- **What the registry has:** 31 communities with a posted price, most without a stated currency. Taking each one's lowest regular individual price and turning monthly and quarterly prices into a year gives a middle of about 220. That mixes currencies, so it is only a stand-in.
+- **How the 31 were counted:** `price_tiers` in [[candidate-details]] plus [[com-0003-monday-girl]]. Student, discounted, corporate, one-time and free tiers were left out, and chapters of the same community count once.
+- **Would help most:** the currency for each posted price.
+
 ## Answered
 
 *None yet.*

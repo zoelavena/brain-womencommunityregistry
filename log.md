@@ -506,3 +506,7 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-27] learn | Research request added: events held per community in a year
 - `learnings/research-requests.md`: request 4 added. The registry holds partial event counts and stated schedules, so it can't give a real yearly average yet. The stand-in and how it was worked out are written down.
 - No records, candidates, schema or vocabulary changed.
+
+## [2026-12-27] learn | Research request added: typical yearly price
+- `learnings/research-requests.md`: request 5 added. Most posted prices have no stated currency, so the middle price is only a stand-in.
+- No records, candidates, schema or vocabulary changed.
