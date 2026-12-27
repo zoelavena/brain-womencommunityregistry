@@ -12526,8 +12526,13 @@ events_12m:
   count: 0
   as_of: 2026-12-26
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://girlsinccapitalregion.org/events
 ```
 - **Note:** Likely affiliate of Girls Inc. Audience is girls, recorded as student. No dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://girlsinccapitalregion.org/programs/eureka (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Atlantic Highlands Chamber — Women in Business Networking
 - **Section:** United States (US)
@@ -12548,8 +12553,13 @@ events_12m:
     - date: 2025-12-15
       title: "End of Year Wrap!! Revel & Reconnect! (2025 final Women in Business group)"
       url: https://www.ahchamber.org/women-in-business
+event_platforms:
+  - platform: own-site
+    url: https://www.ahchamber.org/upcoming-events
 ```
 - **Note:** Chamber women's network. The meeting calendar did not load. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.ahchamber.org/women-in-business (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### PowHER Network (listed in the directory as Bergen County Moms Women in Business Network)
 - **Section:** United States (US)
@@ -12560,8 +12570,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.powhernetwork.com/events
 ```
 - **Note:** The Bergen County Moms page shows a "Women + Young Girls Empowerment Event" marked sold out, with no date. Scope question: network inside a media group. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.powhernetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### BW NICE (Business Women Networking Involving Charity & Education)
 - **Section:** United States (US)
@@ -12605,8 +12620,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://bwnice.org/calendar/
 ```
 - **Note:** Homepage lists Red Shoe charity event dates (for example October 8, 2026 and November 12, 2026) without links to event pages, so they are not listed in events_12m. Corporate Mentor Program offered.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://bwnice.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### BW NICE — Somerset County Chapter
 - **Section:** United States (US)
@@ -12638,16 +12658,19 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Likely chapter of BW NICE. Page headed "Somerset & Middlesex County Chapters"; meets second Thursday monthly, 9:00–10:30 a.m. No dated meetings with a year shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed. No additional published cancellation steps confirmed on the pages opened.
 
 ### BW NICE — Essex County Chapter
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; thin chapter page with no meetings or dates (page timestamp 2020-11-24); no fields filled.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### BW NICE — Gloucester County Chapter
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; thin chapter page with no meetings or dates; no fields filled.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### New Jersey State Women's Chamber of Commerce (NJSWC)
 - **Section:** United States (US)
@@ -12661,8 +12684,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://members.njwomenschamber.org/events
 ```
 - **Note:** Membership drive offers "$50 off your 2027 membership"; full price not shown. Events calendar on members.njwomenschamber.org opened in the browser after plain fetch returned HTTP 403; the listing shows month and day only, with no year, so the five upcoming events are named in the row but not listed here, because each dated event needs a date.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://njwomenschamber.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Black Women NJ (BWNJ)
 - **Section:** United States (US)
@@ -12679,8 +12707,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://www.blackwomennj.com/upcoming-events
 ```
 - **Note:** Upcoming events lists only "Jamaica 2027 Info Session Expected Month April", with no full date. Chapters page says chapter leader inquiries go on a waiting list.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.blackwomennj.com/business-hub (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### eWomenNetwork — Central New Jersey Chapter
 - **Section:** United States (US)
@@ -12691,8 +12724,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://www.ewomennetwork.com/event
 ```
 - **Note:** Likely chapter of eWomenNetwork. Chapter page names a Managing Director. Upcoming local events in January and February 2027 are outside the past-12-month window. No chapter prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.ewomennetwork.com/chapters/central-new-jersey-672 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Camden County Regional Chamber — Professional Women's Network
 - **Section:** United States (US)
@@ -12703,8 +12741,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://camdencountychamber.com/calendar-of-events
 ```
 - **Note:** Chamber women's network. Stated audience: "women at every level of their careers". No prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://camdencountychamber.com/professional-womens-network/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Morris County Chamber — Women in Business Program
 - **Section:** United States (US)
@@ -12745,8 +12788,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://web.morrischamber.org/events?oe=true
 ```
 - **Note:** Executive Round Table is for "women at executive levels of leadership". Forum meets third Thursday monthly and is open to female chamber members. top_career_stage reflects the Executive Round Table.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.morrischamber.org/public-policy-series.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Hudson County Chamber — Women of Commerce
 - **Section:** United States (US)
@@ -12762,11 +12810,19 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** "every industry, sector, and career stage". No prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Hunterdon County Chamber — Women Business Leaders Forum
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; chamber homepage does not mention the forum; no fields filled.
+```yaml
+event_platforms:
+  - platform: own-site
+    url: https://business.hunterdon-chamber.org/community-calendar
+```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.hunterdon-chamber.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Monmouth Regional Chamber — Women in Business Group
 - **Section:** United States (US)
@@ -12782,8 +12838,15 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://business.monmouthregionalchamber.com/events
+  - platform: own-site
+    url: https://business.monmouthregionalchamber.com/events/calendar
 ```
 - **Note:** Chamber women's network. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.monmouthregionalchamber.com/women-in-business-group/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### NAWBO South Jersey
 - **Section:** United States (US)
@@ -12834,18 +12897,45 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://www.nawbosouthjersey.org/program-events/
+  - platform: Eventbrite
+    url: https://www.eventbrite.com/o/3532281089
+next_event:
+  date: 2027-03-03
+  city: "Mount Laurel"
+  url: https://www.eventbrite.com/e/2027-beyond-the-glass-ceiling-awards-gala-tickets-2005469607582
+  title: "2027 Beyond the Glass Ceiling Awards Gala"
 ```
 - **Note:** Likely chapter of NAWBO. 2027 Beyond the Glass Ceiling Awards Gala, Wednesday, March 3, 2027, is upcoming and outside the past-12-month count. NextGen tier is for students and early-stage founders.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.nawbosouthjersey.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.eventbrite.com/e/2027-beyond-the-glass-ceiling-awards-gala-tickets-2005469607582?aff=oddtdtcreator (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 
 ### Burlington County Regional Chamber — Women's Business Network
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; directory link returned HTTP 404; no fields filled.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://www.bcrcc.com/committees-councils-and-networks-oh-my/; no new fields filled.
 
 ### Middlesex County Regional Chamber — Women in Business Committee
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; possibly dormant; directory link is a past summit page (October 20, 2022); no fields filled.
+```yaml
+event_platforms:
+  - platform: own-site
+    url: https://www.mcrcc.org/events/
+next_event:
+  date: 2027-01-15
+  city: "New Brunswick"
+  url: https://www.mcrcc.org/event/january-new-member-orientation/
+  title: "January New Member Orientation"
+```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://www.mcrcc.org/event/womens-leadership-summit-4/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.mcrcc.org/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### Executive Women of New Jersey (EWNJ)
 - **Section:** United States (US)
@@ -12862,6 +12952,7 @@ events_12m:
   coverage: partial
 ```
 - **Note:** Stated audience: "increasing the presence of women in boardrooms and top leadership of New Jersey companies". News items mention 2026 scholarships and the 2026 gala without dates. No prices shown.
+- **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://ewnj.org; no new fields filled.
 
 ### IWIRC New Jersey Network
 - **Section:** United States (US)
@@ -12875,13 +12966,19 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://iwirc.com/events/
 ```
 - **Note:** Likely network of IWIRC. Scope question: insolvency and restructuring. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.iwirc.com/networks/new-jersey (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### NJ ACE Women's Network
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; site returned HTTP 404 "Site Not Configured"; no fields filled.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://njacenet.org/home/; no new fields filled.
 
 ### Commerce and Industry Association of New Jersey — Women in Commerce Forum
 - **Section:** United States (US)
@@ -12892,13 +12989,19 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://members.cianj.org/calendar
 ```
 - **Note:** Business association women's forum. No prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.cianj.org/women-in-commerce-forum/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Princeton Mercer Regional Chamber — Women in Business Alliance
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; plain fetch returned HTTP 403; opened in the browser 2026-12-27 morning, a committee roster page with no program details, dates or prices; no fields filled.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://njconferenceforwomen.growthzoneapp.com/women-in-business-committee; no new fields filled.
 
 ### Somerset County Business Partnership — Women in Business
 - **Section:** United States (US)
@@ -12909,8 +13012,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://members.scbp.org/events-calendar
 ```
 - **Note:** No prices, schedule or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.scbp.org/programs/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### South Jersey Women in Business (SJWIB)
 - **Section:** United States (US)
@@ -12927,8 +13035,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.sjwib.org/events.html
 ```
 - **Note:** Membership "ranging from CEO's to entrepreneurs to managers". No dues shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.sjwib.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Gateway Chamber — Women in Business
 - **Section:** United States (US)
@@ -12949,6 +13062,7 @@ events_12m:
       url: https://gatewaychamber.com/women-in-business/
 ```
 - **Note:** Chamber women's network. Audience includes "professionals, entrepreneurs, executives, and emerging leaders". No prices shown.
+- **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://gatewaychamber.com/women-in-business/; no new fields filled.
 
 ### Eastern Monmouth Area Chamber — Women in Business Committee
 - **Section:** United States (US)
@@ -12962,6 +13076,7 @@ offer_schedules:
     schedule: {frequency: quarterly}
 ```
 - **Note:** "Meetings are held monthly. Events are held quarterly." No prices or dated events shown.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://business.emacc.org/groups/grouproster/women-in-business-committee-43; no new fields filled.
 
 ### Union County Women Mean Business (UCWMB)
 - **Section:** United States (US)
@@ -12979,48 +13094,110 @@ events_12m:
     - date: 2026-05-27
       title: "2026 Union County Women Mean Business Summit"
       url: https://ucnj.org/department-of-economic-development/office-on-women/union-county-women-mean-business/2026-2/
+event_platforms:
+  - platform: own-site
+    url: https://ucnj.org/calendar/
+  - platform: TicketLeap
+    url: https://events.ticketleap.com/tickets/summit-chorale/winter-concert-2026
+next_event:
+  date: 2027-01-09
+  url: https://concordsingers.org/
+  title: "Sit by the Fireside – Concord Singers’ 50th Anniversary Concert"
 ```
 - **Note:** County government program. Supports "women at every stage of their professional journey". No ticket price shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://ucnj.org/department-of-economic-development/office-on-women/union-county-women-mean-business/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://ucnj.org/calendar/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 
 ### Jersey Shore Chamber — Women in Business
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; thin page with no events or dates; no fields filled.
+```yaml
+event_platforms:
+  - platform: own-site
+    url: http://business.jerseyshorechambernj.com/events/
+```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://jerseyshorechambernj.com/women-in-business/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women Entrepreneurship Week
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Fetch failed with a TLS error (send failure, broken pipe) on https://womenentrepreneurshipweek.com/; no fields filled. Needs a browser.
+- **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://womenentrepreneurshipweek.com/; no new fields filled.
 
 ### Girl Boss Networking Of New Jersey
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; Meetup group, not opened; no fields filled.
+```yaml
+event_platforms:
+  - platform: Meetup
+    url: https://www.meetup.com/girl-boss-networking-of-new-jersey/
+```
+- **Event backfill (2026-12-27):** terms-skip (meetup.com). Site not opened; only facts already in the registry were used.
+- **Source:** https://www.meetup.com/girl-boss-networking-of-new-jersey/ (event-listing, verified_by: none; checked 2026-12-27; supports: event_platforms)
 
 ### All-Jersey Womens Business Group
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; Meetup group, not opened; no fields filled.
+```yaml
+event_platforms:
+  - platform: Meetup
+    url: https://www.meetup.com/alljersey/
+```
+- **Event backfill (2026-12-27):** terms-skip (meetup.com). Site not opened; only facts already in the registry were used.
+- **Source:** https://www.meetup.com/alljersey/ (event-listing, verified_by: none; checked 2026-12-27; supports: event_platforms)
 
 ### She Networks NJ
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; Meetup group, not opened; no fields filled.
+```yaml
+event_platforms:
+  - platform: Meetup
+    url: https://www.meetup.com/she-networks-nj-women-connecting-locally/
+```
+- **Event backfill (2026-12-27):** terms-skip (meetup.com). Site not opened; only facts already in the registry were used.
+- **Source:** https://www.meetup.com/she-networks-nj-women-connecting-locally/ (event-listing, verified_by: none; checked 2026-12-27; supports: event_platforms)
 
 ### SheEO Marketing
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; Meetup group, not opened; no fields filled.
+```yaml
+event_platforms:
+  - platform: Meetup
+    url: https://www.meetup.com/sheeo-marketing/
+```
+- **Event backfill (2026-12-27):** terms-skip (meetup.com). Site not opened; only facts already in the registry were used.
+- **Source:** https://www.meetup.com/sheeo-marketing/ (event-listing, verified_by: none; checked 2026-12-27; supports: event_platforms)
 
 ### New Jersey Make Mine a Million $ Business Meetup
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; Meetup group, not opened; no fields filled.
+```yaml
+event_platforms:
+  - platform: Meetup
+    url: https://www.meetup.com/njm3meetup/
+```
+- **Event backfill (2026-12-27):** terms-skip (meetup.com). Site not opened; only facts already in the registry were used.
+- **Source:** https://www.meetup.com/njm3meetup/ (event-listing, verified_by: none; checked 2026-12-27; supports: event_platforms)
 
 ### Women in Business Networking and Wellness
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; Meetup group, not opened; no fields filled.
+```yaml
+event_platforms:
+  - platform: Meetup
+    url: https://www.meetup.com/women-networking-wellness/
+```
+- **Event backfill (2026-12-27):** terms-skip (meetup.com). Site not opened; only facts already in the registry were used.
+- **Source:** https://www.meetup.com/women-networking-wellness/ (event-listing, verified_by: none; checked 2026-12-27; supports: event_platforms)
 
 ### SheTek
 - **Section:** United States (US)
@@ -13053,6 +13230,7 @@ events_12m:
     - date: 2026-03-26
       title: "The AI Advantage: in-person networking night, Princeton"
       url: https://shetek.net/events/
+      city: "Princeton"
     - date: 2026-03-27
       title: "The AI Advantage: virtual conference"
       url: https://shetek.net/events/
@@ -13068,18 +13246,38 @@ events_12m:
     - date: 2026-12-02
       title: "The Outlet 35: From Invisible to Influential: AI Empowered"
       url: https://shetek.net/events/
+event_platforms:
+  - platform: own-site
+    url: https://shetek.net/our-programs/webinars/
+  - platform: own-site
+    url: https://shetek.net/events/
+next_event:
+  date: 2027-01-14
+  url: https://shetek.net/the-outlet-36-human-edge-tech-moves-fast-people-skills-move-you-forward/
+  title: "The Outlet 36: Human Edge - Tech moves fast. People skills move you forward."
 ```
 - **Note:** Upcoming The Outlet 36, Jan 14, 2027, free webinar. Membership cost not shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event, event city.
+- **Source:** https://shetek.net/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://shetek.net/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event, events_12m)
 
 ### Jersey Shore Women in Tech (JSWT)
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; possibly dormant; site shows 2018–2019 campaigns and a 2022 copyright; no fields filled.
+```yaml
+event_platforms:
+  - platform: Meetup
+    url: https://www.meetup.com/jersey-shore-women-in-tech/
+```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.jerseyshorewomenintech.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Work Like a Girl (Work Like a Girl NJ)
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; own site not opened because robots.txt returned HTTP 403. Luma event page read for the candidate row only.
+- **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://www.worklikeagirl.com/; no new fields filled.
 
 ### BizBestie Walk
 - **Section:** United States (US)
@@ -13116,8 +13314,20 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/bizbestiewalk
+  - platform: Luma
+    url: https://luma.com/bizbestiewalk?tag=virtual
+next_event:
+  date: 2027-01-11
+  url: https://luma.com/bizbestie-connects-virtual-jan-11
+  title: "BizBestie Connects ✦ Virtual Networking"
 ```
 - **Note:** "Women entrepreneurs ages 18+ are welcome." Events list did not render.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.bizbestiewalk.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://luma.com/bizbestiewalk (event-listing, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### Women's Center for Entrepreneurship (WCEC)
 - **Section:** United States (US)
@@ -13128,8 +13338,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.wcecnj.org/events/
 ```
 - **Note:** "free, to low-cost training and counseling"; amounts not shown. SBA-funded women's business centre.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.wcecnj.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Life Science Women's Network — NJ Chapter
 - **Section:** United States (US)
@@ -13144,13 +13359,21 @@ events_12m:
     - date: 2026-12-03
       title: "Life Science Women's Network New Jersey Chapter Hosted by Princeton Innovation Center BioLabs"
       url: https://luma.com/7bu2m49a
+      city: "Princeton"
+event_platforms:
+  - platform: own-site
+    url: https://lifesciwomen.org/about_the_network/webinars/
 ```
 - **Note:** Likely chapter of LSWN. The inaugural event on Luma (https://luma.com/tegueg4j) shows no date. No dues shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
+- **Source:** https://lifesciwomen.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://luma.com/7bu2m49a (event-listing, verified_by: assistant; checked 2026-12-27; supports: events_12m)
 
 ### The Jersey Girls Networking and Social Club
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; no official URL of its own. Eventbrite event and organizer pages read for the candidate row only.
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### JerseySTEM
 - **Section:** United States (US)
@@ -13175,6 +13398,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** Audience is middle school girls, recorded as student. "100% volunteer-powered".
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Girls Inc. of Greater Philadelphia & Southern New Jersey
 - **Section:** United States (US)
@@ -13186,8 +13410,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://girlsincpa-nj.org/events/
 ```
 - **Note:** Likely affiliate of Girls Inc. No prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://girlsincpa-nj.org/what-we-do/our-programs (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Girls in Robotics (GiR)
 - **Section:** United States (US)
@@ -13201,6 +13430,7 @@ events_12m:
   coverage: partial
 ```
 - **Note:** Workshop dates shown (October 2025, Feb 2025) have no day, so not listed. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Bridgeport Regional Business Council — Women's Leadership Network (WLN)
 - **Section:** United States (US)
@@ -13212,8 +13442,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://web.brbc.org/events
 ```
 - **Note:** "WLN is open to women at every career stage. Early career professionals, established managers, executives, and business owners". No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.brbc.org/womens-leadership-network (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### PowHERful Connections Women's Networking Series (Central Connecticut Chambers of Commerce)
 - **Section:** United States (US)
@@ -13226,6 +13461,7 @@ events_12m:
   coverage: partial
 ```
 - **Note:** "The Central CT Chambers of Commerce's women's-only networking group." The dated event on the page, Tuesday, February 11, 2025, is outside the 12-month window. No prices shown.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://business.centralctchambers.org/event-calendar/Details/powherful-connections-women-s-networking-series-1226722?sourceTypeId=Website; no new fields filled.
 
 ### Connecticut Society for Women Environmental Professionals (SWEP-CT)
 - **Section:** United States (US)
@@ -13239,8 +13475,18 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://www.swep-ct.org/events
+next_event:
+  date: 2027-01-20
+  city: "Hartford"
+  url: https://www.swep-ct.org/event-6953527
+  title: "SWEP-CT Quarterly Social"
 ```
 - **Note:** Likely chapter of SWEP. Upcoming Quarterly Social Wednesday, January 20, 2027, Hartford. "Membership is open to all regardless of gender." Scope question: environmental professionals.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
+- **Source:** https://www.swep-ct.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 
 ### Connecticut Women's Club
 - **Section:** United States (US)
@@ -13251,8 +13497,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.connecticutwomensclub.com/events
 ```
 - **Note:** Scope question: women's social club. No prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.connecticutwomensclub.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### CT ACE Women's Network
 - **Section:** United States (US)
@@ -13291,8 +13542,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://www.ctacewomensnetwork.org/events
 ```
 - **Note:** Annual Conference 2027 is March 18, 2027, upcoming. Higher education audience.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://www.ctacewomensnetwork.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### WIB-Connecticut (Women In Bio)
 - **Section:** United States (US)
@@ -13304,13 +13560,20 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
+next_event:
+  date: 2027-01-08
+  url: https://engage.womeninbio.org/EventDetail?EventKey=NA010827
+  title: "WIB-National: Power Connect – Exclusive Members-Only Speed Networking"
 ```
 - **Note:** Likely chapter of Women In Bio. EWIB-Connecticut is "an inclusive network of executive women working in Connecticut's bioscience community". Upcoming events listed are WIB-National events. No chapter prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added next_event.
+- **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB_Connecticut.aspx (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### Women in Business CT
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Fetch failed with a TLS handshake failure on https://womeninbusinessct.com/; no fields filled. Needs a browser.
+- **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://womeninbusinessct.com/; no new fields filled.
 
 ### Women in Manufacturing (WiM) — Connecticut Chapter
 - **Section:** United States (US)
@@ -13321,8 +13584,16 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.womeninmanufacturing.org/upcoming-events/
+  - platform: own-site
+    url: https://www.womeninmanufacturing.org/upcoming-events/?pastevents=1&paged=1
 ```
 - **Note:** Likely chapter of Women in Manufacturing. Scope question: manufacturing. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.womeninmanufacturing.org/connecticut/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.womeninmanufacturing.org/upcoming-events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Greater Danbury Chamber — Women's Business Council (WBC)
 - **Section:** United States (US)
@@ -13333,13 +13604,21 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://danburychamber.com/councils/
+  - platform: own-site
+    url: https://business.danburychamber.com/member-events
 ```
 - **Note:** Chamber women's network. No prices or dated events shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.danburychamber.com/wbc/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women's Business League — Fairfield County Chapter
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; chapter link returned HTTP 404; no fields filled.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://womensbusinessleague.com/chapters/connecticut-womens-networking/; no new fields filled.
 
 ### Women's Networking Group (WNG)
 - **Section:** United States (US)
@@ -13375,23 +13654,40 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://wngct.com/events
+cost_terms:
+  refund_note: "Private coaching, masterminds, courses, programs and products have no cancellation policy; the member remains responsible for the full cost."
 ```
 - **Note:** Upcoming events are listed without a year, so none counted. "10 meetings annually".
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, cost_terms.
+- **Source:** https://www.wngct.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://wngct.com/terms-of-use (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
 
 ### WAVES | Women's Networking (CT River Valley Chamber)
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; menu link goes to a Flickr album; no fields filled.
+```yaml
+event_platforms:
+  - platform: own-site
+    url: https://www.crvchamber.org/networking-groups
+```
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.crvchamber.org/networking-groups (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Woman Owned Greenwich
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; domain redirected to an unrelated casino site (HTTP 503); no fields filled.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 503) on https://www.womanownedgreenwich.org/; no new fields filled.
 
 ### Southeastern Connecticut Women's Network
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; domain appears parked; robots.txt returned 403; no fields filled.
+- **Event backfill (2026-12-27):** Skipped because robots.txt disallows automated access. Not opened.
 
 ### Hamden Regional Chamber — Women in Business
 - **Section:** United States (US)
@@ -13412,8 +13708,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://cca.hamdenregionalchamber.com/evtlistingmainsearch.aspx
 ```
 - **Note:** Donations fund scholarships for two Hamden High School female seniors.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://hamdenregionalchamber.com/connect/networking-groups/women-in-business/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Connecticut Bar Association — Women in the Law Section
 - **Section:** United States (US)
@@ -13427,8 +13728,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://www.ctbar.org/events-education/events
 ```
 - **Note:** Scope question: law section. A news item dates the 2026 Pathways event March 5, without an event page link. No dues shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.ctbar.org/members/sections-and-committees/sections/women-in-the-law (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Greater Manchester Chamber — Chamber Women's Network Series
 - **Section:** United States (US)
@@ -13444,8 +13750,15 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.manchesterchamber.com/chamber-womens-network-series/
+  - platform: own-site
+    url: http://business.manchesterchamber.com/eventcalendar
 ```
 - **Note:** "Stay tuned on 2026's Women's Network Series!" No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.manchesterchamber.com/chamber-womens-network-series/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Middlesex County Chamber — Women's Leadership Collaborative
 - **Section:** United States (US)
@@ -13456,8 +13769,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://business.middlesexchamber.com/events/calendarcatgid/6
 ```
 - **Note:** Past events named without dates. Mentor program "Coming Soon". No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.middlesexchamber.com/womens-leadership-collaborative/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Network of Executive Women (NEW)
 - **Section:** United States (US)
@@ -13494,13 +13812,19 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://networkofexecutivewomen.org/upcoming-events-1
 ```
 - **Note:** Upcoming Monthly Luncheon Jan 5, 2027. Members not attending 4+ events a year may be declined renewal. Affiliate of the Milford Regional Chamber of Commerce.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://networkofexecutivewomen.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women's AM Network (Greater New Britain Chamber / YMCA of New Britain)
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; directory link returned HTTP 404; no fields filled.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://greaternewbritainchamber.com/event/womens-am-network/; no new fields filled.
 
 ### Greater New Haven Chamber — Women in Networking
 - **Section:** United States (US)
@@ -13514,8 +13838,15 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://gnhcc.com/events?hsLang=en
+  - platform: own-site
+    url: https://gnhcc.com/events
 ```
 - **Note:** Chamber women's network. No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://gnhcc.com/councils-committees (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### The New Haven Club of NANBPWC
 - **Section:** United States (US)
@@ -13533,11 +13864,17 @@ events_12m:
     - date: 2026-04-18
       title: "Membership Informational"
       url: https://www.thenewhavenclub.org/
+      city: "New Haven"
     - date: 2026-04-21
       title: "Thrive360 (April 21-25, 2026)"
       url: https://www.thenewhavenclub.org/
+event_platforms:
+  - platform: own-site
+    url: https://www.thenewhavenclub.org/programs-events
 ```
 - **Note:** Likely chapter of NANBPWC. No dues shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
+- **Source:** https://www.thenewhavenclub.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 
 ### Greater Valley Chamber — Women In Networking Council (WIN)
 - **Section:** United States (US)
@@ -13557,6 +13894,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** No prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Greater Southington Chamber — Women's Leadership Network
 - **Section:** United States (US)
@@ -13570,13 +13908,19 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.southingtonchamber.com/events/
 ```
 - **Note:** Post dated May 24th, 2024. "meet bi-monthly" recorded as bi-monthly; wording could mean twice a month (U).
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.southingtonchamber.com/womens-leadership-network-arguing-without-conflict/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women of Stamford
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; HTTP 404 Wix domain error on https://www.womenofstamford.com/; no fields filled. Needs a browser.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://www.womenofstamford.com/; no new fields filled.
 
 ### Women's Business Development Council (WBDC)
 - **Section:** United States (US)
@@ -13587,13 +13931,25 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://ctwbdc.org/events/past-events/
 ```
 - **Note:** Hosts four SBA Women's Business Centers. "no-cost business advising session". Upcoming Happy Hour Meet Up (Stamford), 1/26/2027.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://ctwbdc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### CT Women's Business Networking
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; Meetup group, not opened; no fields filled.
+```yaml
+event_platforms:
+  - platform: Meetup
+    url: https://www.meetup.com/womeninbiz/
+```
+- **Event backfill (2026-12-27):** terms-skip (meetup.com). Site not opened; only facts already in the registry were used.
+- **Source:** https://www.meetup.com/womeninbiz/ (event-listing, verified_by: none; checked 2026-12-27; supports: event_platforms)
 
 ### Connecticut Women's Council (CWC)
 - **Section:** United States (US)
@@ -13625,18 +13981,25 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://cwcouncil.org/members/events/
 ```
 - **Note:** Criteria include "Be on a professional career path with five or more years of experience", recorded as mid-career on the ladder.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://cwcouncil.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### FemCity — West Hartford
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; chapter link returned HTTP 404 and no Connecticut chapter is on the locations page; no fields filled.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://femcity.com/west-hartford-ct; no new fields filled.
 
 ### West Hartford Women in Networking (WWIN)
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; possibly dormant; only dated item on the homepage is a September 2016 report; no fields filled.
+- **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 
 ### Windsor Women's Networking (Windsor Chamber)
 - **Section:** United States (US)
@@ -13652,6 +14015,7 @@ events_12m:
   coverage: partial
 ```
 - **Note:** The dated event on the page, Wednesday, May 21, 2025, is outside the 12-month window. No prices shown.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://app.windsorcc.org/calendar/Details/windsor-women-s-networking-1314305?sourceTypeId=Hub; no new fields filled.
 
 ### eWomenNetwork — Greater Hartford Chapter
 - **Section:** United States (US)
@@ -13662,8 +14026,13 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://www.ewomennetwork.com/event
 ```
 - **Note:** Likely chapter of eWomenNetwork. Chapter page names an Executive Managing Director. Upcoming local events in January and February 2027. No chapter prices shown.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.ewomennetwork.com/chapters/673 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### HAYVN Entrepreneurial Women's Collective (EWC)
 - **Section:** United States (US)
@@ -13696,13 +14065,29 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://hayvn.com/events/
+  - platform: own-site
+    url: https://hayvn.com/podcasts-and-more/webinars/
+  - platform: Humanitix
+    url: https://events.humanitix.com/host/hayvn-coworking
+next_event:
+  date: 2026-12-29
+  url: https://hayvn.com/event/morning-meditation-walk-2026/2026-12-29/
+  title: "Morning Meditation & Walk"
 ```
 - **Note:** Program of HAYVN coworking. Next meeting January 21, 2027.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
+- **Source:** https://hayvn.com/ewc_entrepreneur_women/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://events.humanitix.com/entrepreneurial-women-s-collective-ewc?accesscode=HAYVNGUEST (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://hayvn.com/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 
 ### Empower Women's Networking (Empower Business Connection)
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; own site returned HTTP 404. Chamber event page read for the candidate row only.
+- **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://empowerbusinessconnection.com/; no new fields filled.
 
 ### CT Tech Council — Women of Innovation
 - **Section:** United States (US)
@@ -13720,13 +14105,24 @@ events_12m:
     - date: 2026-10-27
       title: "21st Women of Innovation Awards Event, Branford"
       url: https://www.ct.org/womenofinnovation
+event_platforms:
+  - platform: own-site
+    url: https://www.ct.org/copy-of-events
+  - platform: own-site
+    url: https://www.ct.org/event-details/ai-at-work-in-ct-work-in-the-genai-era-from-ai-pilots-to-ai-native-organizations
+  - platform: Tickettailor
+    url: https://www.tickettailor.com/events/ctc/1317952
 ```
 - **Note:** Scope question: awards program of a tech trade association.
+- **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
+- **Source:** https://www.ct.org/womenofinnovation (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Source:** https://www.ct.org/copy-of-events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 
 ### Women in Tech Stamford (WITS)
 - **Section:** United States (US)
 - **Checked:** 2026-12-27
 - **Status:** Lead only; Meetup group, not opened; no fields filled.
+- **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 
 ### WISEST (Women in Scholarship, Engineering, Science & Technology)
 - **Section:** Campus (tertiary)

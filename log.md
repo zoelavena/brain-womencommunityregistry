@@ -535,3 +535,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-27] backfill | Event and cancellation backfill: United States, batch 4
 - registry/candidate-details.md: 150 candidate entries checked. Added event_platforms to 78, next_event to 18, city to 10 dated events across 6 entries, and cancellation details to 5. Skipped for terms: 8; robots.txt: 0; unreachable: 23; no official URL: 11.
+
+## [2026-12-27] backfill | Event and cancellation backfill: United States, batch 5
+- registry/candidate-details.md: 82 candidate entries checked. Added event_platforms to 53, next_event to 8, city to 3 dated events across 3 entries, and cancellation details to 1. Skipped for terms: 7; robots.txt: 1; unreachable: 17; no official URL: 2.
