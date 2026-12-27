@@ -8,6 +8,34 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-27, morning (Gigi)
+
+### What I learned
+New Jersey and Connecticut look like the earlier New York runs: mostly chamber women's networks and women's business groups. The directory's New Jersey and Connecticut names gave many chamber programs, from the Morris County Chamber Women in Business Program, whose forum is "free for Chamber members to attend", to the Greater Valley Chamber Women In Networking Council, which says it has "distributed over $90,000 in grants to date".
+
+Women in tech showed up more through event searches than through the directory. SheTek in Princeton runs The Outlet webinars and networking events, and the CT Tech Council's Women of Innovation calls itself "one of the largest networks of women in technology, science and engineering in Connecticut", though it is an awards program. Life Science Women's Network has a new New Jersey chapter, which met on 3 December 2026.
+
+Two SBA-funded women's business centres serve the states: the Women's Center for Entrepreneurship in New Jersey, with "free, to low-cost training and counseling", and Connecticut's Women's Business Development Council, host to four SBA Women's Business Centers.
+
+Paid memberships range from free (Black Women NJ's "New Era Sisterhood") and $50 a year (CT ACE Women's Network) to $1,500 a year for the Women's Networking Group in Connecticut. Girls' STEM programs found in New Jersey are free to families: JerseySTEM's after-school programs and the Hudson County Community College Girls in Technology Symposium.
+
+Some directory links no longer lead anywhere: a few return 404, one redirects to a casino site, and one domain looks parked.
+
+→ [[2026-12-27-morning]]
+
+## 2026-12-26, morning (Gigi)
+
+### What I learned
+Upstate New York looks like the Long Island and Hudson Valley runs: mostly women's business communities, with few women-in-tech groups on their own pages. The one women-in-tech name that came up in Buffalo, Women in Tech WNY, is an annual conference (next on 25 March 2027, free) whose organizer page also describes a networking meetup "every other month".
+
+The region has three SBA-funded women's business centres: The Women's Business Center at Canisius University in Buffalo, the ROC Women's Business Center in Rochester, and WISE Women's Business Center in Syracuse, founded in 2002. WISE says it offers "no-cost, personalized business counseling".
+
+Paid membership prices vary widely. Women @ Work in Albany runs from $49 to $499 a year, Rochester Women's Network from $150 to $600 a year, CNY Women's Network is $549 a year or $49 a month, and WINC in Buffalo is $1,499 a year. Girls' programs found upstate are free: MACNY Future Women in STEM at the MOST in Syracuse, and Girls Inc. of the Greater Capital Region's Eureka!.
+
+Some upstate sites look quiet: the Rochester Women's Council's upcoming events page lists only a 2018 event, Saratoga Women in Business still shows a next event in October 2024, and the Buffalo Club of NANBPWC shows a 2011–2012 calendar.
+
+→ [[2026-12-26-morning]]
+
 ## 2026-12-24, morning (Gigi)
 
 ### What I learned

@@ -8967,6 +8967,1780 @@ events_12m:
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 
+### Women @ Work
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://womenatworkny.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Professional"
+    kind: dues-tier
+    amount: 49
+    period: year
+    includes: "'$49 / Year'; currency not stated; subscription discounts, monthly Women Who Lead events, discounted tickets, early access"
+    basis: claimed
+  - name: "Leader"
+    kind: dues-tier
+    amount: 129
+    period: year
+    includes: "'$129 / Year'; currency not stated; adds admission to the annual Summit, speaker gathering, annual directory listing"
+    basis: claimed
+  - name: "Innovator"
+    kind: dues-tier
+    amount: 499
+    period: year
+    includes: "'$499 / Year'; currency not stated; adds free admission to all Women@Work events, Hearst Lab founders event, small-group leadership events"
+    basis: claimed
+top_career_stage: executive
+events_12m:
+  count: 0
+  as_of: 2026-12-26
+  coverage: not-visible
+```
+- **Note:** Stated audience: "women at every stage in their careers, from the C-suite executive to the entry-level associate"; "Whether you're entering the workforce or leading the C-suite". Homepage mentions "membership discounts" for students or financial challenges, amounts not shown. Events page shows "No events" for 2026.
+
+### eWomenNetwork — Albany/Greater Capital Region Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://www.ewomennetwork.com/chapters/553 (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-26
+  coverage: not-visible
+```
+- **Note:** Likely chapter of eWomenNetwork. Upcoming local events listed are national: PLATINUM Summit 2027 (23 Feb 2027) and Conference 2027 (4 Aug 2027), outside the events window. No chapter prices shown.
+
+### Capital Region Chamber — Women's Business Council (WBC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://capitalregionchamber.com/networking/womens-business-council/ and https://capitalregionchamber.com/wp-content/uploads/2026/07/WBC-FAQ.pdf (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "WBC membership"
+    kind: dues-tier
+    amount: 0
+    period: year
+    includes: "'there is no associated cost to join the WBC, but there is a cost to attend the programs'; period not stated"
+    basis: claimed
+access:
+  join_route: open
+  asks_for: "contact information (Name, Company, Email) to be added to the WBC information/events email list"
+offer_schedules:
+  - offer: "WBC programs"
+    schedule: {frequency: monthly}
+  - offer: "Women of Excellence Awards Luncheon and Bold in Business Forum"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-26
+  coverage: partial
+```
+- **Note:** Chamber women's network. Upcoming event "The Power of Letting Go", Tuesday, January 26 (year not shown), and Women of Excellence Awards Luncheon, Thursday, May 13 (year not shown), are not counted because the year is not shown. Program prices not shown. The linked event page on members.capitalregionchamber.com returned 403.
+
+### Colonie Chamber — Women in Business Committee (WIBC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://www.coloniechamber.org/meet-your-chamber and https://www.coloniechamber.org/women-in-business-committee (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+  asks_for: "Women in Business Committee Application form"
+events_12m:
+  count: 0
+  as_of: 2026-12-26
+  coverage: not-visible
+```
+- **Note:** Chamber women's committee. No prices or dated events shown.
+
+### WINC (Women Entrepreneurs Community, Buffalo)
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://wincbuffalo.com/membership (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "WINC Membership"
+    kind: dues-tier
+    amount: 1499
+    period: year
+    includes: "'$1,499/year'; currency not stated; WEI Speak, WorkRoom, Monthly Business Realignment, private Slack community, weekly Integration"
+    basis: claimed
+  - name: "WINC Membership+"
+    kind: dues-tier
+    amount: 2888
+    period: year
+    includes: "'$2,888/year'; currency not stated; adds quarterly Membership+ gatherings, private Pulse channel, Personal New Year experience"
+    basis: claimed
+access:
+  join_route: not-stated
+  asks_for: "starts with a conversation: 'Ready? Let's Talk'"
+offer_schedules:
+  - offer: "Quarterly Brunch"
+    schedule: {frequency: quarterly}
+  - offer: "Monthly Business Realignment"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-26
+  coverage: not-visible
+```
+- **Note:** "WINC is an annual membership." Homepage lists Quarterly Brunch. No dated events shown.
+
+### NAWBO Buffalo Niagara
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://nawbowny.org/ and https://nawbowny.org/events/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Networking: Coffee & Conversation"
+    schedule: {frequency: monthly}
+  - offer: "Dinner Meeting"
+    schedule: {frequency: monthly}
+  - offer: "Advocacy Committee Meeting"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-26
+  coverage: not-visible
+```
+- **Note:** Likely chapter of NAWBO. Listed events run January to June 2027, outside the events window. Coffee & Conversation is "free" and "Open to everyone, no membership required." No membership prices shown.
+
+### The Women's Business Center (Canisius University, Buffalo)
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://thewomensbusinesscenter.com/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Free business counseling (Ignite Session)"
+    kind: program-fee
+    amount: 0
+    includes: "'FREE BUSINESS COUNSELING'"
+    basis: claimed
+access:
+  join_route: application
+  asks_for: "WBC Founder Circle: 'Applications for founding members are open for a limited time.'"
+offer_schedules:
+  - offer: "WBC Networking Meet-ups"
+    schedule: {frequency: monthly}
+  - offer: "Small Business Legal Clinic"
+    schedule: {frequency: monthly}
+  - offer: "Empower Network"
+    schedule: {frequency: cohort-based}
+    program_structure:
+      intake: "nine-month, facilitator-led experience"
+outcomes_claimed:
+  - claim: "ANNUAL IMPACT: 300+ businesses served (community's own claim)"
+    kind: other
+    as_of: 2026-12-26
+    claimed_at: https://thewomensbusinesscenter.com/
+  - claim: "$32M+ gross revenue represented (community's own claim)"
+    kind: business-growth
+    as_of: 2026-12-26
+    claimed_at: https://thewomensbusinesscenter.com/
+  - claim: "$200k+ secured financing (community's own claim)"
+    kind: funding
+    as_of: 2026-12-26
+    claimed_at: https://thewomensbusinesscenter.com/
+  - claim: "170 local jobs sustained (community's own claim)"
+    kind: other
+    as_of: 2026-12-26
+    claimed_at: https://thewomensbusinesscenter.com/
+events_12m:
+  count: 0
+  as_of: 2026-12-26
+  coverage: not-visible
+```
+- **Note:** SBA and New York State designated women's business center. Program fees not shown. No dated events on the homepage.
+
+### Buffalo Club, NANBPWC
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://www.buffalonanbpwc.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-26
+  coverage: not-visible
+```
+- **Note:** Lead only. Calendar page is headed "Calendar of Events 2011-2012". No prices shown.
+
+### NYS Capital District Society of Women Engineers (NYSCD SWE)
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Status:** Own site returned HTTP 403 on https://nyscapitaldistrict.swe.org/; no fields filled. Eventbrite organizer page read for the candidate row only.
+
+### Girls Upstate
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Status:** Fetch returned HTTP 403 on https://girlsupstate.com/; no fields filled.
+
+### Women in Tech WNY (TechBuffalo, Be in Buffalo and 43North)
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://info.techbuffalo.org/witwny and https://www.techbuffalo.org/buffalo-innovation-economy/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Women in Tech WNY conference admission"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "'Free admission is made possible by our sponsors.'"
+    basis: claimed
+offer_schedules:
+  - offer: "Women in Tech WNY conference"
+    schedule: {frequency: annual}
+  - offer: "WIT WNY Meetup"
+    schedule: {frequency: bi-monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-26
+  coverage: not-visible
+```
+- **Note:** Next conference Thursday, March 25, 2027, outside the events window. Meetup frequency from "host a networking meetup every other month". Scope question: conference series or community.
+
+### The Go Getta Mix & Mingle (Go Get Her Sessh)
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Status:** Lead only; no official URL of its own. Eventbrite event page read for the candidate row only.
+
+### ROC Women's Business Center (RWBC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://www.rocwbc.com/ and https://www.rocwbc.com/events (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-26
+  coverage: partial
+```
+- **Note:** Events page lists past highlights without dates (including "2026 International Women's Day"), so none counted. No prices shown.
+
+### Rochester Women's Network (RWN)
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://rwn.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Networker"
+    kind: dues-tier
+    amount: 150
+    period: year
+    includes: "'$150 Annually'; currency not stated; Monthly No Fee Networking, Special Interest Groups, member directory"
+    basis: claimed
+  - name: "Networker monthly installments"
+    kind: dues-tier
+    amount: 13.95
+    period: month
+    includes: "'Pay $13.95 monthly for one year'; currency not stated; 'cannot be canceled mid-year'"
+    basis: claimed
+  - name: "Supporter"
+    kind: dues-tier
+    amount: 250
+    period: year
+    includes: "'$250 Annually'; currency not stated"
+    basis: claimed
+  - name: "Promoter"
+    kind: dues-tier
+    amount: 400
+    period: year
+    includes: "'$400 Annually'; currency not stated; complimentary Networker membership for a friend"
+    basis: claimed
+  - name: "Corporate Partner"
+    kind: dues-tier
+    amount: 600
+    period: year
+    includes: "'$600 Annually'; currency not stated; additional company members $100"
+    basis: claimed
+  - name: "April Meet & Mingle guest ticket"
+    kind: event-ticket
+    amount: 15
+    period: per-event
+    includes: "'Free for RWN members, $15 for guests'; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "Installment membership 'cannot be canceled mid-year.'"
+offer_schedules:
+  - offer: "Monthly No Fee Networking"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 5
+  as_of: 2026-12-26
+  coverage: partial
+  events:
+    - date: 2026-03-18
+      title: "March Explore & More/Meet & Mingle"
+      url: https://rwn.org/events/march-explore-more-meet-mingle-2/
+    - date: 2026-04-14
+      title: "April Meet & Mingle"
+      url: https://rwn.org/events/april-meet-mingle/
+    - date: 2026-04-01
+      title: "Lunch Bunch (SIG)"
+      url: https://rwn.org/events/lunch-bunch/
+    - date: 2026-09-11
+      title: "Inspire and Empower SIG"
+      url: https://rwn.org/events/inspire-empower/
+    - date: 2026-09-18
+      title: "Leadership from Within SIG"
+      url: https://rwn.org/events/leading-from-within/
+```
+- **Note:** SIG pages show repeating events; only the dated occurrence on each page is counted. The events list on Neon is script-rendered and showed no events to plain fetch.
+
+### Women's Council (Greater Rochester Chamber affiliate)
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://rocwomenscouncil.org/upcoming-events/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-26
+  coverage: not-visible
+```
+- **Note:** Lead only; possibly dormant. Upcoming events page lists only "Headshot Happy Hour, Tuesday, September 18, 2018" ($35 members, $50 nonmembers, $15 networking only, as stated for that 2018 event).
+
+### Rochester Genesee Valley Club, NANBPWC
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Status:** Lead only; listed on the NANBPWC Northeast District clubs page (https://ned-nanbpwc.org/clubs-of-the-northeast-district-2/), no page of its own opened.
+
+### Saratoga County Chamber — Women in Business Council
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://www.saratoga.org/womeninbusiness/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Women's Expo 2026 admission"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "'This event is free and open to the public'"
+    basis: claimed
+top_career_stage: executive
+offer_schedules:
+  - offer: "Women in Business Council events"
+    schedule: {frequency: quarterly}
+events_12m:
+  count: 1
+  as_of: 2026-12-26
+  coverage: partial
+  events:
+    - date: 2026-05-27
+      title: "Women's Expo 2026 at Saratoga Winery"
+      url: https://www.saratoga.org/womeninbusiness/
+```
+- **Note:** Stated audience: "Whether you're an entrepreneur, executive, nonprofit leader, or just starting out". Chamber women's network.
+
+### eWomenNetwork — Saratoga Springs Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://www.ewomennetwork.com/chapters/saratoga-springs-601 (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-26
+  coverage: not-visible
+```
+- **Note:** Lead only; "This chapter is currently looking for it's next Managing Director." No prices shown.
+
+### Saratoga Women in Business (SWIB)
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://saratogawomeninbusiness.com/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: executive
+events_12m:
+  count: 0
+  as_of: 2026-12-26
+  coverage: not-visible
+```
+- **Note:** Lead only; possibly dormant. Stated audience: "female business owners, executives, and leaders". Banner shows "NEXT EVENT | WED OCT 2, 2024".
+
+### Schenectady Business & Professional Women's Club (BPW)
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://www.schenectadybpw.org/ and https://www.schenectadybpw.org/upcoming-events (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Holiday Party (December)"
+    kind: event-ticket
+    amount: 45
+    period: per-event
+    includes: "'$45.00 per person'; currency not stated"
+    basis: claimed
+offer_schedules:
+  - offer: "Monthly business meetings"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 3
+  as_of: 2026-12-26
+  coverage: partial
+  events:
+    - date: 2026-10-27
+      title: "Monthly business meeting"
+      url: https://www.schenectadybpw.org/upcoming-events
+    - date: 2026-11-24
+      title: "Monthly business meeting - Frugal Repast"
+      url: https://www.schenectadybpw.org/upcoming-events
+    - date: 2026-12-15
+      title: "Holiday Party (December), $45.00 per person"
+      url: https://www.schenectadybpw.org/upcoming-events
+```
+- **Note:** Board meetings are members-only and not counted. Dues amount not shown.
+
+### WISE Women's Business Center
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://wisecenter.org/the-center/ and https://wisecenter.org/programs/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Business counseling"
+    kind: program-fee
+    amount: 0
+    includes: "'no-cost, personalized business counseling'"
+    basis: claimed
+offer_schedules:
+  - offer: "Building Blocks for Starting Your Business"
+    schedule: {frequency: biweekly}
+  - offer: "Accelerate: Business Plan Intensive"
+    schedule: {frequency: cohort-based}
+    program_structure:
+      intake: "Fall 2026 classes start September 24; application for Spring '27 cohort opens in February 2027"
+  - offer: "Accelerate: Financial Management Series"
+    schedule: {frequency: cohort-based}
+    program_structure:
+      intake: "Spring 2027 cohort starts in March"
+events_12m:
+  count: 0
+  as_of: 2026-12-26
+  coverage: not-visible
+```
+- **Note:** "Building Blocks" is "Offered twice a month", recorded as biweekly. Business Plan Intensive is "A hands-on, 10-session program"; Financial Management is a "five-part online series". No dated events shown; event calendar URL returned 404.
+
+### CNY Women's Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://www.cnywomensnetwork.com/membership and https://www.cnywomensnetwork.com/events (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Annual Membership"
+    kind: dues-tier
+    amount: 549
+    period: year
+    includes: "'$549.00'; currency not stated; members-only events, summit discount, WhatsApp community, directory listing"
+    basis: claimed
+  - name: "Annual Membership renewal"
+    kind: dues-tier
+    amount: 449
+    period: year
+    includes: "'renew for just $449 instead of $549'; currency not stated"
+    basis: claimed
+  - name: "Monthly Membership"
+    kind: dues-tier
+    amount: 49
+    period: month
+    includes: "'$49.00 every month'; currency not stated"
+    basis: claimed
+  - name: "2026 CNY Women's Market admission"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "'Admission: FREE & open to all!'"
+    basis: claimed
+cost_terms:
+  refund: non-refundable
+  refund_note: "'Membership dues for The Collective are non-refundable.'"
+offer_schedules:
+  - offer: "Virtual events"
+    schedule: {frequency: monthly}
+  - offer: "CNY Women's Summit"
+    schedule: {frequency: annual}
+events_12m:
+  count: 1
+  as_of: 2026-12-26
+  coverage: partial
+  events:
+    - date: 2026-03-28
+      title: "2026 CNY Women's Market"
+      url: https://luma.com/cnywomensmarket
+```
+- **Note:** Summit ticket prices not shown on the summit page. 2027 summit (March 5, 2027) is outside the events window.
+
+### Women TIES (Women Together Inspiring Entrepreneurial Success)
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Status:** Fetch failed with a TLS error (certificate expired) on https://www.womenties.com/; no fields filled. Needs a browser.
+
+### MACNY Future Women in STEM (MOST, Syracuse)
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://www.most.org/future-women-in-stem/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Future Women in STEM session"
+    kind: program-fee
+    amount: 0
+    period: per-event
+    includes: "'This free series for girls in 6th-8th grades'"
+    basis: claimed
+top_career_stage: student
+offer_schedules:
+  - offer: "MACNY Future Women in STEM"
+    schedule: {frequency: monthly, session_length: "10:00–11:00am"}
+events_12m:
+  count: 3
+  as_of: 2026-12-26
+  coverage: partial
+  events:
+    - date: 2026-10-10
+      title: "Glow Getter: Engineer Your Own Light-Up Badge"
+      url: https://www.most.org/future-women-in-stem/
+    - date: 2026-11-14
+      title: "Exploring Stormwater Runoff from Roads and Bridges"
+      url: https://www.most.org/future-women-in-stem/
+    - date: 2026-12-12
+      title: "SHE BUILDS: Girls Take on the Trades!"
+      url: https://www.most.org/future-women-in-stem/
+```
+- **Note:** Schedule dates show month and day only; the year is taken from the "2026–27 Program Schedule" heading (October to December fall in 2026). Audience is girls in grades 6–8, recorded as student.
+
+### eWomenNetwork — Buffalo Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://www.ewomennetwork.com/chapters/buffalo-671 (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-26
+  coverage: not-visible
+```
+- **Note:** Lead only; "This chapter is currently looking for it's next Managing Director." No prices shown.
+
+### Girls Inc. of the Greater Capital Region — Eureka!
+- **Section:** United States (US)
+- **Checked:** 2026-12-26
+- **Source:** https://girlsinccapitalregion.org/programs/eureka (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Eureka!"
+    kind: program-fee
+    amount: 0
+    includes: "'A free and unique five-year college readiness program'"
+    basis: claimed
+top_career_stage: student
+access:
+  join_route: application
+  asks_for: "Eureka! Application 2026 form"
+offer_schedules:
+  - offer: "Eureka!"
+    schedule: {frequency: cohort-based}
+    program_structure:
+      intake: "five-year program; 'Girls commit to the program for five years'"
+events_12m:
+  count: 0
+  as_of: 2026-12-26
+  coverage: not-visible
+```
+- **Note:** Likely affiliate of Girls Inc. Audience is girls, recorded as student. No dated events shown.
+
+### Atlantic Highlands Chamber — Women in Business Networking
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.ahchamber.org/women-in-business (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: open
+  asks_for: "non-Chamber members welcome; regular attendees asked to join general Chamber membership"
+offer_schedules:
+  - offer: "Women in Business monthly events"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 1
+  as_of: 2026-12-27
+  coverage: partial
+  events:
+    - date: 2025-12-15
+      title: "End of Year Wrap!! Revel & Reconnect! (2025 final Women in Business group)"
+      url: https://www.ahchamber.org/women-in-business
+```
+- **Note:** Chamber women's network. The meeting calendar did not load. No prices shown.
+
+### PowHER Network (listed in the directory as Bergen County Moms Women in Business Network)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.powhernetwork.com/ and https://www.bergencountymoms.com/network (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** The Bergen County Moms page shows a "Women + Young Girls Empowerment Event" marked sold out, with no date. Scope question: network inside a media group. No prices shown.
+
+### BW NICE (Business Women Networking Involving Charity & Education)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://bwnice.org/ and https://bwnice.org/how-to-join-2-2-2/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Individual Annual Membership, annual payment"
+    kind: dues-tier
+    amount: 200
+    period: year
+    includes: "'Pay Annually – one payment of $200'; currency not stated"
+    basis: claimed
+  - name: "Individual Annual Membership, quarterly payments"
+    kind: dues-tier
+    amount: 55
+    includes: "'four payments of $55 for a total of $220'; billed per quarter; price_period has no quarter value; currency not stated"
+    basis: claimed
+  - name: "Individual Annual Membership, monthly payments"
+    kind: dues-tier
+    amount: 20
+    period: month
+    includes: "'12 payments of $20 for a total of $240'; currency not stated"
+    basis: claimed
+  - name: "Corporate Annual Membership"
+    kind: dues-tier
+    amount: 525
+    period: year
+    includes: "'$525 and includes 3 employees from your organization'; currency not stated"
+    basis: claimed
+  - name: "Non-member guest speaker fee"
+    kind: add-on
+    amount: 250
+    period: per-event
+    includes: "non-members 'May be a guest speaker, but will incur a $250 Speaking Fee, which includes breakfast for two and a vendor table.'"
+    basis: claimed
+access:
+  join_route: open
+  asks_for: "Membership Registration Form; non-members may attend two chapter meetings before joining"
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** Homepage lists Red Shoe charity event dates (for example October 8, 2026 and November 12, 2026) without links to event pages, so they are not listed in events_12m. Corporate Mentor Program offered.
+
+### BW NICE — Somerset County Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://bwnice.org/bwnice-chapter/somerset-county-chapter/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Monthly breakfast meeting, members and first-time guests"
+    kind: event-ticket
+    amount: 20
+    period: per-event
+    includes: "'Cost: $20 | Members and first-time guests'; currency not stated"
+    basis: claimed
+  - name: "Monthly breakfast meeting, second-time guests"
+    kind: event-ticket
+    amount: 40
+    period: per-event
+    includes: "'$40 | Second-time guests'; currency not stated"
+    basis: claimed
+access:
+  join_route: open
+  asks_for: "advance registration via the website; guests may attend two chapter meetings prior to joining"
+offer_schedules:
+  - offer: "Monthly networking breakfast meeting"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** Likely chapter of BW NICE. Page headed "Somerset & Middlesex County Chapters"; meets second Thursday monthly, 9:00–10:30 a.m. No dated meetings with a year shown.
+
+### BW NICE — Essex County Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; thin chapter page with no meetings or dates (page timestamp 2020-11-24); no fields filled.
+
+### BW NICE — Gloucester County Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; thin chapter page with no meetings or dates; no fields filled.
+
+### New Jersey State Women's Chamber of Commerce (NJSWC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://njwomenschamber.org/ and https://njwomenschamber.org/membership/member-benefits/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly meetings throughout the state"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** Membership drive offers "$50 off your 2027 membership"; full price not shown. Events calendar on members.njwomenschamber.org opened in the browser after plain fetch returned HTTP 403; the listing shows month and day only, with no year, so the five upcoming events are named in the row but not listed here, because each dated event needs a date.
+
+### Black Women NJ (BWNJ)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.blackwomennj.com/business-hub and https://www.blackwomennj.com/pricing-plans/membership (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "New Era Sisterhood"
+    kind: dues-tier
+    amount: 0
+    includes: "'A free membership for Black women across New Jersey'"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** Upcoming events lists only "Jamaica 2027 Info Session Expected Month April", with no full date. Chapters page says chapter leader inquiries go on a waiting list.
+
+### eWomenNetwork — Central New Jersey Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.ewomennetwork.com/chapters/central-new-jersey-672 (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** Likely chapter of eWomenNetwork. Chapter page names a Managing Director. Upcoming local events in January and February 2027 are outside the past-12-month window. No chapter prices shown.
+
+### Camden County Regional Chamber — Professional Women's Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://camdencountychamber.com/professional-womens-network/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** Chamber women's network. Stated audience: "women at every level of their careers". No prices or dated events shown.
+
+### Morris County Chamber — Women in Business Program
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.morrischamber.org/women-in-business-program.html and https://www.morrischamber.org/wibmastermind.html (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Women in Business Forum"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "'These meetings are free for Chamber members to attend'"
+    basis: claimed
+  - name: "WIB Mastermind 2027, five sessions"
+    kind: program-fee
+    amount: 175
+    includes: "'Five Powerful Sessions for $175'; currency not stated"
+    basis: claimed
+  - name: "WIB Mastermind 2027, early application"
+    kind: program-fee
+    amount: 150
+    includes: "'Apply by Jan 8 & Save $25: 5 Sessions for $150'; currency not stated"
+    basis: claimed
+top_career_stage: executive
+access:
+  join_route: application
+  asks_for: "WIB Mastermind 2027 application, apply by January 18; 'Morris County Chamber Members'; applications reviewed for category exclusivity"
+  capacity: "'only 14 seats available , one per business category'"
+offer_schedules:
+  - offer: "Women in Business Forum"
+    schedule: {frequency: monthly}
+  - offer: "WIB Mastermind 2027"
+    schedule: {frequency: cohort-based}
+    program_structure:
+      cohort_size: "14"
+      intake: "five virtual sessions, Jan 26 to May 25; apply by January 18"
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** Executive Round Table is for "women at executive levels of leadership". Forum meets third Thursday monthly and is open to female chamber members. top_career_stage reflects the Executive Round Table.
+
+### Hudson County Chamber — Women of Commerce
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.hudsonchamber.org/chamber-networks/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Women of Commerce annual special events (Galentine's Day, Tea Party and Awards Luncheon, golf clinic, Women of Commerce Conference)"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** "every industry, sector, and career stage". No prices or dated events shown.
+
+### Hunterdon County Chamber — Women Business Leaders Forum
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; chamber homepage does not mention the forum; no fields filled.
+
+### Monmouth Regional Chamber — Women in Business Group
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.monmouthregionalchamber.com/women-in-business-group/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly morning meetings (Zoom)"
+    schedule: {frequency: monthly}
+  - offer: "Quarterly in-person luncheons"
+    schedule: {frequency: quarterly}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** Chamber women's network. No prices shown.
+
+### NAWBO South Jersey
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.nawbosouthjersey.org/ and https://www.nawbosouthjersey.org/membership/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Basic Member"
+    kind: dues-tier
+    amount: 359.40
+    period: year
+    includes: "'$359.40 per year'; currency not stated"
+    basis: claimed
+  - name: "Premier Member"
+    kind: dues-tier
+    amount: 479.40
+    period: year
+    includes: "'$479.40 per year'; currency not stated"
+    basis: claimed
+  - name: "Corporate Supporting"
+    kind: dues-tier
+    amount: 795.00
+    period: year
+    includes: "'$795.00 per year'; currency not stated"
+    basis: claimed
+  - name: "Individual Supporting"
+    kind: dues-tier
+    amount: 500.00
+    period: year
+    includes: "'$500.00 per year'; currency not stated"
+    basis: claimed
+  - name: "NextGen"
+    kind: dues-tier
+    amount: 120.00
+    period: year
+    includes: "'$120.00 per year'; students on an entrepreneurship track and women in the first 1-3 years of business startup"
+    basis: claimed
+  - name: "Application and setup fee"
+    kind: initiation-fee
+    amount: 100
+    period: one-time
+    includes: "'Plus one-time application & setup fee of $100'"
+    basis: claimed
+offer_schedules:
+  - offer: "Monthly events"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** Likely chapter of NAWBO. 2027 Beyond the Glass Ceiling Awards Gala, Wednesday, March 3, 2027, is upcoming and outside the past-12-month count. NextGen tier is for students and early-stage founders.
+
+### Burlington County Regional Chamber — Women's Business Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; directory link returned HTTP 404; no fields filled.
+
+### Middlesex County Regional Chamber — Women in Business Committee
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; possibly dormant; directory link is a past summit page (October 20, 2022); no fields filled.
+
+### Executive Women of New Jersey (EWNJ)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.ewnj.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: executive
+access:
+  join_route: not-stated
+  asks_for: "'While most of our events are exclusive to members, we host events that are open to nonmembers.'"
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** Stated audience: "increasing the presence of women in boardrooms and top leadership of New Jersey companies". News items mention 2026 scholarships and the 2026 gala without dates. No prices shown.
+
+### IWIRC New Jersey Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://iwirc.com/networks/new-jersey/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Annual recruiting event and Annual Members and Sponsors Only Holiday Party"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** Likely network of IWIRC. Scope question: insolvency and restructuring. No prices shown.
+
+### NJ ACE Women's Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; site returned HTTP 404 "Site Not Configured"; no fields filled.
+
+### Commerce and Industry Association of New Jersey — Women in Commerce Forum
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.cianj.org/women-in-commerce-forum/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** Business association women's forum. No prices or dated events shown.
+
+### Princeton Mercer Regional Chamber — Women in Business Alliance
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; plain fetch returned HTTP 403; opened in the browser 2026-12-27 morning, a committee roster page with no program details, dates or prices; no fields filled.
+
+### Somerset County Business Partnership — Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.scbp.org/programs/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** No prices, schedule or dated events shown.
+
+### South Jersey Women in Business (SJWIB)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.sjwib.org/ (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: not-stated
+  asks_for: "'Visitors are welcome with pre-registration.'; 'each core profession can be represented by only one member'"
+offer_schedules:
+  - offer: "Member meetings, 2nd and 4th Tuesday of the month"
+    schedule: {frequency: biweekly}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** Membership "ranging from CEO's to entrepreneurs to managers". No dues shown.
+
+### Gateway Chamber — Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://gatewaychamber.com/women-in-business/ (official-site, verified_by: assistant)
+```yaml
+outcomes_claimed:
+  - kind: other
+    claim: "'500+ Women Engaged', '20+ Programs & Events Hosted', '100+ Businesses Represented'"
+    basis: claimed
+events_12m:
+  count: 1
+  as_of: 2026-12-27
+  coverage: partial
+  events:
+    - date: 2026-06-24
+      title: "Live, Learn & Lead"
+      url: https://gatewaychamber.com/women-in-business/
+```
+- **Note:** Chamber women's network. Audience includes "professionals, entrepreneurs, executives, and emerging leaders". No prices shown.
+
+### Eastern Monmouth Area Chamber — Women in Business Committee
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://business.emacc.org/groups/grouproster/women-in-business-committee-43 (official-site, verified_by: assistant; opened in the browser after plain fetch returned HTTP 403)
+```yaml
+offer_schedules:
+  - offer: "Meetings"
+    schedule: {frequency: monthly}
+  - offer: "Events"
+    schedule: {frequency: quarterly}
+```
+- **Note:** "Meetings are held monthly. Events are held quarterly." No prices or dated events shown.
+
+### Union County Women Mean Business (UCWMB)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://ucnj.org/department-of-economic-development/office-on-women/union-county-women-mean-business/2026-2/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Union County Women Mean Business Summit"
+    schedule: {frequency: annual}
+events_12m:
+  count: 1
+  as_of: 2026-12-27
+  coverage: partial
+  events:
+    - date: 2026-05-27
+      title: "2026 Union County Women Mean Business Summit"
+      url: https://ucnj.org/department-of-economic-development/office-on-women/union-county-women-mean-business/2026-2/
+```
+- **Note:** County government program. Supports "women at every stage of their professional journey". No ticket price shown.
+
+### Jersey Shore Chamber — Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; thin page with no events or dates; no fields filled.
+
+### Women Entrepreneurship Week
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Fetch failed with a TLS error (send failure, broken pipe) on https://womenentrepreneurshipweek.com/; no fields filled. Needs a browser.
+
+### Girl Boss Networking Of New Jersey
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; Meetup group, not opened; no fields filled.
+
+### All-Jersey Womens Business Group
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; Meetup group, not opened; no fields filled.
+
+### She Networks NJ
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; Meetup group, not opened; no fields filled.
+
+### SheEO Marketing
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; Meetup group, not opened; no fields filled.
+
+### New Jersey Make Mine a Million $ Business Meetup
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; Meetup group, not opened; no fields filled.
+
+### Women in Business Networking and Wellness
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; Meetup group, not opened; no fields filled.
+
+### SheTek
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://shetek.net/ and https://shetek.net/events/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "The Outlet 36 webinar"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "'Free Webinar'"
+    basis: claimed
+offer_schedules:
+  - offer: "The Outlet webinar series"
+    schedule: {frequency: irregular}
+  - offer: "SheTek Tech Mentorship Program"
+    schedule: {frequency: cohort-based}
+events_12m:
+  count: 8
+  as_of: 2026-12-27
+  coverage: partial
+  events:
+    - date: 2025-12-11
+      title: "Outlet 31 – Beyond Automation Building the Future of Human–AI"
+      url: https://shetek.net/events/
+    - date: 2026-02-26
+      title: "Outlet 32 - How to Turn AI Learning into Resume-Ready Experience"
+      url: https://shetek.net/events/
+    - date: 2026-03-26
+      title: "The AI Advantage: in-person networking night, Princeton"
+      url: https://shetek.net/events/
+    - date: 2026-03-27
+      title: "The AI Advantage: virtual conference"
+      url: https://shetek.net/events/
+    - date: 2026-06-25
+      title: "The Outlet 33: The AI Legal Landscape"
+      url: https://shetek.net/events/
+    - date: 2026-07-30
+      title: "SheTek Summer Connect - In Person Networking Event"
+      url: https://shetek.net/events/
+    - date: 2026-10-14
+      title: "The Outlet 34: The AI Era – a Call for a New Social Framework"
+      url: https://shetek.net/events/
+    - date: 2026-12-02
+      title: "The Outlet 35: From Invisible to Influential: AI Empowered"
+      url: https://shetek.net/events/
+```
+- **Note:** Upcoming The Outlet 36, Jan 14, 2027, free webinar. Membership cost not shown.
+
+### Jersey Shore Women in Tech (JSWT)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; possibly dormant; site shows 2018–2019 campaigns and a 2022 copyright; no fields filled.
+
+### Work Like a Girl (Work Like a Girl NJ)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; own site not opened because robots.txt returned HTTP 403. Luma event page read for the candidate row only.
+
+### BizBestie Walk
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.bizbestiewalk.com/about and https://www.bizbestiewalk.com/membership (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Directory Member"
+    kind: dues-tier
+    amount: 192
+    period: year
+    includes: "'Billed annually at $192/year'; currency not stated"
+    basis: claimed
+  - name: "Community Member"
+    kind: dues-tier
+    amount: 396
+    period: year
+    includes: "'Billed annually at $396/year'; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: non-refundable
+  refund_note: "'Membership fees are non-refundable.'"
+access:
+  join_route: open
+  asks_for: "'Enrollment Reopens in 2027'; 2027 waitlist"
+offer_schedules:
+  - offer: "BizBestie Connects virtual networking (4 per year)"
+    schedule: {frequency: quarterly}
+  - offer: "Member Hangouts, monthly on Third Thursdays"
+    schedule: {frequency: monthly}
+  - offer: "Blind Date w/a BizBestie (6 per year)"
+    schedule: {frequency: irregular}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** "Women entrepreneurs ages 18+ are welcome." Events list did not render.
+
+### Women's Center for Entrepreneurship (WCEC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.wcecnj.org/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** "free, to low-cost training and counseling"; amounts not shown. SBA-funded women's business centre.
+
+### Life Science Women's Network — NJ Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://lifesciwomen.org/ and https://luma.com/7bu2m49a (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 1
+  as_of: 2026-12-27
+  coverage: partial
+  events:
+    - date: 2026-12-03
+      title: "Life Science Women's Network New Jersey Chapter Hosted by Princeton Innovation Center BioLabs"
+      url: https://luma.com/7bu2m49a
+```
+- **Note:** Likely chapter of LSWN. The inaugural event on Luma (https://luma.com/tegueg4j) shows no date. No dues shown.
+
+### The Jersey Girls Networking and Social Club
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; no official URL of its own. Eventbrite event and organizer pages read for the candidate row only.
+
+### JerseySTEM
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://jerseystem.org/ and https://jerseystem.org/programs/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "JerseySTEM programs"
+    kind: program-fee
+    amount: 0
+    includes: "'at no cost to their families'; 'free, 10-session after-school programs'"
+    basis: claimed
+top_career_stage: student
+offer_schedules:
+  - offer: "10-session after-school programs"
+    schedule: {frequency: cohort-based}
+    program_structure:
+      intake: "10-session / 10-week programs for middle school girls"
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** Audience is middle school girls, recorded as student. "100% volunteer-powered".
+
+### Girls Inc. of Greater Philadelphia & Southern New Jersey
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://girlsincpa-nj.org/what-we-do/our-programs/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** Likely affiliate of Girls Inc. No prices or dated events shown.
+
+### Girls in Robotics (GiR)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://girlsinrobotics.org/ (official-site, verified_by: assistant)
+```yaml
+top_career_stage: student
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** Workshop dates shown (October 2025, Feb 2025) have no day, so not listed. No prices shown.
+
+### Bridgeport Regional Business Council — Women's Leadership Network (WLN)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.brbc.org/womens-leadership-network (official-site, verified_by: assistant)
+```yaml
+top_career_stage: executive
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** "WLN is open to women at every career stage. Early career professionals, established managers, executives, and business owners". No prices shown.
+
+### PowHERful Connections Women's Networking Series (Central Connecticut Chambers of Commerce)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://business.centralctchambers.org/event-calendar/Details/powherful-connections-women-s-networking-series-1226722?sourceTypeId=Website (official-site, verified_by: assistant; opened in the browser after plain fetch returned HTTP 403)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** "The Central CT Chambers of Commerce's women's-only networking group." The dated event on the page, Tuesday, February 11, 2025, is outside the 12-month window. No prices shown.
+
+### Connecticut Society for Women Environmental Professionals (SWEP-CT)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.swep-ct.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "SWEP-CT Quarterly Social"
+    schedule: {frequency: quarterly}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** Likely chapter of SWEP. Upcoming Quarterly Social Wednesday, January 20, 2027, Hartford. "Membership is open to all regardless of gender." Scope question: environmental professionals.
+
+### Connecticut Women's Club
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.connecticutwomensclub.com/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** Scope question: women's social club. No prices or dated events shown.
+
+### CT ACE Women's Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.ctacewomensnetwork.org/ and https://www.ctacewomensnetwork.org/become-a-member (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Individual Membership"
+    kind: dues-tier
+    amount: 50
+    period: year
+    includes: "'$50.00 Every year'; currency not stated"
+    basis: claimed
+  - name: "Graduate Student Discount"
+    kind: dues-tier
+    amount: 30
+    period: year
+    includes: "'Currently Enrolled Graduate Student Discount $30 per year'"
+    basis: claimed
+  - name: "Life-time Membership"
+    kind: dues-tier
+    amount: 250
+    period: one-time
+    includes: "'$250.00 One time'"
+    basis: claimed
+  - name: "Institutional Membership (GOLD Level Sponsorship)"
+    kind: dues-tier
+    amount: 1000
+    period: year
+    includes: "'$1,000.00 Every year'"
+    basis: claimed
+offer_schedules:
+  - offer: "Annual Conference"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** Annual Conference 2027 is March 18, 2027, upcoming. Higher education audience.
+
+### WIB-Connecticut (Women In Bio)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB_Connecticut.aspx (official-site, verified_by: assistant)
+```yaml
+top_career_stage: executive
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** Likely chapter of Women In Bio. EWIB-Connecticut is "an inclusive network of executive women working in Connecticut's bioscience community". Upcoming events listed are WIB-National events. No chapter prices shown.
+
+### Women in Business CT
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Fetch failed with a TLS handshake failure on https://womeninbusinessct.com/; no fields filled. Needs a browser.
+
+### Women in Manufacturing (WiM) — Connecticut Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.womeninmanufacturing.org/connecticut/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** Likely chapter of Women in Manufacturing. Scope question: manufacturing. No prices shown.
+
+### Greater Danbury Chamber — Women's Business Council (WBC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://danburychamber.com/councils/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** Chamber women's network. No prices or dated events shown.
+
+### Women's Business League — Fairfield County Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; chapter link returned HTTP 404; no fields filled.
+
+### Women's Networking Group (WNG)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://wngct.com/membership and https://wngct.com/events (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Inner Circle Membership"
+    kind: dues-tier
+    amount: 1500
+    period: year
+    includes: "'1500 Yearly', 'No Setup Fee', 'Valid for 12 months', 'Automatic Renewal'; currency not stated"
+    basis: claimed
+  - name: "Inner Circle Membership, quarterly pay plan"
+    kind: dues-tier
+    amount: 375
+    includes: "'375 Quarterly', '$15 Setup Fee'; billed per quarter; price_period has no quarter value; currency not stated"
+    basis: claimed
+  - name: "Quarterly pay plan setup fee"
+    kind: initiation-fee
+    amount: 15
+    period: one-time
+    includes: "'$15 Setup Fee'"
+    basis: claimed
+offer_schedules:
+  - offer: "Signature Monthly Networking Meetings"
+    schedule: {frequency: monthly}
+  - offer: "Monthly Social Events"
+    schedule: {frequency: monthly}
+  - offer: "Coffee & Connections"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** Upcoming events are listed without a year, so none counted. "10 meetings annually".
+
+### WAVES | Women's Networking (CT River Valley Chamber)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; menu link goes to a Flickr album; no fields filled.
+
+### Woman Owned Greenwich
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; domain redirected to an unrelated casino site (HTTP 503); no fields filled.
+
+### Southeastern Connecticut Women's Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; domain appears parked; robots.txt returned 403; no fields filled.
+
+### Hamden Regional Chamber — Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://hamdenregionalchamber.com/connect/networking-groups/women-in-business/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Lunch and Learn donation"
+    kind: event-ticket
+    amount: 10
+    period: per-event
+    includes: "'Lunch and Learn Donation: $10'; currency not stated"
+    basis: claimed
+offer_schedules:
+  - offer: "WIB lunch and learn gatherings, 4th Thursday of each month"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** Donations fund scholarships for two Hamden High School female seniors.
+
+### Connecticut Bar Association — Women in the Law Section
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.ctbar.org/members/sections-and-committees/sections/women-in-the-law (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Pathways to Leadership for Women Lawyers"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** Scope question: law section. A news item dates the 2026 Pathways event March 5, without an event page link. No dues shown.
+
+### Greater Manchester Chamber — Chamber Women's Network Series
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.manchesterchamber.com/chamber-womens-network-series/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Annual Women's Network Series"
+    schedule: {frequency: annual}
+    program_structure:
+      intake: "'a dynamic six-month program building up to GMCC's Women's Conference in December'"
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** "Stay tuned on 2026's Women's Network Series!" No prices shown.
+
+### Middlesex County Chamber — Women's Leadership Collaborative
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.middlesexchamber.com/womens-leadership-collaborative/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** Past events named without dates. Mentor program "Coming Soon". No prices shown.
+
+### Network of Executive Women (NEW)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://networkofexecutivewomen.org/ and https://networkofexecutivewomen.org/prospective-members (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Annual individual membership"
+    kind: dues-tier
+    amount: 75
+    period: year
+    includes: "'Annual individual membership dues are $75 per person'; currency not stated"
+    basis: claimed
+  - name: "Admin fee for members not volunteering"
+    kind: add-on
+    amount: 50
+    period: year
+    includes: "'Members who don't hold a board position or participate as volunteers will be subject to a $50 admin fee.'"
+    basis: claimed
+cost_terms:
+  refund: partial
+  refund_note: "'In the unlikely event that your membership is not approved then the dues will be returned to you.'"
+  expensable: stated
+  expensable_note: "'Payment of membership dues is deductible for most Network members as an ordinary business expense.'"
+top_career_stage: executive
+access:
+  join_route: application
+  selectivity: selective
+  asks_for: "membership application reviewed by the Membership Committee; limited to women in management, professionals or entrepreneurs involved in decision and policy making"
+offer_schedules:
+  - offer: "Monthly luncheons"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** Upcoming Monthly Luncheon Jan 5, 2027. Members not attending 4+ events a year may be declined renewal. Affiliate of the Milford Regional Chamber of Commerce.
+
+### Women's AM Network (Greater New Britain Chamber / YMCA of New Britain)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; directory link returned HTTP 404; no fields filled.
+
+### Greater New Haven Chamber — Women in Networking
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://gnhcc.com/councils-committees (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Women in Networking meetings"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** Chamber women's network. No prices shown.
+
+### The New Haven Club of NANBPWC
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.thenewhavenclub.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Safe Space Sundays, every 4th Sunday on Zoom"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 2
+  as_of: 2026-12-27
+  coverage: partial
+  events:
+    - date: 2026-04-18
+      title: "Membership Informational"
+      url: https://www.thenewhavenclub.org/
+    - date: 2026-04-21
+      title: "Thrive360 (April 21-25, 2026)"
+      url: https://www.thenewhavenclub.org/
+```
+- **Note:** Likely chapter of NANBPWC. No dues shown.
+
+### Greater Valley Chamber — Women In Networking Council (WIN)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://greatervalleychamber.com/industry-peer-councils/ (official-site, verified_by: assistant)
+```yaml
+outcomes_claimed:
+  - kind: funding
+    claim: "'distributed over $90,000 in grants to date, directly supporting the growth of women-owned businesses in our community'"
+    basis: claimed
+offer_schedules:
+  - offer: "WIN Council meetings, 2nd Tuesday of each month"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** No prices shown.
+
+### Greater Southington Chamber — Women's Leadership Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.southingtonchamber.com/womens-leadership-network-arguing-without-conflict/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Woman to Woman Facilitated Discussion Series"
+    schedule: {frequency: bi-monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** Post dated May 24th, 2024. "meet bi-monthly" recorded as bi-monthly; wording could mean twice a month (U).
+
+### Women of Stamford
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; HTTP 404 Wix domain error on https://www.womenofstamford.com/; no fields filled. Needs a browser.
+
+### Women's Business Development Council (WBDC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://ctwbdc.org/ and https://ctwbdc.org/about/sba-womens-business-center/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** Hosts four SBA Women's Business Centers. "no-cost business advising session". Upcoming Happy Hour Meet Up (Stamford), 1/26/2027.
+
+### CT Women's Business Networking
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; Meetup group, not opened; no fields filled.
+
+### Connecticut Women's Council (CWC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://cwcouncil.org/ and https://cwcouncil.org/how-to-join/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Annual dues"
+    kind: dues-tier
+    amount: 225
+    period: year
+    includes: "'$225 for annual dues'; currency not stated"
+    basis: claimed
+  - name: "Initiation fee"
+    kind: initiation-fee
+    amount: 50
+    period: one-time
+    includes: "'a one-time $50 initiation fee'"
+    basis: claimed
+top_career_stage: mid-career
+access:
+  join_route: application
+  selectivity: not-stated
+  asks_for: "Member Application and a biography or resume; membership committee follows up; guest visit to a program"
+offer_schedules:
+  - offer: "Monthly lunch gatherings in Downtown Hartford"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: not-visible
+```
+- **Note:** Criteria include "Be on a professional career path with five or more years of experience", recorded as mid-career on the ladder.
+
+### FemCity — West Hartford
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; chapter link returned HTTP 404 and no Connecticut chapter is on the locations page; no fields filled.
+
+### West Hartford Women in Networking (WWIN)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; possibly dormant; only dated item on the homepage is a September 2016 report; no fields filled.
+
+### Windsor Women's Networking (Windsor Chamber)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://app.windsorcc.org/calendar/Details/windsor-women-s-networking-1314305?sourceTypeId=Hub (official-site, verified_by: assistant; opened in the browser after plain fetch returned HTTP 403)
+```yaml
+access:
+  join_route: open
+  asks_for: "not stated; "Open to chamber members and non-members!""
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** The dated event on the page, Wednesday, May 21, 2025, is outside the 12-month window. No prices shown.
+
+### eWomenNetwork — Greater Hartford Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.ewomennetwork.com/chapters/673 (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** Likely chapter of eWomenNetwork. Chapter page names an Executive Managing Director. Upcoming local events in January and February 2027. No chapter prices shown.
+
+### HAYVN Entrepreneurial Women's Collective (EWC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://hayvn.com/ewc_entrepreneur_women/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Monthly meeting, HAYVN member early bird"
+    kind: event-ticket
+    amount: 25
+    period: per-event
+    includes: "'$25 Early Bird (ends one week prior to event)'; currency not stated"
+    basis: claimed
+  - name: "Monthly meeting, HAYVN member"
+    kind: event-ticket
+    amount: 35
+    period: per-event
+    includes: "'$35 (one week leading up to event)'; currency not stated"
+    basis: claimed
+  - name: "Monthly meeting, non-HAYVN member general admission"
+    kind: event-ticket
+    amount: 50
+    period: per-event
+    includes: "'General Admission: $50'; currency not stated"
+    basis: claimed
+offer_schedules:
+  - offer: "Monthly meetings"
+    schedule: {frequency: monthly}
+events_12m:
+  count: 0
+  as_of: 2026-12-27
+  coverage: partial
+```
+- **Note:** Program of HAYVN coworking. Next meeting January 21, 2027.
+
+### Empower Women's Networking (Empower Business Connection)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; own site returned HTTP 404. Chamber event page read for the candidate row only.
+
+### CT Tech Council — Women of Innovation
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Source:** https://www.ct.org/womenofinnovation (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Women of Innovation Awards event"
+    schedule: {frequency: annual}
+events_12m:
+  count: 1
+  as_of: 2026-12-27
+  coverage: partial
+  events:
+    - date: 2026-10-27
+      title: "21st Women of Innovation Awards Event, Branford"
+      url: https://www.ct.org/womenofinnovation
+```
+- **Note:** Scope question: awards program of a tech trade association.
+
+### Women in Tech Stamford (WITS)
+- **Section:** United States (US)
+- **Checked:** 2026-12-27
+- **Status:** Lead only; Meetup group, not opened; no fields filled.
+
 ### WISEST (Women in Scholarship, Engineering, Science & Technology)
 - **Section:** Campus (tertiary)
 - **Checked:** 2026-12-25
@@ -9348,6 +11122,52 @@ events_12m:
   coverage: not-visible
 ```
 - **Note:** The listed URL is the XR Women homepage, which announces the first student chapter at Ringling College. The same page was used for the United States row XR Women. A minimum $50 supporter donation is not a price. No dated chapter events shown.
+
+### NJIT GirlHacks (Women in Computing Society at NJIT)
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-27
+- **Source:** https://www.njitgirlhacks.com/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "GirlHacks hackathon"
+    schedule: {frequency: annual}
+events_12m:
+  count: 1
+  as_of: 2026-12-27
+  coverage: partial
+  events:
+    - date: 2026-10-03
+      title: "GirlHacks 2026 (October 3–4, 2026)"
+      url: https://www.njitgirlhacks.com/
+```
+- **Note:** Student-run hackathon hosted by NJIT WiCS.
+
+### Hudson County Community College — Girls in Technology Symposium
+- **Section:** Campus (tertiary)
+- **Checked:** 2026-12-27
+- **Source:** https://www.hccc.edu/programs-courses/continuing-education/programs/events/girls-intechnology.html (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Symposium attendance for schools"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "'High Schools and Middle Schools are invited to attend at NO COST.'"
+    basis: claimed
+top_career_stage: student
+offer_schedules:
+  - offer: "Girls in Technology Symposium"
+    schedule: {frequency: annual}
+events_12m:
+  count: 1
+  as_of: 2026-12-27
+  coverage: partial
+  events:
+    - date: 2026-03-26
+      title: "13th Annual Girls in Technology Symposium 2026"
+      url: https://www.hccc.edu/programs-courses/continuing-education/programs/events/girls-intechnology.html
+```
+- **Note:** College program for middle and high school girls.
 
 ### Canada Learning Code — regional chapters in Alberta, Ontario and BC
 - **Section:** Closed or dormant, noted but not filed as records

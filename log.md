@@ -486,3 +486,15 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - This batch: skipped for robots.txt disallow: 1 (`Carolina Women in Business (UNC Kenan-Flagler)`). Failed to load: 3 (`Canada Learning Code — regional chapters in Alberta, Ontario and BC`, `#movethedial, Toronto`, `Women Powering Technology (Ottawa, Waterloo)`). No terms skips. No rows without an official URL.
 - Quarterly prices: none in this batch. The quarter price period is still unanswered, so quarterly prices stay without a period and the note says they are billed per quarter.
 - **Stopped at:** **Closed or dormant**, last row: `Moxxie Network (Long Island)`. **Resume at:** none. The candidate backfill is complete: 711 of 711.
+
+## [2026-12-26] learn | Morning digest, upstate New York names in the Albany directory (left uncommitted on 2026-12-26; committed 2026-12-27)
+- `learnings/digests/2026-12-26-morning.md`: digest written on 2026-12-26. Upstate New York names in the albanywomenleaders.org directory checked with event and girls' STEM searches. 31 searches, about 90 page opens.
+- `registry/candidates.md`: 26 new US rows (16 candidates, 10 leads); 2 Out of scope rows (NAWIC chapters; Women's Council of Realtors chapters); one Terms flags row; a dated directory note under the US section header.
+- `registry/candidate-details.md`: cost and value details for the 26 new rows.
+- The run stopped before its method entry, diary entry, digest index row, log entry and commit. Those were filed on 2026-12-27 from the run's drafted notes: `learnings/method-learnings.md`, `learnings/what-shes-learning.md`, `learnings/digests/digests.md`.
+
+## [2026-12-27] learn | Morning digest, New Jersey and Connecticut names in the New York directory
+- `learnings/digests/2026-12-27-morning.md`: new digest. New Jersey and Connecticut names in nywomenleaders.org checked with event and girls' STEM searches. 30 searches; about 206 page opens including robots.txt; eight blocked pages tried once in the browser, five loaded.
+- `registry/candidates.md`: 81 new US rows (52 candidates, 29 leads); 2 Campus rows (NJIT GirlHacks, Hudson County Community College Girls in Technology Symposium); 6 Out of scope rows; one Terms flags row; a dated directory note under the US section header.
+- `registry/candidate-details.md`: cost and value details for the 83 new rows. Two quarterly prices recorded without a period, because price_period has no quarter value.
+- `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`: new entries for 2026-12-27, and the missing 2026-12-26 entries. No records created, no listed records edited, nothing in `schema/` changed, no tags or vocabulary added. No Sankey or Figma work.

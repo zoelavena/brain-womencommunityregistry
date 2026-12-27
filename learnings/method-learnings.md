@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-24
+updated: 2026-12-27
 ---
 
 # Method learnings
@@ -8,6 +8,72 @@ updated: 2026-12-24
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-27, morning: New Jersey and Connecticut names in the New York directory
+
+### What worked
+- The New York directory (nywomenleaders.org) listed New Jersey and Connecticut names with URLs, so most directory names could be first-touched without a search. The rough "known?" flag on the extract matched hosts loosely and was not relied on; duplicates were checked by name against candidates.md including the Dec 26 additions. → [[2026-12-27-morning]]
+- Chamber programs listed as several directory rows (Morris County Chamber Women in Business Program and its Executive Round Table, Mastermind, Speaker Series and Women in Golf; Black Women NJ hub and three regional chapters) were folded into one row when they share a program page. → [[2026-12-27-morning]]
+- Event searches added communities the directory does not list: SheTek, BizBestie Walk, WCEC, Life Science Women's Network NJ Chapter, JerseySTEM, Girls in Robotics, Girls Inc. of Greater Philadelphia & Southern New Jersey, HAYVN Entrepreneurial Women's Collective, CT Tech Council Women of Innovation, and two campus programs. → [[2026-12-27-morning]]
+- Eventbrite pages can hide the description in visible text; the JSON-LD on the page gave the event date, organizer and place. → [[2026-12-27-morning]]
+
+### What didn't
+- Several directory links are dead or moved: 404 on the Burlington County Regional Chamber committees page, Women's Business League Fairfield County chapter, FemCity West Hartford, Women's AM Network and Women of Stamford; NJ ACE Women's Network returns "Site Not Configured"; womanownedgreenwich.org redirects to a casino site; sectwomensnetwork.org looks parked. These stay leads. → [[2026-12-27-morning]]
+- Chamber event pages on GrowthZone-style hosts (njconferenceforwomen.growthzoneapp.com, business.emacc.org, business.centralctchambers.org, app.windsorcc.org) and members.njwomenschamber.org returned 403 to plain fetch. → [[2026-12-27-morning]]
+- Women-in-tech event searches often returned event series, SBDC events, venues or Meetup pages rather than a women's community site. → [[2026-12-27-morning]]
+
+### Known communities resurfacing
+- eWomenNetwork, NANBPWC, NAWBO, Women In Bio, Girls Inc., ACE Women's Network, SBA women's business centres, FemCity and Women's Business League came back as new New Jersey or Connecticut chapters or centres. → [[2026-12-27-morning]]
+
+### Blocked sources
+- 403: Princeton Mercer Women in Business Alliance page, Eastern Monmouth Women in Business Committee, PowHERful Connections, Windsor Women's Networking, members.njwomenschamber.org/events. robots.txt 403: worklikeagirl.com (not opened), sectwomensnetwork.org. TLS failure: womenentrepreneurshipweek.com, womeninbusinessct.com. 404 Wix domain error: womenofstamford.com. Each was tried once in the browser: the Princeton Mercer roster, Eastern Monmouth committee, PowHERful Connections, Windsor Women's Networking and the NJ State Women's Chamber events calendar loaded; Women Entrepreneurship Week, Women in Business CT and Women of Stamford still failed. Meetup and LinkedIn were not opened. → [[2026-12-27-morning]]
+
+### Recurring scope questions
+- A network inside a media group (PowHER Network) and a women's social club (Connecticut Women's Club) came up again. New this run: insolvency and restructuring (IWIRC), environmental professionals (SWEP-CT), manufacturing (WiM Connecticut), a bar association law section, a tech council awards program (Women of Innovation), a coworking women's program (HAYVN), and chamber annual women's conferences. Finance chapters were logged out of scope following 2026-12-22/23, while 2026-12-11 held finance and law. → [[2026-12-27-morning]]
+
+### Changed for next time
+- Check directory "known?" flags by name, not host.
+- Next, unless Zoe decides otherwise: the GitHub-sweep leads whose pages failed, now that a browser pass is available.
+
+### Timing and effort
+- Box clock. Run started 7:54am; research began 7:57am. Finding the repo and reading conventions, decisions, candidates and the uncommitted 2026-12-26 digest and notes: 7:54am to about 7:57am.
+- Directory names, event searches, tracing and first touch: about 7:57am to 8:09am. 30 web searches; about 206 page opens (121 page requests and 85 robots.txt requests), plus the directory and its robots.txt, and eight browser page tries.
+- Browser retry of eight blocked pages, review, filing of this run and the unfinished 2026-12-26 run, and hand check: from about 8:09am. No Sankey, no Figma.
+
+## 2026-12-26, morning: upstate New York names in the Albany directory
+
+### What worked
+- The Albany Women Leaders Association directory (albanywomenleaders.org, "86 women's business networking groups in New York") listed the upstate names with their own URLs in its structured data, so tracing a directory name to its site took no extra search. Most new upstate candidates came from it. → [[2026-12-26-morning]]
+- Event searches added communities the directory does not list: The Women's Business Center in Buffalo, the Saratoga County Chamber Women in Business Council, Women in Tech WNY, and girls' programs (MACNY Future Women in STEM at the MOST, Girls Inc. of the Greater Capital Region). → [[2026-12-26-morning]]
+- Chamber women's council pages sometimes link a FAQ: the Capital Region Chamber WBC FAQ PDF stated that joining is free while programs cost, which the council page itself did not say. → [[2026-12-26-morning]]
+- A community's event sitemap (rwn.org) listed dated event pages when its event list was script-rendered. → [[2026-12-26-morning]]
+
+### What didn't
+- Women-in-tech searches for Albany, Rochester and Syracuse returned university events, conferences and Meetup or LinkedIn pages more often than community sites. → [[2026-12-26-morning]]
+- Several upstate sites are stale: the Rochester Women's Council events page stops at 2018, Saratoga Women in Business shows October 2024, and the Buffalo Club NANBPWC site shows 2011–2012. They stay leads. → [[2026-12-26-morning]]
+- eWomenNetwork chapter pages for Buffalo and Saratoga Springs say the chapter is looking for a managing director, as earlier New York chapters did, so they stay leads. → [[2026-12-26-morning]]
+- codesyracuse.org, named in search for a Women In Coding group, redirected to an unrelated site. → [[2026-12-26-morning]]
+
+### Known communities resurfacing
+- WomenHack and Girls Who Code came up again in search. eWomenNetwork, NANBPWC, NAWBO, Girls Inc., SWE, BPW and SBA women's business centres came back as new upstate chapters or local centres. → [[2026-12-26-morning]]
+
+### Blocked sources
+- 403: nyscapitaldistrict.swe.org (home and events), girlsupstate.com, members.capitalregionchamber.com event page. TLS error (certificate expired): www.womenties.com. No browser pass this run, and no workaround used. Meetup and LinkedIn were not opened. → [[2026-12-26-morning]]
+
+### Recurring scope questions
+- Media-born networks that call themselves communities came up again (Women @ Work, backed by Hearst), and a women's social community (Girls Upstate), like Societelle. New this run: a conference series with bi-monthly meetups run by tech organizations (Women in Tech WNY), and a women's network whose Luma page calls it a public relations company (CNY Women's Network). → [[2026-12-26-morning]]
+
+### Changed for next time
+- For Women Leaders Association directories, read the embedded frame's structured data for names and URLs.
+- Next, unless Zoe decides otherwise: the New Jersey and Connecticut names in the New York directory, or the GitHub-sweep leads whose pages failed if a browser pass is available.
+
+### Timing and effort
+- Box clock. Run started about 7:57am; work began 7:58am. Clone and reading conventions, decisions, candidates, the latest digests and method log: 7:58am to about 7:58am.
+- Directory, event searches, tracing and first touch: about 7:58am to 8:02am. 31 web searches; about 90 page opens, counting robots.txt requests for about 40 domains, failures, repeats and sitemaps.
+- Filing, write-up and hand check: from about 8:02am. No Sankey, no Figma.
+
+### Left uncommitted
+- The 2026-12-26 run wrote its digest and candidate rows but stopped before its method entry, diary entry, digest index row, log entry and commit. The drafted method and diary entries were kept in the run's notes folder and are filed with the 2026-12-27 run.
 
 ## 2026-12-24, Tech Week calendar leads
 
