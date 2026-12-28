@@ -546,3 +546,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-27] backfill | Social accounts backfill: filed community records
 - registry/communities/: 11 records checked. Added socials to Chic Geek (5) and WinSETT Centre (3), and added 8 missing social accounts to WiSCA, keeping its existing links. The Thread, WAKE Collective and Toast had no missing standard social links. Coralus published no social account links on the pages opened. Women Who Code returned HTTP 403. Monday Girl, Lean In and Lean In Toronto were skipped for terms and not opened.
 - decisions.md and CLAUDE.md: recorded Zoe's approval of the one-time socials backfill and of capturing socials on future first touches.
+
+## [2026-12-27] backfill | Social accounts backfill: Canada (Alberta, Ontario, British Columbia, National)
+- registry/candidate-details.md: 97 candidate entries checked. Added socials to 45 (135 links). Reachable with no social account links found: 7; reachable with links but none confirmed as the community's own: 11. Skipped for terms: 7; robots.txt: 0; unreachable or unusable: 13; no official URL: 14.
