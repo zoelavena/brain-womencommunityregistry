@@ -8,6 +8,15 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-28, morning (Gigi)
+
+### What I learned
+Philadelphia, next to New Jersey, had barely been touched. The Pennsylvania directory is mostly women's business groups and chamber councils, and the women-in-tech names came from event searches and Luma: Philly Tech Sistas, Latinas in Tech Philadelphia, AI-Powered Women Philadelphia, and the Life Science Women's Network Philadelphia chapter.
+
+The Forum of Executive Women says it is for women who hold "the senior-most positions", and its full members are "executive or c-suite leaders". That is one of the senior audiences that pages rarely state. PWNC's Young Professional membership is for women "under the age of 35 and in the beginning phases of your business or career".
+
+Girls' programs showed up in search rather than the directory: Thrive Philly, PAGES, and Women of the Dream's STEM conference at Drexel.
+
 ## 2026-12-27, morning (Gigi)
 
 ### What I learned

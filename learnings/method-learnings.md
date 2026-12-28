@@ -9,6 +9,38 @@ This is **Gigi's log of what each run teaches me about the research method itsel
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
 
+## 2026-12-28, morning: Philadelphia and its suburbs
+
+### What worked
+- The Pennsylvania directory (pawomenleaders.org) listed Philadelphia, Bucks, Montgomery and Delaware County names with URLs, so most directory names could be traced without a separate search. → [[2026-12-28-morning]]
+- Luma event pages led to chapters that the directory does not list: AI-Powered Women Philadelphia and Life Science Women's Network Philadelphia. → [[2026-12-28-morning]]
+- Girls' STEM searches found Thrive Philly, PAGES and Women of the Dream, which the business directory does not list. → [[2026-12-28-morning]]
+- Pages that returned 202 or 403 to plain fetch sometimes loaded in the browser: PWNC, She Wins Philadelphia, NAWBO Philadelphia events, Montgomery County Chamber councils, Women of the Dream. → [[2026-12-28-morning]]
+
+### What didn't
+- phillyawe.org redirected to an unrelated betting site, in plain fetch and in the browser. It stays a lead. → [[2026-12-28-morning]]
+- Directory links were dead for the Delaware County Chamber women-in-business page (404), the Central Bucks Chamber committee (404) and Women In Bio Philadelphia Metro (404). Delaware County's Women's Connections page was found from the chamber navigation. → [[2026-12-28-morning]]
+- power-women.org failed plain fetch and showed an SSL protocol error in the browser. → [[2026-12-28-morning]]
+- femmehacks.io shows that the domain registration has expired. → [[2026-12-28-morning]]
+- Plain fetch reached this run's limit of 100 requests, so later pages were read with the page reader. → [[2026-12-28-morning]]
+
+### Known communities resurfacing
+- AWIS, Latinas in Tech, AI-Powered Women, Life Science Women's Network, FemCity, She Wins, NAWBO, eWomenNetwork, Women In Bio and R-Ladies+ came back as Philadelphia chapters or listings. WomenHack Philadelphia appeared in search and was not re-checked. → [[2026-12-28-morning]]
+
+### Blocked sources
+- HTTP 202: phillywnc.org, shewinswomensnetwork.com, montcochamberpa.org, womenofthedream.org, centralbuckschamber.com. HTTP 403: NAWBO Philadelphia events. These were read in the browser except Central Bucks, which was 404 there. Meetup and LinkedIn were not opened. → [[2026-12-28-morning]]
+
+### Recurring scope questions
+- A volunteer-run girls' program (PAGES) came up again, like JerseySTEM. Law (Philadelphia Bar Association Women in the Profession Committee) is still unresolved from 2026-12-11. Finance chapters were logged out of scope following 2026-12-22/23. → [[2026-12-28-morning]]
+
+### Changed for next time
+- The 2026-12-27 digest suggested retrying GitHub-sweep leads. This run widened to Philadelphia instead, because the standing order is to pick up the next cities not yet covered.
+- Next, unless Zoe decides otherwise: Pittsburgh, or the GitHub-sweep leads whose pages failed.
+
+### Timing and effort
+- Box clock. Run started 7:54am; reading the repo and conventions ran from 7:54am. Research searches began around 8:05am. Filing began around 8:21am.
+- About 22 web searches. Plain fetch used its 100-request limit, including robots.txt, failures and repeats. Ten pages were tried in the browser. No Sankey, no Figma.
+
 ## 2026-12-27, morning: New Jersey and Connecticut names in the New York directory
 
 ### What worked

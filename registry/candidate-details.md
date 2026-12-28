@@ -17168,3 +17168,468 @@ events_12m:
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://www.moxxienetwork.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 
+### Philly Tech Sistas
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://www.phillytechsistas.org/ and https://www.phillytechsistas.org/events (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Mentoring Circles"
+    schedule: {frequency: not-stated}
+  - offer: "Women in Tech Brunch"
+    schedule: {frequency: annual}
+events_12m:
+  count: 0
+  as_of: 2026-12-28
+  coverage: partial
+event_platforms:
+  - platform: own-site
+    url: https://www.phillytechsistas.org/events
+socials:
+  - https://www.facebook.com/phillytechsista/
+  - https://www.instagram.com/phillytechsista/
+  - https://www.linkedin.com/company/philly-tech-sistas
+```
+- **Note:** Latest dated event on the events page is Coffee & Connect, April 26, 2025, outside the last 12 months. No prices shown.
+
+### AWIS-PHL (Association for Women in Science, Philadelphia chapter)
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://awisphl.org/what-we-do/2026-2027-events/ and https://awisphl.org/about-us/join/ (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 4
+  as_of: 2026-12-28
+  coverage: partial
+  events:
+    - date: 2026-09-22
+      title: "Converge, Connect and Create a Career"
+      url: https://awisphl.org/what-we-do/2026-2027-events/
+    - date: 2026-10-12
+      title: "Hispanic Heritage Month"
+      url: https://awisphl.org/what-we-do/2026-2027-events/
+    - date: 2026-11-15
+      title: "Walk and Talk"
+      url: https://awisphl.org/what-we-do/2026-2027-events/
+    - date: 2026-12-01
+      title: "AWIS-PHL STEM Connections – Networking with Merck"
+      url: https://awisphl.org/what-we-do/2026-2027-events/
+event_platforms:
+  - platform: own-site
+    url: https://awisphl.org/what-we-do/2026-2027-events/
+next_event:
+  date: 2027-01-13
+  url: https://awisphl.org/what-we-do/2026-2027-events/
+  title: "Career Growth in a Tough Market – Beyond the Resume: Building Your Network, Brand, and Career Opportunities"
+socials:
+  - https://www.linkedin.com/company/awis-phl/
+  - https://www.facebook.com/AWISPHL/
+  - https://www.instagram.com/awisphl/
+```
+- **Note:** Likely chapter of AWIS. Oct 12 event is at KRB Auditorium, University of PA. Jan 13, 2027 event is via Zoom, so no city. Join page repeats national dues as of June 30, 2021: Full Membership $149, early career $59, students $35. Currency and billing period are not stated, so price_tiers are omitted.
+- **Source:** https://awisphl.org/ (official-site, verified_by: assistant; checked 2026-12-28; supports: socials)
+
+### Latinas in Tech — Philadelphia chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://latinasintech.org/chapter/philadelphia (official-site, verified_by: assistant)
+```yaml
+socials:
+  - https://www.instagram.com/latinasintechphilly/
+  - https://www.linkedin.com/company/latinas-in-tech-philadelphia/
+```
+- **Note:** Likely chapter of Latinas in Tech. No dated events or prices on the chapter page. Social links are in the chapter page data.
+
+### AI-Powered Women — Philadelphia chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://luma.com/sypsgpgs (event-listing, verified_by: assistant)
+```yaml
+events_12m:
+  count: 1
+  as_of: 2026-12-28
+  coverage: partial
+  events:
+    - date: 2026-12-01
+      title: "AI-Powered Women Philadelphia: LAUNCH NIGHT!"
+      url: https://luma.com/sypsgpgs
+      city: "Philadelphia"
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/ai-powered-women-philadelphia
+```
+- **Note:** Likely chapter of AI-Powered Women. Launch night Tuesday, December 1, 2026, Industrious, 901 Market St. The chapter calendar showed no upcoming events. No chapter dues shown.
+
+### Life Science Women's Network — Philadelphia chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://luma.com/huy2iha4 and https://lifesciwomen.org/ (event-listing and official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 1
+  as_of: 2026-12-28
+  coverage: partial
+  events:
+    - date: 2026-10-20
+      title: "Life Science Women's Network - Philadelphia Chapter Inaugural Event"
+      url: https://luma.com/huy2iha4
+      city: "Philadelphia"
+event_platforms:
+  - platform: Luma
+    url: https://luma.com/huy2iha4
+  - platform: own-site
+    url: https://lifesciwomen.org/events/
+```
+- **Note:** Likely chapter of LSWN. The Luma page shows Tuesday, October 20 and says the event ended 69 days before this check, so 2026. LSWN events page listed no upcoming events and no Philadelphia event among the latest past events shown.
+
+### Philadelphia Women's Network Connection (PWNC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://phillywnc.org/membership/ (official-site, verified_by: assistant; plain fetch 202, read in the browser)
+```yaml
+price_tiers:
+  - name: "Small Business Membership"
+    kind: dues-tier
+    amount: 350
+    period: year
+    includes: "$350/yearly, up to 20 members; currency not stated"
+    basis: claimed
+  - name: "Corporate Membership"
+    kind: dues-tier
+    amount: 1050
+    period: year
+    includes: "$1,050/yearly, up to 50 members; currency not stated"
+    basis: claimed
+  - name: "Business Community Impact Membership"
+    kind: dues-tier
+    amount: 1550
+    period: year
+    includes: "$1,550/yearly, up to 100 members; currency not stated"
+    basis: claimed
+  - name: "Young Professional Membership"
+    kind: dues-tier
+    amount: 200
+    period: year
+    includes: "$200/yearly; currency not stated; under the age of 35"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  free_trial: not-stated
+  expensable: not-stated
+access:
+  join_route: application
+  asks_for: "Young Professional membership asks for a resume"
+career_stages:
+  - early-career
+top_career_stage: early-career
+socials:
+  - https://www.facebook.com/groups/PhillyWNC/
+  - https://www.instagram.com/phillywnc/
+  - https://www.youtube.com/channel/UCFYhUdpogbPOANykxUx81CA
+```
+- **Note:** Early-career is recorded only for the Young Professional tier, which says "under the age of 35 and in the beginning phases of your business or career". The membership page also mentions "one-year of complimentary membership", which conflicts with the $200 price. No dated events: "No event found!" LinkedIn link on the page is a /in/ profile and was left out. Cancellation steps not published.
+
+### NAWBO Philadelphia
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://nawbo.org/events/category/chapter/philadelphia (official-site, verified_by: assistant; plain fetch 403, read in the browser)
+```yaml
+event_platforms:
+  - platform: own-site
+    url: https://nawbo.org/events/category/chapter/philadelphia
+next_event:
+  date: 2027-01-05
+  city: "Jenkintown"
+  url: https://nawbo.org/events/category/chapter/philadelphia
+  title: "Dry January networking"
+socials:
+  - https://www.facebook.com/NAWBO
+  - https://www.instagram.com/nawbo_national/
+  - https://www.youtube.com/user/nawbonat
+  - https://x.com/NAWBONational
+  - https://www.linkedin.com/company/nawbo
+```
+- **Note:** Likely chapter of NAWBO. Social links on the chapter events page are NAWBO national accounts. Upcoming January and February 2027 events are listed on the candidate row. No dues shown. Next event city Jenkintown is the place named for the Jan 5 event.
+
+### The Forum of Executive Women
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://www.foew.com/membership (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Full Membership"
+    kind: dues-tier
+    amount: 575
+    period: year
+    includes: "Annual; term July 1, 2026-June 30, 2027; currency not stated"
+    basis: claimed
+  - name: "Sustaining Membership"
+    kind: dues-tier
+    amount: 375
+    period: year
+    includes: "Reduced rate for a Full Member who is largely retired; currency not stated"
+    basis: claimed
+  - name: "Geographically Remote Membership"
+    kind: dues-tier
+    amount: 350
+    period: year
+    includes: "Full Membership criteria, lives and works outside Greater Philadelphia; currency not stated"
+    basis: claimed
+  - name: "Spark Membership"
+    kind: dues-tier
+    amount: 300
+    period: year
+    includes: "Members pursuing leadership roles; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  free_trial: not-stated
+  expensable: not-stated
+access:
+  join_route: application
+  selective: selective
+  asks_for: "Resume, community engagement over the past five years, and two full members as sponsors"
+career_stages:
+  - executive
+top_career_stage: executive
+socials:
+  - https://linkedin.com/company/the-forum-of-executive-women
+```
+- **Note:** Career stage stated: "senior-most positions" and "executive or c-suite leaders". Claims over 600 women and "100+ events". 50th Anniversary Celebration on March 18 at the Barnes; year not shown, so not recorded as next_event. Instagram link on the page is incomplete (http://instagram.com/) and was left out. No cancellation steps published. Automatic renewal discount $25.
+
+### She Wins — Philadelphia chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://shewinswomensnetwork.com/find-a-chapter/united-states/pennsylvania/philadelphia-chapter/ (official-site, verified_by: assistant; plain fetch 202, read in the browser)
+```yaml
+price_tiers:
+  - name: "She Wins membership"
+    kind: dues-tier
+    amount: 87
+    period: month
+    includes: "'Join Now for $87/Month'; currency not stated"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-28
+  coverage: not-visible
+socials:
+  - https://www.facebook.com/groups/shewinsphiladelphia
+```
+- **Note:** Likely chapter of She Wins Women's Network. Instagram link on the page is sherisesstudios_llc and was left out because it is not clearly the chapter's account. No dated events shown.
+
+### FemCity — Philadelphia chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://femcity.com/philadelphia (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Local Membership"
+    kind: dues-tier
+    amount: 15.99
+    currency: USD
+    period: month
+    includes: "Free 30-day trial, then $15.99/month USD; events included"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  free_trial: yes
+  expensable: not-stated
+  refund_note: "Cancel from the dashboard at least 72 hours before the trial ends."
+offer_schedules:
+  - offer: "Monthly chapter events"
+    schedule: {frequency: monthly}
+  - offer: "Mondays Online"
+    schedule: {frequency: weekly}
+event_platforms:
+  - platform: own-site
+    url: https://femcity.com/philadelphia
+socials:
+  - https://www.facebook.com/groups/femcityphiladelphia/
+```
+- **Note:** Likely chapter of FemCity. Upcoming events widget said "Loading upcoming events", so no dated events recorded. Parent FemCity social accounts were left out.
+
+### Society of Professional Women (SPW)
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://spwmainline.com/events and https://spwmainline.com/about (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 2
+  as_of: 2026-12-28
+  coverage: partial
+  events:
+    - date: 2026-11-18
+      title: "SPW Trademark: Leading with Impact: A Fireside Chat"
+      url: https://spwmainline.com/events
+      city: "Malvern"
+    - date: 2026-12-04
+      title: "Gold Leaf Celebration"
+      url: https://spwmainline.com/events
+      city: "Philadelphia"
+event_platforms:
+  - platform: own-site
+    url: https://spwmainline.com/events
+next_event:
+  date: 2027-02-11
+  city: "Malvern"
+  url: https://spwmainline.com/events
+  title: "Trademark: The New I in AI: Build Creativity's Business ROI in The Imagination Era"
+socials:
+  - https://www.instagram.com/spwmainline
+  - https://www.facebook.com/SPWmainline/
+  - https://www.linkedin.com/company/spwmainline/
+```
+- **Note:** Says it is for "professional women at every stage", so no single career stage. Claims a community of more than 4,000. No dues found. Gold Leaf Celebration is at Philadelphia Country Club.
+
+### Bucks County Business Women's Alliance (BCBWA)
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://www.buckscountybwa.com/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly lunch meeting"
+    schedule: {frequency: monthly}
+socials:
+  - https://www.instagram.com/buckscountybwa/
+  - https://www.facebook.com/profile.php?id=61552920915488
+  - https://www.linkedin.com/company/bucks-county-chapter-american-business-women-s-association/
+```
+- **Note:** Meets on the 3rd Friday of the month in Richboro. No dated events or dues shown. LinkedIn URL names an American Business Women's Association chapter; recorded because it is linked from the homepage, ownership not otherwise checked.
+
+### Montgomery County Chamber of Commerce — Women's Resource Council
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://www.montcochamberpa.org/councils-committees/ (official-site, verified_by: assistant; plain fetch 202, read in the browser)
+- **Note:** No cost, dated events or council-specific social accounts. Social links on the page are the chamber's.
+
+### Delaware County Chamber of Commerce — Women's Connections
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** http://www.delcochamber.org/delcoyps-372314.html (official-site, verified_by: assistant)
+- **Note:** Upcoming events section empty. No cost shown.
+
+### Business and Professional Women of Pennsylvania (BPW/PA)
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://bpwpa.wildapricot.org/ (official-site, verified_by: assistant)
+```yaml
+socials:
+  - https://www.facebook.com/BPWPA/
+```
+- **Note:** Claims more than 1,100 members, 42 Local Organizations and 10 Districts. No dues shown on the homepage.
+
+### Women's Business Enterprise Center East (WBEC-East)
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://wbeceast.com/ and https://wbeceast.com/about/ (official-site, verified_by: assistant)
+```yaml
+event_platforms:
+  - platform: own-site
+    url: https://wbeceast.com/
+socials:
+  - https://www.linkedin.com/company/5012846
+  - https://www.facebook.com/WBECEast
+  - https://www.youtube.com/@wbec-east6378
+```
+- **Note:** Homepage lists "Doing Business with Commonwealth of PA Start-Up Stage January 26, 2:00 - 3:00 PM Online Webinar"; year not shown, so not recorded as next_event. SBA partnership stated for many Start-Up programs.
+
+### Thrive Philly
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://thrivephilly.org/ (official-site, verified_by: assistant)
+```yaml
+outcomes_claimed:
+  - claim: "250+ girls in programs; 100% of rising seniors bound for four-year colleges; 90% completed the full program; 80% reported improved well-being; 4,700 women and girls reached through community events"
+    kind: other
+    as_of: 2026-12-28
+    claimed_at: https://thrivephilly.org/
+```
+- **Note:** Outcome figures are the community's own claim, "Based on 284 program participants, 2020–2026." Programs are free for the girls and families. No social account links found on the homepage.
+
+### PAGES (Philadelphia Area Girls Exploring Science)
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://www.pagesprogram.org/fall2026 (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 1
+  as_of: 2026-12-28
+  coverage: partial
+  events:
+    - date: 2026-11-07
+      title: "Fall 2026 Mini-Conference"
+      url: https://www.pagesprogram.org/fall2026
+      city: "Villanova"
+offer_schedules:
+  - offer: "Mini-conferences"
+    schedule: {frequency: irregular}
+socials:
+  - https://www.instagram.com/phillypages
+  - https://www.facebook.com/p/Philadelphia-Area-Girls-Enjoying-Science-PAGES-100067492790571/
+```
+- **Note:** Says mini-conferences twice a year. No vocabulary value means twice a year, so frequency is irregular. Volunteer-based organization.
+
+### Women of the Dream
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://womenofthedream.org/stem-conference/ (official-site, verified_by: assistant; plain fetch 202, read in the browser)
+```yaml
+offer_schedules:
+  - offer: "Annual STEM conference"
+    schedule: {frequency: annual}
+socials:
+  - https://www.facebook.com/womenofthedream
+  - https://twitter.com/womenofthedream
+  - https://www.instagram.com/womenofthedream/
+  - https://www.linkedin.com/company/women-of-the-dream/
+  - https://www.youtube.com/channel/UC97t-qsPD3JSjFCp5qAW_LA
+```
+- **Note:** No conference date shown. Claims about 150 girls attend each year. A second Instagram link, womenofthedream2014, was left out as possibly older.
+
+### Women in Tech SEO (WTS)
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Source:** https://www.womenintechseo.com/about and https://www.womenintechseo.com/conference/philadelphia (official-site, verified_by: assistant)
+```yaml
+event_platforms:
+  - platform: own-site
+    url: https://www.womenintechseo.com/conference/philadelphia
+next_event:
+  date: 2027-09-28
+  city: "Philadelphia"
+  url: https://www.womenintechseo.com/conference/philadelphia
+  title: "WTSFest Philadelphia 2027"
+socials:
+  - https://www.facebook.com/groups/techseowomen/
+  - https://www.linkedin.com/company/techseowomen/
+  - https://www.instagram.com/womenintechseo/
+  - https://www.tiktok.com/@techseowomen
+```
+- **Note:** The about page says it is a free global community. Conference ticket price was not captured.
+
+### eWomenNetwork — Philadelphia chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Status:** Lead only; chapter has no managing director.
+- **Source:** https://www.ewomennetwork.com/chapters/philadelphia-753 (official-site, verified_by: assistant)
+
+### R-Ladies Philly
+- **Section:** United States (US)
+- **Checked:** 2026-12-28
+- **Status:** Lead only; possibly dormant; newest homepage posts are from 2023.
+- **Source:** https://www.rladiesphilly.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Monthly meetups"
+    schedule: {frequency: monthly}
+  - offer: "Quarterly networking happy hour"
+    schedule: {frequency: quarterly}
+event_platforms:
+  - platform: Meetup
+    url: https://meetup.com/rladies-philly
+socials:
+  - https://twitter.com/RLadiesPhilly
+  - https://www.youtube.com/channel/UCPque9BaFV9p0hcgImrYBzg
+```
+- **Note:** Meetup link recorded as an event platform published on the chapter site; Meetup itself was not opened. Claims over 2,000 members.

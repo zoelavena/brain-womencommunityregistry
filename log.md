@@ -568,3 +568,11 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-27] backfill | Social accounts backfill: Campus and closed or dormant communities
 - registry/candidate-details.md: 41 candidate entries checked. Added socials to 15 (37 links). Reachable with no social account links found: 5; reachable with links but none confirmed as the community's own: 7. Skipped for terms: 0; robots.txt: 2; unreachable or unusable: 5; no official URL: 7.
 - Candidate social accounts backfill complete: 820 of 820 entries. 820 candidate entries checked. Added socials to 331 (926 links). Reachable with no social account links found: 71; reachable with links but none confirmed as the community's own: 157. Skipped for terms: 31; robots.txt: 4; unreachable or unusable: 109; no official URL: 117. Windsor Women's Networking was left untouched because of pre-existing invalid YAML. No recurring re-check was set up.
+
+## [2026-12-28] learn | Morning digest, Philadelphia and its suburbs
+- `learnings/digests/2026-12-28-morning.md`: new digest. Philadelphia and Bucks, Montgomery and Delaware counties checked with the pawomenleaders.org directory and event and girls' STEM searches. About 22 searches. Plain fetch reached its 100-request limit; later pages used the page reader. Ten pages tried in the browser.
+- `registry/candidates.md`: 28 new US rows (20 candidates, 8 leads); 1 Campus row (FemmeHacks); 6 Out of scope rows; one Terms flags row; a dated directory note under the US section header.
+- `registry/candidate-details.md`: cost, value, event and socials details for the new rows that had an official page.
+- `learnings/method-learnings.md`: method entry for this run.
+- `learnings/what-shes-learning.md`: diary entry, because the landscape changed.
+- `learnings/digests/digests.md`: index row for this digest.
