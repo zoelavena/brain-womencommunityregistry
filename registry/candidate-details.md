@@ -8000,12 +8000,14 @@ events_12m:
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
+- **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
 
 ### Ladies Who Vibe Code: Austin
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
+- **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
 
 ### Lone Star Women's Alliance (LSWA)
 - **Section:** United States (US)
@@ -8034,9 +8036,15 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://lonestarwoman.org/events
+socials:
+  - https://www.facebook.com/lonestarwomensalliance
+  - https://www.instagram.com/lonestarwomensalliance
+  - https://www.linkedin.com/company/lonestarwomensalliance/
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://lonestarwoman.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://lonestarwoman.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Texas Business Women — Austin local organization (Texas Business Women of Austin)
 - **Section:** United States (US)
@@ -8069,6 +8077,7 @@ event_platforms:
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.tbwconnect.com/austin-lo (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Austin Latinas Unidas (ALU)
 - **Section:** United States (US)
@@ -8086,6 +8095,7 @@ event_platforms:
 - **Note:** Homepage shows no prices, schedules or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.austinlatinasunidas.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Cedar Park Chamber — Women's Connection
 - **Section:** United States (US)
@@ -8099,6 +8109,7 @@ events_12m:
 ```
 - **Note:** The $250 amount is a session sponsorship, not a participant price. No dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Greater Austin Asian Chamber of Commerce — GAACC Women's Club
 - **Section:** United States (US)
@@ -8131,12 +8142,14 @@ event_platforms:
 - **Note:** Page calls it a 'bi-monthly member meetup' but also says it 'meets on every second Tuesday of the month', so monthly is recorded. No dated events listed.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://austinasianchamber.org/womens-club/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Bold Women In Business - Austin Networking
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
+- **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
 
 ### Professional Women of Williamson County (PWOW)
 - **Section:** United States (US)
@@ -8157,10 +8170,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.pwownetwork.org/events
+socials:
+  - https://www.facebook.com/PWOWTX
+  - https://www.linkedin.com/company/professional-women-of-williamson-county/
+  - https://www.instagram.com/pwowtx
 ```
 - **Note:** Members get member pricing on lunches; no amounts shown. Listed luncheon is January 27, 2027, outside the events window. Scholarship totals are awards given, not prices.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.pwownetwork.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://www.pwownetwork.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Alliance of Professional Women (APW)
 - **Section:** United States (US)
@@ -8177,9 +8196,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://apwcolorado.org/our-events/
+socials:
+  - https://www.facebook.com/apwcolorado
+  - https://www.linkedin.com/company/alliance-of-professional-women/
+  - https://www.instagram.com/apwcolorado
+  - https://www.youtube.com/channel/UCYxPvO2y4zx87TlzPgJWF7A
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://apwcolorado.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
+- **Source:** https://apwcolorado.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Business and Professional Women of Colorado (BPW Colorado)
 - **Section:** United States (US)
@@ -8197,10 +8223,15 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.bpwcolorado.org/Events
+socials:
+  - https://www.facebook.com/BPWColorado
+  - https://www.linkedin.com/company/bpwcolorado/
 ```
 - **Note:** The January 29, 2027 lunch and learn is outside the events window.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.bpwcolorado.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
+- **Source:** https://www.bpwcolorado.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### eWomenNetwork — Denver chapter
 - **Section:** United States (US)
@@ -8218,6 +8249,7 @@ event_platforms:
 - **Note:** Listed chapter events are in January and February 2027, outside the events window. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.ewomennetwork.com/chapters/denver-654 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### ILLUME Collective
 - **Section:** United States (US)
@@ -8236,10 +8268,14 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.illume-collective.com/upcoming-events
+socials:
+  - https://www.instagram.com/illumecollective.co
 ```
 - **Note:** Page says some experiences are 'included in Membership' (valued at over $700, and Mentorship VIP Day valued at $1000); no membership price shown. Testimonials ignored.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.illume-collective.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
+- **Source:** https://www.illume-collective.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### The Nova — Denver and Boulder Constellations
 - **Section:** United States (US)
@@ -8265,6 +8301,7 @@ next_event:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://thenovaglobal.com/denver-nova-constellation/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://thenovaglobal.com/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Golden Women in Business (GWiB)
 - **Section:** United States (US)
@@ -8278,10 +8315,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.goldenwomeninbusiness.com/events
+socials:
+  - https://www.facebook.com/GoldenWomenInBusiness
+  - https://www.instagram.com/goldenwomeninbusiness
+  - https://www.facebook.com/groups/goldenwomeninbusiness
 ```
 - **Note:** Homepage shows navigation and membership links only; no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.goldenwomeninbusiness.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://www.goldenwomeninbusiness.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Business Women's Connection
 - **Section:** United States (US)
@@ -8298,6 +8341,7 @@ events_12m:
 ```
 - **Note:** 'We limit our membership to only 25 women'. Page says it never asks for money up front; no price shown. It says meetings moved online after Covid-19 disruptions; the sentence is cut off.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 
 ### Greater Arvada Chamber — Inspiring Women
 - **Section:** United States (US)
@@ -8318,6 +8362,7 @@ event_platforms:
 - **Note:** Meets three times a month (1st and 3rd Tuesday, plus 4th Tuesday); no vocabulary value matches, so irregular is recorded.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://arvadachamber.org/chamber-events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Mountain Women in Business
 - **Section:** United States (US)
@@ -8334,9 +8379,15 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.mountainwomeninbusiness.com/events
+socials:
+  - https://www.facebook.com/mountainwomeninbusiness
+  - https://www.instagram.com/mountainwomeninbusiness
+  - https://www.linkedin.com/company/mountain-women-in-business/
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.mountainwomeninbusiness.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://www.mountainwomeninbusiness.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Women, Work, & Calling — Professional Women's Network (PWN)
 - **Section:** United States (US)
@@ -8365,6 +8416,7 @@ event_platforms:
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.womenworkandcalling.com/in-colorado (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### SHE Leads Group — Colorado region
 - **Section:** United States (US)
@@ -8381,6 +8433,7 @@ events_12m:
 ```
 - **Note:** 'Each chapter meets only twice a month on the 1st & 3rd or 2nd & 4th days of the week. We do not meet every other week.' No vocabulary value matches twice a month, so irregular is recorded. Chapters are organized so a business category is not already occupied by a member.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Parker Chamber — Women's Forum
 - **Section:** United States (US)
@@ -8410,6 +8463,7 @@ event_platforms:
 - **Note:** Guests who are not chamber members may visit but are asked to join the chamber after their first visit.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.parkerchamber.com/wf/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Women in Cleantech and Sustainability (WCS) — Colorado Chapter
 - **Section:** United States (US)
@@ -8439,6 +8493,7 @@ next_event:
 - **Source:** https://www.womenincleantechsustainability.org/colorado-chapter/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://luma.com/kbg6gitg (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 - **Source:** https://www.womenincleantechsustainability.org/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### The Women in Programmatic Network (TWIPN) — Denver
 - **Section:** United States (US)
@@ -8458,9 +8513,13 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.thewomeninprogrammaticnetwork.com/events-calendar
+socials:
+  - https://www.linkedin.com/company/women-in-programmatic/
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.thewomeninprogrammaticnetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
+- **Source:** https://www.thewomeninprogrammaticnetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### HOPE2Women
 - **Section:** United States (US)
@@ -8477,10 +8536,15 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://hope2women.org/events
+socials:
+  - https://www.instagram.com/hopetowomen
+  - https://www.tiktok.com/@hope2women_
 ```
 - **Note:** Page mentions free webinars and free and low-cost advising at Women's Business Centers. HOPE2Women Founder Summit 2026 is named without a date.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://hope2women.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://hope2women.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Diamante Latina
 - **Section:** United States (US)
@@ -8491,9 +8555,16 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://www.tiktok.com/@diamantelatina
+  - https://www.instagram.com/diamantelatinaco
+  - https://www.facebook.com/profile.php?id=61562082745232
+  - https://www.youtube.com/@DiamanteLatinaCo
 ```
 - **Note:** Spanish-language homepage lists encuentros (gatherings) and a calendar link; no prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
+- **Source:** https://www.diamantelatina.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Asian Girls Ignite (AGI)
 - **Section:** United States (US)
@@ -8512,11 +8583,17 @@ next_event:
   date: 2027-01-24
   url: https://www.asiangirlsignite.org/events/community-climb-behind-the-routes
   title: "Community Climb: Behind the Routes"
+socials:
+  - https://www.facebook.com/asiangirlsignite
+  - https://www.instagram.com/asiangirlsignite
+  - https://www.youtube.com/channel/UCxeWKwk-MXeAr5spTcD9uog
 ```
 - **Note:** Audience is AANHPI girls and gender-expansive youth in grades 6-12. No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
 - **Source:** https://www.asiangirlsignite.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://www.asiangirlsignite.org/events (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://www.asiangirlsignite.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Ladies that UX — Denver chapter
 - **Section:** United States (US)
@@ -8530,10 +8607,14 @@ events_12m:
 event_platforms:
   - platform: Eventbrite
     url: https://www.eventbrite.com/o/ladies-40512746903
+socials:
+  - https://www.facebook.com/groups/ladiesthatuxdenver
 ```
 - **Note:** Chapter page shows no prices, schedule or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.eventbrite.com/cc/ladies-that-ux-denver-337839?utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=odclsxcollection&utm-source=cp&aff=odclsxcollection (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear. Used alternate address https://www.ladiesthatux.com/denver/.
+- **Source:** https://ladiesthatux.com/denver/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### YWCA Boulder County — STEM E3
 - **Section:** United States (US)
@@ -8548,6 +8629,7 @@ events_12m:
 ```
 - **Note:** Audience is middle school girls, primarily girls of color in sixth through eighth grade. Sessions for the 2026-2027 school year are being planned; no dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Stronger Together Collective
 - **Section:** United States (US)
@@ -8567,15 +8649,20 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://join.slack.com/t/strongertogether-den/shared_invite/zt-486aqcrhe-PATRO8wM7JCxd82Gtav48g
 ```
 - **Note:** The listed URL is leslieboyce.com. Testimonials ignored.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://www.leslieboyce.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### WESOS Denver
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (robots.txt disallows all paths: Disallow: /). Not opened.
 - **Event backfill (2026-12-27):** terms-skip (wesosnetwork.com). Site not opened; only facts already in the registry were used.
+- **Socials backfill (2026-12-27):** Skipped (wesosnetwork.com). Site not opened.
 
 ### Triangle Women's Network (TWN)
 - **Section:** United States (US)
@@ -8591,11 +8678,18 @@ event_platforms:
     url: https://www.trianglewomensnetwork.com/calendar
 cost_terms:
   refund_note: "Monthly and annual memberships continue until canceled."
+socials:
+  - https://www.facebook.com/groups/TriangleWomensNetwork
+  - https://www.youtube.com/@TriangleWomensNetwork
+  - https://www.instagram.com/trianglewomensnetwork
+  - https://www.linkedin.com/company/trianglewomensnetwork/
 ```
 - **Note:** Page describes monthly themes and a monthly newsletter; no prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, cost_terms.
 - **Source:** https://www.trianglewomensnetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://www.trianglewomensnetwork.com/join (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
+- **Source:** https://www.trianglewomensnetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Women's Entrepreneur Network (WEN)
 - **Section:** United States (US)
@@ -8621,9 +8715,16 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://www.facebook.com/groups/WomensEntrepreneurNetwork
+  - https://www.instagram.com/womensentrepreneurnetwork
+  - https://www.linkedin.com/company/womens-entrepreneur-network/
+  - https://www.youtube.com/channel/UCyIQpjzYu87IKYPiqfEmaDg
 ```
 - **Note:** Page invites readers to 'Join the founding waitlist'; waitlist status otherwise not stated.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed. No additional published cancellation steps confirmed on the pages opened.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
+- **Source:** https://womensentrepreneurnetwork.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### BPW/Triangle
 - **Section:** United States (US)
@@ -8637,10 +8738,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://bpwraleigh.org/BPW_Triangle_Registration
+socials:
+  - https://www.facebook.com/BPWtriangle
+  - https://www.linkedin.com/company/11560336/
+  - https://www.instagram.com/bpwtriangle
 ```
 - **Note:** Page shows a student membership link and the executive board; no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://bpwraleigh.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://bpwraleigh.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Women Business Owners Network of the Triangle (WBON)
 - **Section:** United States (US)
@@ -8663,10 +8770,16 @@ event_platforms:
     url: https://wbontriangle.com/events/?ical=1
   - platform: own-site
     url: https://wbontriangle.com/events-2/
+socials:
+  - https://www.facebook.com/groups/WBONcary
+  - https://www.instagram.com/wbontriangle
+  - https://www.linkedin.com/groups/4160082/
 ```
 - **Note:** 'Fill out your application now.' Nonmembers may attend luncheons by paying the nonmember lunch meeting cost; no amount shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://wbontriangle.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://wbontriangle.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### NAWBO Greater Raleigh chapter
 - **Section:** United States (US)
@@ -8685,11 +8798,17 @@ next_event:
   city: "Raleigh"
   url: http://www.ncsuclub.com
   title: "Unlocking Business Growth Through LinkedIn"
+socials:
+  - https://www.instagram.com/nawbo_gr
+  - https://www.twitter.com/NAWBO_GR
+  - https://www.facebook.com/NAWBOGreaterRaleigh
 ```
 - **Note:** Homepage shows no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
 - **Source:** https://nawbo-raleigh.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://nawbo-raleigh.org/meetinginfo.php (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://nawbo-raleigh.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Startup Women NC (SWNC)
 - **Section:** United States (US)
@@ -8717,9 +8836,15 @@ events_12m:
 event_platforms:
   - platform: Luma
     url: https://luma.com/startupwomennc
+socials:
+  - https://www.linkedin.com/company/startup-women-nc/
+  - https://www.instagram.com/startupwomennc
+  - https://www.youtube.com/@startupwomennc
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.startupwomennc.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://www.startupwomennc.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Raleigh Professional Women's Forum (RPWF)
 - **Section:** United States (US)
@@ -8742,11 +8867,16 @@ next_event:
   date: 2027-01-14
   url: https://rpwf.net/event/jan-14-luncheon-lights-phone-action/
   title: "Jan. 14 2027 Luncheon: New Year, New Visibility: Lights, Phone, Action!"
+socials:
+  - https://www.facebook.com/raleighprofwf
+  - https://www.linkedin.com/company/rpwf/
 ```
 - **Note:** Listed luncheons are in January, February and March 2027, outside the events window.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
 - **Source:** https://rpwf.net/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 - **Source:** https://rpwf.net/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
+- **Source:** https://rpwf.net/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Women Applying AI (WAAI) — North Carolina
 - **Section:** United States (US)
@@ -8766,10 +8896,16 @@ events_12m:
 event_platforms:
   - platform: Luma
     url: https://luma.com/waaiprograms
+socials:
+  - https://www.instagram.com/women_applying_ai
+  - https://www.youtube.com/@WomenApplyingAI
+  - https://www.linkedin.com/company/women-applying-ai/
 ```
 - **Note:** Listed events are in January 2027, outside the events window. Page says 'Programs for members only.'
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://luma.com/waaiprograms (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://luma.com/waaiprograms (event-listing, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Women In Product — Raleigh-Durham chapter
 - **Section:** United States (US)
@@ -8783,6 +8919,7 @@ events_12m:
 ```
 - **Note:** Chapter page points to the newsletter for upcoming events; no prices or dated events shown.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://womenpm.org/join-our-community/raleigh-durham/; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 
 ### Data + Women North Carolina (Tableau User Group)
 - **Section:** United States (US)
@@ -8812,6 +8949,8 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://usergroups.tableau.com/events/
+socials:
+  - https://www.linkedin.com/company/data-women-north-carolina/
 ```
 - **Note:** Dates are shown in Spanish abbreviations (jul, ago, sept, dic).
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
@@ -8819,6 +8958,8 @@ event_platforms:
 - **Source:** https://usergroups.tableau.com/events/details/tableau-data-women-north-carolina-presents-ice-cream-social-with-data-women-nc/ (official-site, verified_by: assistant; checked 2026-12-27; supports: events_12m)
 - **Source:** https://usergroups.tableau.com/events/details/tableau-data-women-north-carolina-presents-from-stuck-to-standout-a-job-search-evening/ (official-site, verified_by: assistant; checked 2026-12-27; supports: events_12m)
 - **Source:** https://usergroups.tableau.com/events/details/tableau-data-women-north-carolina-presents-data-in-good-company-a-year-end-celebration/cohost-data-women-north-carolina/ (official-site, verified_by: assistant; checked 2026-12-27; supports: events_12m)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://usergroups.tableau.com/data-women-north-carolina/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Her Spark
 - **Section:** United States (US)
@@ -8830,9 +8971,17 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://www.instagram.com/hersparkorg
+  - https://www.facebook.com/HerSparkOrg
+  - https://www.linkedin.com/company/her-spark-org/
+  - https://www.twitter.com/HerSparkOrg
+  - https://www.youtube.com/channel/UCqrOeBnOvxi2qYJoufbjANQ
 ```
 - **Note:** Audience is teenage and high school girls. Page says it holds events year round; no dates or prices shown. States '70% of girls who entered Her Spark thought a career in STEM wasn't right for them' (community's own claim).
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
+- **Source:** https://www.herspark.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### NC TECH — Lean In Circles and Women in Tech
 - **Section:** United States (US)
@@ -8852,6 +9001,7 @@ event_platforms:
 - **Note:** Page describes NC TECH Lean In Circles for peer mentorship. The Lean In site itself was not opened. No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.nctech.org/talent/women-in-tech.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Skipped (Lean In). Site not opened.
 
 ### Triangle Women Entrepreneurs
 - **Section:** United States (US)
@@ -8865,18 +9015,21 @@ events_12m:
 ```
 - **Note:** Page shows only a short description; no prices or dated events.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://trianglewomenentrepreneurs.com/; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 
 ### Unruly Women Collective
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (connection failed from the box; page reader said the site dropped the connection). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://unrulywomencollective.com/; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (unreachable: SSLError). Other attempts: https://www.unrulywomencollective.com/ (unreachable: SSLError); http://unrulywomencollective.com/ (HTTP 409); http://www.unrulywomencollective.com/ (unreachable: ConnectionError). No socials added.
 
 ### Wake County Women Business Owners Network
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://www.wakecountywbon.org/; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (unreachable: SSLError). Other attempts: https://wakecountywbon.org/ (unreachable: SSLError); http://www.wakecountywbon.org/ (unreachable: ConnectionError); http://wakecountywbon.org/ (unreachable: ConnectionError). No socials added.
 
 ### Tri-County Women In Business (Greater Durham Chamber)
 - **Section:** United States (US)
@@ -8890,12 +9043,14 @@ events_12m:
 ```
 - **Note:** Page is a group roster titled '2016 Women In Business' with a short description; no prices or dated events.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://members.durhamchamber.org/groups/grouproster/2016-women-in-business-118; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (HTTP 403). No socials added.
 
 ### Women's Collaborative Business Network — RDU Chapter
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
+- **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
 
 ### Raleigh Women In Marketing
 - **Section:** United States (US)
@@ -8909,6 +9064,7 @@ events_12m:
 ```
 - **Note:** Luma calendar page showed no event listings in the extracted text.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Castle Rock Chamber — Women of Influence
 - **Section:** United States (US)
@@ -8930,6 +9086,7 @@ event_platforms:
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://castlerock.org/women-of-influence/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Longmont Area Chamber — Connecting Longmont Area Women (CLAW)
 - **Section:** United States (US)
@@ -8967,18 +9124,21 @@ events_12m:
 ```
 - **Note:** Meets twice each month; no vocabulary value matches, so irregular is recorded. Open to members and non-members.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://my.longmontchamber.org/calendar/Details/women-s-group-networking-group-1674547?sourceTypeId=Website; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (HTTP 403). No socials added.
 
 ### WOW — Women of the Workforce
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (page body was empty; page reader got an empty page that needs JavaScript). No fields filled.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 
 ### Business and Professional Women Boulder (BPW Boulder)
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified (directory link ... returned 404 on 2026-12-20)`).
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://www.bpwcolorado.org/business-and-professional-women-boulder; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://bpwcolorado.org/business-and-professional-women-boulder (HTTP 404); http://www.bpwcolorado.org/business-and-professional-women-boulder (HTTP 404); http://bpwcolorado.org/business-and-professional-women-boulder (HTTP 404). No socials added.
 
 ### Greater Raleigh Chamber — Chamber Professional Women's Luncheon
 - **Section:** United States (US)
@@ -8996,6 +9156,7 @@ events_12m:
 ```
 - **Note:** Event is sold out. Page mentions Women's Leadership Conference 2026 on March 17 without a ticket price.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 
 ### The Successful Business Women (SBW)
 - **Section:** United States (US)
@@ -9013,12 +9174,14 @@ event_platforms:
 - **Note:** Lists 'Wednesday, Nov 4' with '(Last one of 2026!)' but no year on the date itself, so it is not counted. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.thesuccessfulbusinesswomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 
 ### Triangle Women Entrepreneurs — A Lean In Circle
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (terms/bot flag: Lean In / leanin.org bans automated access). Not opened.
 - **Event backfill (2026-12-27):** terms-skip (leanin.org). Site not opened; only facts already in the registry were used.
+- **Socials backfill (2026-12-27):** Skipped (leanin.org). Site not opened.
 
 ### Women's Enterprise Development Center (WEDC)
 - **Section:** United States (US)
@@ -9045,11 +9208,18 @@ next_event:
   date: 2027-01-05
   url: https://wedcbiz.org/event/talents-into-side-hustle/
   title: "Ready to Turn Your Talents into a Side Hustle?"
+socials:
+  - https://www.facebook.com/WEDCbiz
+  - https://www.twitter.com/wedcbiz
+  - https://www.linkedin.com/company/women's-enterprise-development-center-inc/
+  - https://www.instagram.com/wedcbiz
 ```
 - **Note:** January and March 2027 programs are outside the events window. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
 - **Source:** https://wedcbiz.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://wedcbiz.org/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
+- **Source:** https://wedcbiz.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Business Council of Westchester — Women in Business Council
 - **Section:** United States (US)
@@ -9072,6 +9242,7 @@ event_platforms:
 - **Note:** 'Each council meets quarterly either in person or on Zoom.' No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://thebcw.org/membership/bcw-councils/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### New Rochelle Club, NANBPWC
 - **Section:** United States (US)
@@ -9085,10 +9256,15 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://nrc-nanbpwc.org/events
+socials:
+  - https://www.facebook.com/groups/nrcbpw
+  - https://www.instagram.com/nrcnanbpwc
 ```
 - **Note:** Homepage shows no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://nrc-nanbpwc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://nrc-nanbpwc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### NANBPWC clubs in the Bronx and Westchester (Bronx Club, Williamsbridge Club, Westchester County Club)
 - **Section:** United States (US)
@@ -9099,9 +9275,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://www.facebook.com/westchesternanbpwcinc
 ```
 - **Note:** District clubs page; no prices or dated events for these clubs.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://ned-nanbpwc.org/clubs-of-the-northeast-district-2/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### eWomenNetwork — Westchester chapter
 - **Section:** United States (US)
@@ -9115,16 +9295,21 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.ewomennetwork.com/event
+socials:
+  - https://www.facebook.com/EWomenNetwork-Westchester-101386264555488
 ```
 - **Note:** Chapter page shows network-wide items; PLATINUM Summit 2027 is outside the events window. No chapter prices or dated chapter events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.ewomennetwork.com/chapters/726 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://www.ewomennetwork.com/chapters/726 (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### WEN (Women Entrepreneurs' Network – Westchester)
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
+- **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
 
 ### Wednesday Women
 - **Section:** United States (US)
@@ -9142,12 +9327,16 @@ event_platforms:
     url: https://www.wednesdaywomen.org/events/past-events
 cost_terms:
   refund_note: "Cancel by emailing the organization at least 10 days before the renewal date; late cancellations are not refunded."
+socials:
+  - https://www.linkedin.com/company/wednesday-women/
 ```
 - **Note:** Page describes dinners, coffee gatherings and online conversations, and a weekly spotlight; no prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, cost_terms.
 - **Source:** https://www.wednesdaywomen.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://www.wednesdaywomen.org/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://www.wednesdaywomen.org/terms-of-service (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
+- **Source:** https://www.wednesdaywomen.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Thursday Women of Westchester
 - **Section:** United States (US)
@@ -9176,6 +9365,7 @@ event_platforms:
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://luma.com/j8cwf7fl (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Marin Women at Work (Marin & Sonoma Women at Work)
 - **Section:** United States (US)
@@ -9189,10 +9379,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.marinwomenatwork.com/events
+socials:
+  - https://www.facebook.com/marinwomenatwork
+  - https://www.instagram.com/marinwomenatwork
+  - https://www.youtube.com/channel/UC0ciPGqwyF7Jja0xt7lp4ew
 ```
 - **Note:** Homepage shows resource posts; no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.marinwomenatwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://www.marinwomenatwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### NEWofMarin (Networking Entrepreneurial Women of Marin)
 - **Section:** United States (US)
@@ -9203,9 +9399,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://www.facebook.com/groups/NewofMarin
+  - https://www.linkedin.com/company/newofmarin/
+  - https://www.youtube.com/@newofmarin7323
 ```
 - **Note:** Listed meetings are in January through April 2027, outside the events window. 'Early Bird Pricing Ends One Week Before the Event' is shown without an amount.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://www.newofmarin.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Peninsula Women's Business Connections (PWBC)
 - **Section:** United States (US)
@@ -9224,9 +9426,13 @@ event_platforms:
     url: https://pwbconnections.com/events/
   - platform: Meetup
     url: https://www.meetup.com/peninsulabizconnections-com/
+socials:
+  - https://www.facebook.com/PWBConnections
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://pwbconnections.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
+- **Source:** https://pwbconnections.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Professional BusinessWomen of California (PBWC)
 - **Section:** United States (US)
@@ -9240,6 +9446,7 @@ events_12m:
 ```
 - **Note:** Dated items are news posts, not events. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 
 ### Women Entrepreneurs Launch (WELA)
 - **Section:** United States (US)
@@ -9260,10 +9467,15 @@ event_platforms:
     url: https://www.thewela.com/past-events/
   - platform: own-site
     url: https://www.thewela.com/upcoming-events/
+socials:
+  - https://www.facebook.com/WomenEntrepreneursLaunch
+  - https://www.instagram.com/the_wela
 ```
 - **Note:** The WE Mix wording is ambiguous, so irregular is recorded. A 'Free Lunch Workshop' is named without a date. Calendar says 'No event found!'
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.thewela.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
+- **Source:** https://www.thewela.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### ABWA Cities by the Bay Chapter
 - **Section:** United States (US)
@@ -9283,6 +9495,7 @@ event_platforms:
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.abwacitiesbythebay.org (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 
 ### Berkeley BPW Club
 - **Section:** United States (US)
@@ -9305,12 +9518,14 @@ event_platforms:
 - **Note:** Membership application form for 2026-2027 is linked; no price shown. Dated items are past club news.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://bpwcal.org/berkeley-club/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### AnewAmerica Women's Business Center – Oakland
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (HTTP 404 Page not found, by direct request and page reader). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://www.anewamerica.org/anewamerica-womens-business-center-oakland; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://anewamerica.org/anewamerica-womens-business-center-oakland (HTTP 404); http://www.anewamerica.org/anewamerica-womens-business-center-oakland (HTTP 404); http://anewamerica.org/anewamerica-womens-business-center-oakland (HTTP 404). No socials added.
 
 ### Marin Women in Branding
 - **Section:** United States (US)
@@ -9334,6 +9549,7 @@ event_platforms:
 - **Note:** Registration shows 'Request to Join'. Event start is 2026-10-15 00:30 UTC, which is October 14, 2026 in Pacific time. No ticket price shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://luma.com/8wekxcdb (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### NAWBO New York City (NAWBO NYC)
 - **Section:** United States (US)
@@ -9347,6 +9563,7 @@ events_12m:
 ```
 - **Note:** Page mixes NAWBO NYC text with unrelated gambling content. Only the NAWBO NYC text was used; it shows no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 
 ### New York Women in Business (NYWIB)
 - **Section:** United States (US)
@@ -9360,6 +9577,7 @@ events_12m:
 ```
 - **Note:** Page mentions free expert mentoring through SCORE NYC and alliance members. No prices or dated events shown.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://nywib.org/; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 
 ### The NY Network
 - **Section:** United States (US)
@@ -9378,11 +9596,15 @@ next_event:
   city: "New York"
   url: https://thenynetwork.com/event/champagne-breakfast-2027/
   title: "Champagne Breakfast"
+socials:
+  - https://www.facebook.com/theNYnetwork
 ```
 - **Note:** A testimonial says meetings are twice a month; testimonials are not used, so no schedule is recorded. No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://thenynetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://thenynetwork.com/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
+- **Source:** https://thenynetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Women's Forum of New York
 - **Section:** United States (US)
@@ -9393,9 +9615,16 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://www.facebook.com/WomensForumNY
+  - https://www.twitter.com/WomensForumNY
+  - https://www.instagram.com/womensforumnewyork
+  - https://www.linkedin.com/company/womens-forum-of-new-york/
 ```
 - **Note:** Amounts $25 to $100 appear to be donation options. No dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
+- **Source:** https://www.womensforumny.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### NextUp — New York region
 - **Section:** United States (US)
@@ -9411,11 +9640,15 @@ event_platforms:
     url: https://www.nextupisnow.org/events/
   - platform: own-site
     url: https://www.nextupisnow.org/events/event-calendar/
+socials:
+  - https://www.linkedin.com/company/new-new-york-metro-region/
 ```
 - **Note:** Listed member orientations are in 2027, outside the events window; some are marked Free.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.nextupisnow.org/regions/new-york/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://www.nextupisnow.org/for-members/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://www.nextupisnow.org/regions/new-york/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Business and Professional Women of New York (NFBPWC/NYC)
 - **Section:** United States (US)
@@ -9431,10 +9664,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.nfbpwc.org/All-Events
+socials:
+  - https://www.linkedin.com/groups/2461011/
+  - https://www.youtube.com/@NFBPWC
+  - https://www.instagram.com/nfbpwc_usa
 ```
 - **Note:** Member application and student membership are linked; no prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.nfbpwc.org/New-York (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://www.nfbpwc.org/New-York (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Women's Empowerment Networking Group (WENG)
 - **Section:** United States (US)
@@ -9445,9 +9684,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://www.facebook.com/groups/347066092389704
 ```
 - **Note:** About page shows no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
+- **Source:** https://wengnyc.com/about/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Queens Women's Business Center (Queens Economic Development Corporation)
 - **Section:** United States (US)
@@ -9470,6 +9713,7 @@ event_platforms:
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://queenswbc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### NYS ACE Women's Network (New York State ACE Women's Network)
 - **Section:** United States (US)
@@ -9483,9 +9727,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://www.linkedin.com/company/ny-ace-women-s-network/
 ```
 - **Note:** Audience is women higher education leaders. No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
+- **Source:** https://www.nyacenet.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Brooklyn Women's Business Circle
 - **Section:** United States (US)
@@ -9499,8 +9747,12 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://www.linkedin.com/groups/13112609/
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
+- **Source:** https://www.brooklynwomensbusinesscircle.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Ellevate — Long Island Chapter
 - **Section:** United States (US)
@@ -9525,6 +9777,7 @@ next_event:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
 - **Source:** https://ellevatenetwork.com/events/310207 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://ellevatenetwork.com/events (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 
 ### NAWBO Silicon Valley
 - **Section:** United States (US)
@@ -9545,11 +9798,18 @@ next_event:
   date: 2027-01-12
   url: https://www.nawbo-sv.org/event/network-it-2/
   title: "NetWORK It!"
+socials:
+  - https://www.facebook.com/NawboSV
+  - https://www.linkedin.com/company/nawbo-sv/
+  - https://www.instagram.com/nawbo_sv
+  - https://x.com/nawbosv
 ```
 - **Note:** A 12-month program for women business owners generating $250,000 to $999,999 in annual revenue invites readers to 'Join the 2027 Waitlist' and 'Submit Application'. Listed events are in January 2027, outside the events window.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
 - **Source:** https://www.nawbo-sv.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://www.nawbo-sv.org/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
+- **Source:** https://www.nawbo-sv.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Silicon Valley Chamber — Women in Business (WIB)
 - **Section:** United States (US)
@@ -9570,6 +9830,7 @@ event_platforms:
 - **Note:** Non-chamber attendees are welcome 'for a nominal individual fee'; no amount shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.svcentralchamber.com/where-do-you-fit-in/wib-2/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### The Women's CLUB of Silicon Valley (The CLUB)
 - **Section:** United States (US)
@@ -9594,12 +9855,19 @@ next_event:
   city: "San Carlos"
   url: https://luma.com/if368cw7
   title: "The First Thread : An Afternoon Of New Beginnings In 2027"
+socials:
+  - https://www.facebook.com/TheClubSV
+  - https://www.linkedin.com/company/10480057/
+  - https://www.youtube.com/channel/UC-T_7jZO7OC5mRGFgm0gLMg
+  - https://www.instagram.com/theclub.sv
 ```
 - **Note:** 'Apply today to join'. No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
 - **Source:** https://theclubsv.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://theclubsv.org/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://luma.com/if368cw7 (event-listing, verified_by: assistant; checked 2026-12-27; supports: next_event)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
+- **Source:** https://theclubsv.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### ABWA Enterprising Women Networking SF Chapter
 - **Section:** United States (US)
@@ -9613,8 +9881,12 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://www.facebook.com/groups/1737974999694831
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://enterprisingwomennetworking.com (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Women in Revenue
 - **Section:** United States (US)
@@ -9630,10 +9902,18 @@ event_platforms:
     url: https://womeninrevenue.org/events/?ical=1
   - platform: own-site
     url: https://womeninrevenue.org/community-events/
+socials:
+  - https://www.linkedin.com/company/womeninrevenue/
+  - https://www.instagram.com/womeninrevenue
+  - https://www.facebook.com/WomenInRevenue
+  - https://x.com/WomenInRevenue
+  - https://www.youtube.com/channel/UCzqvnep2AnzmhRXIKpUBLiQ
 ```
 - **Note:** Page says joining mentorship is 'easy (and free)'. No dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://womeninrevenue.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
+- **Source:** https://womeninrevenue.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### AnewAmerica Women's Business Center – San Jose
 - **Section:** United States (US)
@@ -9644,9 +9924,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://www.twitter.com/anewamicrobiz
+  - https://www.facebook.com/anewamerica.microbiz
+  - https://www.linkedin.com/company/anewamerica-community-corporation/
 ```
 - **Note:** Mentions free online training offered to Women's Business Centers. No dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://www.anewamerica.org/services/anewamerica-women-s-business-center-san-jose (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Scientific Adventures for Girls (SAfG)
 - **Section:** United States (US)
@@ -9661,10 +9947,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.scientificadventures.org/calendar
+socials:
+  - https://www.facebook.com/scientificadventuresforgirls
+  - https://www.instagram.com/scientificadventuresforgirls
+  - https://www.linkedin.com/company/scientific-adventures-for-girls/
 ```
 - **Note:** Audience is TK-6th grade students, with a focus on girls of color. Claims '80% of girls who have been to our afterschool STEM classes can't wait to come back' (community's own claim). No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.scientificadventures.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://www.scientificadventures.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Polka Dot Powerhouse — San Mateo chapter
 - **Section:** United States (US)
@@ -9687,6 +9979,7 @@ cost_terms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, cost_terms.
 - **Source:** https://www.polkadotpowerhouse.com/chapters/san-mateo-ca (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://www.polkadotpowerhouse.com/events/celebration-2027/celebration-2027-faq (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, cost_terms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### San Rafael Chamber — Women's Empowerment in Business (Women of Industry Committee)
 - **Section:** United States (US)
@@ -9704,6 +9997,7 @@ event_platforms:
 - **Note:** Page describes an annual recognition of a businesswoman; no prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://srchamber.com/events/calendar/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### East Bay Chamber of Commerce (Rhode Island) — WEBOND
 - **Section:** United States (US)
@@ -9730,12 +10024,14 @@ event_platforms:
 - **Note:** 'Meetings: Scheduled Tuesday's 9:00 am - 10 am'; how often is not stated.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.eastbaychamberri.org/webond.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Ellevate New York
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (HTTP 404, by direct request and page reader; only site navigation returned). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://www.ellevatenetwork.com/chapters/55-usa-new-york; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://ellevatenetwork.com/chapters/55-usa-new-york (HTTP 404); http://www.ellevatenetwork.com/chapters/55-usa-new-york (HTTP 404); http://ellevatenetwork.com/chapters/55-usa-new-york (HTTP 404). No socials added.
 
 ### Network for Women in Business
 - **Section:** United States (US)
@@ -9755,8 +10051,12 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://www.facebook.com/networkforwomeninbusiness
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://www.networkforwomeninbusiness.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### New York Club, NANBPWC
 - **Section:** United States (US)
@@ -9770,6 +10070,7 @@ events_12m:
 ```
 - **Note:** Page says the club is creating a website; no prices or dated events.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://thenewyorkclub.org/; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 
 ### NANBPWC clubs in Brooklyn, Manhattan and Queens (Brooklyn Club, Bedford-Stuyvesant Club, Riverside Club, Laurelton Club)
 - **Section:** United States (US)
@@ -9783,6 +10084,7 @@ events_12m:
 ```
 - **Note:** Same district clubs page as the Bronx and Westchester row. No prices or dated events for these clubs.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### eWomenNetwork — New York City chapter and Brooklyn chapter
 - **Section:** United States (US)
@@ -9796,10 +10098,14 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.ewomennetwork.com/event
+socials:
+  - https://www.facebook.com/EWomenNetwork-Manhattan-642620152871744
 ```
 - **Note:** Chapter page shows network-wide items; PLATINUM Summit 2027 is outside the events window. No chapter prices or dated chapter events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.ewomennetwork.com/chapters/new-york-city-569 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://www.ewomennetwork.com/chapters/new-york-city-569 (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### eWomenNetwork — San Francisco Bay Area chapter
 - **Section:** United States (US)
@@ -9813,10 +10119,14 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.ewomennetwork.com/event
+socials:
+  - https://www.facebook.com/ewnsanfrancisco
 ```
 - **Note:** Chapter page shows network-wide items; PLATINUM Summit 2027 is outside the events window. No chapter prices or dated chapter events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.ewomennetwork.com/chapters/san-francisco-bay-area-577 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://www.ewomennetwork.com/chapters/san-francisco-bay-area-577 (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### eWomenNetwork — Sonoma County chapter
 - **Section:** United States (US)
@@ -9834,30 +10144,35 @@ event_platforms:
 - **Note:** Chapter page shows network-wide items; PLATINUM Summit 2027 is outside the events window. No chapter prices or dated chapter events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.ewomennetwork.com/chapters/599 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### French-American Chamber of Commerce New York — Women in Business Committee
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (HTTP 404 Page Not Found). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://faccnyc.org/committee/women-in-business/; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://www.faccnyc.org/committee/women-in-business/ (HTTP 404); http://faccnyc.org/committee/women-in-business/ (HTTP 404); http://www.faccnyc.org/committee/women-in-business/ (HTTP 404). No socials added.
 
 ### New York Women's Council
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (robots.txt returned 403; page reader could not read the site). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://nationalwomenscouncil.org/chapters/new-york-womens-council/; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 
 ### Unapologetically Ambitious Business Women – New York
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
+- **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
 
 ### Meetup-only Bay Area women's entrepreneur groups: Women Entrepreneurs Bay Area, Unwind – Bay Area Women Entrepreneurs, Ladies Who – a Collective of Women Entrepreneurs, The Ambitious Women's Collective
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
+- **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
 
 ### BWC Eastbay (Castro Valley, Emeryville, Union City) and BWC Silicon Valley, Mountain View
 - **Section:** United States (US)
@@ -9873,10 +10188,14 @@ event_platforms:
     url: https://staging.bwcworld.com/events/
   - platform: own-site
     url: https://staging.bwcworld.com/calendar/
+socials:
+  - https://www.instagram.com/businesswomenscommunity
 ```
 - **Note:** The listed URL is a staging contact page; no prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://staging.bwcworld.com/contact-us/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://staging.bwcworld.com/contact-us/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### WITI Greater Bay Area – East Bay, WITI San Francisco, WITI Silicon Valley
 - **Section:** United States (US)
@@ -9896,24 +10215,28 @@ event_platforms:
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.witi.com/bayarea/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 
 ### AFWA East Bay
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://www.afwaeastbay.org/; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (unreachable: SSLError). Other attempts: https://afwaeastbay.org/ (unreachable: SSLError); http://www.afwaeastbay.org/ (unreachable: ConnectionError); http://afwaeastbay.org/ (unreachable: ConnectionError). No socials added.
 
 ### Women In Bio — San Francisco Bay Area
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (HTTP 404 Page not found). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://community.womeninbio.org/pages/wib-san-francisco-bay-area; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://www.community.womeninbio.org/pages/wib-san-francisco-bay-area (HTTP 404); http://community.womeninbio.org/pages/wib-san-francisco-bay-area (HTTP 404); http://www.community.womeninbio.org/pages/wib-san-francisco-bay-area (HTTP 404). No socials added.
 
 ### Ellevate San Francisco
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Failed to load (connection failed from the box; page reader could not read the site). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://support.ellevatenetwork.com/support/solutions/articles/44001161140-list-of-chapters; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (unreachable: SSLError). Other attempts: https://www.support.ellevatenetwork.com/support/solutions/articles/44001161140-list-of-chapters (unreachable: SSLError); http://support.ellevatenetwork.com/support/solutions/articles/44001161140-list-of-chapters (HTTP 409); http://www.support.ellevatenetwork.com/support/solutions/articles/44001161140-list-of-chapters (unreachable: ConnectionError). No socials added.
 
 ### FBC Founder Builder Club
 - **Section:** United States (US)
@@ -9931,12 +10254,14 @@ event_platforms:
 - **Note:** Calendar page showed no dated events in the extracted text.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://luma.com/calendar/cal-cLVUwKawpybvoA8 (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 
 ### Women TechExchange
 - **Section:** United States (US)
 - **Checked:** 2026-12-25
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
+- **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
 
 ### NAWBO Los Angeles (NAWBO-LA)
 - **Section:** United States (US)
@@ -9950,6 +10275,7 @@ events_12m:
 ```
 - **Note:** Page mentions the 2026 Business Conference without a date. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 
 ### NLBWA Los Angeles (National Latina Business Women Association, LA)
 - **Section:** United States (US)
@@ -9968,11 +10294,18 @@ event_platforms:
     url: https://nlbwa-la.org/events/
   - platform: own-site
     url: https://events.nlbwa-la.org/past-events
+socials:
+  - https://www.facebook.com/NLBWALA
+  - https://www.linkedin.com/company/national-latina-business-women-association-los-angeles-chapter/
+  - https://www.youtube.com/channel/UCN5W-t4KyLooVD6G_VLZumg
+  - https://www.instagram.com/nlbwala
 ```
 - **Note:** Dated items are March 2026 posts. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://nlbwa-la.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://events.nlbwa-la.org/main-events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
+- **Source:** https://nlbwa-la.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### The WICT Network: Southern California
 - **Section:** United States (US)
@@ -9994,10 +10327,16 @@ next_event:
   city: "Beverly Hills"
   url: https://www.eventbrite.com/e/31st-annual-lea-awards-celebrating-leadership-excellence-advocacy-tickets-2005497623378
   title: "31st Annual LEA Awards: Celebrating Leadership, Excellence & Advocacy"
+socials:
+  - https://www.instagram.com/wictsocal
+  - https://www.linkedin.com/groups/90502/
+  - https://www.facebook.com/WICTSoCal
 ```
 - **Note:** Event promoted is Friday, February 19, 2027, outside the events window. Its tickets: General Admission regular $306, early bird $256; WICT Members regular $289, early bird $239 (currency not stated).
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
 - **Source:** https://www.eventbrite.com/e/31st-annual-lea-awards-celebrating-leadership-excellence-advocacy-tickets-2005497623378 (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://www.socalwict.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Long Beach Area Chamber of Commerce — Women's Business Council (WBC)
 - **Section:** United States (US)
@@ -10015,6 +10354,7 @@ event_platforms:
 - **Note:** Page shows no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.lbchamber.com/womens-business-council/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Los Angeles Area Chamber of Commerce — Women in Leadership
 - **Section:** United States (US)
@@ -10031,6 +10371,7 @@ events_12m:
       url: https://lachamber.com/events/women-in-leadership/
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### eWomenNetwork — Los Angeles Chapter
 - **Section:** United States (US)
@@ -10048,6 +10389,7 @@ event_platforms:
 - **Note:** Chapter page shows network-wide items; February 2027 events are outside the events window. No chapter prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.ewomennetwork.com/chapters/los-angeles-588 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Women of SaaS (WoS) — Los Angeles hub
 - **Section:** United States (US)
@@ -10070,6 +10412,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.womenofsaas.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://luma.com/055hjpur?utm_source=website (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### AAUW Pasadena (CA) Branch — STEM Savvy
 - **Section:** United States (US)
@@ -10090,6 +10433,7 @@ events_12m:
 - **Note:** Audience is middle school age girls. Registration is on Eventbrite, which was not opened.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://pasadena-ca.aauw.net/stem-savvy/.
 - **Source:** https://pasadena-ca.aauw.net/stem-savvy/ (official-site, verified_by: assistant; checked 2026-12-27; supports: events_12m)
+- **Socials backfill (2026-12-27):** Official site could not be used (HTTP 403). No socials added.
 
 ### Professional Women's Club of Chicago (PWCC)
 - **Section:** United States (US)
@@ -10104,9 +10448,14 @@ events_12m:
     - date: 2026-12-16
       title: "Health & Wellness SIG: Annual Wellness Gift Exchange"
       url: https://www.pwcc.org/
+socials:
+  - https://www.facebook.com/PWCChicago
+  - https://www.linkedin.com/company/professional-womens-club-of-chicago/
 ```
 - **Note:** Page says PWCC is open to women from all industries and life stages. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
+- **Source:** https://www.pwcc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### The Chicago Network
 - **Section:** United States (US)
@@ -10124,9 +10473,17 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://www.facebook.com/TheChicagoNetwork
+  - https://x.com/TCNChicago
+  - https://www.instagram.com/tcnchicago
+  - https://www.linkedin.com/company/the-chicago-network/
+  - https://www.youtube.com/channel/UCW6s797_ZhehI0I51f3g4cw
 ```
 - **Note:** No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
+- **Source:** https://www.thechicagonetwork.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### NAWBO Chicago
 - **Section:** United States (US)
@@ -10144,6 +10501,7 @@ event_platforms:
 - **Note:** Dated items are news posts. Mentions a mentoring program. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://nawbo.org/chicago/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Women Advancing Equity (WAE, formerly The Poderosas)
 - **Section:** United States (US)
@@ -10157,9 +10515,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://www.linkedin.com/company/women-advancing-equity/
+  - https://www.instagram.com/women.advancing.equity
+  - https://www.facebook.com/WomenAdvancingEquity
 ```
 - **Note:** Mentions Mentorship 2027. No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://www.waequity.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Let's Talk Womxn (LTW)
 - **Section:** United States (US)
@@ -10170,9 +10534,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://www.instagram.com/letstalkwomxn
+  - https://www.youtube.com/channel/UCZZaF-3Gfm5xz6E4QQ1RPDQ
+  - https://www.facebook.com/letstalkwomxn
 ```
 - **Note:** Dated events listed are from 2024 and 2025, outside the events window. A March 31 dance party is listed without a year.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://letstalkwomxn.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Oak Park-River Forest Chamber of Commerce — Women in Business affinity group
 - **Section:** United States (US)
@@ -10201,6 +10571,7 @@ next_event:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
 - **Source:** https://www.oprfchamber.org/affinity-groups (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://www.oprfchamber.org/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Orland Park Area Chamber of Commerce — Orland Women's Network (OWN)
 - **Section:** United States (US)
@@ -10230,6 +10601,7 @@ event_platforms:
 - **Note:** New Member Application is linked. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://orlandparkchamber.org/own/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Elgin Area Chamber of Commerce — Women's Leadership Circle (WLC)
 - **Section:** United States (US)
@@ -10257,6 +10629,7 @@ event_platforms:
 - **Note:** Testimonials ignored.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.elginchamber.com/wlc (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Women Belong
 - **Section:** United States (US)
@@ -10275,10 +10648,14 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://womenbelong.com/events-calendar/
+socials:
+  - https://www.facebook.com/wearewomenbelong
 ```
 - **Note:** Circles meet two times per month; no vocabulary value matches, so irregular is recorded. 'Here is how to apply.'
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://womenbelong.com/circles/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://womenbelong.com/circles/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### The Network of Entrepreneurial Women (NEW)
 - **Section:** United States (US)
@@ -10297,9 +10674,17 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://networkofentrepreneurialwomen.com/calendar/
+socials:
+  - https://www.facebook.com/PositivelyNEW
+  - https://www.twitter.com/PositivelyNEW
+  - https://www.pinterest.com/thenetworkofent
+  - https://www.youtube.com/channel/UC1a0tBkNiJOf3YgDAjzqIRA
+  - https://www.linkedin.com/groups/4007254/
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://networkofentrepreneurialwomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
+- **Source:** https://networkofentrepreneurialwomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Atlanta Black Chambers — Women's League
 - **Section:** United States (US)
@@ -10331,10 +10716,14 @@ event_platforms:
     url: https://www.eventbrite.com/o/atlanta-black-chambers-12165027248
   - platform: own-site
     url: https://atlantablackchambers.org/calendar-of-events/
+socials:
+  - https://www.linkedin.com/company/abc-womens-league/
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.eventbrite.com/cc/abc-south-metro-4442563 (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://atlantablackchambers.org/women-league/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://atlantablackchambers.org/women-league/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Atlanta's Rising Women (ARW)
 - **Section:** United States (US)
@@ -10357,10 +10746,15 @@ event_platforms:
     url: https://www.atlrisingwomen.com/upcomingevents
 cost_terms:
   refund_note: "Cancel anytime from the profile's Subscriptions page or by emailing the organization."
+socials:
+  - https://www.instagram.com/atlrisingwomen
+  - https://www.facebook.com/atlrisingwomen
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, cost_terms.
 - **Source:** https://www.atlrisingwomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://www.atlrisingwomen.com/join-arw (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
+- **Source:** https://www.atlrisingwomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Women's Entrepreneurship Initiative (WEI), Atlanta
 - **Section:** United States (US)
@@ -10376,9 +10770,13 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://www.youtube.com/@Wei_atlanta
 ```
 - **Note:** Testimonials ignored.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
+- **Source:** https://weiatlanta.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### FemCity — Atlanta chapter
 - **Section:** United States (US)
@@ -10414,6 +10812,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, cost_terms.
 - **Source:** https://femcity.com/atlanta/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://femcity.com/online-memberships (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Latinas Rise
 - **Section:** United States (US)
@@ -10433,9 +10832,15 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://latinasrise.org/events/
+socials:
+  - https://www.instagram.com/latinas_rise
+  - https://www.facebook.com/profile.php?id=100092617291456
+  - https://www.linkedin.com/company/latinas-rise-inc/
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://latinasrise.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://latinasrise.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Gwinnett Women's Chamber of Commerce
 - **Section:** United States (US)
@@ -10474,6 +10879,7 @@ events_12m:
 ```
 - **Note:** Page claims 30 annual events (community's own claim). Testimonials ignored.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed. No additional published cancellation steps confirmed on the pages opened.
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 
 ### Georgia Black Women's Chamber of Commerce (GBWCC)
 - **Section:** United States (US)
@@ -10491,6 +10897,7 @@ event_platforms:
 - **Note:** Page describes a recurring weekend marketplace, Financial Freedom Fridays and mentorship; no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://georgiablackwomenchamber.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 
 ### ABWA Atlanta Area Council
 - **Section:** United States (US)
@@ -10513,10 +10920,14 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://aacabwa.org/meetings/calendar/
+socials:
+  - https://www.facebook.com/groups/AACABWA
 ```
 - **Note:** League and associate membership applications are linked. This dues amount is for leagues, not individuals.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://aacabwa.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
+- **Source:** https://aacabwa.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Women's High Tech Coalition (WHTC)
 - **Section:** United States (US)
@@ -10530,10 +10941,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.womenshightech.org/programming
+socials:
+  - https://www.twitter.com/WomensHighTech
+  - https://www.linkedin.com/company/womenshightech/
+  - https://www.instagram.com/womenshightech
 ```
 - **Note:** Homepage shows navigation only; no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.womenshightech.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://www.womenshightech.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### NAWBO Greater DC
 - **Section:** United States (US)
@@ -10563,6 +10980,7 @@ events_12m:
   coverage: not-visible
 ```
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://www.nawbodc.com/home/; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 
 ### Arlington Chamber of Commerce — Women in Business Series
 - **Section:** United States (US)
@@ -10580,6 +10998,7 @@ event_platforms:
 - **Note:** Page shows no prices or dated series events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.arlingtonchamber.org/women-in-business.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Maryland Women's Business Center (MWBC)
 - **Section:** United States (US)
@@ -10593,6 +11012,7 @@ events_12m:
 ```
 - **Note:** Upcoming events list shows '16 Dec, 2026' without an event title or link, so it is not counted. Free documents are mentioned.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://marylandwbc.org/; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 
 ### Women's Business Center of Northern Virginia (WBC NoVa)
 - **Section:** United States (US)
@@ -10614,6 +11034,7 @@ event_platforms:
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://wbcofnova.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 
 ### Washington, DC Women's Business Center (DCWBC)
 - **Section:** United States (US)
@@ -10633,9 +11054,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://ncrc.org/events/?ical=1
+socials:
+  - https://www.facebook.com/TheDCWBC
+  - https://www.twitter.com/thedcwbc
+  - https://www.instagram.com/thedcwbc
+  - https://www.pinterest.com/dcwbc
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://ncrc.org/dcwbc-2/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Source:** https://ncrc.org/dcwbc-2/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Montgomery Women
 - **Section:** United States (US)
@@ -10649,6 +11077,7 @@ events_12m:
 ```
 - **Note:** Listed events are in January through March 2027, outside the events window.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://montgomerywomen.org/; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 
 ### Women of Prince George's (WPG)
 - **Section:** United States (US)
@@ -10668,11 +11097,17 @@ next_event:
   date: 2027-01-29
   url: https://womenofpg.com/events/jump-start-your-business-government-procurement-seminar/
   title: "Jump Start Your Business Government Procurement Seminar"
+socials:
+  - https://www.facebook.com/WomenofPrinceGeorges
+  - https://www.instagram.com/womenofprincegeorges
+  - https://x.com/womenofpgeorges
 ```
 - **Note:** Homepage shows no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
 - **Source:** https://womenofpg.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://womenofpg.com/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://womenofpg.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### International Women's Forum of Washington D.C. (IWF-DC)
 - **Section:** United States (US)
@@ -10686,10 +11121,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.iwfdc.org/events/
+socials:
+  - https://www.facebook.com/iwf.dc
+  - https://www.instagram.com/iwfdc
+  - https://www.linkedin.com/company/iwf-dc/
 ```
 - **Note:** Mentions an information session for the 2027 retreat. No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.iwfdc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
+- **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
+- **Source:** https://www.iwfdc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Women In Product — Washington, DC chapter
 - **Section:** United States (US)
@@ -10703,6 +11144,7 @@ events_12m:
 ```
 - **Note:** Chapter page points to the newsletter; no prices or dated events shown.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://womenpm.org/join-our-community/washington-dc/; no new fields filled.
+- **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 
 ### AI-Powered Women — Washington, D.C. chapter
 - **Section:** United States (US)
@@ -10716,6 +11158,7 @@ events_12m:
 ```
 - **Note:** Page describes the 2026 Conference without a date. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed.
 
 ### South Riding Women In Business (SRWB)
 - **Section:** United States (US)
@@ -10726,9 +11169,14 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+socials:
+  - https://www.facebook.com/88156607430
+  - https://www.instagram.com/southridingwomeninbusiness
 ```
 - **Note:** The $20.00 amount is a donation option for scholarships, not a price. No dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
+- **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
+- **Source:** https://srwb.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 
 ### Loudoun Chamber — Business Women of Loudoun Committee
 - **Section:** United States (US)
@@ -10754,6 +11202,7 @@ next_event:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
 - **Source:** https://www.loudounchamber.org/business-women-of-loudoun/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://www.loudounchamber.org/events/policymaker-january-committee-meeting/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
+- **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 
 ### Boolean Girl
 - **Section:** United States (US)
