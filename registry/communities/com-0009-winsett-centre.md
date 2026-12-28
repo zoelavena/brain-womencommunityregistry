@@ -25,6 +25,10 @@ access:
   selective: not-stated
   waitlist: not-stated
 contact_url: https://winsett.ca/contact/
+socials:
+  - https://www.linkedin.com/company/11237614/
+  - https://www.twitter.com/WinSETTCentre
+  - https://www.instagram.com/winsettcentre
 offers:
   - type: leadership-program
     claim: A Leadership Program of professional development sessions for women and under-represented people in science, engineering, trades and technology throughout Canada, including Skill Builders and day-long workshops
@@ -63,6 +67,11 @@ sources:
     kind: official-site
     accessed: 2026-12-25
     supports: [cost_terms, access, offers]
+    verified_by: assistant
+  - url: https://winsett.ca/
+    kind: official-site
+    accessed: 2026-12-27
+    supports: [socials]
     verified_by: assistant
 ---
 

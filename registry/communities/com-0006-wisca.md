@@ -26,6 +26,14 @@ socials:
   - https://www.instagram.com/womeninsoftwarecatoronto/
   - https://www.instagram.com/womeninsoftwarecavancouver/
   - http://www.github.com/womeninsoftwareca
+  - https://womeninsoftwareca-to.slack.com/
+  - https://www.twitter.com/WSoftwareCa_TO
+  - https://www.linkedin.com/groups/14456170/
+  - https://www.facebook.com/groups/womeninsoftwarecatoronto
+  - https://join.slack.com/t/womeninsoftwareca-van/shared_invite/zt-2j48yw8t2-1wIZcBl7o3cosnoclwxVzg
+  - https://www.twitter.com/WSoftwareCa_Van
+  - https://www.linkedin.com/groups/13539073/
+  - https://www.facebook.com/groups/womeninsoftwarecavancouver
 event_platforms:
   - platform: Luma
     url: https://luma.com/user/usr-Uw8WrKq6dyxKWkW
@@ -114,6 +122,11 @@ sources:
     kind: official-site
     accessed: 2026-12-27
     supports: [event_platforms]
+    verified_by: assistant
+  - url: https://www.womeninsoftware.ca/
+    kind: official-site
+    accessed: 2026-12-27
+    supports: [socials]
     verified_by: assistant
 ---
 

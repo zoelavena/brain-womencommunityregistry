@@ -18,6 +18,12 @@ top_career_stage: mid-career
 sectors: [tech]
 focus_areas: [general-tech]
 contact_url: https://thechicgeek.ca/contact
+socials:
+  - https://www.linkedin.com/company/chic-geek/
+  - https://www.instagram.com/chicgeek_io
+  - https://www.facebook.com/chicgeekyyc
+  - https://www.twitter.com/ChicGeekYYC
+  - https://www.youtube.com/channel/UCLAl3Atc-gE5H2dxicinNaw
 offers:
   - type: mentorship
     claim: Career Pathing, a virtual mentorship and strategic networking service for intermediate women in technology
@@ -95,6 +101,11 @@ sources:
     kind: official-site
     accessed: 2026-12-06
     supports: [contact_url]
+    verified_by: assistant
+  - url: https://thechicgeek.ca/
+    kind: official-site
+    accessed: 2026-12-27
+    supports: [socials]
     verified_by: assistant
 ---
 

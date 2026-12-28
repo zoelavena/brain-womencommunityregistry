@@ -211,3 +211,9 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **Reason:** The registry needs to hold the data needed to describe communities. Later the same day Zoe said: "Only breadth first for now. No recurring re-check, just the one time on each trigger of when we need to collect new data". No price history field is added; git history already keeps old prices.
 
 **What it changed:** `schema/SCHEMA.md` gained `event_platforms`, `next_event` and `city` on `dated_event`. Cancellation steps and notice windows go in the existing `cost_terms.refund_note`, keeping any earlier text. `CLAUDE.md` gained one rule line. No vocabulary values were added. The one-time backfill skips sites whose terms ban automated access.
+
+## [2026-12-27] Social accounts backfill and first touches
+
+**Decision (Zoe, 2026-12-27):** Approved a one-time backfill of the existing socials field across full community records and candidates, and approved capturing socials on future first touches.
+
+**What it changed:** CLAUDE.md gained one rule line. New first touches record the community's own public social accounts when its official website publishes them. The one-time backfill records only social account links published on the community's own official website or already cited in the registry, keeps existing links, and skips sites whose terms or robots.txt restrict automated access. No new schema fields or vocabulary values were added, and no recurring re-check was set up.
