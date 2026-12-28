@@ -564,3 +564,7 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-27] backfill | Social accounts backfill: United States, batch 5
 - registry/candidate-details.md: 82 candidate entries checked. Added socials to 24 (59 links). Reachable with no social account links found: 5; reachable with links but none confirmed as the community's own: 25. Skipped for terms: 7; robots.txt: 1; unreachable or unusable: 18; no official URL: 2.
+
+## [2026-12-27] backfill | Social accounts backfill: Campus and closed or dormant communities
+- registry/candidate-details.md: 41 candidate entries checked. Added socials to 15 (37 links). Reachable with no social account links found: 5; reachable with links but none confirmed as the community's own: 7. Skipped for terms: 0; robots.txt: 2; unreachable or unusable: 5; no official URL: 7.
+- Candidate social accounts backfill complete: 820 of 820 entries. 820 candidate entries checked. Added socials to 331 (926 links). Reachable with no social account links found: 71; reachable with links but none confirmed as the community's own: 157. Skipped for terms: 31; robots.txt: 4; unreachable or unusable: 109; no official URL: 117. Windsor Women's Networking was left untouched because of pre-existing invalid YAML. No recurring re-check was set up.
