@@ -561,3 +561,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-27] backfill | Social accounts backfill: United States, batch 4
 - registry/candidate-details.md: 150 candidate entries checked. Added socials to 75 (230 links). Reachable with no social account links found: 12; reachable with links but none confirmed as the community's own: 19. Skipped for terms: 8; robots.txt: 0; unreachable or unusable: 25; no official URL: 11.
+
+## [2026-12-27] backfill | Social accounts backfill: United States, batch 5
+- registry/candidate-details.md: 82 candidate entries checked. Added socials to 24 (59 links). Reachable with no social account links found: 5; reachable with links but none confirmed as the community's own: 25. Skipped for terms: 7; robots.txt: 1; unreachable or unusable: 18; no official URL: 2.
