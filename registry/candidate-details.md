@@ -9172,6 +9172,7 @@ top_career_stage: student
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Ladies Who Vibe Code: Austin
 - **Section:** United States (US)
@@ -9179,6 +9180,7 @@ top_career_stage: student
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Lone Star Women's Alliance (LSWA)
 - **Section:** United States (US)
@@ -9211,11 +9213,16 @@ socials:
   - https://www.facebook.com/lonestarwomensalliance
   - https://www.instagram.com/lonestarwomensalliance
   - https://www.linkedin.com/company/lonestarwomensalliance/
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://lonestarwoman.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://lonestarwoman.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Lone Star Women's Alliance (LSWA) says "Lone Star Women's Alliance empowers women entrepreneurs, strengthens small businesses, and builds meaningful community partnerships across Texas." (`founder`). Source: https://lonestarwoman.org/
+- **Source:** https://lonestarwoman.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Texas Business Women — Austin local organization (Texas Business Women of Austin)
 - **Section:** United States (US)
@@ -9249,6 +9256,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.tbwconnect.com/austin-lo (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Austin Latinas Unidas (ALU)
 - **Section:** United States (US)
@@ -9262,11 +9270,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.austinlatinasunidas.com/events
+career_stages:
+  - founder
 ```
 - **Note:** Homepage shows no prices, schedules or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.austinlatinasunidas.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Austin Latinas Unidas (ALU) says "A supportive Austin community connecting Latina women, entrepreneurs, creators, and professionals to collaborate, grow, and thrive together." (`founder`). Source: https://www.austinlatinasunidas.com/
+- **Source:** https://www.austinlatinasunidas.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Cedar Park Chamber — Women's Connection
 - **Section:** United States (US)
@@ -9281,6 +9294,7 @@ events_12m:
 - **Note:** The $250 amount is a session sponsorship, not a participant price. No dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Greater Austin Asian Chamber of Commerce — GAACC Women's Club
 - **Section:** United States (US)
@@ -9314,6 +9328,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://austinasianchamber.org/womens-club/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Bold Women In Business - Austin Networking
 - **Section:** United States (US)
@@ -9321,6 +9336,7 @@ event_platforms:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Professional Women of Williamson County (PWOW)
 - **Section:** United States (US)
@@ -9351,6 +9367,7 @@ socials:
 - **Source:** https://www.pwownetwork.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.pwownetwork.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### Alliance of Professional Women (APW)
 - **Section:** United States (US)
@@ -9377,6 +9394,7 @@ socials:
 - **Source:** https://apwcolorado.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://apwcolorado.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Business and Professional Women of Colorado (BPW Colorado)
 - **Section:** United States (US)
@@ -9403,6 +9421,7 @@ socials:
 - **Source:** https://www.bpwcolorado.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.bpwcolorado.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### eWomenNetwork — Denver chapter
 - **Section:** United States (US)
@@ -9421,6 +9440,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.ewomennetwork.com/chapters/denver-654 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
 
 ### ILLUME Collective
 - **Section:** United States (US)
@@ -9441,12 +9461,17 @@ event_platforms:
     url: https://www.illume-collective.com/upcoming-events
 socials:
   - https://www.instagram.com/illumecollective.co
+career_stages:
+  - founder
 ```
 - **Note:** Page says some experiences are 'included in Membership' (valued at over $700, and Mentorship VIP Day valued at $1000); no membership price shown. Testimonials ignored.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.illume-collective.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://www.illume-collective.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): ILLUME Collective says "Denver Community for Female Founders" (`founder`). Source: https://www.illume-collective.com/
+- **Source:** https://www.illume-collective.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### The Nova — Denver and Boulder Constellations
 - **Section:** United States (US)
@@ -9467,12 +9492,17 @@ next_event:
   date: 2026-12-28
   url: https://thenovaglobal.com/event/circle-28553238/
   title: "Weekly Soul Call"
+career_stages:
+  - founder
 ```
 - **Note:** Members gather two to three times a month; no vocabulary value matches, so irregular is recorded. 'The Nova Experience, live and free, January 14th, 2027' and other January 2027 events (Free - $25.00) are outside the events window. Joining is by application ('Apply Now').
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://thenovaglobal.com/denver-nova-constellation/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://thenovaglobal.com/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): The Nova — Denver and Boulder Constellations says "An in-person community for accomplished founders, leaders, and culture-shaping creatives" (`founder`). Source: https://thenovaglobal.com/denver-nova-constellation/
+- **Source:** https://thenovaglobal.com/denver-nova-constellation/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Golden Women in Business (GWiB)
 - **Section:** United States (US)
@@ -9490,12 +9520,17 @@ socials:
   - https://www.facebook.com/GoldenWomenInBusiness
   - https://www.instagram.com/goldenwomeninbusiness
   - https://www.facebook.com/groups/goldenwomeninbusiness
+career_stages:
+  - founder
 ```
 - **Note:** Homepage shows navigation and membership links only; no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.goldenwomeninbusiness.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.goldenwomeninbusiness.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Golden Women in Business (GWiB) says "The organization is open to women business owners" (`founder`). Source: https://www.goldenwomeninbusiness.com/membership
+- **Source:** https://www.goldenwomeninbusiness.com/membership (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Business Women's Connection
 - **Section:** United States (US)
@@ -9513,6 +9548,7 @@ events_12m:
 - **Note:** 'We limit our membership to only 25 women'. Page says it never asks for money up front; no price shown. It says meetings moved online after Covid-19 disruptions; the sentence is cut off.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Greater Arvada Chamber — Inspiring Women
 - **Section:** United States (US)
@@ -9529,11 +9565,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://business.arvadachamber.org/calendar
+career_stages:
+  - founder
 ```
 - **Note:** Meets three times a month (1st and 3rd Tuesday, plus 4th Tuesday); no vocabulary value matches, so irregular is recorded.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://arvadachamber.org/chamber-events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Greater Arvada Chamber — Inspiring Women says "From connecting you with fellow entrepreneurs and industry leaders to offering training programs and promotional opportunities" (`founder`). Source: https://arvadachamber.org/who-we-serve/
+- **Source:** https://arvadachamber.org/who-we-serve/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Mountain Women in Business
 - **Section:** United States (US)
@@ -9554,11 +9595,16 @@ socials:
   - https://www.facebook.com/mountainwomeninbusiness
   - https://www.instagram.com/mountainwomeninbusiness
   - https://www.linkedin.com/company/mountain-women-in-business/
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.mountainwomeninbusiness.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.mountainwomeninbusiness.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Mountain Women in Business says "Mountain Women in Business is a community of women entrepreneurs and professionals supporting each other through networking" (`founder`). Source: https://www.mountainwomeninbusiness.com/
+- **Source:** https://www.mountainwomeninbusiness.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Women, Work, & Calling — Professional Women's Network (PWN)
 - **Section:** United States (US)
@@ -9588,6 +9634,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.womenworkandcalling.com/in-colorado (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### SHE Leads Group — Colorado region
 - **Section:** United States (US)
@@ -9605,6 +9652,7 @@ events_12m:
 - **Note:** 'Each chapter meets only twice a month on the 1st & 3rd or 2nd & 4th days of the week. We do not meet every other week.' No vocabulary value matches twice a month, so irregular is recorded. Chapters are organized so a business category is not already occupied by a member.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Parker Chamber — Women's Forum
 - **Section:** United States (US)
@@ -9635,6 +9683,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.parkerchamber.com/wf/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Women in Cleantech and Sustainability (WCS) — Colorado Chapter
 - **Section:** United States (US)
@@ -9658,6 +9707,9 @@ next_event:
   date: 2027-01-08
   url: https://luma.com/kbg6gitg
   title: "Monthly Virtual Networking (Members Only)"
+career_stages:
+  - student
+top_career_stage: student
 ```
 - **Note:** Page names FoundHER in Climate 2026, 2026 Reverse Pitch and 2026 Pitch Competition without dates. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
@@ -9665,6 +9717,9 @@ next_event:
 - **Source:** https://luma.com/kbg6gitg (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 - **Source:** https://www.womenincleantechsustainability.org/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): Women in Cleantech and Sustainability (WCS) — Colorado Chapter says "To qualify for a student membership" (`student`). Source: https://www.womenincleantechsustainability.org/wcs-membership/
+- **Source:** https://www.womenincleantechsustainability.org/wcs-membership/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### The Women in Programmatic Network (TWIPN) — Denver
 - **Section:** United States (US)
@@ -9691,6 +9746,7 @@ socials:
 - **Source:** https://www.thewomeninprogrammaticnetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://www.thewomeninprogrammaticnetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### HOPE2Women
 - **Section:** United States (US)
@@ -9716,6 +9772,7 @@ socials:
 - **Source:** https://hope2women.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://hope2women.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### Diamante Latina
 - **Section:** United States (US)
@@ -9736,6 +9793,7 @@ socials:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.diamantelatina.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Asian Girls Ignite (AGI)
 - **Section:** United States (US)
@@ -9765,6 +9823,7 @@ socials:
 - **Source:** https://www.asiangirlsignite.org/events (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.asiangirlsignite.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Ladies that UX — Denver chapter
 - **Section:** United States (US)
@@ -9786,6 +9845,7 @@ socials:
 - **Source:** https://www.eventbrite.com/cc/ladies-that-ux-denver-337839?utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=odclsxcollection&utm-source=cp&aff=odclsxcollection (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear. Used alternate address https://www.ladiesthatux.com/denver/.
 - **Source:** https://ladiesthatux.com/denver/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### YWCA Boulder County — STEM E3
 - **Section:** United States (US)
@@ -9797,10 +9857,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+career_stages:
+  - student
 ```
 - **Note:** Audience is middle school girls, primarily girls of color in sixth through eighth grade. Sessions for the 2026-2027 school year are being planned; no dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): YWCA Boulder County — STEM E3 says "mentorship for students through introductory jam sessions, visits and panel discussions with local and national women in tech leadership." (`student`). Source: https://www.ywcaboulder.org/stem
+- **Source:** https://www.ywcaboulder.org/stem (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Stronger Together Collective
 - **Section:** United States (US)
@@ -9822,11 +9887,16 @@ events_12m:
   coverage: not-visible
 socials:
   - https://join.slack.com/t/strongertogether-den/shared_invite/zt-486aqcrhe-PATRO8wM7JCxd82Gtav48g
+career_stages:
+  - founder
 ```
 - **Note:** The listed URL is leslieboyce.com. Testimonials ignored.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.leslieboyce.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Stronger Together Collective says "Strategic Growth Partner for Female Entrepreneurs, in Denver, Colorado" (`founder`). Source: https://www.leslieboyce.com/
+- **Source:** https://www.leslieboyce.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### WESOS Denver
 - **Section:** United States (US)
@@ -9834,6 +9904,7 @@ socials:
 - **Status:** Skipped (robots.txt disallows all paths: Disallow: /). Not opened.
 - **Event backfill (2026-12-27):** terms-skip (wesosnetwork.com). Site not opened; only facts already in the registry were used.
 - **Socials backfill (2026-12-27):** Skipped (wesosnetwork.com). Site not opened.
+- **Career stages backfill (2026-12-29):** Skipped (wesosnetwork.com). No career stages added.
 
 ### Triangle Women's Network (TWN)
 - **Section:** United States (US)
@@ -9854,6 +9925,8 @@ socials:
   - https://www.youtube.com/@TriangleWomensNetwork
   - https://www.instagram.com/trianglewomensnetwork
   - https://www.linkedin.com/company/trianglewomensnetwork/
+career_stages:
+  - founder
 ```
 - **Note:** Page describes monthly themes and a monthly newsletter; no prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, cost_terms.
@@ -9861,6 +9934,9 @@ socials:
 - **Source:** https://www.trianglewomensnetwork.com/join (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.trianglewomensnetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Triangle Women's Network (TWN) says "Whether you're a small business owner" (`founder`). Source: https://www.trianglewomensnetwork.com/join
+- **Source:** https://www.trianglewomensnetwork.com/join (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Women's Entrepreneur Network (WEN)
 - **Section:** United States (US)
@@ -9891,11 +9967,16 @@ socials:
   - https://www.instagram.com/womensentrepreneurnetwork
   - https://www.linkedin.com/company/womens-entrepreneur-network/
   - https://www.youtube.com/channel/UCyIQpjzYu87IKYPiqfEmaDg
+career_stages:
+  - founder
 ```
 - **Note:** Page invites readers to 'Join the founding waitlist'; waitlist status otherwise not stated.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed. No additional published cancellation steps confirmed on the pages opened.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://womensentrepreneurnetwork.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Women's Entrepreneur Network (WEN) says "Community for Women Business Owners" (`founder`). Source: https://womensentrepreneurnetwork.org/
+- **Source:** https://womensentrepreneurnetwork.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### BPW/Triangle
 - **Section:** United States (US)
@@ -9919,6 +10000,7 @@ socials:
 - **Source:** https://bpwraleigh.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://bpwraleigh.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Women Business Owners Network of the Triangle (WBON)
 - **Section:** United States (US)
@@ -9945,12 +10027,17 @@ socials:
   - https://www.facebook.com/groups/WBONcary
   - https://www.instagram.com/wbontriangle
   - https://www.linkedin.com/groups/4160082/
+career_stages:
+  - founder
 ```
 - **Note:** 'Fill out your application now.' Nonmembers may attend luncheons by paying the nonmember lunch meeting cost; no amount shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://wbontriangle.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://wbontriangle.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Women Business Owners Network of the Triangle (WBON) says "connect and empower women business owners within the Triangle" (`founder`). Source: https://wbontriangle.com/
+- **Source:** https://wbontriangle.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### NAWBO Greater Raleigh chapter
 - **Section:** United States (US)
@@ -9973,6 +10060,8 @@ socials:
   - https://www.instagram.com/nawbo_gr
   - https://www.twitter.com/NAWBO_GR
   - https://www.facebook.com/NAWBOGreaterRaleigh
+career_stages:
+  - founder
 ```
 - **Note:** Homepage shows no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
@@ -9980,6 +10069,9 @@ socials:
 - **Source:** https://nawbo-raleigh.org/meetinginfo.php (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://nawbo-raleigh.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): NAWBO Greater Raleigh chapter says "a professional member-based organization that empowers women business owners" (`founder`). Source: https://nawbo-raleigh.org/
+- **Source:** https://nawbo-raleigh.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Startup Women NC (SWNC)
 - **Section:** United States (US)
@@ -10011,11 +10103,16 @@ socials:
   - https://www.linkedin.com/company/startup-women-nc/
   - https://www.instagram.com/startupwomennc
   - https://www.youtube.com/@startupwomennc
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.startupwomennc.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.startupwomennc.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Startup Women NC (SWNC) says "Startup Women NC connects North Carolina’s female founders" (`founder`). Source: https://www.startupwomennc.com/
+- **Source:** https://www.startupwomennc.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Raleigh Professional Women's Forum (RPWF)
 - **Section:** United States (US)
@@ -10048,6 +10145,7 @@ socials:
 - **Source:** https://rpwf.net/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://rpwf.net/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Women Applying AI (WAAI) — North Carolina
 - **Section:** United States (US)
@@ -10077,6 +10175,7 @@ socials:
 - **Source:** https://luma.com/waaiprograms (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://luma.com/waaiprograms (event-listing, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Women In Product — Raleigh-Durham chapter
 - **Section:** United States (US)
@@ -10087,10 +10186,16 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+career_stages:
+  - mid-career
+top_career_stage: mid-career
 ```
 - **Note:** Chapter page points to the newsletter for upcoming events; no prices or dated events shown.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://womenpm.org/join-our-community/raleigh-durham/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: mid-career.
+- **Note:** Career stages (2026-12-29): Women In Product — Raleigh-Durham chapter says "An 8-week leadership program for mid-career women in product" (`mid-career`). Source: https://womenpm.org/programs/
+- **Source:** https://womenpm.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Data + Women North Carolina (Tableau User Group)
 - **Section:** United States (US)
@@ -10131,6 +10236,7 @@ socials:
 - **Source:** https://usergroups.tableau.com/events/details/tableau-data-women-north-carolina-presents-data-in-good-company-a-year-end-celebration/cohost-data-women-north-carolina/ (official-site, verified_by: assistant; checked 2026-12-27; supports: events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://usergroups.tableau.com/data-women-north-carolina/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Her Spark
 - **Section:** United States (US)
@@ -10153,6 +10259,7 @@ socials:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://www.herspark.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### NC TECH — Lean In Circles and Women in Tech
 - **Section:** United States (US)
@@ -10173,6 +10280,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.nctech.org/talent/women-in-tech.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Skipped (Lean In). Site not opened.
+- **Career stages backfill (2026-12-29):** Skipped (Lean In). No career stages added.
 
 ### Triangle Women Entrepreneurs
 - **Section:** United States (US)
@@ -10187,6 +10295,7 @@ events_12m:
 - **Note:** Page shows only a short description; no prices or dated events.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://trianglewomenentrepreneurs.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Unruly Women Collective
 - **Section:** United States (US)
@@ -10194,6 +10303,7 @@ events_12m:
 - **Status:** Failed to load (connection failed from the box; page reader said the site dropped the connection). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://unrulywomencollective.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (unreachable: SSLError). Other attempts: https://www.unrulywomencollective.com/ (unreachable: SSLError); http://unrulywomencollective.com/ (HTTP 409); http://www.unrulywomencollective.com/ (unreachable: ConnectionError). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt HTTP 409). No career stages added.
 
 ### Wake County Women Business Owners Network
 - **Section:** United States (US)
@@ -10201,6 +10311,7 @@ events_12m:
 - **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://www.wakecountywbon.org/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (unreachable: SSLError). Other attempts: https://wakecountywbon.org/ (unreachable: SSLError); http://www.wakecountywbon.org/ (unreachable: ConnectionError); http://wakecountywbon.org/ (unreachable: ConnectionError). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt ConnectionError). No career stages added.
 
 ### Tri-County Women In Business (Greater Durham Chamber)
 - **Section:** United States (US)
@@ -10215,6 +10326,7 @@ events_12m:
 - **Note:** Page is a group roster titled '2016 Women In Business' with a short description; no prices or dated events.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://members.durhamchamber.org/groups/grouproster/2016-women-in-business-118; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 403). No career stages added.
 
 ### Women's Collaborative Business Network — RDU Chapter
 - **Section:** United States (US)
@@ -10222,6 +10334,7 @@ events_12m:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Raleigh Women In Marketing
 - **Section:** United States (US)
@@ -10236,6 +10349,7 @@ events_12m:
 - **Note:** Luma calendar page showed no event listings in the extracted text.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Castle Rock Chamber — Women of Influence
 - **Section:** United States (US)
@@ -10258,6 +10372,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://castlerock.org/women-of-influence/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Longmont Area Chamber — Connecting Longmont Area Women (CLAW)
 - **Section:** United States (US)
@@ -10296,6 +10411,7 @@ events_12m:
 - **Note:** Meets twice each month; no vocabulary value matches, so irregular is recorded. Open to members and non-members.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://my.longmontchamber.org/calendar/Details/women-s-group-networking-group-1674547?sourceTypeId=Website; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 403). No career stages added.
 
 ### WOW — Women of the Workforce
 - **Section:** United States (US)
@@ -10303,6 +10419,7 @@ events_12m:
 - **Status:** Failed to load (page body was empty; page reader got an empty page that needs JavaScript). No fields filled.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Business and Professional Women Boulder (BPW Boulder)
 - **Section:** United States (US)
@@ -10310,6 +10427,7 @@ events_12m:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified (directory link ... returned 404 on 2026-12-20)`).
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://www.bpwcolorado.org/business-and-professional-women-boulder; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://bpwcolorado.org/business-and-professional-women-boulder (HTTP 404); http://www.bpwcolorado.org/business-and-professional-women-boulder (HTTP 404); http://bpwcolorado.org/business-and-professional-women-boulder (HTTP 404). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 404). No career stages added.
 
 ### Greater Raleigh Chamber — Chamber Professional Women's Luncheon
 - **Section:** United States (US)
@@ -10328,6 +10446,7 @@ events_12m:
 - **Note:** Event is sold out. Page mentions Women's Leadership Conference 2026 on March 17 without a ticket price.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### The Successful Business Women (SBW)
 - **Section:** United States (US)
@@ -10346,6 +10465,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.thesuccessfulbusinesswomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Triangle Women Entrepreneurs — A Lean In Circle
 - **Section:** United States (US)
@@ -10353,6 +10473,7 @@ event_platforms:
 - **Status:** Skipped (terms/bot flag: Lean In / leanin.org bans automated access). Not opened.
 - **Event backfill (2026-12-27):** terms-skip (leanin.org). Site not opened; only facts already in the registry were used.
 - **Socials backfill (2026-12-27):** Skipped (leanin.org). Site not opened.
+- **Career stages backfill (2026-12-29):** Skipped (leanin.org). No career stages added.
 
 ### Women's Enterprise Development Center (WEDC)
 - **Section:** United States (US)
@@ -10384,6 +10505,8 @@ socials:
   - https://www.twitter.com/wedcbiz
   - https://www.linkedin.com/company/women's-enterprise-development-center-inc/
   - https://www.instagram.com/wedcbiz
+career_stages:
+  - founder
 ```
 - **Note:** January and March 2027 programs are outside the events window. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
@@ -10391,6 +10514,9 @@ socials:
 - **Source:** https://wedcbiz.org/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://wedcbiz.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Women's Enterprise Development Center (WEDC) says "Free programs and services for women and minority entrepreneurs in Westchester, Rockland, Putnam, Duchess, Ulster, Orange, Sullivan Counties." (`founder`). Source: https://wedcbiz.org/entrepreneur/
+- **Source:** https://wedcbiz.org/entrepreneur/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Business Council of Westchester — Women in Business Council
 - **Section:** United States (US)
@@ -10409,11 +10535,16 @@ event_platforms:
     url: https://web.thebcw.org/events/
   - platform: own-site
     url: https://web.thebcw.org/atlas/calendar
+career_stages:
+  - founder
 ```
 - **Note:** 'Each council meets quarterly either in person or on Zoom.' No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://thebcw.org/membership/bcw-councils/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Business Council of Westchester — Women in Business Council says "Connect with fellow Westchester women business professionals, business owners and entrepreneurs." (`founder`). Source: https://thebcw.org/membership/bcw-councils/
+- **Source:** https://thebcw.org/membership/bcw-councils/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### New Rochelle Club, NANBPWC
 - **Section:** United States (US)
@@ -10430,12 +10561,18 @@ event_platforms:
 socials:
   - https://www.facebook.com/groups/nrcbpw
   - https://www.instagram.com/nrcnanbpwc
+career_stages:
+  - student
+top_career_stage: student
 ```
 - **Note:** Homepage shows no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://nrc-nanbpwc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://nrc-nanbpwc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): New Rochelle Club, NANBPWC says "college assistance for high school students." (`student`). Source: https://nrc-nanbpwc.org/
+- **Source:** https://nrc-nanbpwc.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### NANBPWC clubs in the Bronx and Westchester (Bronx Club, Williamsbridge Club, Westchester County Club)
 - **Section:** United States (US)
@@ -10453,6 +10590,7 @@ socials:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://ned-nanbpwc.org/clubs-of-the-northeast-district-2/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### eWomenNetwork — Westchester chapter
 - **Section:** United States (US)
@@ -10474,6 +10612,7 @@ socials:
 - **Source:** https://www.ewomennetwork.com/chapters/726 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.ewomennetwork.com/chapters/726 (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
 
 ### WEN (Women Entrepreneurs' Network – Westchester)
 - **Section:** United States (US)
@@ -10481,6 +10620,7 @@ socials:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Wednesday Women
 - **Section:** United States (US)
@@ -10500,6 +10640,9 @@ cost_terms:
   refund_note: "Cancel by emailing the organization at least 10 days before the renewal date; late cancellations are not refunded."
 socials:
   - https://www.linkedin.com/company/wednesday-women/
+career_stages:
+  - executive
+top_career_stage: executive
 ```
 - **Note:** Page describes dinners, coffee gatherings and online conversations, and a weekly spotlight; no prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, cost_terms.
@@ -10508,6 +10651,9 @@ socials:
 - **Source:** https://www.wednesdaywomen.org/terms-of-service (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://www.wednesdaywomen.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: executive.
+- **Note:** Career stages (2026-12-29): Wednesday Women says "Wednesday Women was built by and for busy executive women to get the support and visibility they deserve." (`executive`). Source: https://www.wednesdaywomen.org/
+- **Source:** https://www.wednesdaywomen.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Thursday Women of Westchester
 - **Section:** United States (US)
@@ -10537,6 +10683,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://luma.com/j8cwf7fl (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Marin Women at Work (Marin & Sonoma Women at Work)
 - **Section:** United States (US)
@@ -10554,12 +10701,17 @@ socials:
   - https://www.facebook.com/marinwomenatwork
   - https://www.instagram.com/marinwomenatwork
   - https://www.youtube.com/channel/UC0ciPGqwyF7Jja0xt7lp4ew
+career_stages:
+  - founder
 ```
 - **Note:** Homepage shows resource posts; no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.marinwomenatwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.marinwomenatwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Marin Women at Work (Marin & Sonoma Women at Work) says "About Marin Women at Work/Networking Group for Women Entrepreneurs" (`founder`). Source: https://www.marinwomenatwork.com/about-us
+- **Source:** https://www.marinwomenatwork.com/about-us (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### NEWofMarin (Networking Entrepreneurial Women of Marin)
 - **Section:** United States (US)
@@ -10574,11 +10726,16 @@ socials:
   - https://www.facebook.com/groups/NewofMarin
   - https://www.linkedin.com/company/newofmarin/
   - https://www.youtube.com/@newofmarin7323
+career_stages:
+  - founder
 ```
 - **Note:** Listed meetings are in January through April 2027, outside the events window. 'Early Bird Pricing Ends One Week Before the Event' is shown without an amount.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.newofmarin.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): NEWofMarin (Networking Entrepreneurial Women of Marin) says "Whether you are an established business owner or just starting up" (`founder`). Source: https://www.newofmarin.com/about
+- **Source:** https://www.newofmarin.com/about (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Peninsula Women's Business Connections (PWBC)
 - **Section:** United States (US)
@@ -10599,11 +10756,16 @@ event_platforms:
     url: https://www.meetup.com/peninsulabizconnections-com/
 socials:
   - https://www.facebook.com/PWBConnections
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://pwbconnections.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://pwbconnections.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Peninsula Women's Business Connections (PWBC) says "Are you a woman entrepreneur looking to grow your business?" (`founder`). Source: https://pwbconnections.com/
+- **Source:** https://pwbconnections.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Professional BusinessWomen of California (PBWC)
 - **Section:** United States (US)
@@ -10618,6 +10780,7 @@ events_12m:
 - **Note:** Dated items are news posts, not events. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Women Entrepreneurs Launch (WELA)
 - **Section:** United States (US)
@@ -10641,12 +10804,17 @@ event_platforms:
 socials:
   - https://www.facebook.com/WomenEntrepreneursLaunch
   - https://www.instagram.com/the_wela
+career_stages:
+  - founder
 ```
 - **Note:** The WE Mix wording is ambiguous, so irregular is recorded. A 'Free Lunch Workshop' is named without a date. Calendar says 'No event found!'
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.thewela.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.thewela.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Women Entrepreneurs Launch (WELA) says "is a community of women who want to celebrate entrepreneurs, connect with each other, and contribute to our community." (`founder`). Source: https://www.thewela.com/
+- **Source:** https://www.thewela.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### ABWA Cities by the Bay Chapter
 - **Section:** United States (US)
@@ -10667,6 +10835,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.abwacitiesbythebay.org (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Berkeley BPW Club
 - **Section:** United States (US)
@@ -10685,11 +10854,20 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://bpwcal.org/events-listing/
+career_stages:
+  - student
+  - founder
+top_career_stage: student
 ```
 - **Note:** Membership application form for 2026-2027 is linked; no price shown. Dated items are past club news.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://bpwcal.org/berkeley-club/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: student, founder.
+- **Note:** Career stages (2026-12-29): Berkeley BPW Club says "Our organization welcomes ALL women, career women, entrepreneurs, small businesses, students" (`student`). Source: https://bpwcal.org/about-cfbpw/
+- **Note:** Career stages (2026-12-29): Berkeley BPW Club says "Our organization welcomes ALL women, career women, entrepreneurs" (`founder`). Source: https://bpwcal.org/about-cfbpw/
+- **Note:** Career stages (2026-12-29): Berkeley BPW Club also says "Our organization welcomes ALL women, career women, entrepreneurs, small businesses, students, retired or women looking for an organization"; this audience wording (retired or unemployed workers) is recorded only as a note. Source: https://bpwcal.org/about-cfbpw/
+- **Source:** https://bpwcal.org/about-cfbpw/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### AnewAmerica Women's Business Center – Oakland
 - **Section:** United States (US)
@@ -10697,6 +10875,7 @@ event_platforms:
 - **Status:** Failed to load (HTTP 404 Page not found, by direct request and page reader). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://www.anewamerica.org/anewamerica-womens-business-center-oakland; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://anewamerica.org/anewamerica-womens-business-center-oakland (HTTP 404); http://www.anewamerica.org/anewamerica-womens-business-center-oakland (HTTP 404); http://anewamerica.org/anewamerica-womens-business-center-oakland (HTTP 404). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 404). No career stages added.
 
 ### Marin Women in Branding
 - **Section:** United States (US)
@@ -10721,6 +10900,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://luma.com/8wekxcdb (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### NAWBO New York City (NAWBO NYC)
 - **Section:** United States (US)
@@ -10735,6 +10915,7 @@ events_12m:
 - **Note:** Page mixes NAWBO NYC text with unrelated gambling content. Only the NAWBO NYC text was used; it shows no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### New York Women in Business (NYWIB)
 - **Section:** United States (US)
@@ -10745,10 +10926,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+career_stages:
+  - founder
 ```
 - **Note:** Page mentions free expert mentoring through SCORE NYC and alliance members. No prices or dated events shown.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://nywib.org/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): New York Women in Business (NYWIB) says "is a network of professional organizations that gives small business owners access to mentoring, networking, training, and business resources." (`founder`). Source: https://nywib.org/
+- **Source:** https://nywib.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### The NY Network
 - **Section:** United States (US)
@@ -10769,6 +10955,8 @@ next_event:
   title: "Champagne Breakfast"
 socials:
   - https://www.facebook.com/theNYnetwork
+career_stages:
+  - founder
 ```
 - **Note:** A testimonial says meetings are twice a month; testimonials are not used, so no schedule is recorded. No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
@@ -10776,6 +10964,9 @@ socials:
 - **Source:** https://thenynetwork.com/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://thenynetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): The NY Network says "Our mission is to empower female business leaders and entrepreneurs through our exclusive membership program." (`founder`). Source: https://thenynetwork.com/
+- **Source:** https://thenynetwork.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Women's Forum of New York
 - **Section:** United States (US)
@@ -10796,6 +10987,7 @@ socials:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.womensforumny.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### NextUp — New York region
 - **Section:** United States (US)
@@ -10813,6 +11005,9 @@ event_platforms:
     url: https://www.nextupisnow.org/events/event-calendar/
 socials:
   - https://www.linkedin.com/company/new-new-york-metro-region/
+career_stages:
+  - executive
+top_career_stage: executive
 ```
 - **Note:** Listed member orientations are in 2027, outside the events window; some are marked Free.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
@@ -10820,6 +11015,9 @@ socials:
 - **Source:** https://www.nextupisnow.org/for-members/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.nextupisnow.org/regions/new-york/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: executive.
+- **Note:** Career stages (2026-12-29): NextUp — New York region says "Forum offers a unique opportunity for senior and c-suite leaders to connect and learn among their peers" (`executive`). Source: https://www.nextupisnow.org/for-members/
+- **Source:** https://www.nextupisnow.org/for-members/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Business and Professional Women of New York (NFBPWC/NYC)
 - **Section:** United States (US)
@@ -10845,6 +11043,7 @@ socials:
 - **Source:** https://www.nfbpwc.org/New-York (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.nfbpwc.org/New-York (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Women's Empowerment Networking Group (WENG)
 - **Section:** United States (US)
@@ -10862,6 +11061,7 @@ socials:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://wengnyc.com/about/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Queens Women's Business Center (Queens Economic Development Corporation)
 - **Section:** United States (US)
@@ -10885,6 +11085,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://queenswbc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### NYS ACE Women's Network (New York State ACE Women's Network)
 - **Section:** United States (US)
@@ -10905,6 +11106,7 @@ socials:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://www.nyacenet.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Brooklyn Women's Business Circle
 - **Section:** United States (US)
@@ -10920,10 +11122,15 @@ events_12m:
   coverage: not-visible
 socials:
   - https://www.linkedin.com/groups/13112609/
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://www.brooklynwomensbusinesscircle.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Brooklyn Women's Business Circle says "Whether you're an entrepreneur, business leader, or creative professional, our welcoming space fosters collaboration, learning, and opportunities to thrive." (`founder`). Source: https://www.brooklynwomensbusinesscircle.com/
+- **Source:** https://www.brooklynwomensbusinesscircle.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Ellevate — Long Island Chapter
 - **Section:** United States (US)
@@ -10949,6 +11156,7 @@ next_event:
 - **Source:** https://ellevatenetwork.com/events/310207 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://ellevatenetwork.com/events (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### NAWBO Silicon Valley
 - **Section:** United States (US)
@@ -10974,6 +11182,10 @@ socials:
   - https://www.linkedin.com/company/nawbo-sv/
   - https://www.instagram.com/nawbo_sv
   - https://x.com/nawbosv
+career_stages:
+  - executive
+  - founder
+top_career_stage: executive
 ```
 - **Note:** A 12-month program for women business owners generating $250,000 to $999,999 in annual revenue invites readers to 'Join the 2027 Waitlist' and 'Submit Application'. Listed events are in January 2027, outside the events window.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
@@ -10981,6 +11193,10 @@ socials:
 - **Source:** https://www.nawbo-sv.org/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.nawbo-sv.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: executive, founder.
+- **Note:** Career stages (2026-12-29): NAWBO Silicon Valley says "destination association for CEOs, entrepreneurs and executive officers of diverse, women-owned businesses." (`executive`). Source: https://www.nawbo-sv.org/about-overview/
+- **Note:** Career stages (2026-12-29): NAWBO Silicon Valley says "supports and empowers women business owners." (`founder`). Source: https://www.nawbo-sv.org/about-overview/
+- **Source:** https://www.nawbo-sv.org/about-overview/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Silicon Valley Chamber — Women in Business (WIB)
 - **Section:** United States (US)
@@ -10997,11 +11213,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://members.svcentralchamber.com/events/calendar/
+career_stages:
+  - founder
 ```
 - **Note:** Non-chamber attendees are welcome 'for a nominal individual fee'; no amount shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.svcentralchamber.com/where-do-you-fit-in/wib-2/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Silicon Valley Chamber — Women in Business (WIB) says "Inspiration Gatherings Empower diverse women entrepreneurs" (`founder`). Source: https://www.svcentralchamber.com/where-do-you-fit-in/wib-2/
+- **Source:** https://www.svcentralchamber.com/where-do-you-fit-in/wib-2/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### The Women's CLUB of Silicon Valley (The CLUB)
 - **Section:** United States (US)
@@ -11039,6 +11260,7 @@ socials:
 - **Source:** https://luma.com/if368cw7 (event-listing, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://theclubsv.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### ABWA Enterprising Women Networking SF Chapter
 - **Section:** United States (US)
@@ -11054,10 +11276,15 @@ events_12m:
   coverage: not-visible
 socials:
   - https://www.facebook.com/groups/1737974999694831
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://enterprisingwomennetworking.com (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): ABWA Enterprising Women Networking SF Chapter says "leading association for working women and women business owners, the American Business Women’s Association." (`founder`). Source: https://enterprisingwomennetworking.com
+- **Source:** https://enterprisingwomennetworking.com (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Women in Revenue
 - **Section:** United States (US)
@@ -11085,6 +11312,7 @@ socials:
 - **Source:** https://womeninrevenue.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://womeninrevenue.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### AnewAmerica Women's Business Center – San Jose
 - **Section:** United States (US)
@@ -11099,11 +11327,16 @@ socials:
   - https://www.twitter.com/anewamicrobiz
   - https://www.facebook.com/anewamerica.microbiz
   - https://www.linkedin.com/company/anewamerica-community-corporation/
+career_stages:
+  - founder
 ```
 - **Note:** Mentions free online training offered to Women's Business Centers. No dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.anewamerica.org/services/anewamerica-women-s-business-center-san-jose (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): AnewAmerica Women's Business Center – San Jose says "services to help women entrepreneurs start and successfully grow their businesses." (`founder`). Source: https://www.anewamerica.org/services/anewamerica-women-s-business-center-san-jose
+- **Source:** https://www.anewamerica.org/services/anewamerica-women-s-business-center-san-jose (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Scientific Adventures for Girls (SAfG)
 - **Section:** United States (US)
@@ -11122,12 +11355,17 @@ socials:
   - https://www.facebook.com/scientificadventuresforgirls
   - https://www.instagram.com/scientificadventuresforgirls
   - https://www.linkedin.com/company/scientific-adventures-for-girls/
+career_stages:
+  - student
 ```
 - **Note:** Audience is TK-6th grade students, with a focus on girls of color. Claims '80% of girls who have been to our afterschool STEM classes can't wait to come back' (community's own claim). No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.scientificadventures.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.scientificadventures.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): Scientific Adventures for Girls (SAfG) says "Scientific Adventures for Girls delivers afterschool STEM programs to TK-6th grade students" (`student`). Source: https://www.scientificadventures.org/
+- **Source:** https://www.scientificadventures.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Polka Dot Powerhouse — San Mateo chapter
 - **Section:** United States (US)
@@ -11151,6 +11389,7 @@ cost_terms:
 - **Source:** https://www.polkadotpowerhouse.com/chapters/san-mateo-ca (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://www.polkadotpowerhouse.com/events/celebration-2027/celebration-2027-faq (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, cost_terms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### San Rafael Chamber — Women's Empowerment in Business (Women of Industry Committee)
 - **Section:** United States (US)
@@ -11169,6 +11408,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://srchamber.com/events/calendar/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### East Bay Chamber of Commerce (Rhode Island) — WEBOND
 - **Section:** United States (US)
@@ -11196,6 +11436,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.eastbaychamberri.org/webond.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Ellevate New York
 - **Section:** United States (US)
@@ -11203,6 +11444,7 @@ event_platforms:
 - **Status:** Failed to load (HTTP 404, by direct request and page reader; only site navigation returned). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://www.ellevatenetwork.com/chapters/55-usa-new-york; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://ellevatenetwork.com/chapters/55-usa-new-york (HTTP 404); http://www.ellevatenetwork.com/chapters/55-usa-new-york (HTTP 404); http://ellevatenetwork.com/chapters/55-usa-new-york (HTTP 404). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 404). No career stages added.
 
 ### Network for Women in Business
 - **Section:** United States (US)
@@ -11224,10 +11466,15 @@ events_12m:
   coverage: not-visible
 socials:
   - https://www.facebook.com/networkforwomeninbusiness
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.networkforwomeninbusiness.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Network for Women in Business says "Join a community of like-minded entrepreneurs who will help you on your journey to entrepreneurial success. Membership is FREE." (`founder`). Source: https://www.networkforwomeninbusiness.org/
+- **Source:** https://www.networkforwomeninbusiness.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### New York Club, NANBPWC
 - **Section:** United States (US)
@@ -11242,6 +11489,7 @@ events_12m:
 - **Note:** Page says the club is creating a website; no prices or dated events.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://thenewyorkclub.org/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### NANBPWC clubs in Brooklyn, Manhattan and Queens (Brooklyn Club, Bedford-Stuyvesant Club, Riverside Club, Laurelton Club)
 - **Section:** United States (US)
@@ -11256,6 +11504,7 @@ events_12m:
 - **Note:** Same district clubs page as the Bronx and Westchester row. No prices or dated events for these clubs.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### eWomenNetwork — New York City chapter and Brooklyn chapter
 - **Section:** United States (US)
@@ -11277,6 +11526,7 @@ socials:
 - **Source:** https://www.ewomennetwork.com/chapters/new-york-city-569 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.ewomennetwork.com/chapters/new-york-city-569 (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
 
 ### eWomenNetwork — San Francisco Bay Area chapter
 - **Section:** United States (US)
@@ -11298,6 +11548,7 @@ socials:
 - **Source:** https://www.ewomennetwork.com/chapters/san-francisco-bay-area-577 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.ewomennetwork.com/chapters/san-francisco-bay-area-577 (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
 
 ### eWomenNetwork — Sonoma County chapter
 - **Section:** United States (US)
@@ -11316,6 +11567,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.ewomennetwork.com/chapters/599 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
 
 ### French-American Chamber of Commerce New York — Women in Business Committee
 - **Section:** United States (US)
@@ -11323,6 +11575,7 @@ event_platforms:
 - **Status:** Failed to load (HTTP 404 Page Not Found). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://faccnyc.org/committee/women-in-business/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://www.faccnyc.org/committee/women-in-business/ (HTTP 404); http://faccnyc.org/committee/women-in-business/ (HTTP 404); http://www.faccnyc.org/committee/women-in-business/ (HTTP 404). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 404). No career stages added.
 
 ### New York Women's Council
 - **Section:** United States (US)
@@ -11330,6 +11583,7 @@ event_platforms:
 - **Status:** Failed to load (robots.txt returned 403; page reader could not read the site). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://nationalwomenscouncil.org/chapters/new-york-womens-council/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt HTTP 403). No career stages added.
 
 ### Unapologetically Ambitious Business Women – New York
 - **Section:** United States (US)
@@ -11337,6 +11591,7 @@ event_platforms:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Meetup-only Bay Area women's entrepreneur groups: Women Entrepreneurs Bay Area, Unwind – Bay Area Women Entrepreneurs, Ladies Who – a Collective of Women Entrepreneurs, The Ambitious Women's Collective
 - **Section:** United States (US)
@@ -11344,6 +11599,7 @@ event_platforms:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### BWC Eastbay (Castro Valley, Emeryville, Union City) and BWC Silicon Valley, Mountain View
 - **Section:** United States (US)
@@ -11361,12 +11617,17 @@ event_platforms:
     url: https://staging.bwcworld.com/calendar/
 socials:
   - https://www.instagram.com/businesswomenscommunity
+career_stages:
+  - founder
 ```
 - **Note:** The listed URL is a staging contact page; no prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://staging.bwcworld.com/contact-us/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://staging.bwcworld.com/contact-us/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): BWC Eastbay (Castro Valley, Emeryville, Union City) and BWC Silicon Valley, Mountain View says "created a community of inspired women entrepreneurs." (`founder`). Source: https://staging.bwcworld.com/membership-form/
+- **Source:** https://staging.bwcworld.com/membership-form/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### WITI Greater Bay Area – East Bay, WITI San Francisco, WITI Silicon Valley
 - **Section:** United States (US)
@@ -11383,10 +11644,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.witi.com/events.html
+career_stages:
+  - senior
+top_career_stage: senior
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.witi.com/bayarea/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: senior.
+- **Note:** Career stages (2026-12-29): WITI Greater Bay Area – East Bay, WITI San Francisco, WITI Silicon Valley says "We empower senior leaders and organizations to optimize workflows, build scalable funnels, and lead the modern workforce." (`senior`). Source: https://www.witi.com/
+- **Source:** https://www.witi.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### AFWA East Bay
 - **Section:** United States (US)
@@ -11394,6 +11661,7 @@ event_platforms:
 - **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://www.afwaeastbay.org/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (unreachable: SSLError). Other attempts: https://afwaeastbay.org/ (unreachable: SSLError); http://www.afwaeastbay.org/ (unreachable: ConnectionError); http://afwaeastbay.org/ (unreachable: ConnectionError). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt ConnectionError). No career stages added.
 
 ### Women In Bio — San Francisco Bay Area
 - **Section:** United States (US)
@@ -11401,6 +11669,7 @@ event_platforms:
 - **Status:** Failed to load (HTTP 404 Page not found). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://community.womeninbio.org/pages/wib-san-francisco-bay-area; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://www.community.womeninbio.org/pages/wib-san-francisco-bay-area (HTTP 404); http://community.womeninbio.org/pages/wib-san-francisco-bay-area (HTTP 404); http://www.community.womeninbio.org/pages/wib-san-francisco-bay-area (HTTP 404). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 404). No career stages added.
 
 ### Ellevate San Francisco
 - **Section:** United States (US)
@@ -11408,6 +11677,7 @@ event_platforms:
 - **Status:** Failed to load (connection failed from the box; page reader could not read the site). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://support.ellevatenetwork.com/support/solutions/articles/44001161140-list-of-chapters; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (unreachable: SSLError). Other attempts: https://www.support.ellevatenetwork.com/support/solutions/articles/44001161140-list-of-chapters (unreachable: SSLError); http://support.ellevatenetwork.com/support/solutions/articles/44001161140-list-of-chapters (HTTP 409); http://www.support.ellevatenetwork.com/support/solutions/articles/44001161140-list-of-chapters (unreachable: ConnectionError). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt HTTP 409). No career stages added.
 
 ### FBC Founder Builder Club
 - **Section:** United States (US)
@@ -11426,6 +11696,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://luma.com/calendar/cal-cLVUwKawpybvoA8 (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Women TechExchange
 - **Section:** United States (US)
@@ -11433,6 +11704,7 @@ event_platforms:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### NAWBO Los Angeles (NAWBO-LA)
 - **Section:** United States (US)
@@ -11443,10 +11715,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+career_stages:
+  - founder
 ```
 - **Note:** Page mentions the 2026 Business Conference without a date. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): NAWBO Los Angeles (NAWBO-LA) says "Empowering Women Entrepreneurs Since 1979" (`founder`). Source: https://nawbola.org/
+- **Source:** https://nawbola.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### NLBWA Los Angeles (National Latina Business Women Association, LA)
 - **Section:** United States (US)
@@ -11470,6 +11747,8 @@ socials:
   - https://www.linkedin.com/company/national-latina-business-women-association-los-angeles-chapter/
   - https://www.youtube.com/channel/UCN5W-t4KyLooVD6G_VLZumg
   - https://www.instagram.com/nlbwala
+career_stages:
+  - founder
 ```
 - **Note:** Dated items are March 2026 posts. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
@@ -11477,6 +11756,9 @@ socials:
 - **Source:** https://events.nlbwa-la.org/main-events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://nlbwa-la.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): NLBWA Los Angeles (National Latina Business Women Association, LA) says "business network empowering entrepreneurs through events, mentorship, and community support in Los Angeles, CA." (`founder`). Source: https://nlbwa-la.org/
+- **Source:** https://nlbwa-la.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### The WICT Network: Southern California
 - **Section:** United States (US)
@@ -11508,6 +11790,7 @@ socials:
 - **Source:** https://www.eventbrite.com/e/31st-annual-lea-awards-celebrating-leadership-excellence-advocacy-tickets-2005497623378 (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.socalwict.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### Long Beach Area Chamber of Commerce — Women's Business Council (WBC)
 - **Section:** United States (US)
@@ -11526,6 +11809,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.lbchamber.com/womens-business-council/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Los Angeles Area Chamber of Commerce — Women in Leadership
 - **Section:** United States (US)
@@ -11543,6 +11827,7 @@ events_12m:
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### eWomenNetwork — Los Angeles Chapter
 - **Section:** United States (US)
@@ -11561,6 +11846,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.ewomennetwork.com/chapters/los-angeles-588 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
 
 ### Women of SaaS (WoS) — Los Angeles hub
 - **Section:** United States (US)
@@ -11584,6 +11870,7 @@ event_platforms:
 - **Source:** https://www.womenofsaas.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://luma.com/055hjpur?utm_source=website (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### AAUW Pasadena (CA) Branch — STEM Savvy
 - **Section:** United States (US)
@@ -11605,6 +11892,7 @@ events_12m:
 - **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://pasadena-ca.aauw.net/stem-savvy/.
 - **Source:** https://pasadena-ca.aauw.net/stem-savvy/ (official-site, verified_by: assistant; checked 2026-12-27; supports: events_12m)
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 403). No career stages added.
 
 ### Professional Women's Club of Chicago (PWCC)
 - **Section:** United States (US)
@@ -11627,6 +11915,7 @@ socials:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.pwcc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### The Chicago Network
 - **Section:** United States (US)
@@ -11655,6 +11944,7 @@ socials:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://www.thechicagonetwork.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### NAWBO Chicago
 - **Section:** United States (US)
@@ -11668,11 +11958,20 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://nawbo.org/chicago/events/
+career_stages:
+  - student
+  - founder
+top_career_stage: student
 ```
 - **Note:** Dated items are news posts. Mentions a mentoring program. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://nawbo.org/chicago/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: student, founder.
+- **Note:** Career stages (2026-12-29): NAWBO Chicago says "For students or early-stage entrepreneurs" (`student`). Source: https://nawbo.org/chicago/membership/
+- **Note:** Career stages (2026-12-29): NAWBO Chicago says "A Community of Women Entrepreneurs Committed to Helping Each Other Learn, Grow, and Prosper." (`founder`). Source: https://nawbo.org/chicago/
+- **Source:** https://nawbo.org/chicago/membership/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+- **Source:** https://nawbo.org/chicago/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Women Advancing Equity (WAE, formerly The Poderosas)
 - **Section:** United States (US)
@@ -11690,11 +11989,20 @@ socials:
   - https://www.linkedin.com/company/women-advancing-equity/
   - https://www.instagram.com/women.advancing.equity
   - https://www.facebook.com/WomenAdvancingEquity
+career_stages:
+  - mid-career
+  - career-changer
+top_career_stage: mid-career
 ```
 - **Note:** Mentions Mentorship 2027. No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.waequity.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: mid-career, career-changer.
+- **Note:** Career stages (2026-12-29): Women Advancing Equity (WAE, formerly The Poderosas) says "The program is designed for mid-career women who are currently employed and want to advance" (`mid-career`). Source: https://www.waequity.org/mentorship-2027
+- **Note:** Career stages (2026-12-29): Women Advancing Equity (WAE, formerly The Poderosas) says "People planning a career change into a new field or industry" (`career-changer`). Source: https://www.waequity.org/mentorship-2027
+- **Note:** Career stages (2026-12-29): Women Advancing Equity (WAE, formerly The Poderosas) also says "People in an active job search"; this audience wording (job seekers) is recorded only as a note. Source: https://www.waequity.org/mentorship-2027
+- **Source:** https://www.waequity.org/mentorship-2027 (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Let's Talk Womxn (LTW)
 - **Section:** United States (US)
@@ -11709,11 +12017,16 @@ socials:
   - https://www.instagram.com/letstalkwomxn
   - https://www.youtube.com/channel/UCZZaF-3Gfm5xz6E4QQ1RPDQ
   - https://www.facebook.com/letstalkwomxn
+career_stages:
+  - founder
 ```
 - **Note:** Dated events listed are from 2024 and 2025, outside the events window. A March 31 dance party is listed without a year.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://letstalkwomxn.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Let's Talk Womxn (LTW) says "Started for women restaurateurs, it has grown to include all women entrepreneurs and makers of food and drink." (`founder`). Source: https://letstalkwomxn.com/
+- **Source:** https://letstalkwomxn.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Oak Park-River Forest Chamber of Commerce — Women in Business affinity group
 - **Section:** United States (US)
@@ -11743,6 +12056,7 @@ next_event:
 - **Source:** https://www.oprfchamber.org/affinity-groups (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://www.oprfchamber.org/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Orland Park Area Chamber of Commerce — Orland Women's Network (OWN)
 - **Section:** United States (US)
@@ -11773,6 +12087,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://orlandparkchamber.org/own/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Elgin Area Chamber of Commerce — Women's Leadership Circle (WLC)
 - **Section:** United States (US)
@@ -11801,6 +12116,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.elginchamber.com/wlc (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Women Belong
 - **Section:** United States (US)
@@ -11827,6 +12143,7 @@ socials:
 - **Source:** https://womenbelong.com/circles/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://womenbelong.com/circles/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### The Network of Entrepreneurial Women (NEW)
 - **Section:** United States (US)
@@ -11856,6 +12173,7 @@ socials:
 - **Source:** https://networkofentrepreneurialwomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://networkofentrepreneurialwomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### Atlanta Black Chambers — Women's League
 - **Section:** United States (US)
@@ -11889,12 +12207,19 @@ event_platforms:
     url: https://atlantablackchambers.org/calendar-of-events/
 socials:
   - https://www.linkedin.com/company/abc-womens-league/
+career_stages:
+  - executive
+  - founder
+top_career_stage: executive
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.eventbrite.com/cc/abc-south-metro-4442563 (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://atlantablackchambers.org/women-league/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://atlantablackchambers.org/women-league/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: executive, founder.
+- **Note:** Career stages (2026-12-29): Atlanta Black Chambers — Women's League says "The ABC Women's League empowers, elevates, and connects Black women entrepreneurs and executives through high-impact networking, mentorship, and resources." (`executive`, `founder`). Source: https://atlantablackchambers.org/women-league/
+- **Source:** https://atlantablackchambers.org/women-league/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Atlanta's Rising Women (ARW)
 - **Section:** United States (US)
@@ -11926,6 +12251,7 @@ socials:
 - **Source:** https://www.atlrisingwomen.com/join-arw (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.atlrisingwomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### Women's Entrepreneurship Initiative (WEI), Atlanta
 - **Section:** United States (US)
@@ -11943,11 +12269,16 @@ events_12m:
   coverage: not-visible
 socials:
   - https://www.youtube.com/@Wei_atlanta
+career_stages:
+  - founder
 ```
 - **Note:** Testimonials ignored.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://weiatlanta.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Women's Entrepreneurship Initiative (WEI), Atlanta says "Founded in 2015, WEI is the nation’s only municipally-funded accelerator for women entrepreneurs." (`founder`). Source: https://weiatlanta.com/
+- **Source:** https://weiatlanta.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### FemCity — Atlanta chapter
 - **Section:** United States (US)
@@ -11979,11 +12310,16 @@ event_platforms:
     url: https://femcity.com/events-1
   - platform: own-site
     url: https://femcity.com/atlanta/
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, cost_terms.
 - **Source:** https://femcity.com/atlanta/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://femcity.com/online-memberships (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): FemCity — Atlanta chapter says "Member spotlights, chapter news, wellness and growth for women entrepreneurs." (`founder`). Source: https://femcity.com/blog
+- **Source:** https://femcity.com/blog (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Latinas Rise
 - **Section:** United States (US)
@@ -12007,11 +12343,16 @@ socials:
   - https://www.instagram.com/latinas_rise
   - https://www.facebook.com/profile.php?id=100092617291456
   - https://www.linkedin.com/company/latinas-rise-inc/
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://latinasrise.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://latinasrise.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Latinas Rise says "here to empower Latina business owners" (`founder`). Source: https://latinasrise.org/about/
+- **Source:** https://latinasrise.org/about/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Gwinnett Women's Chamber of Commerce
 - **Section:** United States (US)
@@ -12051,6 +12392,7 @@ events_12m:
 - **Note:** Page claims 30 annual events (community's own claim). Testimonials ignored.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed. No additional published cancellation steps confirmed on the pages opened.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Georgia Black Women's Chamber of Commerce (GBWCC)
 - **Section:** United States (US)
@@ -12064,11 +12406,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://georgiablackwomenchamber.com/events/
+career_stages:
+  - founder
 ```
 - **Note:** Page describes a recurring weekend marketplace, Financial Freedom Fridays and mentorship; no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://georgiablackwomenchamber.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Georgia Black Women's Chamber of Commerce (GBWCC) says "to empower, connect, and elevate Black women entrepreneurs, professionals, and business leaders across the state of Georgia." (`founder`). Source: https://georgiablackwomenchamber.com/about/
+- **Source:** https://georgiablackwomenchamber.com/about/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### ABWA Atlanta Area Council
 - **Section:** United States (US)
@@ -12099,6 +12446,7 @@ socials:
 - **Source:** https://aacabwa.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://aacabwa.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Women's High Tech Coalition (WHTC)
 - **Section:** United States (US)
@@ -12122,6 +12470,7 @@ socials:
 - **Source:** https://www.womenshightech.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.womenshightech.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### NAWBO Greater DC
 - **Section:** United States (US)
@@ -12149,9 +12498,14 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://www.nawbodc.com/home/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): NAWBO Greater DC says "Empowering Women Business Owners in the Nation’s Capital Region" (`founder`). Source: https://nawbodc.com/
+- **Source:** https://nawbodc.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Arlington Chamber of Commerce — Women in Business Series
 - **Section:** United States (US)
@@ -12170,6 +12524,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.arlingtonchamber.org/women-in-business.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Maryland Women's Business Center (MWBC)
 - **Section:** United States (US)
@@ -12184,6 +12539,7 @@ events_12m:
 - **Note:** Upcoming events list shows '16 Dec, 2026' without an event title or link, so it is not counted. Free documents are mentioned.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://marylandwbc.org/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt HTTP 403). No career stages added.
 
 ### Women's Business Center of Northern Virginia (WBC NoVa)
 - **Section:** United States (US)
@@ -12202,10 +12558,15 @@ event_platforms:
     url: https://wbcofnova.org/events/?ical=1
   - platform: own-site
     url: https://wbcofnova.org/events?nocache=
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://wbcofnova.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Women's Business Center of Northern Virginia (WBC NoVa) says "Yes, we help entrepreneurs realize and reach their dreams." (`founder`). Source: https://wbcofnova.org/about/
+- **Source:** https://wbcofnova.org/about/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Washington, DC Women's Business Center (DCWBC)
 - **Section:** United States (US)
@@ -12235,6 +12596,7 @@ socials:
 - **Source:** https://ncrc.org/dcwbc-2/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://ncrc.org/dcwbc-2/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Montgomery Women
 - **Section:** United States (US)
@@ -12249,6 +12611,7 @@ events_12m:
 - **Note:** Listed events are in January through March 2027, outside the events window.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://montgomerywomen.org/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Women of Prince George's (WPG)
 - **Section:** United States (US)
@@ -12272,6 +12635,8 @@ socials:
   - https://www.facebook.com/WomenofPrinceGeorges
   - https://www.instagram.com/womenofprincegeorges
   - https://x.com/womenofpgeorges
+career_stages:
+  - founder
 ```
 - **Note:** Homepage shows no prices or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
@@ -12279,6 +12644,9 @@ socials:
 - **Source:** https://womenofpg.com/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://womenofpg.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Women of Prince George's (WPG) says "professional resource for established entrepreneurs and businesswomen in the Greater Prince George's area." (`founder`). Source: https://womenofpg.com/
+- **Source:** https://womenofpg.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### International Women's Forum of Washington D.C. (IWF-DC)
 - **Section:** United States (US)
@@ -12302,6 +12670,7 @@ socials:
 - **Source:** https://www.iwfdc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.iwfdc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Women In Product — Washington, DC chapter
 - **Section:** United States (US)
@@ -12312,10 +12681,16 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+career_stages:
+  - mid-career
+top_career_stage: mid-career
 ```
 - **Note:** Chapter page points to the newsletter; no prices or dated events shown.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://womenpm.org/join-our-community/washington-dc/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: mid-career.
+- **Note:** Career stages (2026-12-29): Women In Product — Washington, DC chapter says "An 8-week leadership program for mid-career women in product" (`mid-career`). Source: https://womenpm.org/programs/
+- **Source:** https://womenpm.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### AI-Powered Women — Washington, D.C. chapter
 - **Section:** United States (US)
@@ -12330,6 +12705,7 @@ events_12m:
 - **Note:** Page describes the 2026 Conference without a date. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### South Riding Women In Business (SRWB)
 - **Section:** United States (US)
@@ -12343,11 +12719,16 @@ events_12m:
 socials:
   - https://www.facebook.com/88156607430
   - https://www.instagram.com/southridingwomeninbusiness
+career_stages:
+  - founder
 ```
 - **Note:** The $20.00 amount is a donation option for scholarships, not a price. No dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://srwb.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): South Riding Women In Business (SRWB) says "Join South Riding Women in Business for community networking and support for women entrepreneurs. Grow your business through connections!" (`founder`). Source: https://srwb.com/about-us
+- **Source:** https://srwb.com/about-us (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Loudoun Chamber — Business Women of Loudoun Committee
 - **Section:** United States (US)
@@ -12374,6 +12755,7 @@ next_event:
 - **Source:** https://www.loudounchamber.org/business-women-of-loudoun/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://www.loudounchamber.org/events/policymaker-january-committee-meeting/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Boolean Girl
 - **Section:** United States (US)
