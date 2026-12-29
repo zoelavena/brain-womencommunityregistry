@@ -142,3 +142,7 @@ WHERE type = "community" AND parent_id = this.id
 - Status is `unverified`: Lean In's own activity was not checked, and the record is not hand-checked by Zoe.
 - Founded year and join link not filed.
 - Whether offshoots like the Lean In Networks and Circles should be included at all is an open question for Zoe; see [[decisions]].
+
+## Career stages backfill (2026-12-29)
+
+- **Career stages backfill (2026-12-29):** Skipped (leanin.org). No career stages added.

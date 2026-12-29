@@ -229,3 +229,7 @@ FLATTEN sources AS s
 
 - Zoe decided "yes file it as in person for wisca". `format: in-person`, based on the only past event found: the High Park picnic social in Toronto, June 27, 2024 (https://luma.com/ep2vq98k).
 - History: `format: hybrid` (filed 2026-12-06, inferred from the mix of Slack and events); then blank, cleared earlier on 2026-12-24 at Zoe's direction ("clear it, it's unknown"); now `in-person`.
+
+## Career stages backfill (2026-12-29)
+
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.

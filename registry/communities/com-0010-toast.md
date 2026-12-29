@@ -655,3 +655,8 @@ FLATTEN sources AS s
 
 - The Luma page https://luma.com/toast-8yfb ("Toronto Women in Tech Meetup: Holiday Joy Edition") showed 2026-12-18 on 2026-12-27; this record and [[evt-0005-toronto-women-in-tech-meetup-holiday-joy-edition]] keep the earlier recorded date, 2026-12-14. Left for Zoe to check.
 - The Luma pages for the two LA Women in Tech cafe meetups (2026-05-14 and 2026-04-15) give the venue city as Marina del Rey. The dated events in this record now say Marina del Rey; the separate event records keep Los Angeles.
+
+## Career stages backfill (2026-12-29)
+
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+- **Note:** Career stages (2026-12-29): Toast also says "For women who want to actively manage their job hunt."; this audience wording (job seekers) is recorded only as a note. Source: https://www.trytoast.ca/jointoast

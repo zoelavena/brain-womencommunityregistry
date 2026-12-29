@@ -132,3 +132,7 @@ FLATTEN sources AS s
 - `format: hybrid` is a holding value. The pages opened do not say whether Skill Builders and day-long workshops are in person, online or both, even though they are offered throughout Canada.
 - Program prices were not filed. A price-list download was offered and not opened.
 - Status is `unverified` because no dated event was logged.
+
+## Career stages backfill (2026-12-29)
+
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.

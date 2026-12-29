@@ -253,3 +253,7 @@ FLATTEN sources AS s
 - **Cities:** asked about Montreal, Ottawa and Halifax, Zoe said "Keep them because there are events happening in those provinces." They stay in `cities`, and `CA-QC` and `CA-NS` stay in `regions`. This is Zoe's reason for keeping them alongside the schema's description of `cities` as "Cities with chapters or regular in-person activity".
 - **Sheet note:** Zoe said "Yes remove that note" about the review-sheet note "Zoe has not yet decided on this record." That sentence was removed from the sheet's notes cell for this record. The repo did not carry that sentence; her verdict "Good to go" is recorded above and in [[decisions]].
 - Update 2026-12-24, later: resolved. Zoe approved the sector value `cross-industry` ("Yep, add cross-industry"). `sectors` changed from `[tech]` (filed 2026-12-06) to `[cross-industry]`. `focus_areas: [tech-leadership]` unchanged; the vocabulary defines `tech-leadership` as "Leadership, management, boards".
+
+## Career stages backfill (2026-12-29)
+
+- **Career stages backfill (2026-12-29):** Skipped (joinmondaygirl.com). No career stages added.

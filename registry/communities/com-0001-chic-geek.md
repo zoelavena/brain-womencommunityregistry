@@ -170,3 +170,8 @@ FLATTEN sources AS s
 - Calgary and Alberta come from legal text on the official site ("The Website is controlled by Chic Geek from Calgary, Alberta," plus a Calgary mailing address in the site's shipping text). A standalone terms URL was not found (common /terms and /privacy paths 404'd; the homepage footer still says "Privacy Policy (Coming Soon)").
 - Whether allies could join as members, or only appear as mentors and in the "14,000 women in technology and allies" claim, is unverified. This record uses `who_can_join: women-only` from the "intermediate-level women in tech" and "for women in tech" wording, and flags the allies language here.
 - `curator_relationship` is unset. Zoe should fill it in if she has a tie to Chic Geek.
+
+## Career stages backfill (2026-12-29)
+
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; existing career_stages kept unchanged.
+- **Note:** Career stages (2026-12-29): Chic Geek says "encourage and support intermediate-level women in tech" (`mid-career`). Source: https://thechicgeek.ca/

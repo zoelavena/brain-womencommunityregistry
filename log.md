@@ -584,3 +584,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `learnings/method-learnings.md`: method entry for this run.
 - `learnings/what-shes-learning.md`: diary entry, because the landscape changed.
 - `learnings/digests/digests.md`: index row for this digest.
+
+## [2026-12-29] backfill | Career stages backfill: Canada (Alberta, Ontario, British Columbia, National)
+- 108 entries considered; 74 reached. Added career_stages to 39 (student 8, early-career 7, mid-career 3, senior 6, executive 4, founder 22, career-changer 3, returner 0). Skipped for terms: 10; robots.txt: 1; unreachable or unusable: 9; no official URL: 14.

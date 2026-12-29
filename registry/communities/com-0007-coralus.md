@@ -250,3 +250,7 @@ FLATTEN sources AS s
 - Zoe said "Add the codes". Region codes `GB` (United Kingdom), `NZ` (New Zealand) and `AU` (Australia) were added to [[vocabulary]] on her say-so. See [[decisions]].
 - `regions` is now `[CA, US, GB, NZ, AU]`, listing the exact countries from her G8 hand check: "Canada", "US", "UK", "New Zealand", "Australia". Sources named in her G8 note: https://coralus.world/ and https://plus.coralus.world/activate, checked 2026-12-24. Previous value: `[CA, US]` (filed 2026-12-06).
 - Update 2026-12-24, later: resolved. Zoe approved the sector value `cross-industry` ("Yep, add cross-industry"). `sectors` changed from `[tech]` (filed 2026-12-06) to `[cross-industry]`. `focus_areas: [tech-entrepreneurship]` unchanged.
+
+## Career stages backfill (2026-12-29)
+
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.

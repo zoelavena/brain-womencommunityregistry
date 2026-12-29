@@ -186,3 +186,7 @@ FLATTEN sources AS s
 - Update 2026-12-24: status is now `active` after Zoe's hand check, per her standing rule (see [[decisions]]). Previous status `unverified` is kept in the hand-check section.
 - Team names on the Toronto page were excluded, on purpose.
 - Update 2026-12-24, later: resolved. `sectors` is now `[cross-industry]` (was `[tech]`). `who_can_join` is now `women-focused-open-to-all` (was `women-only`), per Zoe: "yes open to all". Offers reduced to `networking-events` per Zoe; removed offers kept in the dated section above.
+
+## Career stages backfill (2026-12-29)
+
+- **Career stages backfill (2026-12-29):** Skipped (leanincanada.com). No career stages added.

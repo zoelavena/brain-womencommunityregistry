@@ -10,6 +10,8 @@ A second one-time backfill on 2026-12-27 added event_platforms, next_event, city
 
 A third one-time backfill on 2026-12-27 added socials, the official public social accounts of each community. Each entry records that pass in its Socials backfill (2026-12-27) line, except entries left untouched because of existing invalid YAML.
 
+A fourth one-time backfill on 2026-12-29 recorded career stages that communities explicitly state on their own pages. Each entry records that pass in its Career stages backfill (2026-12-29) line, except entries left untouched because of existing invalid YAML.
+
 Each section is keyed by the exact candidate name and section from `registry/candidates.md`. Only facts seen on the community's own public pages are recorded; unknown fields are omitted. Sites whose terms or bot challenges block automated access are skipped.
 
 ---
@@ -44,11 +46,17 @@ socials:
   - https://www.instagram.com/awsnsocial
   - https://www.twitter.com/AWSNSocial
   - https://www.linkedin.com/company/alberta-women's-science-network/
+career_stages:
+  - student
+top_career_stage: student
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
 - **Source:** https://www.awsn.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.awsn.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): Alberta Women's Science Network (AWSN) says "Whether you are a young aspiring scientist, a student exploring future career paths" (`student`). Source: https://www.awsn.org/
+- **Source:** https://www.awsn.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### IEEE Southern Alberta Section — Women in Engineering
 - **Section:** Alberta (CA-AB)
@@ -56,6 +64,7 @@ socials:
 - **Status:** Fetch returned HTTP 403 on https://southern-alberta.ieeecanada.org/about/affinity-groups/; no fields filled.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Official site could not be used (ReadTimeout). Other attempts: https://www.southern-alberta.ieeecanada.org/about/affinity-groups/ (unreachable: SSLError); http://southern-alberta.ieeecanada.org/about/affinity-groups/ (ReadTimeout); http://www.southern-alberta.ieeecanada.org/about/affinity-groups/ (unreachable: ConnectionError). No socials added.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### YYC Women Techmakers
 - **Section:** Alberta (CA-AB)
@@ -63,6 +72,7 @@ socials:
 - **Status:** Fetch returned HTTP 500 on https://www.womentechmakerscalgary.com/; no fields filled.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://www.womentechmakerscalgary.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (unreachable: SSLError). Other attempts: https://womentechmakerscalgary.com/ (unreachable: SSLError); http://www.womentechmakerscalgary.com/ (HTTP 404); http://womentechmakerscalgary.com/ (HTTP 404). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 404). No career stages added.
 
 ### YEGWIT
 - **Section:** Alberta (CA-AB)
@@ -70,6 +80,7 @@ socials:
 - **Status:** Fetch returned HTTP 500 on https://yegwit.com/; no fields filled.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://yegwit.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (unreachable: SSLError). Other attempts: https://www.yegwit.com/ (unreachable: SSLError); http://yegwit.com/ (unreachable: ConnectionError); http://www.yegwit.com/ (unreachable: ConnectionError). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt ConnectionError). No career stages added.
 
 ### SWE Calgary Affiliate Chapter
 - **Section:** Alberta (CA-AB)
@@ -77,6 +88,7 @@ socials:
 - **Status:** Skipped (terms/bot flag in `candidates.md`: Cloudflare challenge and AI-crawler block on calgary.swe.org).
 - **Event backfill (2026-12-27):** terms-skip (swe.org). Site not opened; only facts already in the registry were used.
 - **Socials backfill (2026-12-27):** Skipped (swe.org). Site not opened.
+- **Career stages backfill (2026-12-29):** Skipped (swe.org). No career stages added.
 
 ### Women in Tech World (WiTWorld)
 - **Section:** Alberta (CA-AB)
@@ -84,6 +96,7 @@ socials:
 - **Status:** Fetch returned HTTP 500 on https://womenintechworld.com/; no fields filled.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://womenintechworld.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (unreachable: SSLError). Other attempts: https://www.womenintechworld.com/ (unreachable: SSLError); http://womenintechworld.com/ (unreachable: ConnectionError); http://www.womenintechworld.com/ (unreachable: ConnectionError). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt ConnectionError). No career stages added.
 
 ### PayTech Women — Calgary, AB, Canada Chapter
 - **Section:** Alberta (CA-AB)
@@ -91,6 +104,7 @@ socials:
 - **Status:** Skipped (terms/bot flag in `candidates.md`: Cloudflare 403 on paytechwomen.org).
 - **Event backfill (2026-12-27):** terms-skip (paytechwomen.org). Site not opened; only facts already in the registry were used.
 - **Socials backfill (2026-12-27):** Skipped (paytechwomen.org). Site not opened.
+- **Career stages backfill (2026-12-29):** Skipped (paytechwomen.org). No career stages added.
 
 ### WCE Calgary (Women in Consulting Engineering)
 - **Section:** Alberta (CA-AB)
@@ -115,6 +129,7 @@ socials:
 - **Source:** https://wcecanada.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://wcecanada.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Edmonton Unlimited — Women in Tech & Innovation series and Wired for Potential
 - **Section:** Alberta (CA-AB)
@@ -152,12 +167,18 @@ next_event:
   date: 2027-01-06
   url: https://edmontonunlimited.com/events/community-coffee-jan-6/
   title: "Community Coffee"
+career_stages:
+  - senior
+  - founder
 ```
 - **Note:** Cohort size stated as 10–14 participants (upper bound 14 recorded); designed for "women tech founders and senior leaders" (`top_career_stage: senior`; founder is not on the ladder).
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
 - **Source:** https://edmontonunlimited.com/programs/wired-for-potential/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://edmontonunlimited.com/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: senior, founder.
+- **Note:** Career stages (2026-12-29): Edmonton Unlimited — Women in Tech & Innovation series and Wired for Potential says "Wired for Potential is designed for women tech founders and senior leaders who are actively scaling ventures with validated" (`senior`, `founder`). Source: https://edmontonunlimited.com/programs/wired-for-potential/
+- **Source:** https://edmontonunlimited.com/programs/wired-for-potential/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Lean In Calgary (Lean In Canada city network)
 - **Section:** Alberta (CA-AB)
@@ -165,6 +186,7 @@ next_event:
 - **Status:** Skipped (terms/bot flag: Lean In / leanincanada.com bans automated access / bot challenge).
 - **Event backfill (2026-12-27):** terms-skip (leanincanada.com). Site not opened; only facts already in the registry were used.
 - **Socials backfill (2026-12-27):** Skipped (leanincanada.com). Site not opened.
+- **Career stages backfill (2026-12-29):** Skipped (leanincanada.com). No career stages added.
 
 ### SheLeadsTech Calgary (ISACA Calgary Chapter)
 - **Section:** Alberta (CA-AB)
@@ -193,6 +215,7 @@ event_platforms:
 - **Source:** https://www.isaca.org/membership/sheleadstech (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://engage.isaca.org/events/calendar (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Tech Connect Alberta
 - **Section:** Alberta (CA-AB)
@@ -207,6 +230,7 @@ events_12m:
 - **Note:** Homepage describes programs and mentorship under AMG Foundation (registered Alberta nonprofit); no pricing, access terms, or dated events on homepage. Testimonials ignored.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### HER Tech Connect (Calgary)
 - **Section:** Alberta (CA-AB)
@@ -214,6 +238,7 @@ events_12m:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Women in Data Calgary (a YYC Data Society stream)
 - **Section:** Alberta (CA-AB)
@@ -239,6 +264,7 @@ socials:
 - **Source:** https://www.yycdata.ca/services-and-programs/yyc-data-meetup (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.yycdata.ca/services-and-programs/yyc-data-meetup (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Edmonton Women in Machine Learning & Data Science
 - **Section:** Alberta (CA-AB)
@@ -246,6 +272,7 @@ socials:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Southern Alberta Women in Business (SAWIB)
 - **Section:** Alberta (CA-AB)
@@ -268,6 +295,7 @@ socials:
 - **Source:** https://www.sawib.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.sawib.ca/contact (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Alberta Women Entrepreneurs (AWE)
 - **Section:** Alberta (CA-AB)
@@ -300,6 +328,7 @@ socials:
 - **Source:** https://www.awebusiness.com/calendar (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.awebusiness.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Women in Business Medicine Hat
 - **Section:** Alberta (CA-AB)
@@ -330,6 +359,7 @@ socials:
 - **Source:** https://wibmedicinehat.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://wibmedicinehat.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### YMM STEMWomen (Fort McMurray)
 - **Section:** Alberta (CA-AB)
@@ -337,6 +367,7 @@ socials:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### aspiHer Women's Club (AspiHer)
 - **Section:** Alberta (CA-AB)
@@ -359,6 +390,8 @@ socials:
   - https://www.facebook.com/aspiHerWomensClub
   - https://www.instagram.com/aspiherwomensclub
   - https://www.linkedin.com/company/aspiher-womens-business-club/
+career_stages:
+  - founder
 ```
 - **Note:** Homepage describes networking, mentorship and workshops open to women and male allies; no pricing, access terms or dated events on homepage.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
@@ -366,6 +399,10 @@ socials:
 - **Source:** https://aspiher.ca/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://aspiher.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): aspiHer Women's Club (AspiHer) says "We are a community of leaders, entrepreneurs" (`founder`). Source: https://aspiher.ca/
+- **Note:** Career stages (2026-12-29): aspiHer Women's Club (AspiHer) also says "Our women’s business club is dedicated to supporting women leaders and entrepreneurs through networking"; this audience wording (women leaders) is recorded only as a note. Source: https://aspiher.ca/
+- **Source:** https://aspiher.ca/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Women in Agile and Tech Calgary
 - **Section:** Alberta (CA-AB)
@@ -375,6 +412,7 @@ socials:
 ---
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ## Ontario (CA-ON)
 
@@ -407,11 +445,16 @@ socials:
   - https://www.instagram.com/wintech_ca
   - https://www.youtube.com/@WinTECH-WomeninTECHCommunity
   - https://www.tiktok.com/@wintechcommunity
+career_stages:
+  - career-changer
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://womenintechcommunity.org/join-us-at-our-event/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://womenintechcommunity.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: career-changer.
+- **Note:** Career stages (2026-12-29): WinTECH (Women in TECH) says "Whether you're looking to transition into tech" (`career-changer`). Source: https://womenintechcommunity.org/
+- **Source:** https://womenintechcommunity.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### WSTEM TO (Women in STEM Toronto)
 - **Section:** Ontario (CA-ON)
@@ -437,6 +480,8 @@ socials:
 - **Source:** https://wstemto.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://wstemto.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+- **Note:** Career stages (2026-12-29): WSTEM TO (Women in STEM Toronto) also says "A Toronto-based initiative aimed at creating a strong & supportive community of women leaders in STEM"; this audience wording (women leaders) is recorded only as a note. Source: https://wstemto.com/
 
 ### SWE Toronto Affiliate
 - **Section:** Ontario (CA-ON)
@@ -444,6 +489,7 @@ socials:
 - **Status:** Skipped (terms/bot flag in `candidates.md`: Cloudflare challenge and AI-crawler block on toronto.swe.org).
 - **Event backfill (2026-12-27):** terms-skip (swe.org). Site not opened; only facts already in the registry were used.
 - **Socials backfill (2026-12-27):** Skipped (swe.org). Site not opened.
+- **Career stages backfill (2026-12-29):** Skipped (swe.org). No career stages added.
 
 ### SWE Ottawa Affiliate
 - **Section:** Ontario (CA-ON)
@@ -451,6 +497,7 @@ socials:
 - **Status:** Skipped (terms/bot flag in `candidates.md`: Cloudflare challenge and AI-crawler block on ottawa.swe.org).
 - **Event backfill (2026-12-27):** terms-skip (swe.org). Site not opened; only facts already in the registry were used.
 - **Socials backfill (2026-12-27):** Skipped (swe.org). Site not opened.
+- **Career stages backfill (2026-12-29):** Skipped (swe.org). No career stages added.
 
 ### The Firehood
 - **Section:** Ontario (CA-ON)
@@ -465,6 +512,7 @@ events_12m:
 - **Note:** Homepage mentions 2026 launch of Prosperity Platform, networking, jobs, funding and mentors; no pricing or dated events on homepage.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Women in Product — Toronto chapter
 - **Section:** Ontario (CA-ON)
@@ -475,10 +523,17 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+career_stages:
+  - mid-career
+top_career_stage: mid-career
 ```
 - **Note:** Chapter page invites newsletter subscription for upcoming events; no pricing or dated events on page.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://womenpm.org/join-our-community/toronto/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: mid-career.
+- **Note:** Career stages (2026-12-29): Women in Product — Toronto chapter says "An 8-week leadership program for mid-career women in product" (`mid-career`). Source: https://womenpm.org/programs/
+- **Note:** Career stages (2026-12-29): Women in Product — Toronto chapter also says "and empower a global community of women product managers who build impactful products here in Toronto"; this audience wording (product managers) is recorded only as a note. Source: https://womenpm.org/join-our-community/toronto/
+- **Source:** https://womenpm.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### WCT — Greater Toronto Area, National Capital Region, Waterloo Region and London chapters
 - **Section:** Ontario (CA-ON)
@@ -491,11 +546,21 @@ events_12m:
   coverage: not-visible
 socials:
   - https://www.linkedin.com/company/518228/
+career_stages:
+  - early-career
+  - senior
+  - executive
+top_career_stage: executive
 ```
 - **Note:** Homepage mentions Early Career and leadership pipeline programs across three decades; no pricing or dated events on homepage.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://wct-fct.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: early-career, senior, executive.
+- **Note:** Career stages (2026-12-29): WCT — Greater Toronto Area, National Capital Region, Waterloo Region and London chapters says "development program tailored to early career women" (`early-career`). Source: https://wct-fct.com/programs/
+- **Note:** Career stages (2026-12-29): WCT — Greater Toronto Area, National Capital Region, Waterloo Region and London chapters says "Tailored for mid-level managers" (`senior`). Source: https://wct-fct.com/programs/
+- **Note:** Career stages (2026-12-29): WCT — Greater Toronto Area, National Capital Region, Waterloo Region and London chapters says "The Pinnacle Project is for women in Director and VP roles aspiring to move into C-Suite roles" (`executive`). Source: https://wct-fct.com/programs/
+- **Source:** https://wct-fct.com/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Tech2Step Ottawa
 - **Section:** Ontario (CA-ON)
@@ -503,6 +568,7 @@ socials:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Woven (community for women in data and AI)
 - **Section:** Ontario (CA-ON)
@@ -520,12 +586,17 @@ event_platforms:
 socials:
   - https://www.linkedin.com/company/joinwoven/
   - https://www.instagram.com/join.woven
+career_stages:
+  - founder
 ```
 - **Note:** Homepage states "From senior practitioners to leaders building AI teams" and lists pitch competitions, awards and networking events; no pricing or dated events on homepage.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.joinwoven.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.joinwoven.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Woven (community for women in data and AI) says "For Founders" (`founder`). Source: https://www.joinwoven.com/
+- **Source:** https://www.joinwoven.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Women Who Network (WWN)
 - **Section:** Ontario (CA-ON)
@@ -543,12 +614,17 @@ socials:
   - https://www.instagram.com/womenwhonetwork.co
   - https://www.linkedin.com/company/womenwhonetwork.co/
   - https://www.tiktok.com/@womenwhonetwork
+career_stages:
+  - founder
 ```
 - **Note:** Homepage shows 2027 teaser only; no pricing, access terms or dated events.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.womenwhonetwork.co/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.womenwhonetwork.co/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Women Who Network (WWN) says "Women Who Network — Toronto's Home for Ambitious Women Entrepreneurs" (`founder`). Source: https://www.womenwhonetwork.co/
+- **Source:** https://www.womenwhonetwork.co/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### WoSEC Ottawa (Women of Security)
 - **Section:** Ontario (CA-ON)
@@ -565,12 +641,18 @@ event_platforms:
 socials:
   - https://www.linkedin.com/groups/12560315/
   - https://www.twitter.com/wosectweets
+career_stages:
+  - student
+top_career_stage: student
 ```
 - **Note:** No pricing, access terms or dated events shown on the homepage.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.womenofsecurity.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.womenofsecurity.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: student.
+- **Note:** Career stages (2026-12-29): WoSEC Ottawa (Women of Security) says "Whether you're a student who wants to pursue a career in the sciences" (`student`). Source: https://www.womenofsecurity.com/
+- **Source:** https://www.womenofsecurity.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Leading Cyber Ladies — Toronto chapter
 - **Section:** Ontario (CA-ON)
@@ -594,6 +676,7 @@ socials:
 - **Source:** https://leadingcyberladies.github.io/leadingcyebrladies/chapters.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://leadingcyberladies.github.io/leadingcyebrladies/chapters.html (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### Ladies that UX — Toronto chapter
 - **Section:** Ontario (CA-ON)
@@ -611,6 +694,7 @@ socials:
 - **Event backfill (2026-12-27):** Failed to load (ReadTimeout) on https://ladiesthatux.com/toronto/; no new fields filled.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear. Used alternate address https://www.ladiesthatux.com/toronto/.
 - **Source:** https://ladiesthatux.com/toronto/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### Tech x Women (Communitech)
 - **Section:** Ontario (CA-ON)
@@ -626,12 +710,17 @@ event_platforms:
     url: https://www.communitech.ca/community/events/
   - platform: Luma
     url: https://luma.com/user/Communitech
+career_stages:
+  - founder
 ```
 - **Note:** Fierce Founders / Tech x Women page describes Intensive Track for founders and builders toward $1M revenue; no pricing or dated events on page.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.communitech.ca/programs/fierce-founders/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://luma.com/iwd2027?utm_campaign=iwd2027&utm_medium=website&utm_source=event_calendar (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Tech x Women (Communitech) says "Programs, funding and peer connections for women and non-binary founders." (`founder`). Source: https://www.communitech.ca/programs/fierce-founders/
+- **Source:** https://www.communitech.ca/programs/fierce-founders/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Women on Site (WOS)
 - **Section:** Ontario (CA-ON)
@@ -664,6 +753,7 @@ socials:
 - **Source:** https://www.womenonsite.ca/ticketed-events (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.womenonsite.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### FutureHer (Adelois Consulting)
 - **Section:** Ontario (CA-ON)
@@ -678,11 +768,19 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://adelois.com/events/?ical=1
+career_stages:
+  - student
+  - early-career
 ```
 - **Note:** Hybrid STEM mentorship and hands-on workshops for girls; no pricing or dated events on page.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://adelois.com/futureher/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: student, early-career.
+- **Note:** Career stages (2026-12-29): FutureHer (Adelois Consulting) says "Our mentorship services are designed for girls and young women exploring STEM, university students" (`student`). Source: https://adelois.com/big-sister-services/
+- **Note:** Career stages (2026-12-29): FutureHer (Adelois Consulting) says "Our mentorship services are designed for girls and young women exploring STEM, university students, recent graduates" (`early-career`). Source: https://adelois.com/big-sister-services/
+- **Note:** Career stages (2026-12-29): Existing top_career_stage (student) kept; the pages checked now also state early-career.
+- **Source:** https://adelois.com/big-sister-services/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### The Galhood (Toronto)
 - **Section:** Ontario (CA-ON)
@@ -690,6 +788,7 @@ event_platforms:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Guelph-Wellington Women in Networking (GWWIN)
 - **Section:** Ontario (CA-ON)
@@ -710,11 +809,16 @@ socials:
   - https://www.facebook.com/GWINetworking
   - https://www.instagram.com/gwinetworking
   - https://www.linkedin.com/company/gwinetworking/
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.gwwin.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.gwwin.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Guelph-Wellington Women in Networking (GWWIN) says "is a community of women entrepreneurs" (`founder`). Source: https://www.gwwin.ca/
+- **Source:** https://www.gwwin.ca/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### The Glow Collective (GLOW), Guelph
 - **Section:** Ontario (CA-ON)
@@ -730,10 +834,15 @@ events_12m:
   coverage: not-visible
 socials:
   - https://www.instagram.com/glowcollectivehub
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://www.theglowcollectivehub.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): The Glow Collective (GLOW), Guelph says "The Glow Collective is for women in leadership and female entrepreneurs looking to grow personally and professionally" (`founder`). Source: https://www.theglowcollectivehub.com/why-we-glow
+- **Source:** https://www.theglowcollectivehub.com/why-we-glow (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### All Women Entrepreneurship Circuit (AWEC Canada), Kingston
 - **Section:** Ontario (CA-ON)
@@ -760,11 +869,16 @@ socials:
   - https://www.facebook.com/allwomenentrepreneurshipcircuit
   - https://www.linkedin.com/company/awec-all-women-entrepreneurship-circuit/
   - https://www.youtube.com/@AWECCanada
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
 - **Source:** https://www.awecca.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.awecca.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): All Women Entrepreneurship Circuit (AWEC Canada), Kingston says "Empowering women entrepreneurs to thrive in business and life." (`founder`). Source: https://www.awecca.com/
+- **Source:** https://www.awecca.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### WISE Sudbury (Women in Science, Engineering, Trades and Technology)
 - **Section:** Ontario (CA-ON)
@@ -789,6 +903,7 @@ socials:
 - **Source:** https://wisesudbury.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://wisesudbury.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### EmpowHER Niagara (EmpowHER Niagara Business Club)
 - **Section:** Ontario (CA-ON)
@@ -816,11 +931,16 @@ event_platforms:
 socials:
   - https://www.facebook.com/profile.php?id=61550572526293
   - https://www.instagram.com/empowherniagara
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.empowherniagara.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.empowherniagara.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): EmpowHER Niagara (EmpowHER Niagara Business Club) says "Empowering Business Owners to Thrive" (`founder`). Source: https://www.empowherniagara.com/
+- **Source:** https://www.empowherniagara.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Future Black Female (FBF), St. Catharines
 - **Section:** Ontario (CA-ON)
@@ -839,12 +959,18 @@ socials:
   - https://www.instagram.com/fblackfemale
   - https://www.facebook.com/fblackfemale
   - https://www.linkedin.com/company/future-black-female/
+career_stages:
+  - founder
 ```
 - **Note:** Homepage notes $500 scholarship for Black students going to Brock University; no membership fees or dated events on homepage.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.futureblackfemale.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.futureblackfemale.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Future Black Female (FBF), St. Catharines says "to support Black women entrepreneurs in the Niagara Region" (`founder`). Source: https://www.futureblackfemale.com/programs
+- **Note:** Career stages (2026-12-29): Future Black Female (FBF), St. Catharines also says "globe to social, political and economic opportunities for Black girls and young women (16-22 years)."; this audience wording (girls and school-age audiences) is recorded only as a note. Source: https://www.futureblackfemale.com/
+- **Source:** https://www.futureblackfemale.com/programs (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### BVZ Women Who Build (Brampton Venture Zone by TMU)
 - **Section:** Ontario (CA-ON)
@@ -855,10 +981,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+career_stages:
+  - founder
 ```
 - **Note:** Event series for women entrepreneurs, founders, innovators and leaders; no pricing or dated 2026 events on page.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): BVZ Women Who Build (Brampton Venture Zone by TMU) says "event series supporting women tech founders" (`founder`). Source: https://www.torontomu.ca/zone-learning/venture-zone-brampton/programming/bvzwomenwhobuild/
+- **Source:** https://www.torontomu.ca/zone-learning/venture-zone-brampton/programming/bvzwomenwhobuild/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### WEtech Alliance — InnovateHER event series, Windsor
 - **Section:** Ontario (CA-ON)
@@ -895,12 +1026,17 @@ socials:
   - https://www.instagram.com/wetechalliance
   - https://www.twitter.com/WETECHALLIANCE
   - https://www.youtube.com/user/WetechAlliance
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event, event city. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.wetech-alliance.com/event/innovateher-art-ai-event/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 - **Source:** https://www.wetech-alliance.com/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.wetech-alliance.com/event/innovateher-art-ai-event/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): WEtech Alliance — InnovateHER event series, Windsor says "connect with a community of growth minded women and women-identifying entrepreneurs over small bites and refreshments" (`founder`). Source: https://www.wetech-alliance.com/event/innovateher-art-ai-event/
+- **Source:** https://www.wetech-alliance.com/event/innovateher-art-ai-event/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### IEEE Hamilton Section — Women in Engineering (WIE)
 - **Section:** Ontario (CA-ON)
@@ -925,6 +1061,7 @@ events_12m:
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Skipped because of robots.txt crawl-delay. No career stages added.
 
 ### Niagara Women in STEM (St. Catharines)
 - **Section:** Ontario (CA-ON)
@@ -932,6 +1069,7 @@ events_12m:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Women Connect (Barrie), by Beyond Giving
 - **Section:** Ontario (CA-ON)
@@ -941,6 +1079,7 @@ events_12m:
 ---
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ## British Columbia (CA-BC)
 
@@ -992,6 +1131,9 @@ socials:
   - https://www.linkedin.com/company/scwist/
   - https://www.instagram.com/scwist.canada
   - https://bsky.app/profile/scwist.ca
+career_stages:
+  - student
+top_career_stage: student
 ```
 - **Note:** The events page said "There are no upcoming events" and "0 events found" under past events on 2026-12-25. The homepage says "STEM Expo 2027" and "Register for free!", with no date shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
@@ -999,6 +1141,11 @@ socials:
 - **Source:** https://scwist.ca/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://scwist.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): SCWIST (Society for Canadian Women in Science and Technology) says "A membership for students, low income and part-time workers, unemployed & retired" (`student`). Source: https://scwist.ca/get-involved/become-a-member/
+- **Note:** Career stages (2026-12-29): SCWIST (Society for Canadian Women in Science and Technology) also says "A membership for students, low income and part-time workers, unemployed & retired"; this audience wording (retired or unemployed workers) is recorded only as a note. Source: https://scwist.ca/get-involved/become-a-member/
+- **Note:** Career stages (2026-12-29): SCWIST (Society for Canadian Women in Science and Technology) also says "learning experience designed for HR professionals and people leaders in STEM organizations who are working […]"; this audience wording (people leaders) is recorded only as a note. Source: https://scwist.ca/programs/
+- **Source:** https://scwist.ca/get-involved/become-a-member/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### iWIST (Island Women in Science and Technology)
 - **Section:** British Columbia (CA-BC)
@@ -1071,6 +1218,9 @@ socials:
   - https://www.facebook.com/iWISTVancouverIsland
   - https://www.instagram.com/iwist_org
   - https://www.linkedin.com/groups/4253390/
+career_stages:
+  - student
+top_career_stage: student
 ```
 - **Note:** Ticket prices are from the AGM listing; currency not stated. The October 14 event says "Register for free!". Count covers dated events listed on the events page from 2025-12-25 to 2026-12-25. The May 29 event link was not matched to its own page, so the listing URL is used.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city. No additional published cancellation steps confirmed on the pages opened.
@@ -1081,6 +1231,9 @@ socials:
 - **Source:** https://www.iwist.ca/events (official-site, verified_by: assistant; checked 2026-12-27; supports: events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.iwist.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): iWIST (Island Women in Science and Technology) says "iWIST student members gain access to all personal benefits for a discounted price." (`student`). Source: https://www.iwist.ca/iwist-membership
+- **Source:** https://www.iwist.ca/iwist-membership (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### ZILIUDI
 - **Section:** British Columbia (CA-BC)
@@ -1126,6 +1279,8 @@ socials:
 - **Source:** https://luma.com/ye1ueohw (event-listing, verified_by: assistant; checked 2026-12-27; supports: events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://ziliudi.io/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+- **Note:** Career stages (2026-12-29): ZILIUDI also says "technology industry, especially those navigating career transitions."; this audience wording (women in career transition) is recorded only as a note. Source: https://ziliudi.io/
 
 ### VanWIT (Vancouver Women in Technology)
 - **Section:** British Columbia (CA-BC)
@@ -1133,6 +1288,7 @@ socials:
 - **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://vanwit.ca/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (unreachable: SSLError). Other attempts: https://www.vanwit.ca/ (unreachable: SSLError); http://vanwit.ca/ (HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 403). No career stages added.
 
 ### Women in Product — Vancouver chapter
 - **Section:** British Columbia (CA-BC)
@@ -1143,10 +1299,16 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+career_stages:
+  - mid-career
+top_career_stage: mid-career
 ```
 - **Note:** Chapter page points to the newsletter for upcoming events; no prices, access terms or dated events shown.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://womenpm.org/join-our-community/vancouver/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: mid-career.
+- **Note:** Career stages (2026-12-29): Women in Product — Vancouver chapter says "An 8-week leadership program for mid-career women in product" (`mid-career`). Source: https://womenpm.org/programs/
+- **Source:** https://womenpm.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### WCT — British Columbia chapter
 - **Section:** British Columbia (CA-BC)
@@ -1157,10 +1319,20 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+career_stages:
+  - early-career
+  - senior
+  - executive
+top_career_stage: executive
 ```
 - **Note:** National WCT homepage only; no BC chapter prices, access terms or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: early-career, senior, executive.
+- **Note:** Career stages (2026-12-29): WCT — British Columbia chapter says "development program tailored to early career women" (`early-career`). Source: https://wct-fct.com/programs/
+- **Note:** Career stages (2026-12-29): WCT — British Columbia chapter says "Tailored for mid-level managers" (`senior`). Source: https://wct-fct.com/programs/
+- **Note:** Career stages (2026-12-29): WCT — British Columbia chapter says "The Pinnacle Project is for women in Director and VP roles aspiring to move into C-Suite roles" (`executive`). Source: https://wct-fct.com/programs/
+- **Source:** https://wct-fct.com/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### IEEE Thompson Okanagan Section — Women in Engineering
 - **Section:** British Columbia (CA-BC)
@@ -1175,6 +1347,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** http://www.okanagan.ieee.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### YYJ Tech Ladies
 - **Section:** British Columbia (CA-BC)
@@ -1182,6 +1355,7 @@ event_platforms:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`; Tech Ladies is on the terms-ban list).
 - **Event backfill (2026-12-27):** terms-skip (no official URL in `candidates.md`, listed as `unverified`; Tech Ladies is on the terms-ban list). Site not opened; only facts already in the registry were used.
 - **Socials backfill (2026-12-27):** Skipped because of an existing terms or access restriction. Site not opened.
+- **Career stages backfill (2026-12-29):** Skipped (registry terms flag). No career stages added.
 
 ### PayTech Women — Vancouver Chapter
 - **Section:** British Columbia (CA-BC)
@@ -1189,6 +1363,7 @@ event_platforms:
 - **Status:** Skipped (terms/bot flag in `candidates.md`: Cloudflare 403 on paytechwomen.org). Not opened.
 - **Event backfill (2026-12-27):** terms-skip (paytechwomen.org). Site not opened; only facts already in the registry were used.
 - **Socials backfill (2026-12-27):** Skipped (paytechwomen.org). Site not opened.
+- **Career stages backfill (2026-12-29):** Skipped (paytechwomen.org). No career stages added.
 
 ### WCE Vancouver (Women in Consulting Engineering)
 - **Section:** British Columbia (CA-BC)
@@ -1229,6 +1404,7 @@ socials:
 - **Source:** https://wcecanada.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://wcecanada.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### DAWEG (Development and Advancement of Women in Engineering and Geosciences), Victoria
 - **Section:** British Columbia (CA-BC)
@@ -1256,6 +1432,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://daweg.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Black Women Tech Hub (BWTH)
 - **Section:** British Columbia (CA-BC)
@@ -1270,6 +1447,7 @@ events_12m:
 - **Note:** Homepage describes mentorship programs by career stage, a job board and events; no prices, access terms or dated events shown.
 - **Event backfill (2026-12-27):** Failed to load (robots HTTP 500) on https://bwbntechhub.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots HTTP 500). Other attempts: https://www.bwbntechhub.com/ (robots HTTP 500); http://bwbntechhub.com/ (robots HTTP 500); http://www.bwbntechhub.com/ (robots HTTP 500). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt HTTP 500). No career stages added.
 
 ### IEEE Victoria Section — Women in Engineering
 - **Section:** British Columbia (CA-BC)
@@ -1289,6 +1467,7 @@ socials:
 - **Source:** https://r7.ieee.org/victoria-wie/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://r7.ieee.org/victoria-wie/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### Ladies that UX — Vancouver chapter
 - **Section:** British Columbia (CA-BC)
@@ -1310,6 +1489,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://ladiesthatux.com/vancouver/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Official site could not be used (ReadTimeout). No career stages added.
 
 ### Megaphone Project
 - **Section:** British Columbia (CA-BC)
@@ -1349,11 +1529,16 @@ event_platforms:
     url: https://www.megaphoneproject.com/events
 socials:
   - https://www.instagram.com/themegaphone.project
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.megaphoneproject.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://www.megaphoneproject.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Megaphone Project says "membership community for women entrepreneurs and women in business seeking real connection" (`founder`). Source: https://www.megaphoneproject.com/
+- **Source:** https://www.megaphoneproject.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Nanaimo Women's Business Network (NWBN)
 - **Section:** British Columbia (CA-BC)
@@ -1377,12 +1562,17 @@ event_platforms:
     url: https://www.nanaimowbn.com/events
 cost_terms:
   refund_note: "Event tickets: full refund if cancelled more than 72 hours before the event; no refund within 72 hours. Cancel a reservation by emailing the organization."
+career_stages:
+  - founder
 ```
 - **Note:** Paid membership with member-priced tickets; membership and ticket prices not shown. Upcoming: Marketing Lab (Jan 27, 2027) and IWD2027 (Mar 31, 2027), outside the 12-month window.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city, cost_terms.
 - **Source:** https://www.nanaimowbn.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 - **Source:** https://www.nanaimowbn.com/general-5 (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Nanaimo Women's Business Network (NWBN) says "The NWBN is dedicated to supporting community members, entrepreneurs, and business professionals in achieving their highest potential." (`founder`). Source: https://www.nanaimowbn.com/
+- **Source:** https://www.nanaimowbn.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### WeBC (Women's enterprise organization of BC)
 - **Section:** British Columbia (CA-BC)
@@ -1408,6 +1598,8 @@ socials:
   - https://www.linkedin.com/company/thewebc/
   - https://www.youtube.com/@TheWeBC
   - https://www.facebook.com/TheWeBC
+career_stages:
+  - founder
 ```
 - **Note:** Homepage lists free programs and info sessions ("REGISTER FREE", "ENROLL FREE") and a January 27 session, "Building Business Value", without a year. No dated events in the window could be confirmed.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
@@ -1415,6 +1607,9 @@ socials:
 - **Source:** https://we-bc.ca/events (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://we-bc.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): WeBC (Women's enterprise organization of BC) says "Supporting Women Entrepreneurs in BC" (`founder`). Source: https://we-bc.ca/
+- **Source:** https://we-bc.ca/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Northern BC Women in Business Association
 - **Section:** British Columbia (CA-BC)
@@ -1437,6 +1632,7 @@ socials:
 - **Source:** https://northernbcwib.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://northernbcwib.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### Resilient Women in Business (Nanaimo)
 - **Section:** British Columbia (CA-BC)
@@ -1450,11 +1646,16 @@ events_12m:
 event_platforms:
   - platform: Eventbrite
     url: https://www.eventbrite.ca/o/resilient-women-in-business-18411879244
+career_stages:
+  - founder
 ```
 - **Note:** Homepage describes a membership and academy; prices not shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://resilientwomeninbusiness.eventbrite.ca (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Resilient Women in Business (Nanaimo) says "Resilient Women is a community of like-minded women entrepreneurs who are seek guidance" (`founder`). Source: https://resilientwomeninbusiness.com/about
+- **Source:** https://resilientwomeninbusiness.com/about (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Kootenay Women in Business (KWIB)
 - **Section:** British Columbia (CA-BC)
@@ -1483,12 +1684,17 @@ event_platforms:
 socials:
   - https://www.facebook.com/kootenaywomeninbusiness
   - https://www.instagram.com/kootenaywomeninbusiness
+career_stages:
+  - founder
 ```
 - **Note:** Kootenay Connections says "Happens Twice Every Month", filed as `biweekly`.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.kootenaywomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.kootenaywomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Kootenay Women in Business (KWIB) says "Empowering Kootenay Women Entrepreneurs - Kootenay Women In Business" (`founder`). Source: https://www.kootenaywomen.com/
+- **Source:** https://www.kootenaywomen.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Comox Valley Women's Business Network (CVWBN)
 - **Section:** British Columbia (CA-BC)
@@ -1515,11 +1721,16 @@ socials:
   - https://www.facebook.com/cvwbn
   - https://www.instagram.com/comoxvalleywbn
   - https://www.linkedin.com/company/comox-valley-women-business-network/
+career_stages:
+  - founder
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.cvwbn.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.cvwbn.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Comox Valley Women's Business Network (CVWBN) says "Supporting Women Entrepreneurs in BC through Collaboration" (`founder`). Source: https://www.cvwbn.org/
+- **Source:** https://www.cvwbn.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Vancouver Island Women Connect (VIWC)
 - **Section:** British Columbia (CA-BC)
@@ -1539,12 +1750,17 @@ event_platforms:
 socials:
   - https://www.facebook.com/viwconnect
   - https://www.instagram.com/viwconnect
+career_stages:
+  - founder
 ```
 - **Note:** Listed events are upcoming in 2027 (Jan 10, Jan 29), outside the 12-month window.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.viwconnect.com/home (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.viwconnect.com/home (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Vancouver Island Women Connect (VIWC) says "Membership is designed for women entrepreneurs" (`founder`). Source: https://www.viwconnect.com/membership
+- **Source:** https://www.viwconnect.com/membership (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### BC Women's Business Network (BCWBN)
 - **Section:** British Columbia (CA-BC)
@@ -1552,6 +1768,7 @@ socials:
 - **Status:** Failed to load (listed page returned 404; homepage returned 403). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://www.bcwomensbusinessnetwork.com/community/public; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://bcwomensbusinessnetwork.com/community/public (HTTP 404); http://www.bcwomensbusinessnetwork.com/community/public (HTTP 404); http://bcwomensbusinessnetwork.com/community/public (HTTP 404). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 404). No career stages added.
 
 ### Penticton Women in Business (PWIB)
 - **Section:** British Columbia (CA-BC)
@@ -1568,10 +1785,17 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.penticton.org/events
+career_stages:
+  - senior
+  - founder
+top_career_stage: senior
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.penticton.org/pentiction-women-in-business (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: senior, founder.
+- **Note:** Career stages (2026-12-29): Penticton Women in Business (PWIB) says "organization that brings together businesses of all sizes, non-profits, entrepreneurs, managers" (`senior`, `founder`). Source: https://www.penticton.org/who-we-are
+- **Source:** https://www.penticton.org/who-we-are (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Langley Women's Business Network
 - **Section:** British Columbia (CA-BC)
@@ -1600,6 +1824,7 @@ events_12m:
 - **Note:** `invite-only` comes from the earlier note on this row in `registry/candidates.md` (event page opened 2026-12-09 morning): "Event is exclusive to Langley Chamber members and invited guests." Not re-seen on 2026-12-25.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://business.langleychamber.com/events/details/langley-women-s-business-network-holiday-open-house-7528; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 403). No career stages added.
 
 ### Chilliwack Chamber Women's Leadership Collective
 - **Section:** British Columbia (CA-BC)
@@ -1613,11 +1838,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.chilliwackchamber.com/events/
+career_stages:
+  - founder
 ```
 - **Note:** The homepage lists the Collective and shows a Women in Touch recap without a date. Other dated events on the page are chamber events, not attributed to the Collective.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.chilliwackchamber.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Chilliwack Chamber Women's Leadership Collective says "workshops to empower business owners and entrepreneurs." (`founder`). Source: https://www.chilliwackchamber.com/
+- **Source:** https://www.chilliwackchamber.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Vernon Women in Business (VWIB)
 - **Section:** British Columbia (CA-BC)
@@ -1625,6 +1855,7 @@ event_platforms:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Women in Stem (Burnaby)
 - **Section:** British Columbia (CA-BC)
@@ -1632,6 +1863,7 @@ event_platforms:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Workable Woman Community (Vancouver)
 - **Section:** British Columbia (CA-BC)
@@ -1639,6 +1871,7 @@ event_platforms:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Sunshine Coast Business Women's Network
 - **Section:** British Columbia (CA-BC)
@@ -1646,6 +1879,7 @@ event_platforms:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Women in Business – Pitt Meadows & Maple Ridge
 - **Section:** British Columbia (CA-BC)
@@ -1653,6 +1887,7 @@ event_platforms:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Science World — Girls and STEAM
 - **Section:** British Columbia (CA-BC)
@@ -1667,12 +1902,17 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: partial
+career_stages:
+  - student
 ```
 - **Note:** "9th annual" summit for girls; no summit date shown on the page.
 
 ---
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): Science World — Girls and STEAM says "FSL programs for grade 10-12 students." (`student`). Source: https://www.scienceworld.ca/join-our-team/
+- **Source:** https://www.scienceworld.ca/join-our-team/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ## National and multi-province
 
@@ -1689,11 +1929,21 @@ cost_terms:
   refund_note: "Cancellation requires 14 days' notice on the monthly plan and 30 days' notice on the annual plan."
 socials:
   - https://www.linkedin.com/company/518228/
+career_stages:
+  - early-career
+  - senior
+  - executive
+top_career_stage: executive
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; added cost_terms.
 - **Source:** https://wct-fct.com/membership/ (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://wct-fct.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: early-career, senior, executive.
+- **Note:** Career stages (2026-12-29): Women in Communications & Technology (WCT) says "development program tailored to early career women" (`early-career`). Source: https://wct-fct.com/programs/
+- **Note:** Career stages (2026-12-29): Women in Communications & Technology (WCT) says "Tailored for mid-level managers" (`senior`). Source: https://wct-fct.com/programs/
+- **Note:** Career stages (2026-12-29): Women in Communications & Technology (WCT) says "The Pinnacle Project is for women in Director and VP roles aspiring to move into C-Suite roles" (`executive`). Source: https://wct-fct.com/programs/
+- **Source:** https://wct-fct.com/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Canada Learning Code (Career Collective)
 - **Section:** National and multi-province
@@ -1701,6 +1951,7 @@ socials:
 - **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://www.canadalearningcode.ca/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (unreachable: SSLError). Other attempts: https://canadalearningcode.ca/ (unreachable: SSLError); http://www.canadalearningcode.ca/ (unreachable: ConnectionError); http://canadalearningcode.ca/ (unreachable: ConnectionError). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt ConnectionError). No career stages added.
 
 ### WiCyS Western Canada Affiliate
 - **Section:** National and multi-province
@@ -1729,6 +1980,7 @@ socials:
 - **Source:** https://www.wicys.org/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.wicys.org/wicys-western-canada-affiliate/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Women in AI (WAI) Canada
 - **Section:** National and multi-province
@@ -1743,11 +1995,17 @@ socials:
   - https://www.linkedin.com/company/womeninai/
   - https://www.twitter.com/women_in_ai
   - https://www.facebook.com/womeninai
+career_stages:
+  - early-career
+top_career_stage: early-career
 ```
 - **Note:** Page describes the WaiMentorship Canada program and calls for mentors; no prices, dates or program structure details shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.womeninai.co/canada (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: early-career.
+- **Note:** Career stages (2026-12-29): Women in AI (WAI) Canada says "assist those women who are already in their early career or aspire to be in a career in AI" (`early-career`). Source: https://www.womeninai.co/canada
+- **Source:** https://www.womeninai.co/canada (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Women CyberSecurity Society (WCS2)
 - **Section:** National and multi-province
@@ -1772,6 +2030,7 @@ socials:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://womencybersecuritysociety.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### CanWIT (Canadian Women in Technology)
 - **Section:** National and multi-province
@@ -1779,6 +2038,7 @@ socials:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Women in Tech® Canada
 - **Section:** National and multi-province
@@ -1794,10 +2054,16 @@ socials:
   - https://www.linkedin.com/company/womenintechorg/
   - https://www.instagram.com/womenintechorg
   - https://www.facebook.com/WomenInTechorg
+career_stages:
+  - student
+top_career_stage: student
 ```
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://women-in-tech.org/ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: student.
+- **Note:** Career stages (2026-12-29): Women in Tech® Canada says "Whether you’re a seasoned professional, a student aspiring to enter the tech field" (`student`). Source: https://women-in-tech.org/ca/
+- **Source:** https://women-in-tech.org/ca/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Femme Alliance Network (FAN)
 - **Section:** National and multi-province
@@ -1815,12 +2081,17 @@ socials:
   - https://www.instagram.com/femmealliancenetwork
   - https://www.linkedin.com/company/femme-alliance-network/
   - https://www.youtube.com/@femmealliancenetwork
+career_stages:
+  - career-changer
 ```
 - **Note:** Describes the Reinvention Lab mentorship and career cohort; no intake, size or dates shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.femmealliancenetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.femmealliancenetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: career-changer.
+- **Note:** Career stages (2026-12-29): Femme Alliance Network (FAN) says "FAN supports women in transition - those navigating career change" (`career-changer`). Source: https://www.femmealliancenetwork.com/about-us
+- **Source:** https://www.femmealliancenetwork.com/about-us (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Women in Payments — Canadian chapter
 - **Section:** National and multi-province
@@ -1835,6 +2106,8 @@ events_12m:
 - **Note:** "Canada 2027 Symposium – More details coming soon."
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://womeninpayments.org/canada/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+- **Note:** Career stages (2026-12-29): Women in Payments — Canadian chapter also says "This module is ideal for people leaders shaping the teams and talent strategies their organizations will need next."; this audience wording (people leaders) is recorded only as a note. Source: https://womeninpayments.org/leadership-collective-2027-cohort-4/
 
 ### CryptoChicks
 - **Section:** National and multi-province
@@ -1849,6 +2122,7 @@ events_12m:
 - **Note:** Page reader showed dates May 14, 2026 and January 15, 2026 without clear event titles, so they were not counted.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://cryptochicks.ca/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Women Shaping Data + AI, Canada (Databricks User Groups)
 - **Section:** National and multi-province
@@ -1878,6 +2152,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
 - **Source:** https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### WomenHack
 - **Section:** National and multi-province
@@ -1906,12 +2181,18 @@ socials:
   - https://www.instagram.com/womenhack
   - https://www.twitter.com/womenhack
   - https://www.linkedin.com/company/womenhack/
+career_stages:
+  - early-career
+top_career_stage: early-career
 ```
 - **Note:** Employer seats "from $495" are employer prices, not candidate prices. Listed events (Feb 16, Feb 23) show no year.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://womenhack.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://womenhack.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: early-career.
+- **Note:** Career stages (2026-12-29): WomenHack says "The WomenHack speed interview format is particularly well-suited for early-career women transitioning from education to the workforce" (`early-career`). Source: https://womenhack.com/girls-in-tech/
+- **Source:** https://womenhack.com/girls-in-tech/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### BrainSTEM Alliance
 - **Section:** National and multi-province
@@ -1937,6 +2218,7 @@ socials:
 - **Source:** https://brainstemalliance.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://brainstemalliance.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Black Kids Code (Girls)
 - **Section:** National and multi-province
@@ -1984,6 +2266,8 @@ socials:
 - **Source:** https://blackkidscode.com/programs/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://blackkidscode.com/programs/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+- **Note:** Career stages (2026-12-29): Black Kids Code (Girls) also says "safe and encouraged—we empower girls to see themselves as future innovators"; this audience wording (girls and school-age audiences) is recorded only as a note. Source: https://blackkidscode.com/about-us/
 
 ### WiSPY (Women in Software & Python)
 - **Section:** National and multi-province
@@ -2011,6 +2295,7 @@ socials:
 - **Source:** http://www.womeninsoftware.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 7 social accounts.
 - **Source:** http://www.womeninsoftware.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### WomenTech Network
 - **Section:** National and multi-province
@@ -2036,6 +2321,12 @@ socials:
   - https://www.instagram.com/womentechnet
   - https://www.twitter.com/WomenTechNet
   - https://www.youtube.com/c/WomeninTech-Network
+career_stages:
+  - student
+  - early-career
+  - founder
+  - career-changer
+top_career_stage: early-career
 ```
 - **Note:** Lists Professional, Founding and Executive memberships without prices on the homepage. Global Conference 2027 (May 18-21, 2027) is upcoming.
 
@@ -2044,6 +2335,12 @@ socials:
 - **Source:** https://www.womentech.net/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://www.womentech.net/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student, early-career, founder, career-changer.
+- **Note:** Career stages (2026-12-29): WomenTech Network says "For students, recent graduates and professionals facing job loss." (`student`, `early-career`). Source: https://www.womentech.net/women-in-tech-mentoring-platform
+- **Note:** Career stages (2026-12-29): WomenTech Network says "whether you're a programmer, a hardware specialist, an entrepreneur" (`founder`). Source: https://www.womentech.net/
+- **Note:** Career stages (2026-12-29): WomenTech Network says "Whether you're changing careers" (`career-changer`). Source: https://www.womentech.net/women-in-tech-mentoring-platform
+- **Source:** https://www.womentech.net/women-in-tech-mentoring-platform (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+- **Source:** https://www.womentech.net/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ## United States (US)
 

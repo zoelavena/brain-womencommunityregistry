@@ -163,3 +163,7 @@ FLATTEN sources AS s
 - Member counts on the homepage rendered as zero in the static HTML (likely loaded by script) and were not recorded.
 - Upcoming events live on Luma, which was not opened.
 - `curator_relationship` is unset. Zoe should fill it in if she has a tie to The Thread.
+
+## Career stages backfill (2026-12-29)
+
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.

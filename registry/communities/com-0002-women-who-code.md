@@ -12,6 +12,8 @@ format: hybrid
 cost_model: unverified
 price_notes: "No membership fee is stated in the official closing announcement opened on 2026-12-06. Cost model is unverified."
 who_can_join: women-focused-open-to-all
+career_stages: [mid-career, senior, executive]
+top_career_stage: executive
 sectors: [tech]
 focus_areas: [software-engineering]
 members_claimed: 360000
@@ -65,6 +67,11 @@ sources:
     kind: official-site
     accessed: 2026-12-06
     supports: [status]
+    verified_by: assistant
+  - url: https://womenwhocode.com/
+    kind: official-site
+    accessed: 2026-12-29
+    supports: [career_stages, top_career_stage]
     verified_by: assistant
 ---
 
@@ -124,3 +131,9 @@ FLATTEN sources AS s
 - Who could join, exactly. Filed as `women-focused-open-to-all` as the closest value; not stated on the official page.
 - Canadian chapters. Toronto and Vancouver come from WiSCA's homepage. No chapter-level pages were opened, so no chapter records were filed. Calgary is unverified.
 - Membership cost, if any.
+
+## Career stages backfill (2026-12-29)
+
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: mid-career, senior, executive.
+- **Note:** Career stages (2026-12-29): Women Who Code says "focus on leadership development for mid-to-senior-level technologists." (`mid-career`, `senior`). Source: https://womenwhocode.com/
+- **Note:** Career stages (2026-12-29): Women Who Code says "Join 200 executives for a curated three-day experience for senior leaders navigating AI strategy, organizational transformation, and executive growth." (`executive`). Source: https://womenwhocode.com/

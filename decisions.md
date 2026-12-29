@@ -217,3 +217,9 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **Decision (Zoe, 2026-12-27):** Approved a one-time backfill of the existing socials field across full community records and candidates, and approved capturing socials on future first touches.
 
 **What it changed:** CLAUDE.md gained one rule line. New first touches record the community's own public social accounts when its official website publishes them. The one-time backfill records only social account links published on the community's own official website or already cited in the registry, keeps existing links, and skips sites whose terms or robots.txt restrict automated access. No new schema fields or vocabulary values were added, and no recurring re-check was set up.
+
+## [2026-12-29] One-time career stages backfill
+
+**Note (Gigi):** A one-time backfill of stated career stages ran on 2026-12-29 across the filed community records and the entries in `registry/candidate-details.md`.
+
+**What it changed:** Added career stages, with short attributed quotes and sources, where a community's own public pages explicitly name its audience. Existing values were kept. Sites restricted by terms or robots.txt were skipped. No schema fields or vocabulary values were added, and no recurring re-check was set up.

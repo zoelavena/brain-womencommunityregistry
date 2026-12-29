@@ -151,3 +151,8 @@ FLATTEN sources AS s
 - Founded year is unverified. The official Web Summit page describes 2025 as the first flagship gathering, but does not state a founding year.
 - Luma event pages were not opened.
 - `curator_relationship` is unset. Zoe should fill it in if she has a tie to WAKE Collective.
+
+## Career stages backfill (2026-12-29)
+
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; existing career_stages kept unchanged.
+- **Note:** Career stages (2026-12-29): WAKE Collective says "Meet Vancouver’s community of BIPOC women founders" (`founder`). Source: https://wakecollective.ca/
