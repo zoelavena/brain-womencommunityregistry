@@ -576,3 +576,11 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `learnings/method-learnings.md`: method entry for this run.
 - `learnings/what-shes-learning.md`: diary entry, because the landscape changed.
 - `learnings/digests/digests.md`: index row for this digest.
+
+## [2026-12-29] learn | Morning digest, Pittsburgh and its suburbs
+- `learnings/digests/2026-12-29-morning.md`: new digest. Pittsburgh and its suburbs checked with event searches and the pawomenleaders.org directory. 31 web searches and 123 page requests: 87 page opens (34 plain fetches, 43 page-reader opens, 10 curl opens) and 36 robots.txt requests, including failures and repeats.
+- `registry/candidates.md`: 20 new US rows (13 candidates, 7 leads); 4 Out of scope rows; one Terms flags row; a dated note under the US section header.
+- `registry/candidate-details.md`: cost, value, event and socials details for the new rows that had an official page.
+- `learnings/method-learnings.md`: method entry for this run.
+- `learnings/what-shes-learning.md`: diary entry, because the landscape changed.
+- `learnings/digests/digests.md`: index row for this digest.

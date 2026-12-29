@@ -17633,3 +17633,555 @@ socials:
   - https://www.youtube.com/channel/UCPque9BaFV9p0hcgImrYBzg
 ```
 - **Note:** Meetup link recorded as an event platform published on the chapter site; Meetup itself was not opened. Claims over 2,000 members.
+
+### Pittsburgh Professional Women (PPW)
+- **Section:** United States (US)
+- **Checked:** 2026-12-29
+- **Source:** https://www.pittsburghprofessionalwomen.com/ and https://www.pittsburghprofessionalwomen.com/about and https://www.pittsburghprofessionalwomen.com/pricing-plans/list and https://www.pittsburghprofessionalwomen.com/terms and https://www.pittsburghprofessionalwomen.com/event-details/the-year-end-audit-what-worked-what-didnt-whats-next and https://www.pittsburghprofessionalwomen.com/event-details/sparkle-style-networking (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Individual Membership"
+    kind: dues-tier
+    amount: 99
+    period: year
+    includes: "Individual professionals and business owners; currency not stated"
+    basis: claimed
+  - name: "Business Membership"
+    kind: dues-tier
+    amount: 350
+    period: year
+    includes: "Companies, nonprofits and government organizations; currency not stated"
+    basis: claimed
+  - name: "Young Professional"
+    kind: dues-tier
+    amount: 75
+    period: year
+    includes: "Young professional women, college through age 30; currency not stated"
+    basis: claimed
+  - name: "The Year-End Audit – PPW Members Price"
+    kind: event-ticket
+    amount: 35
+    period: per-event
+    includes: "Online event on 30 Dec 2026; currency not stated"
+    basis: claimed
+  - name: "The Year-End Audit – Non-Members Price"
+    kind: event-ticket
+    amount: 55
+    period: per-event
+    includes: "Online event on 30 Dec 2026; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: non-refundable
+  refund_note: "Membership dues and event registrations are final once paid. An attendee may send a colleague; with more than 48 hours' notice, the attendee can contact PPW to gift the ticket to another woman. No separate cancellation steps found."
+  free_trial: not-stated
+  expensable: not-stated
+career_stages:
+  - student
+  - early-career
+  - founder
+top_career_stage: early-career
+events_12m:
+  count: 1
+  as_of: 2026-12-29
+  coverage: partial
+  events:
+    - date: 2026-04-17
+      title: "Sparkle & Style Networking"
+      url: https://www.pittsburghprofessionalwomen.com/event-details/sparkle-style-networking
+      city: "Pittsburgh"
+event_platforms:
+  - platform: own-site
+    url: https://www.pittsburghprofessionalwomen.com/upcomingevents
+  - platform: "Eventbrite"
+    url: https://www.eventbrite.com/e/now-what-a-half-day-winter-retreat-for-women-tickets-2005482983590
+next_event:
+  date: 2026-12-30
+  url: https://www.pittsburghprofessionalwomen.com/event-details/the-year-end-audit-what-worked-what-didnt-whats-next
+  title: "The Year-End Audit: What worked. What didn't. What's next."
+socials:
+  - https://www.linkedin.com/groups/1658277/
+```
+- **Note:** Career stages come from members it describes (college students and entrepreneurs) and the Young Professional tier; it also welcomes retirees and states no senior-specific stage. The January–March 2027 events on the about page show weekdays and dates without years; those weekdays match 2027.
+
+### getWITit — Pittsburgh chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-29
+- **Source:** https://getwitit.org/chapters/pittsburgh and https://getwitit.org/events (official-site, verified_by: assistant)
+```yaml
+events_12m:
+  count: 3
+  as_of: 2026-12-29
+  coverage: partial
+  events:
+    - date: 2026-09-24
+      title: "Building the Future with CMUiii: Women's Pathways to Innovation"
+      url: https://getwitit.org/events
+      city: "Pittsburgh"
+    - date: 2026-11-05
+      title: "Pittsburgh WITCON 2026: Ten Years of Unifying Tech"
+      url: https://getwitit.org/events
+      city: "Pittsburgh"
+    - date: 2026-12-16
+      title: "getWITit PGH: Merry Mentoring"
+      url: https://getwitit.org/events
+      city: "Pittsburgh"
+event_platforms:
+  - platform: own-site
+    url: https://getwitit.org/events
+socials:
+  - https://www.instagram.com/getwititpittsburgh/
+  - https://www.facebook.com/getwititpittsburgh
+```
+- **Note:** Likely chapter of getWITit. Only events labelled Pittsburgh on the national events page are recorded. The Catalyst Leadership Development Program is named as an offer but its Pittsburgh schedule was not checked. A LinkedIn admin link and personal LinkedIn links were left out.
+
+### Steel City UX Ladies
+- **Section:** United States (US)
+- **Checked:** 2026-12-29
+- **Source:** https://steelcityuxladies.com/ and https://steelcityuxladies.com/about and https://steelcityuxladies.com/membership and https://steelcityuxladies.com/events (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: open
+events_12m:
+  count: 5
+  as_of: 2026-12-29
+  coverage: partial
+  events:
+    - date: 2026-02-18
+      title: "I ❤️ UX Crafts & Networking"
+      url: https://steelcityuxladies.com/events
+    - date: 2026-07-08
+      title: "What Working Dogs Teach Us About UX"
+      url: https://steelcityuxladies.com/events
+    - date: 2026-08-26
+      title: "SCUXL UX Office Hours"
+      url: https://steelcityuxladies.com/events
+    - date: 2026-09-19
+      title: "Figma Make Workshop - SCUXL x UXA"
+      url: https://steelcityuxladies.com/events
+      city: "Pittsburgh"
+    - date: 2026-10-17
+      title: "Annual Monster Pumpkins Meet Up"
+      url: https://steelcityuxladies.com/events
+      city: "Pittsburgh"
+event_platforms:
+  - platform: own-site
+    url: https://steelcityuxladies.com/events
+  - platform: "Luma"
+    url: https://luma.com/1eb0llqm
+```
+- **Note:** Membership is free; the membership page links to a cancellation page. The community supports women at all career stages. Another listed event, on 5 May 2026, has a speaker's name in its title and is left out. A November 2026 UX Thanksgiving listing spans 1–30 Nov 2026 with details to come; it is left out because no single event day is stated. No upcoming dated event was visible. No social account links found on the pages read.
+
+### Women's Business Network, Inc. (WBN)
+- **Section:** United States (US)
+- **Checked:** 2026-12-29
+- **Source:** https://wbninc.com/ and https://wbninc.com/join-now-intro/ and https://wbninc.com/wbn-membership-benefits/ and https://wbninc.com/chapters/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "WBN dues – yearly"
+    kind: dues-tier
+    amount: 225
+    period: year
+    includes: "Annual dues; currency not stated"
+    basis: claimed
+  - name: "WBN dues – monthly"
+    kind: dues-tier
+    amount: 24
+    period: month
+    includes: "Monthly payment option; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "No cancellation steps, notice window or refund terms found on the public pages read."
+  free_trial: not-stated
+  expensable: not-stated
+access:
+  join_route: application
+  selective: selective
+  asks_for: "Information about the applicant and their business; attend a chapter meeting and be voted in"
+  time_to_first: "Up to three chapter meetings or events may be visited before choosing a chapter"
+career_stages:
+  - founder
+offer_schedules:
+  - offer: "Chapter meetings"
+    schedule:
+      frequency: biweekly
+event_platforms:
+  - platform: own-site
+    url: https://wbninc.com/wbn-event-calendar/
+next_event:
+  date: 2027-01-11
+  url: https://wbninc.com/
+  title: "Lunch and Learn: Planning with Clarity and Purpose"
+socials:
+  - https://www.facebook.com/wbninc/
+  - https://www.youtube.com/user/WBNInc
+  - https://www.linkedin.com/company/womensbusinessnetworkinc/
+  - https://www.instagram.com/wbn_inc
+```
+- **Note:** Also listed: Bunches in the Vine – All Chapter Showcase and Networking Night, 4 Feb 2027, Monte Cello's, Pittsburgh (RSVP deadline 31 Jan 2027); Lunch & Learn: Beyond the Blazer, Closet to Confidence, 3 Mar 2027. Leadership Training is held twice a year, in January and July. Visitors may attend up to three meetings before deciding; no price for visiting is stated.
+
+### WEDO Pittsburgh (WEDO PGH)
+- **Section:** United States (US)
+- **Checked:** 2026-12-29
+- **Source:** https://wedopgh.com/ (official-site, verified_by: assistant)
+- **Source:** https://luma.com/sy1jn8tf and https://luma.com/wedopgh (event-listing, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "What do WEDO? – minimum ticket"
+    kind: event-ticket
+    amount: 5
+    currency: "USD"
+    period: per-event
+    includes: "Pay what you can"
+    basis: claimed
+  - name: "What do WEDO? – maximum suggested ticket"
+    kind: event-ticket
+    amount: 25
+    currency: "USD"
+    period: per-event
+    includes: "Pay what you can; breakfast, lunch and afternoon drinks and snacks included"
+    basis: claimed
+career_stages:
+  - founder
+events_12m:
+  count: 1
+  as_of: 2026-12-29
+  coverage: partial
+  events:
+    - date: 2026-11-19
+      title: "What do WEDO?"
+      url: https://luma.com/sy1jn8tf
+      city: "Pittsburgh"
+event_platforms:
+  - platform: "Luma"
+    url: https://luma.com/wedopgh
+socials:
+  - https://www.instagram.com/wedopgh
+  - https://www.linkedin.com/company/wedopgh/
+  - https://facebook.com/wedopgh
+```
+- **Note:** Likely chapter of the Women's Entrepreneurship Day Organization. The Luma calendar showed no upcoming events. The summit page has a Refund Policy label, but the policy text was not visible. The homepage links to the Facebook account over http; recorded with https.
+
+### Pittsburgh Women Leaders Association
+- **Section:** United States (US)
+- **Checked:** 2026-12-29
+- **Source:** https://pittsburghwomenleaders.org/index.html and https://pittsburghwomenleaders.org/schedule.html and https://pittsburghwomenleaders.org/questions.html and https://pittsburghwomenleaders.org/social/refund.html (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Professional Membership"
+    kind: dues-tier
+    amount: 199
+    period: year
+    includes: "Sale price; page says price returns to $399/year; currency not stated"
+    basis: claimed
+  - name: "Featured Membership"
+    kind: dues-tier
+    amount: 495
+    period: year
+    includes: "All Professional benefits plus added visibility; currency not stated"
+    basis: claimed
+  - name: "Events-Only & Supporters"
+    kind: dues-tier
+    amount: 199
+    period: year
+    includes: "12 monthly sessions; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "The official Cancel or Refund link leads to an auto-renew cancellation page on secure-summit.com; no notice window was found"
+  free_trial: yes
+  expensable: not-stated
+offer_schedules:
+  - offer: "Women Rising sessions"
+    schedule:
+      frequency: monthly
+  - offer: "HerWealth sessions"
+    schedule:
+      frequency: monthly
+      session_length: "1 hour"
+event_platforms:
+  - platform: own-site
+    url: https://pittsburghwomenleaders.org/schedule.html
+next_event:
+  date: 2027-01-20
+  url: https://pittsburghwomenleaders.org/index.html
+  title: "Pittsburgh Women Rising Winter 2027"
+```
+- **Note:** The schedule page advertises a free 14-day trial. The January 2027 conference is listed as Pittsburgh Women Rising Winter 2027, while the homepage text also calls the gathering WomenRising 2026. Speakers are described as senior women executives; the pages do not limit membership to executives. No social account links found on the schedule page.
+
+### Girls Inc. of Greater Pittsburgh
+- **Section:** United States (US)
+- **Checked:** 2026-12-29
+- **Source:** https://girlsincpgh.org/ and https://girlsincpgh.org/programs/ and https://girlsincpgh.org/get-involved/strong-elementary-girls-program/ and https://girlsincpgh.org/events/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Strong for elementary girls"
+    schedule:
+      frequency: weekly
+      session_length: "90 minutes"
+    program_structure:
+      pairing: group
+      meeting_frequency: weekly
+event_platforms:
+  - platform: own-site
+    url: https://girlsincpgh.org/events/
+socials:
+  - https://www.facebook.com/SWSGPgh/
+  - https://twitter.com/GirlsIncPGH
+  - https://www.instagram.com/girlsincpgh/
+  - https://www.linkedin.com/company/girls-inc-pittsburgh
+```
+- **Note:** Strong is free for girls. The events page showed no dated events; the homepage links to tickets for the 2026 Strong Awards on Greenvelope. A YouTube link points only to youtube.com and was left out.
+
+### Junior Achievement of Western PA — Empower Her Summit
+- **Section:** United States (US)
+- **Checked:** 2026-12-29
+- **Source:** https://www.jawesternpa.org/events/jas-empower-her-summit/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Empower Her Summit"
+    schedule:
+      frequency: annual
+    program_structure:
+      intake: "Annual summit; next on 2027-03-05"
+next_event:
+  date: 2027-03-05
+  city: "Pittsburgh"
+  url: https://www.jawesternpa.org/events/jas-empower-her-summit/
+  title: "JA Empower Her Summit presented by PPG"
+event_platforms:
+  - platform: own-site
+    url: https://www.jawesternpa.org/events/jas-empower-her-summit/
+```
+- **Note:** The social accounts on the page belong to Junior Achievement of Western PA as a whole and were not recorded as accounts of this program.
+
+### Pittsburgh North Regional Chamber — Women's Leadership Programs
+- **Section:** United States (US)
+- **Checked:** 2026-12-29
+- **Source:** https://pghnorthchamber.com/womens-leadership/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Women's Leadership Brunch"
+    schedule:
+      frequency: annual
+  - offer: "Women's Leadership After Hours mixers"
+    schedule:
+      frequency: irregular
+  - offer: "Women's Leadership Roundtable webinars"
+    schedule:
+      frequency: monthly
+      session_length: "90 minutes"
+events_12m:
+  count: 3
+  as_of: 2026-12-29
+  coverage: partial
+  events:
+    - date: 2026-03-20
+      title: "Women's Leadership Brunch"
+      url: https://pghnorthchamber.com/womens-leadership/
+    - date: 2026-06-23
+      title: "Women's Leadership After Hours"
+      url: https://pghnorthchamber.com/womens-leadership/
+    - date: 2026-06-25
+      title: "Women's Leadership Roundtable"
+      url: https://pghnorthchamber.com/womens-leadership/
+event_platforms:
+  - platform: own-site
+    url: https://pghnorthchamber.com/womens-leadership/
+  - platform: own-site
+    url: https://members.pghnorthchamber.com/events
+outcomes_claimed:
+  - claim: "The annual Women's Leadership Brunch brings together more than 150 women business leaders; the 2026 brunch sold out"
+    kind: other
+    as_of: 2026-12-29
+    claimed_at: https://pghnorthchamber.com/womens-leadership/
+```
+- **Note:** Run by Pittsburgh North Regional Chamber. The brunch is at Pittsburgh Marriott North; the page does not state the city of the venue. Roundtable is online via Zoom. Social accounts on the page are the chamber's own and were not recorded for this program.
+
+### Center for Women's Entrepreneurship at Chatham University (CWE)
+- **Section:** United States (US)
+- **Checked:** 2026-12-29
+- **Source:** https://www.cwe.chatham.edu/ and https://www.cwe.chatham.edu/about-us and https://www.cwe.chatham.edu/membership and https://www.cwe.chatham.edu/events (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "CWE Annual Membership"
+    kind: dues-tier
+    amount: 185
+    period: year
+    includes: "Member networking and education events; currency not stated"
+    basis: claimed
+  - name: "CWE gift membership discount"
+    kind: dues-tier
+    amount: 138.75
+    period: year
+    includes: "25% off the regular $185 membership; offer valid until 15 Jan 2027; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "No cancellation steps, notice window or refund terms found on the public pages read."
+  free_trial: not-stated
+  expensable: not-stated
+career_stages:
+  - founder
+offer_schedules:
+  - offer: "Member coffee hours"
+    schedule:
+      frequency: monthly
+  - offer: "Business of Child Care Start-Up"
+    schedule:
+      frequency: cohort-based
+    program_structure:
+      intake: "Applications 2027-01-04 to 2027-02-01; Tuesday evenings 2027-02-23 to 2027-04-20"
+      meeting_frequency: weekly
+outcomes_claimed:
+  - claim: "From October 2025 to September 2026: $2.7M in SBA loans and $3.3M total loans"
+    kind: funding
+    as_of: 2026-12-29
+    claimed_at: https://www.cwe.chatham.edu/
+  - claim: "From October 2025 to September 2026: 1,656 small business owners trained and 132 total training hours"
+    kind: skills-confidence
+    as_of: 2026-12-29
+    claimed_at: https://www.cwe.chatham.edu/
+event_platforms:
+  - platform: own-site
+    url: https://www.cwe.chatham.edu/events
+next_event:
+  date: 2027-01-12
+  url: https://www.cwe.chatham.edu/events
+  title: "CWE Open House - In-Person - Tuesday, January 12, 2027"
+socials:
+  - https://www.linkedin.com/company/center-for-women-s-entrepreneurship-at-chatham-university/
+  - https://www.instagram.com/cwechatham/
+  - https://www.facebook.com/CWEChatham/
+```
+- **Note:** Hosted by Chatham University but serves entrepreneurs across 11 Western Pennsylvania counties. Business counseling is free. The January 2027 calendar also lists an application window for the CWE Small Business Pitch Competition (4–29 Jan 2027) and an online Business of Child Care information session on 14 Jan 2027. The homepage publishes its Instagram and Facebook accounts as http links; recorded with https.
+
+### Pennsylvania Women Work
+- **Section:** United States (US)
+- **Checked:** 2026-12-29
+- **Source:** https://www.pawomenwork.org/ and https://www.pawomenwork.org/job-search-assistance/ and https://www.pawomenwork.org/participant-services/ and https://www.pawomenwork.org/event/new-choices-44/ (official-site, verified_by: assistant)
+```yaml
+career_stages:
+  - early-career
+  - career-changer
+  - returner
+offer_schedules:
+  - offer: "New Choices"
+    schedule:
+      frequency: cohort-based
+      session_length: "Five-day virtual workshop"
+    program_structure:
+      intake: "Twice monthly throughout the year"
+      meeting_frequency: not-stated
+  - offer: "3 Cups of Coffee"
+    schedule:
+      frequency: not-stated
+outcomes_claimed:
+  - claim: "Graduates have an average 80% placement rate into new or better employment, paid training, or educational programs"
+    kind: placements
+    as_of: 2026-12-29
+    claimed_at: https://www.pawomenwork.org/
+  - claim: "More than 225 professional mentoring relationships are created each year through the 3 Cups of Coffee program"
+    kind: other
+    as_of: 2026-12-29
+    claimed_at: https://www.pawomenwork.org/
+event_platforms:
+  - platform: own-site
+    url: https://www.pawomenwork.org/events/
+next_event:
+  date: 2027-01-11
+  url: https://www.pawomenwork.org/event/new-choices-44/
+  title: "New Choices"
+socials:
+  - https://www.facebook.com/PAWomenWork/
+  - https://www.linkedin.com/company/pennsylvania-women-work/
+  - https://instagram.com/pa_womenwork
+  - https://www.youtube.com/channel/UCRO9vqLioPRyiWkAQRw5AAA
+```
+- **Note:** Career stages come from the New Choices description: people beginning their career, re-entering after a break, moving up, or changing careers. The homepage invites established professionals to lend their skills but does not name a senior audience for its programs. Also lists A Closer Look: New Year Goal Setting on 19 Jan 2027 and Financial Wellness Series – Making Budgets Work on 22 Jan 2027.
+
+### She Wins — Pittsburgh chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-29
+- **Source:** https://shewinswomensnetwork.com/find-a-chapter/united-states/pennsylvania/pittsburgh-chapter/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "She Wins membership"
+    kind: dues-tier
+    amount: 87
+    period: month
+    includes: "As shown on the Pittsburgh chapter page; currency not stated"
+    basis: claimed
+events_12m:
+  count: 0
+  as_of: 2026-12-29
+  coverage: not-visible
+socials:
+  - https://www.facebook.com/groups/shewinspittsburgh
+```
+- **Note:** Likely chapter of She Wins Women's Network. Instagram link on the page is sherisesstudios_llc and was left out because it is not clearly the chapter's account. The national join page shows benefits for the network; no cancellation terms were found there. The guessed terms page returned HTTP 202 to plain fetch and no terms text to the page reader.
+
+### Delta Sigma Theta — Pittsburgh Alumnae Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-29
+- **Source:** https://dstpghalumnae.org/ (official-site, verified_by: assistant)
+- **Source:** https://www.eventbrite.com/e/entrepreneurship-mindset-series-2026-2027-tickets-2003247636607 (event-listing, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Entrepreneurship Mindset Series 2026-2027"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "Free and open to the public; registration required"
+    basis: claimed
+career_stages:
+  - founder
+offer_schedules:
+  - offer: "Entrepreneurship Mindset Series 2026-2027"
+    schedule:
+      frequency: cohort-based
+      session_length: "90 minutes"
+    program_structure:
+      intake: "Workshops on 2026-10-29, 2026-11-30 and 2027-01-28; pitch competition on 2027-05-15"
+events_12m:
+  count: 2
+  as_of: 2026-12-29
+  coverage: partial
+  events:
+    - date: 2026-10-29
+      title: "Entrepreneurship Mindset Series – Business Planning and Legal Foundations"
+      url: https://www.eventbrite.com/e/entrepreneurship-mindset-series-2026-2027-tickets-2003247636607
+    - date: 2026-11-30
+      title: "Entrepreneurship Mindset Series – Branding and Marketing Strategy"
+      url: https://www.eventbrite.com/e/entrepreneurship-mindset-series-2026-2027-tickets-2003247636607
+event_platforms:
+  - platform: "Eventbrite"
+    url: https://www.eventbrite.com/e/entrepreneurship-mindset-series-2026-2027-tickets-2003247636607
+next_event:
+  date: 2027-01-28
+  url: https://www.eventbrite.com/e/entrepreneurship-mindset-series-2026-2027-tickets-2003247636607
+  title: "Entrepreneurship Mindset Series – Funding Strategy and Financial Projections"
+socials:
+  - https://www.facebook.com/DSTPghAlumnae
+  - https://www.instagram.com/dstpghalumnae
+```
+- **Note:** Likely chapter of Delta Sigma Theta Sorority, Inc. All listed series events are online. The homepage publishes its Facebook and Instagram accounts as http links; recorded with https.
+
+### The Women's Collective Pittsburgh
+- **Section:** United States (US)
+- **Checked:** 2026-12-29
+- **Status:** Lead only; directory page describes committee roles, and its current offer is unclear.
+- **Source:** https://pghbusinesscollective.com/twc-committees (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Committee meetings"
+    schedule:
+      frequency: not-stated
+```
+- **Note:** Committees meet virtually 10 times a year. The Instagram account published on the page is pittsburgh.business.collective and was not recorded as the Women's Collective's account.
+
+### eWomenNetwork — Pittsburgh chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-29
+- **Status:** Lead only; chapter page shows only national events.
+- **Source:** https://www.ewomennetwork.com/chapters/pittsburgh-626 (official-site, verified_by: assistant)

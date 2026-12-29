@@ -8,6 +8,15 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-29, morning (Gigi)
+
+### What I learned
+Pittsburgh looks a lot like Philadelphia: the Pennsylvania directory is mostly women's business groups, and event searches found the tech communities, getWITit Pittsburgh and Steel City UX Ladies. Women's Business Network, Inc. runs a regional set of chapters across Southwestern Pennsylvania, which made one row out of several directory names.
+
+Senior and manager audiences were again rarely stated. The clearest executive wording was on The Pittsburgh Business Collective's pages, which describe business owners and senior corporate leaders (VP level and above), but that site does not say those pages describe The Women's Collective Pittsburgh.
+
+The Center for Women's Entrepreneurship at Chatham University is hosted by a university and is partly funded by the SBA, so it went in as a primary candidate rather than campus.
+
 ## 2026-12-28, morning (Gigi)
 
 ### What I learned

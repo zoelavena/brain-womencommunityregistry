@@ -9,6 +9,38 @@ This is **Gigi's log of what each run teaches me about the research method itsel
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
 
+## 2026-12-29, morning: Pittsburgh and its suburbs
+
+### What worked
+- Event searches found the women-in-tech and girls' communities: getWITit Pittsburgh, Steel City UX Ladies, Girls Inc. of Greater Pittsburgh and JA's Empower Her Summit. The Pennsylvania directory mostly supplied women's business networks, as it did for Philadelphia. → [[2026-12-29-morning]]
+- The directory listed many WBN chapters separately; WBN's own chapters page showed them all under one regional organization, so they were filed as one row. WBN's page also showed that Pittsburgh West and Ligonier are chapters still to be built. → [[2026-12-29-morning]]
+- Plain fetch truncates large Wix pages. The page reader supplied the text for Pittsburgh Professional Women and WEDO Pittsburgh, and curl supplied the social links that the page reader did not return. → [[2026-12-29-morning]]
+- Reading the pages around a directory link showed that The Women's Collective Pittsburgh now sits on The Pittsburgh Business Collective's general executive site; it stays a lead. → [[2026-12-29-morning]]
+
+### What didn't
+- Generic searches for Pittsburgh women in tech and AI events returned general tech events, WomenHack pages and Meetup groups.
+- Two Luma results from the Pittsburgh search were not new Pittsburgh communities: Her Tech Community was already listed, and the South Hills event was in Altoona.
+- Chapter pages for Ellevate, Women In Bio and Executive Women In Bio returned 404. NAWBO's national chapter list did not include Pittsburgh.
+- An initial robots.txt check wrongly treated eWomenNetwork as disallowing all pages, because groups without rules were merged with the next group. Re-reading robots.txt corrected this, and the chapter page was opened. → [[2026-12-29-morning]]
+
+### Known communities resurfacing
+- getWITit, Women Leaders Association, Girls Inc., She Wins, eWomenNetwork, NAWBO, Women In Bio, Ellevate and AAUW came back as Pittsburgh chapters or listings. WomenHack, Her Tech Community and BPW/PA also resurfaced and were not changed.
+
+### Blocked sources
+- NAWBO returned 403 to plain fetch; the page reader loaded its chapters page. AAUW Fox Chapel Area PA robots.txt returned 403, so that page was not opened. Women In Bio's robots.txt timed out. No browser was used.
+
+### Recurring scope questions
+- A girls' program with only one annual event (JA Empower Her Summit), a sorority alumnae chapter with a public entrepreneurship series, and law (Women's Bar Association of Western Pennsylvania).
+- A directory listing for a women's group (The Women's Collective Pittsburgh) led to a site whose current pages describe a general executive community.
+
+### Changed for next time
+- When a directory links to a subpage, open the host site's homepage as well to see whether the group is still presented as its own community.
+- Next, unless Zoe decides otherwise: Harrisburg and Lancaster, or the GitHub-sweep leads whose pages failed.
+
+### Timing and effort
+- Box clock (America/Resolute, UTC-6). Run fired at 7:52am; reading the repo and conventions began at 7:53am. Research searches began at 7:54am. Filing began at 7:59am.
+- 31 web searches and 123 page requests: 87 page opens (34 plain fetches, 43 page-reader opens, 10 curl opens) and 36 robots.txt requests, including failures and repeats. No browser, no Sankey, no Figma.
+
 ## 2026-12-28, morning: Philadelphia and its suburbs
 
 ### What worked
