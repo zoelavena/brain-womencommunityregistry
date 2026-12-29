@@ -18572,12 +18572,19 @@ socials:
   - https://www.facebook.com/WISESTualberta
   - https://www.instagram.com/wisestualberta
   - https://www.linkedin.com/company/wisestualberta/
+career_stages:
+  - student
+  - early-career
 ```
 - **Note:** Programs named include Choices Conference, SET Conference, Summer Research Program and mentoring. The $20,000 figure is a fundraising goal, not a price. No dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.ualberta.ca/en/events/index.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.ualberta.ca/en/women-in-scholarship-engineering-science-technology/index.html (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student, early-career.
+- **Note:** Career stages (2026-12-29): WISEST (Women in Scholarship, Engineering, Science & Technology) says "WISER and UA-WiSE - for women and gender-diverse undergraduates, graduates, and early-career professionals in science, engineering, and technology." (`student`, `early-career`). Source: https://www.ualberta.ca/en/women-in-scholarship-engineering-science-technology/index.html
+- **Note:** Career stages (2026-12-29): Existing top_career_stage (student) kept; the pages checked now also state early-career.
+- **Source:** https://www.ualberta.ca/en/women-in-scholarship-engineering-science-technology/index.html (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### WiSER (Women in Science, Engineering & Research)
 - **Section:** Campus (tertiary)
@@ -18603,12 +18610,19 @@ socials:
   - https://www.twitter.com/wiseredmonton
   - https://www.linkedin.com/company/wiseredmonton/
   - https://www.instagram.com/wiseredmonton
+career_stages:
+  - student
+  - early-career
+top_career_stage: early-career
 ```
 - **Note:** Aimed at graduate students and early-career professionals. A September 28 financial literacy workshop is mentioned without a year, so it is not counted. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://wiseredmonton.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://wiseredmonton.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: student, early-career.
+- **Note:** Career stages (2026-12-29): WiSER (Women in Science, Engineering & Research) says "aiming at serving the needs of graduate students and early-career professionals." (`student`, `early-career`). Source: https://wiseredmonton.com/
+- **Source:** https://wiseredmonton.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### UA-WiSE (University of Alberta Women in Science and Engineering)
 - **Section:** Campus (tertiary)
@@ -18627,12 +18641,17 @@ socials:
   - https://www.facebook.com/ualbertawise
   - https://www.instagram.com/ualbertawise
   - https://www.twitter.com/ualbertawise
+career_stages:
+  - student
 ```
 - **Note:** 'empowering all undergraduate students underrepresented in STEM fields'. BTA 2026 is named without a date. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.uawise.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.uawise.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): UA-WiSE (University of Alberta Women in Science and Engineering) says "UA-WiSE is a student organization that supports all undergraduates underrepresented in the fields of science, technology, engineering, and mathematics." (`student`). Source: https://www.uawise.com/
+- **Source:** https://www.uawise.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### WISE UCalgary (Women in Science and Engineering)
 - **Section:** Campus (tertiary)
@@ -18640,6 +18659,7 @@ socials:
 - **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://www.uofcwise.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Skipped because robots.txt disallows automated access. No socials added.
+- **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
 
 ### WiCS — University of Waterloo (Women in Computer Science)
 - **Section:** Campus (tertiary)
@@ -18660,6 +18680,8 @@ next_event:
   title: "WiCS x Okta: Leveraging AI to Build Security Tooling —and Staying Employed in the Process"
 socials:
   - https://www.instagram.com/uwaterloowics
+career_stages:
+  - student
 ```
 - **Note:** December Newsletter 2026 is dated Tuesday, December 8, 2026; it is a newsletter, not an event. WiCS CON 2026 and other programs are named without dates. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
@@ -18667,6 +18689,9 @@ socials:
 - **Source:** https://uwaterloo.ca/women-in-computer-science/events?type[26]=26 (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://uwaterloo.ca/women-in-computer-science/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): WiCS — University of Waterloo (Women in Computer Science) says "for and supporting women and gender-diverse communities, including transgender, non-binary and gender-fluid students." (`student`). Source: https://uwaterloo.ca/women-in-computer-science/
+- **Source:** https://uwaterloo.ca/women-in-computer-science/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### UofT WiCS (Women in Computer Science, University of Toronto)
 - **Section:** Campus (tertiary)
@@ -18674,6 +18699,7 @@ socials:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### UBC WiCS
 - **Section:** Campus (tertiary)
@@ -18689,6 +18715,7 @@ events_12m:
 - **Note:** Listed events: WiCS Intro to Agentic Coding Workshop January 12, WiCS x Tri-Mentorship: LeetCode Jam January 26, WiCS Black History Month Event February 4, and WiCS Valentine's Social February 11. No year is shown, so none are counted. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### SFU WiCS
 - **Section:** Campus (tertiary)
@@ -18696,6 +18723,7 @@ events_12m:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### WWEST (Westcoast Women in Engineering, Science & Technology)
 - **Section:** Campus (tertiary)
@@ -18714,6 +18742,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://wwest.mech.ubc.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### CybHER MRU
 - **Section:** Campus (tertiary)
@@ -18736,6 +18765,7 @@ socials:
 - **Source:** https://www.cybher.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://www.cybher.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### WiCS — University of Windsor
 - **Section:** Campus (tertiary)
@@ -18759,6 +18789,7 @@ socials:
 - **Source:** https://wics-uwindsor.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://wics-uwindsor.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Ada's Team (University of Alberta)
 - **Section:** Campus (tertiary)
@@ -18774,6 +18805,7 @@ events_12m:
 - **Note:** Page title is 'AdaHacks 2027'. The page description calls it a student-led hackathon for women and gender-diverse individuals. No visible page text beyond the title, and no prices or dates shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### SAIT Women in Trades & Technology (WITT)
 - **Section:** Campus (tertiary)
@@ -18799,11 +18831,16 @@ next_event:
   date: 2027-01-18
   url: https://www.sait.ca/about-sait/campus/campus-map
   title: "WITT Monthly Meet-up"
+career_stages:
+  - student
 ```
 - **Note:** The listed event is January 18, 2027, outside the events window. Described as casual drop-in gatherings. No price shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
 - **Source:** https://www.sait.ca/events/2027/01/witt-monthly-meet-up (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): SAIT Women in Trades & Technology (WITT) says "drop-in gathering for female and gender-diverse instructors, students, apprentices, and alumni in male-dominated fields." (`student`). Source: https://www.sait.ca/events/2027/01/witt-monthly-meet-up
+- **Source:** https://www.sait.ca/events/2027/01/witt-monthly-meet-up (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### HerAI: Women in AI/ML (University of Calgary)
 - **Section:** Campus (tertiary)
@@ -18811,6 +18848,7 @@ next_event:
 - **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://herai.ca/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (unreachable: SSLError). Other attempts: https://www.herai.ca/ (unreachable: SSLError); http://herai.ca/ (unreachable: ConnectionError); http://www.herai.ca/ (unreachable: ConnectionError). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt ConnectionError). No career stages added.
 
 ### WiCyS student chapters, University of Calgary and University of Alberta
 - **Section:** Campus (tertiary)
@@ -18818,6 +18856,7 @@ next_event:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Algonquin College Women in Tech & Trades (WiTT)
 - **Section:** Campus (tertiary)
@@ -18833,6 +18872,7 @@ events_12m:
 - **Note:** Program for women students in tech and trades, with mentorship and events. No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### The Ada Sisterhood (Algonquin College)
 - **Section:** Campus (tertiary)
@@ -18852,11 +18892,16 @@ events_12m:
 event_platforms:
   - platform: Luma
     url: https://luma.com/nfkcc4gq
+career_stages:
+  - student
 ```
 - **Note:** Organized by The Ada Sisterhood, a student-led club at Algonquin College. A team-building event on Thursday, March 19 has no year, so it is not counted. No price shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
 - **Source:** https://luma.com/nfkcc4gq (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: student.
+- **Note:** Career stages (2026-12-29): The Ada Sisterhood (Algonquin College) says "This event is for Algonquin College students." (`student`). Source: https://luma.com/nfkcc4gq
+- **Source:** https://luma.com/nfkcc4gq (event-listing, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Queen's Women in Computing (QWIC)
 - **Section:** Campus (tertiary)
@@ -18877,12 +18922,17 @@ socials:
   - https://www.facebook.com/QueensWIC
   - https://www.tiktok.com/@queenswic
   - https://www.linkedin.com/company/queens-qwic/
+career_stages:
+  - student
 ```
 - **Note:** '$2000+ in Prizes' is a prize pool, not a price. HackHer is named without a date. No dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://qwic.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://qwic.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): Queen's Women in Computing (QWIC) says "business and support our 4th annual QWIC hackathon, where students will innovate and excel" (`student`). Source: https://qwic.org/
+- **Source:** https://qwic.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### McMaster Women in Engineering Society (WES)
 - **Section:** Campus (tertiary)
@@ -18890,6 +18940,7 @@ socials:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Ontario Tech ACM-W Student Chapter
 - **Section:** Campus (tertiary)
@@ -18897,6 +18948,7 @@ socials:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Women in Computer Science, Lakehead University
 - **Section:** Campus (tertiary)
@@ -18904,6 +18956,7 @@ socials:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### UBCO Girls in Tech
 - **Section:** Campus (tertiary)
@@ -18911,6 +18964,7 @@ socials:
 - **Status:** Skipped (no official URL in `candidates.md`, listed as `unverified`).
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### Texas Woman's University — Center for Women Entrepreneurs (CWE Accelerator – Austin)
 - **Section:** Campus (tertiary)
@@ -18937,6 +18991,7 @@ socials:
 - **Source:** https://webapps.twu.edu/calendar/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://twu.edu/center-women-entrepreneurs/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Girls Who Code at UIC Club
 - **Section:** Campus (tertiary)
@@ -18968,11 +19023,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://today.uic.edu/events
+career_stages:
+  - student
 ```
 - **Note:** For 9th-12th grade students. Program application was due Sept. 19, 2026. Most sessions are virtual.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://wiep.uic.edu/communityoutreach/gwcuic/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): Girls Who Code at UIC Club says "year-round program for 9th-12th grade students in the Chicago-land area who are interested in exploring computer science." (`student`). Source: https://wiep.uic.edu/communityoutreach/gwcuic/
+- **Source:** https://wiep.uic.edu/communityoutreach/gwcuic/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Women in STEM at UT Austin (WiSTEM) — STEM Girl Day
 - **Section:** Campus (tertiary)
@@ -19007,6 +19067,8 @@ socials:
   - https://www.instagram.com/utwistem
   - https://www.twitter.com/utwistem
   - https://www.linkedin.com/school/utwistem/
+career_stages:
+  - student
 ```
 - **Note:** STEM Girl Day at UT Austin 2027 is Saturday, February 27, 2027, outside the events window. For elementary and middle school students.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event.
@@ -19014,6 +19076,9 @@ socials:
 - **Source:** https://girlday.utexas.edu/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://girlday.utexas.edu/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): Women in STEM at UT Austin (WiSTEM) — STEM Girl Day says "early pathway for students to explore higher education opportunities and future careers in STEM." (`student`). Source: https://girlday.utexas.edu/
+- **Source:** https://girlday.utexas.edu/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Women in Business Association (WBA), UT Austin
 - **Section:** Campus (tertiary)
@@ -19028,11 +19093,16 @@ events_12m:
 socials:
   - https://www.facebook.com/texaswba
   - https://www.instagram.com/texaswba
+career_stages:
+  - student
 ```
 - **Note:** For undergraduates at the University of Texas at Austin. Mentorship program pairs members with upperclassmen. No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.texaswba.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): Women in Business Association (WBA), UT Austin says "a space for undergraduates at the University of Texas at Austin to learn more about business" (`student`). Source: https://www.texaswba.org/
+- **Source:** https://www.texaswba.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Women in CyberSecurity (WiCyS) — MSU Denver Student Chapter
 - **Section:** Campus (tertiary)
@@ -19051,6 +19121,7 @@ socials:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.msudenver.edu/criminal-justice-criminology/wicys/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
 
 ### CU Science Discovery — InnovateHER (Grades 7-8)
 - **Section:** Campus (tertiary)
@@ -19074,10 +19145,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+career_stages:
+  - student
 ```
 - **Note:** Open to rising 7th and 8th grade students. Session dates have no year on the page; the page heading says 2027 SUMMER HUB, and those dates are outside the events window.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed. No additional published cancellation steps confirmed on the pages opened.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): CU Science Discovery — InnovateHER (Grades 7-8) says "This program is open to all rising 7th and 8th grade students and does not discriminate based on race" (`student`). Source: https://www.colorado.edu/sciencediscovery/innovate-HER-grades-7-8
+- **Source:** https://www.colorado.edu/sciencediscovery/innovate-HER-grades-7-8 (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Carolina Women in Business (UNC Kenan-Flagler)
 - **Section:** Campus (tertiary)
@@ -19085,6 +19161,7 @@ events_12m:
 - **Status:** Skipped (robots.txt disallows all paths: Disallow: /). Not opened.
 - **Event backfill (2026-12-27):** terms-skip (robots.txt disallows all paths: Disallow: /). Site not opened; only facts already in the registry were used.
 - **Socials backfill (2026-12-27):** Skipped because robots.txt disallows automated access. No socials added.
+- **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
 
 ### MIT Women's Technology Program (WTP)
 - **Section:** Campus (tertiary)
@@ -19110,6 +19187,7 @@ socials:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://wtp.mit.edu/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Skipped because of robots.txt crawl-delay. No career stages added.
 
 ### XR Women student chapter, Ringling College
 - **Section:** Campus (tertiary)
@@ -19125,6 +19203,7 @@ events_12m:
 - **Note:** The listed URL is the XR Women homepage, which announces the first student chapter at Ringling College. The same page was used for the United States row XR Women. A minimum $50 supporter donation is not a price. No dated chapter events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### NJIT GirlHacks (Women in Computing Society at NJIT)
 - **Section:** Campus (tertiary)
@@ -19146,6 +19225,7 @@ events_12m:
 - **Note:** Student-run hackathon hosted by NJIT WiCS.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Hudson County Community College — Girls in Technology Symposium
 - **Section:** Campus (tertiary)
@@ -19175,11 +19255,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.hccc.edu/calendar
+career_stages:
+  - student
 ```
 - **Note:** College program for middle and high school girls.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
 - **Source:** https://www.hccc.edu/programs-courses/continuing-education/programs/events/girls-intechnology.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): Hudson County Community College — Girls in Technology Symposium says "STEM Opportunities for Area High School and Middle School Students" (`student`). Source: https://www.hccc.edu/programs-courses/continuing-education/programs/events/girls-intechnology.html
+- **Source:** https://www.hccc.edu/programs-courses/continuing-education/programs/events/girls-intechnology.html (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Canada Learning Code — regional chapters in Alberta, Ontario and BC
 - **Section:** Closed or dormant, noted but not filed as records
@@ -19187,6 +19272,7 @@ event_platforms:
 - **Status:** Failed to load (connection failed from the box; page reader returned 500). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://www.canadalearningcode.ca/end-chapter-new-chapter/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (unreachable: SSLError). Other attempts: https://canadalearningcode.ca/end-chapter-new-chapter/ (unreachable: SSLError); http://www.canadalearningcode.ca/end-chapter-new-chapter/ (unreachable: ConnectionError); http://canadalearningcode.ca/end-chapter-new-chapter/ (unreachable: ConnectionError). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt ConnectionError). No career stages added.
 
 ### Dames Making Games (DMG), Toronto
 - **Section:** Closed or dormant, noted but not filed as records
@@ -19197,10 +19283,15 @@ events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
+career_stages:
+  - founder
 ```
 - **Note:** Page is headed 'Dames Making Games Toronto 2012-2024' and describes an archive. No closure statement beyond that heading. No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Dames Making Games (DMG), Toronto says "Business Support To Help Women Entrepreneurs" (`founder`). Source: https://dmg.to/
+- **Source:** https://dmg.to/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### #movethedial, Toronto
 - **Section:** Closed or dormant, noted but not filed as records
@@ -19208,6 +19299,7 @@ events_12m:
 - **Status:** Failed to load (robots.txt returned 403; page reader received HTTP 403). No fields filled.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://movethedial.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt HTTP 403). No career stages added.
 
 ### Women Powering Technology (Ottawa, Waterloo)
 - **Section:** Closed or dormant, noted but not filed as records
@@ -19215,6 +19307,7 @@ events_12m:
 - **Status:** Failed to load (the domain now serves unrelated content, not the community). No fields filled.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Official site could not be used (the recorded address now shows a parked, default or unrelated site). Other attempts: https://womenpoweringtechnology.org/about (HTTP 404). No socials added.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Technolgap, Ottawa
 - **Section:** Closed or dormant, noted but not filed as records
@@ -19231,12 +19324,18 @@ event_platforms:
 socials:
   - https://www.instagram.com/technolgap
   - https://www.linkedin.com/company/technolgap/
+career_stages:
+  - student
+top_career_stage: student
 ```
 - **Note:** 'Organizational Update: Technolgap is currently inactive and is in the process of formally concluding its operations.' The page also says the community went dormant in 2022 and was later revived. No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://technolgap.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://technolgap.org/contact (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): Technolgap, Ottawa says "a platform for students to share relevant opportunities with each other, including hackathons, job postings, scholarships, and workshops." (`student`). Source: https://technolgap.org/
+- **Source:** https://technolgap.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### ChickTech
 - **Section:** Closed or dormant, noted but not filed as records
@@ -19257,6 +19356,7 @@ socials:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.chicktech.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Hear Me Code (Washington, DC)
 - **Section:** Closed or dormant, noted but not filed as records
@@ -19280,6 +19380,7 @@ socials:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://hearmecode.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### Moxxie Network (Long Island)
 - **Section:** Closed or dormant, noted but not filed as records
@@ -19294,6 +19395,7 @@ events_12m:
 - **Note:** 'Earlier this year, Moxxie Network ... concluded its operations.' Moxxie Mentoring Foundation is described as carrying the brand forward. No prices or dated events shown.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://www.moxxienetwork.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt HTTP 403). No career stages added.
 
 ### Philly Tech Sistas
 - **Section:** United States (US)
