@@ -587,3 +587,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-29] backfill | Career stages backfill: Canada (Alberta, Ontario, British Columbia, National)
 - 108 entries considered; 74 reached. Added career_stages to 39 (student 8, early-career 7, mid-career 3, senior 6, executive 4, founder 22, career-changer 3, returner 0). Skipped for terms: 10; robots.txt: 1; unreachable or unusable: 9; no official URL: 14.
+
+## [2026-12-29] backfill | Career stages backfill: United States, batch 1
+- 150 entries considered; 99 reached. Added career_stages to 49 (student 10, early-career 2, mid-career 4, senior 5, executive 12, founder 34, career-changer 1, returner 7). Skipped for terms: 1; robots.txt: 1; unreachable or unusable: 6; no official URL: 43.
