@@ -16577,6 +16577,7 @@ socials:
 - **Source:** https://girlsinccapitalregion.org/programs/eureka (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://girlsinccapitalregion.org/programs/eureka (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Atlantic Highlands Chamber — Women in Business Networking
 - **Section:** United States (US)
@@ -16600,11 +16601,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.ahchamber.org/upcoming-events
+career_stages:
+  - founder
 ```
 - **Note:** Chamber women's network. The meeting calendar did not load. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.ahchamber.org/women-in-business (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Atlantic Highlands Chamber — Women in Business Networking says "We'll be discussing future plans to support you, our important local women business owners!" (`founder`). Source: https://www.ahchamber.org/women-in-business
+- **Source:** https://www.ahchamber.org/women-in-business (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### PowHER Network (listed in the directory as Bergen County Moms Women in Business Network)
 - **Section:** United States (US)
@@ -16621,12 +16627,17 @@ event_platforms:
 socials:
   - https://www.facebook.com/PowHER-Network-658223214307646
   - https://www.instagram.com/powher_network
+career_stages:
+  - founder
 ```
 - **Note:** The Bergen County Moms page shows a "Women + Young Girls Empowerment Event" marked sold out, with no date. Scope question: network inside a media group. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.powhernetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.powhernetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): PowHER Network (listed in the directory as Bergen County Moms Women in Business Network) says "programs and dedicated to the advancement of women - and women business owners - in our community." (`founder`). Source: https://www.powhernetwork.com/
+- **Source:** https://www.powhernetwork.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### BW NICE (Business Women Networking Involving Charity & Education)
 - **Section:** United States (US)
@@ -16685,6 +16696,7 @@ socials:
 - **Source:** https://bwnice.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://bwnice.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### BW NICE — Somerset County Chapter
 - **Section:** United States (US)
@@ -16721,6 +16733,7 @@ socials:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed. No additional published cancellation steps confirmed on the pages opened.
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://bwnice.org/bwnice-chapter/somerset-county-chapter/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### BW NICE — Essex County Chapter
 - **Section:** United States (US)
@@ -16728,6 +16741,7 @@ socials:
 - **Status:** Lead only; thin chapter page with no meetings or dates (page timestamp 2020-11-24); no fields filled.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### BW NICE — Gloucester County Chapter
 - **Section:** United States (US)
@@ -16735,6 +16749,7 @@ socials:
 - **Status:** Lead only; thin chapter page with no meetings or dates; no fields filled.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### New Jersey State Women's Chamber of Commerce (NJSWC)
 - **Section:** United States (US)
@@ -16755,12 +16770,17 @@ socials:
   - https://www.facebook.com/njswc
   - https://www.instagram.com/njswc
   - https://www.linkedin.com/company/njwomenschamber/
+career_stages:
+  - founder
 ```
 - **Note:** Membership drive offers "$50 off your 2027 membership"; full price not shown. Events calendar on members.njwomenschamber.org opened in the browser after plain fetch returned HTTP 403; the listing shows month and day only, with no year, so the five upcoming events are named in the row but not listed here, because each dated event needs a date.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://njwomenschamber.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://njwomenschamber.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): New Jersey State Women's Chamber of Commerce (NJSWC) says "Supporting and Connecting Women-Owned Businesses in theState of New Jersey" (`founder`). Source: https://njwomenschamber.org/
+- **Source:** https://njwomenschamber.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Black Women NJ (BWNJ)
 - **Section:** United States (US)
@@ -16783,12 +16803,17 @@ event_platforms:
 socials:
   - https://www.instagram.com/blackwomennj
   - https://www.linkedin.com/company/black-women-new-jersey/
+career_stages:
+  - founder
 ```
 - **Note:** Upcoming events lists only "Jamaica 2027 Info Session Expected Month April", with no full date. Chapters page says chapter leader inquiries go on a waiting list.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.blackwomennj.com/business-hub (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.blackwomennj.com/business-hub (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Black Women NJ (BWNJ) says "connect and empower Black women entrepreneurs and professionals and explore business resources tailored to support your growth and success." (`founder`). Source: https://www.blackwomennj.com/business-hub
+- **Source:** https://www.blackwomennj.com/business-hub (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### eWomenNetwork — Central New Jersey Chapter
 - **Section:** United States (US)
@@ -16810,6 +16835,7 @@ socials:
 - **Source:** https://www.ewomennetwork.com/chapters/central-new-jersey-672 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://www.ewomennetwork.com/chapters/central-new-jersey-672 (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
 
 ### Camden County Regional Chamber — Professional Women's Network
 - **Section:** United States (US)
@@ -16828,6 +16854,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://camdencountychamber.com/professional-womens-network/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Morris County Chamber — Women in Business Program
 - **Section:** United States (US)
@@ -16871,11 +16898,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://web.morrischamber.org/events?oe=true
+career_stages:
+  - founder
 ```
 - **Note:** Executive Round Table is for "women at executive levels of leadership". Forum meets third Thursday monthly and is open to female chamber members. top_career_stage reflects the Executive Round Table.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://www.morrischamber.org/public-policy-series.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Morris County Chamber — Women in Business Program says "Peer-to-Peer discussion and support for female entrepreneurs" (`founder`). Source: https://www.morrischamber.org/women-in-business-program.html
+- **Source:** https://www.morrischamber.org/women-in-business-program.html (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Hudson County Chamber — Women of Commerce
 - **Section:** United States (US)
@@ -16889,10 +16921,15 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
+career_stages:
+  - founder
 ```
 - **Note:** "every industry, sector, and career stage". No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Hudson County Chamber — Women of Commerce says "The Small Business Network is open to entrepreneurs, small businesses, nonprofits and those seeking to do business with them." (`founder`). Source: https://www.hudsonchamber.org/chamber-networks/
+- **Source:** https://www.hudsonchamber.org/chamber-networks/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Hunterdon County Chamber — Women Business Leaders Forum
 - **Section:** United States (US)
@@ -16906,6 +16943,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.hunterdon-chamber.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Monmouth Regional Chamber — Women in Business Group
 - **Section:** United States (US)
@@ -16931,6 +16969,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.monmouthregionalchamber.com/women-in-business-group/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### NAWBO South Jersey
 - **Section:** United States (US)
@@ -16996,6 +17035,8 @@ socials:
   - https://www.twitter.com/nawbosj
   - https://www.instagram.com/nawbosj
   - https://www.youtube.com/channel/UCVtBCneuaeVzmTuNr8rBKdw
+career_stages:
+  - founder
 ```
 - **Note:** Likely chapter of NAWBO. 2027 Beyond the Glass Ceiling Awards Gala, Wednesday, March 3, 2027, is upcoming and outside the past-12-month count. NextGen tier is for students and early-stage founders.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
@@ -17003,6 +17044,9 @@ socials:
 - **Source:** https://www.eventbrite.com/e/2027-beyond-the-glass-ceiling-awards-gala-tickets-2005469607582?aff=oddtdtcreator (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.nawbosouthjersey.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): NAWBO South Jersey says "NAWBO South Jersey prioritizes meaningful connections, fosters strong partnerships, and advocates for the rights and needs of women entrepreneurs." (`founder`). Source: https://www.nawbosouthjersey.org/
+- **Source:** https://www.nawbosouthjersey.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Burlington County Regional Chamber — Women's Business Network
 - **Section:** United States (US)
@@ -17010,6 +17054,7 @@ socials:
 - **Status:** Lead only; directory link returned HTTP 404; no fields filled.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://www.bcrcc.com/committees-councils-and-networks-oh-my/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://bcrcc.com/committees-councils-and-networks-oh-my/ (HTTP 404); http://www.bcrcc.com/committees-councils-and-networks-oh-my/ (HTTP 404); http://bcrcc.com/committees-councils-and-networks-oh-my/ (HTTP 404). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 404). No career stages added.
 
 ### Middlesex County Regional Chamber — Women in Business Committee
 - **Section:** United States (US)
@@ -17029,6 +17074,7 @@ next_event:
 - **Source:** https://www.mcrcc.org/event/womens-leadership-summit-4/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://www.mcrcc.org/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Executive Women of New Jersey (EWNJ)
 - **Section:** United States (US)
@@ -17043,10 +17089,17 @@ events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
+career_stages:
+  - student
+  - executive
 ```
 - **Note:** Stated audience: "increasing the presence of women in boardrooms and top leadership of New Jersey companies". News items mention 2026 scholarships and the 2026 gala without dates. No prices shown.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://ewnj.org; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: student, executive.
+- **Note:** Career stages (2026-12-29): Executive Women of New Jersey (EWNJ) says "As NJ’s largest scholarship provider for non-traditional female graduate students" (`student`). Source: https://www.ewnj.org/
+- **Note:** Career stages (2026-12-29): Executive Women of New Jersey (EWNJ) says "EWNJ – Supporting New Jersey’s executive women today… for tomorrow" (`executive`). Source: https://www.ewnj.org/
+- **Source:** https://www.ewnj.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### IWIRC New Jersey Network
 - **Section:** United States (US)
@@ -17063,11 +17116,17 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://iwirc.com/events/
+career_stages:
+  - early-career
+top_career_stage: early-career
 ```
 - **Note:** Likely network of IWIRC. Scope question: insolvency and restructuring. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.iwirc.com/networks/new-jersey (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: early-career.
+- **Note:** Career stages (2026-12-29): IWIRC New Jersey Network says "For young professionals eager to learn" (`early-career`). Source: https://iwirc.com/about-us/
+- **Source:** https://iwirc.com/about-us/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### NJ ACE Women's Network
 - **Section:** United States (US)
@@ -17075,6 +17134,7 @@ event_platforms:
 - **Status:** Lead only; site returned HTTP 404 "Site Not Configured"; no fields filled.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://njacenet.org/home/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://www.njacenet.org/home/ (HTTP 404); http://njacenet.org/home/ (HTTP 404); http://www.njacenet.org/home/ (HTTP 404). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt HTTP 409). No career stages added.
 
 ### Commerce and Industry Association of New Jersey — Women in Commerce Forum
 - **Section:** United States (US)
@@ -17093,6 +17153,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.cianj.org/women-in-commerce-forum/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Princeton Mercer Regional Chamber — Women in Business Alliance
 - **Section:** United States (US)
@@ -17100,6 +17161,7 @@ event_platforms:
 - **Status:** Lead only; plain fetch returned HTTP 403; opened in the browser 2026-12-27 morning, a committee roster page with no program details, dates or prices; no fields filled.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://njconferenceforwomen.growthzoneapp.com/women-in-business-committee; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 403). No career stages added.
 
 ### Somerset County Business Partnership — Women in Business
 - **Section:** United States (US)
@@ -17113,11 +17175,19 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://members.scbp.org/events-calendar
+career_stages:
+  - executive
+  - founder
+top_career_stage: executive
 ```
 - **Note:** No prices, schedule or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.scbp.org/programs/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: executive, founder.
+- **Note:** Career stages (2026-12-29): Somerset County Business Partnership — Women in Business says "advisory group for business owners and CEOs navigating the challenges that come with growth and leadership." (`executive`). Source: https://www.scbp.org/programs/
+- **Note:** Career stages (2026-12-29): Somerset County Business Partnership — Women in Business says "The CEO Roundtable is an exclusive, application-based peer advisory group for business owners and CEOs navigating the challenges" (`founder`). Source: https://www.scbp.org/programs/
+- **Source:** https://www.scbp.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### South Jersey Women in Business (SJWIB)
 - **Section:** United States (US)
@@ -17146,6 +17216,7 @@ socials:
 - **Source:** https://www.sjwib.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.sjwib.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Gateway Chamber — Women in Business
 - **Section:** United States (US)
@@ -17164,10 +17235,18 @@ events_12m:
     - date: 2026-06-24
       title: "Live, Learn & Lead"
       url: https://gatewaychamber.com/women-in-business/
+career_stages:
+  - executive
+  - founder
+top_career_stage: executive
 ```
 - **Note:** Chamber women's network. Audience includes "professionals, entrepreneurs, executives, and emerging leaders". No prices shown.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://gatewaychamber.com/women-in-business/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: executive, founder.
+- **Note:** Career stages (2026-12-29): Gateway Chamber — Women in Business says "professionals, entrepreneurs, executives" (`executive`). Source: https://gatewaychamber.com/women-in-business/
+- **Note:** Career stages (2026-12-29): Gateway Chamber — Women in Business says "Gateway Women in Business Connecting, Empowering, and Elevating Women Leaders. Gateway Women in Business brings together professionals, entrepreneurs" (`founder`). Source: https://gatewaychamber.com/women-in-business/
+- **Source:** https://gatewaychamber.com/women-in-business/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Eastern Monmouth Area Chamber — Women in Business Committee
 - **Section:** United States (US)
@@ -17183,6 +17262,7 @@ offer_schedules:
 - **Note:** "Meetings are held monthly. Events are held quarterly." No prices or dated events shown.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://business.emacc.org/groups/grouproster/women-in-business-committee-43; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 403). No career stages added.
 
 ### Union County Women Mean Business (UCWMB)
 - **Section:** United States (US)
@@ -17215,6 +17295,7 @@ next_event:
 - **Source:** https://ucnj.org/department-of-economic-development/office-on-women/union-county-women-mean-business/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://ucnj.org/calendar/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Jersey Shore Chamber — Women in Business
 - **Section:** United States (US)
@@ -17228,6 +17309,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://jerseyshorechambernj.com/women-in-business/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Women Entrepreneurship Week
 - **Section:** United States (US)
@@ -17235,6 +17317,7 @@ event_platforms:
 - **Status:** Fetch failed with a TLS error (send failure, broken pipe) on https://womenentrepreneurshipweek.com/; no fields filled. Needs a browser.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://womenentrepreneurshipweek.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (unreachable: SSLError). Other attempts: https://www.womenentrepreneurshipweek.com/ (unreachable: SSLError); http://womenentrepreneurshipweek.com/ (unreachable: ConnectionError); http://www.womenentrepreneurshipweek.com/ (unreachable: ConnectionError). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt ConnectionError). No career stages added.
 
 ### Girl Boss Networking Of New Jersey
 - **Section:** United States (US)
@@ -17248,6 +17331,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** terms-skip (meetup.com). Site not opened; only facts already in the registry were used.
 - **Source:** https://www.meetup.com/girl-boss-networking-of-new-jersey/ (event-listing, verified_by: none; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Skipped (meetup.com). Site not opened.
+- **Career stages backfill (2026-12-29):** Skipped (meetup.com). No career stages added.
 
 ### All-Jersey Womens Business Group
 - **Section:** United States (US)
@@ -17261,6 +17345,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** terms-skip (meetup.com). Site not opened; only facts already in the registry were used.
 - **Source:** https://www.meetup.com/alljersey/ (event-listing, verified_by: none; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Skipped (meetup.com). Site not opened.
+- **Career stages backfill (2026-12-29):** Skipped (meetup.com). No career stages added.
 
 ### She Networks NJ
 - **Section:** United States (US)
@@ -17274,6 +17359,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** terms-skip (meetup.com). Site not opened; only facts already in the registry were used.
 - **Source:** https://www.meetup.com/she-networks-nj-women-connecting-locally/ (event-listing, verified_by: none; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Skipped (meetup.com). Site not opened.
+- **Career stages backfill (2026-12-29):** Skipped (meetup.com). No career stages added.
 
 ### SheEO Marketing
 - **Section:** United States (US)
@@ -17287,6 +17373,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** terms-skip (meetup.com). Site not opened; only facts already in the registry were used.
 - **Source:** https://www.meetup.com/sheeo-marketing/ (event-listing, verified_by: none; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Skipped (meetup.com). Site not opened.
+- **Career stages backfill (2026-12-29):** Skipped (meetup.com). No career stages added.
 
 ### New Jersey Make Mine a Million $ Business Meetup
 - **Section:** United States (US)
@@ -17300,6 +17387,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** terms-skip (meetup.com). Site not opened; only facts already in the registry were used.
 - **Source:** https://www.meetup.com/njm3meetup/ (event-listing, verified_by: none; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Skipped (meetup.com). Site not opened.
+- **Career stages backfill (2026-12-29):** Skipped (meetup.com). No career stages added.
 
 ### Women in Business Networking and Wellness
 - **Section:** United States (US)
@@ -17313,6 +17401,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** terms-skip (meetup.com). Site not opened; only facts already in the registry were used.
 - **Source:** https://www.meetup.com/women-networking-wellness/ (event-listing, verified_by: none; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Skipped (meetup.com). Site not opened.
+- **Career stages backfill (2026-12-29):** Skipped (meetup.com). No career stages added.
 
 ### SheTek
 - **Section:** United States (US)
@@ -17383,6 +17472,7 @@ socials:
 - **Source:** https://shetek.net/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event, events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://shetek.net/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Jersey Shore Women in Tech (JSWT)
 - **Section:** United States (US)
@@ -17402,6 +17492,7 @@ socials:
 - **Source:** https://www.jerseyshorewomenintech.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.jerseyshorewomenintech.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Work Like a Girl (Work Like a Girl NJ)
 - **Section:** United States (US)
@@ -17409,6 +17500,7 @@ socials:
 - **Status:** Lead only; own site not opened because robots.txt returned HTTP 403. Luma event page read for the candidate row only.
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://www.worklikeagirl.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt HTTP 403). No career stages added.
 
 ### BizBestie Walk
 - **Section:** United States (US)
@@ -17457,6 +17549,8 @@ next_event:
 socials:
   - https://www.instagram.com/bizbestiewalk
   - https://www.facebook.com/bizbestiewalk
+career_stages:
+  - founder
 ```
 - **Note:** "Women entrepreneurs ages 18+ are welcome." Events list did not render.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
@@ -17464,6 +17558,9 @@ socials:
 - **Source:** https://luma.com/bizbestiewalk (event-listing, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.bizbestiewalk.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): BizBestie Walk says "networking community for women entrepreneurs in NJ." (`founder`). Source: https://www.bizbestiewalk.com/
+- **Source:** https://www.bizbestiewalk.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Women's Center for Entrepreneurship (WCEC)
 - **Section:** United States (US)
@@ -17483,12 +17580,17 @@ socials:
   - https://www.facebook.com/wcecnj
   - https://www.youtube.com/channel/UC-hzxVqPe6nRpOJ0FfuoLvw
   - https://www.linkedin.com/company/wcecnj/
+career_stages:
+  - founder
 ```
 - **Note:** "free, to low-cost training and counseling"; amounts not shown. SBA-funded women's business centre.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.wcecnj.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://www.wcecnj.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Women's Center for Entrepreneurship (WCEC) says "WCEC – Empowering, Educating, Embracing Women Entrepreneurs" (`founder`). Source: https://www.wcecnj.org/
+- **Source:** https://www.wcecnj.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Life Science Women's Network — NJ Chapter
 - **Section:** United States (US)
@@ -17507,12 +17609,18 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://lifesciwomen.org/about_the_network/webinars/
+career_stages:
+  - student
+top_career_stage: student
 ```
 - **Note:** Likely chapter of LSWN. The inaugural event on Luma (https://luma.com/tegueg4j) shows no date. No dues shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
 - **Source:** https://lifesciwomen.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://luma.com/7bu2m49a (event-listing, verified_by: assistant; checked 2026-12-27; supports: events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): Life Science Women's Network — NJ Chapter says "a Founding Membership and a Student Membership." (`student`). Source: https://lifesciwomen.org/about_the_network/memberships/
+- **Source:** https://lifesciwomen.org/about_the_network/memberships/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### The Jersey Girls Networking and Social Club
 - **Section:** United States (US)
@@ -17520,6 +17628,7 @@ event_platforms:
 - **Status:** Lead only; no official URL of its own. Eventbrite event and organizer pages read for the candidate row only.
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### JerseySTEM
 - **Section:** United States (US)
@@ -17546,6 +17655,7 @@ events_12m:
 - **Note:** Audience is middle school girls, recorded as student. "100% volunteer-powered".
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Girls Inc. of Greater Philadelphia & Southern New Jersey
 - **Section:** United States (US)
@@ -17569,6 +17679,7 @@ socials:
 - **Source:** https://girlsincpa-nj.org/what-we-do/our-programs (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://girlsincpa-nj.org/what-we-do/our-programs/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Girls in Robotics (GiR)
 - **Section:** United States (US)
@@ -17584,6 +17695,7 @@ events_12m:
 - **Note:** Workshop dates shown (October 2025, Feb 2025) have no day, so not listed. No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Bridgeport Regional Business Council — Women's Leadership Network (WLN)
 - **Section:** United States (US)
@@ -17598,11 +17710,19 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://web.brbc.org/events
+career_stages:
+  - early-career
+  - senior
+  - executive
+  - founder
 ```
 - **Note:** "WLN is open to women at every career stage. Early career professionals, established managers, executives, and business owners". No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.brbc.org/womens-leadership-network (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: early-career, senior, executive, founder.
+- **Note:** Career stages (2026-12-29): Bridgeport Regional Business Council — Women's Leadership Network (WLN) says "Early career professionals, established managers, executives, and business owners" (`early-career`, `senior`, `executive`, `founder`). Source: https://www.brbc.org/womens-leadership-network
+- **Source:** https://www.brbc.org/womens-leadership-network (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### PowHERful Connections Women's Networking Series (Central Connecticut Chambers of Commerce)
 - **Section:** United States (US)
@@ -17617,6 +17737,7 @@ events_12m:
 - **Note:** "The Central CT Chambers of Commerce's women's-only networking group." The dated event on the page, Tuesday, February 11, 2025, is outside the 12-month window. No prices shown.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 403) on https://business.centralctchambers.org/event-calendar/Details/powherful-connections-women-s-networking-series-1226722?sourceTypeId=Website; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 403). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 403). No career stages added.
 
 ### Connecticut Society for Women Environmental Professionals (SWEP-CT)
 - **Section:** United States (US)
@@ -17646,6 +17767,7 @@ socials:
 - **Source:** https://www.swep-ct.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://www.swep-ct.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Connecticut Women's Club
 - **Section:** United States (US)
@@ -17667,6 +17789,7 @@ socials:
 - **Source:** https://www.connecticutwomensclub.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://www.connecticutwomensclub.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### CT ACE Women's Network
 - **Section:** United States (US)
@@ -17718,6 +17841,7 @@ socials:
 - **Source:** https://www.ctacewomensnetwork.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.ctacewomensnetwork.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### WIB-Connecticut (Women In Bio)
 - **Section:** United States (US)
@@ -17735,12 +17859,22 @@ next_event:
   title: "WIB-National: Power Connect – Exclusive Members-Only Speed Networking"
 socials:
   - https://www.linkedin.com/showcase/wib-connecticut/
+career_stages:
+  - student
+  - executive
+  - founder
 ```
 - **Note:** Likely chapter of Women In Bio. EWIB-Connecticut is "an inclusive network of executive women working in Connecticut's bioscience community". Upcoming events listed are WIB-National events. No chapter prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added next_event.
 - **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB_Connecticut.aspx (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB_Connecticut.aspx (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: student, executive, founder.
+- **Note:** Career stages (2026-12-29): WIB-Connecticut (Women In Bio) says "scientists, students and others who work in the biotechnology and life sciences industries!" (`student`). Source: https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx?hkey=24765db6-ad32-4868-8725-0008074a4141
+- **Note:** Career stages (2026-12-29): WIB-Connecticut (Women In Bio) says "EWIB-Connecticut is an inclusive network of executive women working in Connecticut’s bioscience community." (`executive`). Source: https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB_Connecticut.aspx
+- **Note:** Career stages (2026-12-29): WIB-Connecticut (Women In Bio) says "Join our vibrant community of entrepreneurs" (`founder`). Source: https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx?hkey=24765db6-ad32-4868-8725-0008074a4141
+- **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx?hkey=24765db6-ad32-4868-8725-0008074a4141 (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+- **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB_Connecticut.aspx (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Women in Business CT
 - **Section:** United States (US)
@@ -17748,6 +17882,7 @@ socials:
 - **Status:** Fetch failed with a TLS handshake failure on https://womeninbusinessct.com/; no fields filled. Needs a browser.
 - **Event backfill (2026-12-27):** Failed to load (unreachable: SSLError) on https://womeninbusinessct.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (unreachable: SSLError). Other attempts: https://www.womeninbusinessct.com/ (unreachable: SSLError); http://womeninbusinessct.com/ (HTTP 409); http://www.womeninbusinessct.com/ (HTTP 409). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt HTTP 409). No career stages added.
 
 ### Women in Manufacturing (WiM) — Connecticut Chapter
 - **Section:** United States (US)
@@ -17773,6 +17908,7 @@ socials:
 - **Source:** https://www.womeninmanufacturing.org/upcoming-events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.womeninmanufacturing.org/connecticut/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Greater Danbury Chamber — Women's Business Council (WBC)
 - **Section:** United States (US)
@@ -17788,11 +17924,17 @@ event_platforms:
     url: https://danburychamber.com/councils/
   - platform: own-site
     url: https://business.danburychamber.com/member-events
+career_stages:
+  - early-career
+top_career_stage: early-career
 ```
 - **Note:** Chamber women's network. No prices or dated events shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.danburychamber.com/wbc/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: early-career.
+- **Note:** Career stages (2026-12-29): Greater Danbury Chamber — Women's Business Council (WBC) says "A networking experience designed to connect emerging professionals, entrepreneurs, and future business leaders throughout Greater Danbury." (`early-career`). Source: https://danburychamber.com/programs-events-overview/
+- **Source:** https://danburychamber.com/programs-events-overview/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Women's Business League — Fairfield County Chapter
 - **Section:** United States (US)
@@ -17800,6 +17942,7 @@ event_platforms:
 - **Status:** Lead only; chapter link returned HTTP 404; no fields filled.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://womensbusinessleague.com/chapters/connecticut-womens-networking/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://www.womensbusinessleague.com/chapters/connecticut-womens-networking/ (HTTP 404); http://womensbusinessleague.com/chapters/connecticut-womens-networking/ (HTTP 404); http://www.womensbusinessleague.com/chapters/connecticut-womens-networking/ (HTTP 404). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 404). No career stages added.
 
 ### Women's Networking Group (WNG)
 - **Section:** United States (US)
@@ -17851,6 +17994,7 @@ socials:
 - **Source:** https://wngct.com/terms-of-use (official-site, verified_by: assistant; checked 2026-12-27; supports: cost_terms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://wngct.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### WAVES | Women's Networking (CT River Valley Chamber)
 - **Section:** United States (US)
@@ -17864,6 +18008,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.crvchamber.org/networking-groups (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Woman Owned Greenwich
 - **Section:** United States (US)
@@ -17871,6 +18016,7 @@ event_platforms:
 - **Status:** Lead only; domain redirected to an unrelated casino site (HTTP 503); no fields filled.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 503) on https://www.womanownedgreenwich.org/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 503). Other attempts: https://womanownedgreenwich.org/ (HTTP 503); http://www.womanownedgreenwich.org/ (HTTP 503); http://womanownedgreenwich.org/ (HTTP 503). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 503). No career stages added.
 
 ### Southeastern Connecticut Women's Network
 - **Section:** United States (US)
@@ -17878,6 +18024,7 @@ event_platforms:
 - **Status:** Lead only; domain appears parked; robots.txt returned 403; no fields filled.
 - **Event backfill (2026-12-27):** Skipped because robots.txt disallows automated access. Not opened.
 - **Socials backfill (2026-12-27):** Skipped because robots.txt disallows automated access. No socials added.
+- **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
 
 ### Hamden Regional Chamber — Women in Business
 - **Section:** United States (US)
@@ -17906,6 +18053,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://hamdenregionalchamber.com/connect/networking-groups/women-in-business/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Connecticut Bar Association — Women in the Law Section
 - **Section:** United States (US)
@@ -17927,6 +18075,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.ctbar.org/members/sections-and-committees/sections/women-in-the-law (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: crawl-delay 120.0 seconds). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped because of robots.txt crawl-delay. No career stages added.
 
 ### Greater Manchester Chamber — Chamber Women's Network Series
 - **Section:** United States (US)
@@ -17952,6 +18101,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.manchesterchamber.com/chamber-womens-network-series/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Middlesex County Chamber — Women's Leadership Collaborative
 - **Section:** United States (US)
@@ -17970,6 +18120,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.middlesexchamber.com/womens-leadership-collaborative/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Network of Executive Women (NEW)
 - **Section:** United States (US)
@@ -18013,12 +18164,22 @@ socials:
   - https://www.facebook.com/networkofexecutivewomen
   - https://www.instagram.com/netexecwomen
   - https://www.linkedin.com/company/network-of-executive-women-milford-ct/
+career_stages:
+  - senior
+  - executive
+  - founder
+  - returner
 ```
 - **Note:** Upcoming Monthly Luncheon Jan 5, 2027. Members not attending 4+ events a year may be declined renewal. Affiliate of the Milford Regional Chamber of Commerce.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://networkofexecutivewomen.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://networkofexecutivewomen.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: senior, executive, founder, returner.
+- **Note:** Career stages (2026-12-29): Network of Executive Women (NEW) says "Join the Network of Executive Women and become part of a community of women business owners, managers, and professionals" (`senior`, `executive`, `founder`). Source: https://networkofexecutivewomen.org/
+- **Note:** Career stages (2026-12-29): Network of Executive Women (NEW) says "impact for women seeking to re-enter the workforce or advance their careers." (`returner`). Source: https://networkofexecutivewomen.org/about
+- **Source:** https://networkofexecutivewomen.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+- **Source:** https://networkofexecutivewomen.org/about (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Women's AM Network (Greater New Britain Chamber / YMCA of New Britain)
 - **Section:** United States (US)
@@ -18026,6 +18187,7 @@ socials:
 - **Status:** Lead only; directory link returned HTTP 404; no fields filled.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://greaternewbritainchamber.com/event/womens-am-network/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://www.greaternewbritainchamber.com/event/womens-am-network/ (HTTP 404); http://greaternewbritainchamber.com/event/womens-am-network/ (HTTP 404); http://www.greaternewbritainchamber.com/event/womens-am-network/ (HTTP 404). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 404). No career stages added.
 
 ### Greater New Haven Chamber — Women in Networking
 - **Section:** United States (US)
@@ -18049,6 +18211,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://gnhcc.com/councils-committees (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### The New Haven Club of NANBPWC
 - **Section:** United States (US)
@@ -18073,11 +18236,18 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.thenewhavenclub.org/programs-events
+career_stages:
+  - executive
+  - founder
+top_career_stage: executive
 ```
 - **Note:** Likely chapter of NANBPWC. No dues shown.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, event city.
 - **Source:** https://www.thenewhavenclub.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: executive, founder.
+- **Note:** Career stages (2026-12-29): The New Haven Club of NANBPWC says "a dynamic, multi-generational group of business owners, corporate executives, educators, and other professionally licensed women" (`executive`, `founder`). Source: https://www.thenewhavenclub.org/
+- **Source:** https://www.thenewhavenclub.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Greater Valley Chamber — Women In Networking Council (WIN)
 - **Section:** United States (US)
@@ -18099,6 +18269,7 @@ events_12m:
 - **Note:** No prices shown.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Greater Southington Chamber — Women's Leadership Network
 - **Section:** United States (US)
@@ -18115,11 +18286,16 @@ events_12m:
 event_platforms:
   - platform: own-site
     url: https://www.southingtonchamber.com/events/
+career_stages:
+  - founder
 ```
 - **Note:** Post dated May 24th, 2024. "meet bi-monthly" recorded as bi-monthly; wording could mean twice a month (U).
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://www.southingtonchamber.com/womens-leadership-network-arguing-without-conflict/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Greater Southington Chamber — Women's Leadership Network says "group of female business owners and professionals meet bi-monthly in efforts to foster growth and success in both" (`founder`). Source: https://www.southingtonchamber.com/womens-leadership-network-arguing-without-conflict/
+- **Source:** https://www.southingtonchamber.com/womens-leadership-network-arguing-without-conflict/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Women of Stamford
 - **Section:** United States (US)
@@ -18127,6 +18303,7 @@ event_platforms:
 - **Status:** Lead only; HTTP 404 Wix domain error on https://www.womenofstamford.com/; no fields filled. Needs a browser.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://www.womenofstamford.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://womenofstamford.com/ (HTTP 404); http://www.womenofstamford.com/ (HTTP 404); http://womenofstamford.com/ (HTTP 404). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 404). No career stages added.
 
 ### Women's Business Development Council (WBDC)
 - **Section:** United States (US)
@@ -18144,12 +18321,17 @@ socials:
   - https://www.linkedin.com/company/109841/
   - https://www.instagram.com/ctwbdc
   - https://www.facebook.com/ctwbdc
+career_stages:
+  - founder
 ```
 - **Note:** Hosts four SBA Women's Business Centers. "no-cost business advising session". Upcoming Happy Hour Meet Up (Stamford), 1/26/2027.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms.
 - **Source:** https://ctwbdc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://ctwbdc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): Women's Business Development Council (WBDC) says "Together let's Change Futures for CT Women Entrepreneurs" (`founder`). Source: https://ctwbdc.org/
+- **Source:** https://ctwbdc.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### CT Women's Business Networking
 - **Section:** United States (US)
@@ -18163,6 +18345,7 @@ event_platforms:
 - **Event backfill (2026-12-27):** terms-skip (meetup.com). Site not opened; only facts already in the registry were used.
 - **Source:** https://www.meetup.com/womeninbiz/ (event-listing, verified_by: none; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Skipped (meetup.com). Site not opened.
+- **Career stages backfill (2026-12-29):** Skipped (meetup.com). No career stages added.
 
 ### Connecticut Women's Council (CWC)
 - **Section:** United States (US)
@@ -18200,12 +18383,21 @@ event_platforms:
 socials:
   - https://www.facebook.com/groups/183997768316124
   - https://www.linkedin.com/company/connecticut-women-s-council/
+career_stages:
+  - mid-career
+  - executive
 ```
 - **Note:** Criteria include "Be on a professional career path with five or more years of experience", recorded as mid-career on the ladder.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms. No additional published cancellation steps confirmed on the pages opened.
 - **Source:** https://cwcouncil.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://cwcouncil.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: mid-career, executive.
+- **Note:** Career stages (2026-12-29): Connecticut Women's Council (CWC) says "Be on a professional career path with five or more years of experience" (`mid-career`). Source: https://cwcouncil.org/how-to-join/
+- **Note:** Career stages (2026-12-29): Connecticut Women's Council (CWC) says "attracting and retaining talented professional and executive women" (`executive`). Source: https://cwcouncil.org/about/
+- **Note:** Career stages (2026-12-29): Existing top_career_stage (mid-career) kept; the pages checked now also state executive.
+- **Source:** https://cwcouncil.org/how-to-join/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+- **Source:** https://cwcouncil.org/about/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### FemCity — West Hartford
 - **Section:** United States (US)
@@ -18213,6 +18405,7 @@ socials:
 - **Status:** Lead only; chapter link returned HTTP 404 and no Connecticut chapter is on the locations page; no fields filled.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://femcity.com/west-hartford-ct; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://www.femcity.com/west-hartford-ct (HTTP 404); http://femcity.com/west-hartford-ct (HTTP 404); http://www.femcity.com/west-hartford-ct (HTTP 404). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 404). No career stages added.
 
 ### West Hartford Women in Networking (WWIN)
 - **Section:** United States (US)
@@ -18220,6 +18413,7 @@ socials:
 - **Status:** Lead only; possibly dormant; only dated item on the homepage is a September 2016 report; no fields filled.
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### Windsor Women's Networking (Windsor Chamber)
 - **Section:** United States (US)
@@ -18257,6 +18451,7 @@ socials:
 - **Source:** https://www.ewomennetwork.com/chapters/673 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://www.ewomennetwork.com/chapters/673 (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
+- **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
 
 ### HAYVN Entrepreneurial Women's Collective (EWC)
 - **Section:** United States (US)
@@ -18300,6 +18495,8 @@ next_event:
   date: 2026-12-29
   url: https://hayvn.com/event/morning-meditation-walk-2026/2026-12-29/
   title: "Morning Meditation & Walk"
+career_stages:
+  - founder
 ```
 - **Note:** Program of HAYVN coworking. Next meeting January 21, 2027.
 - **Event backfill (2026-12-27):** Checked official public pages; added event_platforms, next_event. No additional published cancellation steps confirmed on the pages opened.
@@ -18307,6 +18504,9 @@ next_event:
 - **Source:** https://events.humanitix.com/entrepreneurial-women-s-collective-ewc?accesscode=HAYVNGUEST (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://hayvn.com/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): HAYVN Entrepreneurial Women's Collective (EWC) says "Connect with other female entrepreneurs in the area and promote your business happenings." (`founder`). Source: https://hayvn.com/ewc_entrepreneur_women/
+- **Source:** https://hayvn.com/ewc_entrepreneur_women/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Empower Women's Networking (Empower Business Connection)
 - **Section:** United States (US)
@@ -18314,6 +18514,7 @@ next_event:
 - **Status:** Lead only; own site returned HTTP 404. Chamber event page read for the candidate row only.
 - **Event backfill (2026-12-27):** Failed to load (HTTP 404) on https://empowerbusinessconnection.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (HTTP 404). Other attempts: https://www.empowerbusinessconnection.com/ (HTTP 404); http://empowerbusinessconnection.com/ (HTTP 404); http://www.empowerbusinessconnection.com/ (HTTP 404). No socials added.
+- **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt HTTP 409). No career stages added.
 
 ### CT Tech Council — Women of Innovation
 - **Section:** United States (US)
@@ -18344,6 +18545,7 @@ event_platforms:
 - **Source:** https://www.ct.org/womenofinnovation (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Source:** https://www.ct.org/copy-of-events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Women in Tech Stamford (WITS)
 - **Section:** United States (US)
@@ -18351,6 +18553,7 @@ event_platforms:
 - **Status:** Lead only; Meetup group, not opened; no fields filled.
 - **Event backfill (2026-12-27):** Skipped (no official URL in candidates.md).
 - **Socials backfill (2026-12-27):** Skipped (no official URL in the registry). No socials added.
+- **Career stages backfill (2026-12-29):** Skipped (no official URL in the registry). No career stages added.
 
 ### WISEST (Women in Scholarship, Engineering, Science & Technology)
 - **Section:** Campus (tertiary)
@@ -19115,6 +19318,7 @@ socials:
   - https://www.linkedin.com/company/philly-tech-sistas
 ```
 - **Note:** Latest dated event on the events page is Coffee & Connect, April 26, 2025, outside the last 12 months. No prices shown.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### AWIS-PHL (Association for Women in Science, Philadelphia chapter)
 - **Section:** United States (US)
@@ -19149,9 +19353,20 @@ socials:
   - https://www.linkedin.com/company/awis-phl/
   - https://www.facebook.com/AWISPHL/
   - https://www.instagram.com/awisphl/
+career_stages:
+  - early-career
+  - mid-career
+  - career-changer
+top_career_stage: mid-career
 ```
 - **Note:** Likely chapter of AWIS. Oct 12 event is at KRB Auditorium, University of PA. Jan 13, 2027 event is via Zoom, so no city. Join page repeats national dues as of June 30, 2021: Full Membership $149, early career $59, students $35. Currency and billing period are not stated, so price_tiers are omitted.
 - **Source:** https://awisphl.org/ (official-site, verified_by: assistant; checked 2026-12-28; supports: socials)
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: early-career, mid-career, career-changer.
+- **Note:** Career stages (2026-12-29): AWIS-PHL (Association for Women in Science, Philadelphia chapter) says "dues levels for early career professionals ($59) and students ($35)." (`early-career`). Source: https://awisphl.org/about-us/join/
+- **Note:** Career stages (2026-12-29): AWIS-PHL (Association for Women in Science, Philadelphia chapter) says "The presentation is designed for alumni, early- and mid-career professionals" (`mid-career`). Source: https://awisphl.org/
+- **Note:** Career stages (2026-12-29): AWIS-PHL (Association for Women in Science, Philadelphia chapter) says "The presentation is designed for alumni, early- and mid-career professionals, career changers" (`career-changer`). Source: https://awisphl.org/
+- **Source:** https://awisphl.org/about-us/join/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+- **Source:** https://awisphl.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Latinas in Tech — Philadelphia chapter
 - **Section:** United States (US)
@@ -19163,6 +19378,7 @@ socials:
   - https://www.linkedin.com/company/latinas-in-tech-philadelphia/
 ```
 - **Note:** Likely chapter of Latinas in Tech. No dated events or prices on the chapter page. Social links are in the chapter page data.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### AI-Powered Women — Philadelphia chapter
 - **Section:** United States (US)
@@ -19183,6 +19399,7 @@ event_platforms:
     url: https://luma.com/ai-powered-women-philadelphia
 ```
 - **Note:** Likely chapter of AI-Powered Women. Launch night Tuesday, December 1, 2026, Industrious, 901 Market St. The chapter calendar showed no upcoming events. No chapter dues shown.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Life Science Women's Network — Philadelphia chapter
 - **Section:** United States (US)
@@ -19203,8 +19420,14 @@ event_platforms:
     url: https://luma.com/huy2iha4
   - platform: own-site
     url: https://lifesciwomen.org/events/
+career_stages:
+  - student
+top_career_stage: student
 ```
 - **Note:** Likely chapter of LSWN. The Luma page shows Tuesday, October 20 and says the event ended 69 days before this check, so 2026. LSWN events page listed no upcoming events and no Philadelphia event among the latest past events shown.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): Life Science Women's Network — Philadelphia chapter says "a Founding Membership and a Student Membership." (`student`). Source: https://lifesciwomen.org/about_the_network/memberships/
+- **Source:** https://lifesciwomen.org/about_the_network/memberships/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Philadelphia Women's Network Connection (PWNC)
 - **Section:** United States (US)
@@ -19252,6 +19475,9 @@ socials:
   - https://www.youtube.com/channel/UCFYhUdpogbPOANykxUx81CA
 ```
 - **Note:** Early-career is recorded only for the Young Professional tier, which says "under the age of 35 and in the beginning phases of your business or career". The membership page also mentions "one-year of complimentary membership", which conflicts with the $200 price. No dated events: "No event found!" LinkedIn link on the page is a /in/ profile and was left out. Cancellation steps not published.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; existing career_stages kept unchanged; additional stated stages noted below for review.
+- **Note:** Career stages (2026-12-29): Philadelphia Women's Network Connection (PWNC) says "Are you a current business owner or an aspiring woman business owner who wants to learn marketing strategies" (`founder`). Source: https://phillywnc.org/membership/
+- **Note:** Career stages (2026-12-29): Additional stated stages recorded only in notes: founder.
 
 ### NAWBO Philadelphia
 - **Section:** United States (US)
@@ -19272,8 +19498,17 @@ socials:
   - https://www.youtube.com/user/nawbonat
   - https://x.com/NAWBONational
   - https://www.linkedin.com/company/nawbo
+career_stages:
+  - student
+  - founder
+top_career_stage: student
 ```
 - **Note:** Likely chapter of NAWBO. Social links on the chapter events page are NAWBO national accounts. Upcoming January and February 2027 events are listed on the candidate row. No dues shown. Next event city Jenkintown is the place named for the Jan 5 event.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student, founder.
+- **Note:** Career stages (2026-12-29): NAWBO Philadelphia says "For students or early-stage entrepreneurs" (`student`). Source: https://nawbo.org/membership
+- **Note:** Career stages (2026-12-29): NAWBO Philadelphia says "Whether you're a business owner, entrepreneur, professional, or someone looking to connect with […]" (`founder`). Source: https://nawbo.org/events/category/chapter/philadelphia
+- **Source:** https://nawbo.org/membership (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+- **Source:** https://nawbo.org/events/category/chapter/philadelphia (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### The Forum of Executive Women
 - **Section:** United States (US)
@@ -19320,6 +19555,7 @@ socials:
   - https://linkedin.com/company/the-forum-of-executive-women
 ```
 - **Note:** Career stage stated: "senior-most positions" and "executive or c-suite leaders". Claims over 600 women and "100+ events". 50th Anniversary Celebration on March 18 at the Barnes; year not shown, so not recorded as next_event. Instagram link on the page is incomplete (http://instagram.com/) and was left out. No cancellation steps published. Automatic renewal discount $25.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### She Wins — Philadelphia chapter
 - **Section:** United States (US)
@@ -19339,8 +19575,13 @@ events_12m:
   coverage: not-visible
 socials:
   - https://www.facebook.com/groups/shewinsphiladelphia
+career_stages:
+  - founder
 ```
 - **Note:** Likely chapter of She Wins Women's Network. Instagram link on the page is sherisesstudios_llc and was left out because it is not clearly the chapter's account. No dated events shown.
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): She Wins — Philadelphia chapter says "Empowering entrepreneurs, especially single moms, to build successful businesses through smart automation and proven growth strategies." (`founder`). Source: https://shewinswomensnetwork.com/find-a-chapter/united-states/pennsylvania/philadelphia-chapter/
+- **Source:** https://shewinswomensnetwork.com/find-a-chapter/united-states/pennsylvania/philadelphia-chapter/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### FemCity — Philadelphia chapter
 - **Section:** United States (US)
@@ -19370,8 +19611,13 @@ event_platforms:
     url: https://femcity.com/philadelphia
 socials:
   - https://www.facebook.com/groups/femcityphiladelphia/
+career_stages:
+  - founder
 ```
 - **Note:** Likely chapter of FemCity. Upcoming events widget said "Loading upcoming events", so no dated events recorded. Parent FemCity social accounts were left out.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): FemCity — Philadelphia chapter says "networking group for entrepreneurs, small business owners, and professionals." (`founder`). Source: https://femcity.com/philadelphia
+- **Source:** https://femcity.com/philadelphia (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Society of Professional Women (SPW)
 - **Section:** United States (US)
@@ -19405,6 +19651,7 @@ socials:
   - https://www.linkedin.com/company/spwmainline/
 ```
 - **Note:** Says it is for "professional women at every stage", so no single career stage. Claims a community of more than 4,000. No dues found. Gold Leaf Celebration is at Philadelphia Country Club.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Bucks County Business Women's Alliance (BCBWA)
 - **Section:** United States (US)
@@ -19420,18 +19667,29 @@ socials:
   - https://www.linkedin.com/company/bucks-county-chapter-american-business-women-s-association/
 ```
 - **Note:** Meets on the 3rd Friday of the month in Richboro. No dated events or dues shown. LinkedIn URL names an American Business Women's Association chapter; recorded because it is linked from the homepage, ownership not otherwise checked.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Montgomery County Chamber of Commerce — Women's Resource Council
 - **Section:** United States (US)
 - **Checked:** 2026-12-28
 - **Source:** https://www.montcochamberpa.org/councils-committees/ (official-site, verified_by: assistant; plain fetch 202, read in the browser)
 - **Note:** No cost, dated events or council-specific social accounts. Social links on the page are the chamber's.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+- **Note:** Career stages (2026-12-29): Montgomery County Chamber of Commerce — Women's Resource Council also says "Providing young professional members (ages 21 to 39) with the opportunity to network"; this audience wording (young professionals defined by age) is recorded only as a note. Source: https://www.montcochamberpa.org/councils-committees/
 
 ### Delaware County Chamber of Commerce — Women's Connections
 - **Section:** United States (US)
 - **Checked:** 2026-12-28
 - **Source:** http://www.delcochamber.org/delcoyps-372314.html (official-site, verified_by: assistant)
 - **Note:** Upcoming events section empty. No cost shown.
+```yaml
+career_stages:
+  - student
+top_career_stage: student
+```
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
+- **Note:** Career stages (2026-12-29): Delaware County Chamber of Commerce — Women's Connections says "opportunities that connect Delaware County middle and high school students with local industries" (`student`). Source: https://www.delcochamber.org/programs.html
+- **Source:** https://www.delcochamber.org/programs.html (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Business and Professional Women of Pennsylvania (BPW/PA)
 - **Section:** United States (US)
@@ -19442,6 +19700,7 @@ socials:
   - https://www.facebook.com/BPWPA/
 ```
 - **Note:** Claims more than 1,100 members, 42 Local Organizations and 10 Districts. No dues shown on the homepage.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Women's Business Enterprise Center East (WBEC-East)
 - **Section:** United States (US)
@@ -19455,8 +19714,15 @@ socials:
   - https://www.linkedin.com/company/5012846
   - https://www.facebook.com/WBECEast
   - https://www.youtube.com/@wbec-east6378
+career_stages:
+  - executive
+  - founder
+top_career_stage: executive
 ```
 - **Note:** Homepage lists "Doing Business with Commonwealth of PA Start-Up Stage January 26, 2:00 - 3:00 PM Online Webinar"; year not shown, so not recorded as next_event. SBA partnership stated for many Start-Up programs.
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: executive, founder.
+- **Note:** Career stages (2026-12-29): Women's Business Enterprise Center East (WBEC-East) says "As a community of entrepreneurs, corporate executives" (`executive`, `founder`). Source: https://wbeceast.com/
+- **Source:** https://wbeceast.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Thrive Philly
 - **Section:** United States (US)
@@ -19470,6 +19736,7 @@ outcomes_claimed:
     claimed_at: https://thrivephilly.org/
 ```
 - **Note:** Outcome figures are the community's own claim, "Based on 284 program participants, 2020–2026." Programs are free for the girls and families. No social account links found on the homepage.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### PAGES (Philadelphia Area Girls Exploring Science)
 - **Section:** United States (US)
@@ -19493,6 +19760,7 @@ socials:
   - https://www.facebook.com/p/Philadelphia-Area-Girls-Enjoying-Science-PAGES-100067492790571/
 ```
 - **Note:** Says mini-conferences twice a year. No vocabulary value means twice a year, so frequency is irregular. Volunteer-based organization.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 
 ### Women of the Dream
 - **Section:** United States (US)
@@ -19510,6 +19778,7 @@ socials:
   - https://www.youtube.com/channel/UC97t-qsPD3JSjFCp5qAW_LA
 ```
 - **Note:** No conference date shown. Claims about 150 girls attend each year. A second Instagram link, womenofthedream2014, was left out as possibly older.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Women in Tech SEO (WTS)
 - **Section:** United States (US)
@@ -19531,12 +19800,14 @@ socials:
   - https://www.tiktok.com/@techseowomen
 ```
 - **Note:** The about page says it is a free global community. Conference ticket price was not captured.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### eWomenNetwork — Philadelphia chapter
 - **Section:** United States (US)
 - **Checked:** 2026-12-28
 - **Status:** Lead only; chapter has no managing director.
 - **Source:** https://www.ewomennetwork.com/chapters/philadelphia-753 (official-site, verified_by: assistant)
+- **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
 
 ### R-Ladies Philly
 - **Section:** United States (US)
@@ -19557,6 +19828,7 @@ socials:
   - https://www.youtube.com/channel/UCPque9BaFV9p0hcgImrYBzg
 ```
 - **Note:** Meetup link recorded as an event platform published on the chapter site; Meetup itself was not opened. Claims over 2,000 members.
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 
 ### Pittsburgh Professional Women (PPW)
 - **Section:** United States (US)
@@ -19626,6 +19898,8 @@ socials:
   - https://www.linkedin.com/groups/1658277/
 ```
 - **Note:** Career stages come from members it describes (college students and entrepreneurs) and the Young Professional tier; it also welcomes retirees and states no senior-specific stage. The January–March 2027 events on the about page show weekdays and dates without years; those weekdays match 2027.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+- **Note:** Career stages (2026-12-29): Pittsburgh Professional Women (PPW) also says "A new option for young professional women college through age 30."; this audience wording (young professionals defined by age) is recorded only as a note. Source: https://www.pittsburghprofessionalwomen.com/
 
 ### getWITit — Pittsburgh chapter
 - **Section:** United States (US)
@@ -19657,6 +19931,7 @@ socials:
   - https://www.facebook.com/getwititpittsburgh
 ```
 - **Note:** Likely chapter of getWITit. Only events labelled Pittsburgh on the national events page are recorded. The Catalyst Leadership Development Program is named as an offer but its Pittsburgh schedule was not checked. A LinkedIn admin link and personal LinkedIn links were left out.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 
 ### Steel City UX Ladies
 - **Section:** United States (US)
@@ -19692,8 +19967,16 @@ event_platforms:
     url: https://steelcityuxladies.com/events
   - platform: "Luma"
     url: https://luma.com/1eb0llqm
+career_stages:
+  - student
+  - early-career
+top_career_stage: early-career
 ```
 - **Note:** Membership is free; the membership page links to a cancellation page. The community supports women at all career stages. Another listed event, on 5 May 2026, has a speaker's name in its title and is left out. A November 2026 UX Thanksgiving listing spans 1–30 Nov 2026 with details to come; it is left out because no single event day is stated. No upcoming dated event was visible. No social account links found on the pages read.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: student, early-career.
+- **Note:** Career stages (2026-12-29): Steel City UX Ladies says "Are you a college student, looking for some career advice?" (`student`). Source: https://steelcityuxladies.com/about
+- **Note:** Career stages (2026-12-29): Steel City UX Ladies says "are you a new graduate, looking for an introduction for a job you’ve been eyeing?" (`early-career`). Source: https://steelcityuxladies.com/about
+- **Source:** https://steelcityuxladies.com/about (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 
 ### Women's Business Network, Inc. (WBN)
 - **Section:** United States (US)
@@ -19743,6 +20026,8 @@ socials:
   - https://www.instagram.com/wbn_inc
 ```
 - **Note:** Also listed: Bunches in the Vine – All Chapter Showcase and Networking Night, 4 Feb 2027, Monte Cello's, Pittsburgh (RSVP deadline 31 Jan 2027); Lunch & Learn: Beyond the Blazer, Closet to Confidence, 3 Mar 2027. Leadership Training is held twice a year, in January and July. Visitors may attend up to three meetings before deciding; no price for visiting is stated.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; existing career_stages kept unchanged.
+- **Note:** Career stages (2026-12-29): Women's Business Network, Inc. (WBN) says "WBN is proud to support the growth of women business owners and professionals through WBN’s network of chapters" (`founder`). Source: https://wbninc.com/
 
 ### WEDO Pittsburgh (WEDO PGH)
 - **Section:** United States (US)
@@ -19785,6 +20070,8 @@ socials:
   - https://facebook.com/wedopgh
 ```
 - **Note:** Likely chapter of the Women's Entrepreneurship Day Organization. The Luma calendar showed no upcoming events. The summit page has a Refund Policy label, but the policy text was not visible. The homepage links to the Facebook account over http; recorded with https.
+- **Career stages backfill (2026-12-29):** Checked 1 official public page; existing career_stages kept unchanged.
+- **Note:** Career stages (2026-12-29): WEDO Pittsburgh (WEDO PGH) says "The Women's Entrepreneurship Day Organization is building the world's largest grassroots force for women entrepreneurs." (`founder`). Source: https://www.wedopgh.com/
 
 ### Pittsburgh Women Leaders Association
 - **Section:** United States (US)
@@ -19830,8 +20117,13 @@ next_event:
   date: 2027-01-20
   url: https://pittsburghwomenleaders.org/index.html
   title: "Pittsburgh Women Rising Winter 2027"
+career_stages:
+  - returner
 ```
 - **Note:** The schedule page advertises a free 14-day trial. The January 2027 conference is listed as Pittsburgh Women Rising Winter 2027, while the homepage text also calls the gathering WomenRising 2026. Speakers are described as senior women executives; the pages do not limit membership to executives. No social account links found on the schedule page.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: returner.
+- **Note:** Career stages (2026-12-29): Pittsburgh Women Leaders Association says "Our career re-entry support, skill refresh programs and workshops teach members to frame an employment gap as a strength" (`returner`). Source: https://pittsburghwomenleaders.org/schedule.html
+- **Source:** https://pittsburghwomenleaders.org/schedule.html (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Girls Inc. of Greater Pittsburgh
 - **Section:** United States (US)
@@ -19856,6 +20148,7 @@ socials:
   - https://www.linkedin.com/company/girls-inc-pittsburgh
 ```
 - **Note:** Strong is free for girls. The events page showed no dated events; the homepage links to tickets for the 2026 Strong Awards on Greenvelope. A YouTube link points only to youtube.com and was left out.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Junior Achievement of Western PA — Empower Her Summit
 - **Section:** United States (US)
@@ -19878,6 +20171,7 @@ event_platforms:
     url: https://www.jawesternpa.org/events/jas-empower-her-summit/
 ```
 - **Note:** The social accounts on the page belong to Junior Achievement of Western PA as a whole and were not recorded as accounts of this program.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Pittsburgh North Regional Chamber — Women's Leadership Programs
 - **Section:** United States (US)
@@ -19921,6 +20215,7 @@ outcomes_claimed:
     claimed_at: https://pghnorthchamber.com/womens-leadership/
 ```
 - **Note:** Run by Pittsburgh North Regional Chamber. The brunch is at Pittsburgh Marriott North; the page does not state the city of the venue. Roundtable is online via Zoom. Social accounts on the page are the chamber's own and were not recorded for this program.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### Center for Women's Entrepreneurship at Chatham University (CWE)
 - **Section:** United States (US)
@@ -19979,6 +20274,8 @@ socials:
   - https://www.facebook.com/CWEChatham/
 ```
 - **Note:** Hosted by Chatham University but serves entrepreneurs across 11 Western Pennsylvania counties. Business counseling is free. The January 2027 calendar also lists an application window for the CWE Small Business Pitch Competition (4–29 Jan 2027) and an online Business of Child Care information session on 14 Jan 2027. The homepage publishes its Instagram and Facebook accounts as http links; recorded with https.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; existing career_stages kept unchanged.
+- **Note:** Career stages (2026-12-29): Center for Women's Entrepreneurship at Chatham University (CWE) says "Women's Entrepreneurship, empowering women business owners in Western Pennsylvania." (`founder`). Source: https://www.cwe.chatham.edu/
 
 ### Pennsylvania Women Work
 - **Section:** United States (US)
@@ -20023,6 +20320,8 @@ socials:
   - https://www.youtube.com/channel/UCRO9vqLioPRyiWkAQRw5AAA
 ```
 - **Note:** Career stages come from the New Choices description: people beginning their career, re-entering after a break, moving up, or changing careers. The homepage invites established professionals to lend their skills but does not name a senior audience for its programs. Also lists A Closer Look: New Year Goal Setting on 19 Jan 2027 and Financial Wellness Series – Making Budgets Work on 22 Jan 2027.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; existing career_stages kept unchanged.
+- **Note:** Career stages (2026-12-29): Pennsylvania Women Work says "Our ReWork program provides the skills and resources needed for individuals re-entering the workforce to thrive." (`returner`). Source: https://www.pawomenwork.org/
 
 ### She Wins — Pittsburgh chapter
 - **Section:** United States (US)
@@ -20042,8 +20341,13 @@ events_12m:
   coverage: not-visible
 socials:
   - https://www.facebook.com/groups/shewinspittsburgh
+career_stages:
+  - founder
 ```
 - **Note:** Likely chapter of She Wins Women's Network. Instagram link on the page is sherisesstudios_llc and was left out because it is not clearly the chapter's account. The national join page shows benefits for the network; no cancellation terms were found there. The guessed terms page returned HTTP 202 to plain fetch and no terms text to the page reader.
+- **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
+- **Note:** Career stages (2026-12-29): She Wins — Pittsburgh chapter says "24/7 access to our comprehensive library of templates, trainings, and tools designed for women entrepreneurs." (`founder`). Source: https://shewinswomensnetwork.com/join/
+- **Source:** https://shewinswomensnetwork.com/join/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### Delta Sigma Theta — Pittsburgh Alumnae Chapter
 - **Section:** United States (US)
@@ -20090,6 +20394,7 @@ socials:
   - https://www.instagram.com/dstpghalumnae
 ```
 - **Note:** Likely chapter of Delta Sigma Theta Sorority, Inc. All listed series events are online. The homepage publishes its Facebook and Instagram accounts as http links; recorded with https.
+- **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 
 ### The Women's Collective Pittsburgh
 - **Section:** United States (US)
@@ -20101,11 +20406,21 @@ offer_schedules:
   - offer: "Committee meetings"
     schedule:
       frequency: not-stated
+career_stages:
+  - executive
+  - founder
+top_career_stage: executive
 ```
 - **Note:** Committees meet virtually 10 times a year. The Instagram account published on the page is pittsburgh.business.collective and was not recorded as the Women's Collective's account.
+- **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: executive, founder.
+- **Note:** Career stages (2026-12-29): The Women's Collective Pittsburgh says "giving members exclusive opportunities to experience exceptional spaces while connecting with fellow executives." (`executive`). Source: https://pghbusinesscollective.com/about-us
+- **Note:** Career stages (2026-12-29): The Women's Collective Pittsburgh says "Collective is designed for accomplished business owners and senior corporate leaders who value authentic relationships" (`founder`). Source: https://pghbusinesscollective.com/pittsburgh-membership
+- **Source:** https://pghbusinesscollective.com/about-us (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+- **Source:** https://pghbusinesscollective.com/pittsburgh-membership (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 
 ### eWomenNetwork — Pittsburgh chapter
 - **Section:** United States (US)
 - **Checked:** 2026-12-29
 - **Status:** Lead only; chapter page shows only national events.
 - **Source:** https://www.ewomennetwork.com/chapters/pittsburgh-626 (official-site, verified_by: assistant)
+- **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.

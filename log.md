@@ -599,3 +599,6 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 
 ## [2026-12-29] backfill | Career stages backfill: United States, batch 4
 - 150 entries considered; 111 reached. Added career_stages to 44 (student 16, early-career 3, mid-career 2, senior 1, executive 6, founder 25, career-changer 3, returner 1). Skipped for terms: 9; robots.txt: 5; unreachable or unusable: 14; no official URL: 11.
+
+## [2026-12-29] backfill | Career stages backfill: United States, batch 5
+- 119 entries considered; 89 reached. Added career_stages to 34 (student 7, early-career 5, mid-career 2, senior 2, executive 10, founder 24, career-changer 1, returner 2). Skipped for terms: 7; robots.txt: 6; unreachable or unusable: 14; no official URL: 2. Left untouched because of existing invalid YAML: 1.
