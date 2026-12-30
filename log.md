@@ -627,3 +627,7 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - 247 leads in `registry/candidate-details.md` were not collected, because leads are not communities with a confirmed official site.
 - One-time logo backfill totals: 635 communities considered (627 listed on the GIGY site and 8 closed or dormant). Found a full logo for 190, plus 6 separate icons (full logos: 37 SVG, 153 PNG). Not found: 445. Only a parent organisation's or platform's logo: 130; only a small raster under 512 px: 102; skipped for terms, robots.txt or a bot check: 92; no logo identifiable: 91; unreachable: 15; no official site of its own: 14; logo file over 2 MB: 1.
 - Correction to the previous entry: the full logos in that batch were 37 SVG and 150 PNG, not 40 SVG and 147 PNG.
+
+## [2026-12-30] logos | Logos provided by Zoe
+- Zoe provided 6 logo files, saved unchanged under the registry-name slugs: AAUW Pasadena (CA) Branch — STEM Savvy, AAUW Seattle Branch — Tech Trek, Monday Girl, 3percentclub (logo mark only, saved as `3percentclub-icon.svg`), the American Business Women's Association logo (used for ABWA Atlanta Area Council and ABWA Cities by the Bay Chapter; WebP converted to PNG without changing pixels) and the #LatinaGeeks logo (used for the Los Angeles and Silicon Valley chapters).
+- 8 communities gained a logo or icon. 438 communities still have no full logo, and 3percentclub has only its mark.

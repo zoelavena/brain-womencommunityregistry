@@ -16,11 +16,17 @@ Logo files for communities in this registry, collected from each community's own
 - SVG is preferred. Otherwise the file is a PNG at least 512 pixels wide. Smaller rasters are not upscaled and are not saved.
 - A logo that belongs to a parent organisation or a platform, rather than to the community itself, is not saved.
 - A community with no file here had no usable logo under these rules.
+- Logos provided directly by Zoe are marked "Provided by Zoe" and may fall outside the rules above (for example a parent organisation's logo or a smaller image).
 
 ## Files
 
 | Community | File(s) | Source URL of the logo | Date fetched |
 |---|---|---|---|
+| 3percentclub | 3percentclub-icon.svg | Provided by Zoe (logo mark only; no full logo with the name yet) | 2026-12-30 |
+| AAUW Pasadena (CA) Branch — STEM Savvy | aauw-pasadena-ca-branch-stem-savvy.png | Provided by Zoe | 2026-12-30 |
+| AAUW Seattle Branch — Tech Trek | aauw-seattle-branch-tech-trek.png | Provided by Zoe (under 512 px wide, kept at her request) | 2026-12-30 |
+| ABWA Atlanta Area Council | abwa-atlanta-area-council.png | Provided by Zoe (American Business Women's Association logo; WebP converted to PNG without changing pixels) | 2026-12-30 |
+| ABWA Cities by the Bay Chapter | abwa-cities-by-the-bay-chapter.png | Provided by Zoe (American Business Women's Association logo; WebP converted to PNG without changing pixels) | 2026-12-30 |
 | ABWA Enterprising Women Networking SF Chapter | abwa-enterprising-women-networking-sf-chapter.png | https://enterprisingwomennetworking.com/wp-content/uploads/2025/09/logooriginal-.png | 2026-12-30 |
 | AI After 5 | ai-after-5.png | https://aiafter5.com/media/logo.jpg | 2026-12-30 |
 | Alberta Women Entrepreneurs (AWE) | alberta-women-entrepreneurs-awe.svg | https://www.awebusiness.com/ (inline SVG) | 2026-12-30 |
@@ -82,6 +88,8 @@ Logo files for communities in this registry, collected from each community's own
 | JerseySTEM | jerseystem.png | https://jerseystem.org/wp-content/uploads/2026/04/cropped-JerseySTEM_White-Back-Logo.png | 2026-12-30 |
 | Ladies Who Launch | ladies-who-launch.png | https://images.squarespace-cdn.com/content/v1/5b6ba73389c172b48defb895/2a5e1f1b-5aaa-4566-95a3-1cbfb2a89093/Ladies+Who+Launch+Logo.png?format=1500w | 2026-12-30 |
 | Lancaster County Women for Good | lancaster-county-women-for-good.png | https://images.squarespace-cdn.com/content/v1/64d53b2c0afb39235c61e26a/df930b27-ecbe-4740-ac48-5782dc6e8567/LCWG+White+Yellow+Text+Transparent+BG.png?format=1500w | 2026-12-30 |
+| #LatinaGeeks — Los Angeles Chapter | latinageeks-los-angeles-chapter.png | Provided by Zoe (#LatinaGeeks organization logo, shared with the Silicon Valley chapter) | 2026-12-30 |
+| #LatinaGeeks — Silicon Valley Chapter | latinageeks-silicon-valley-chapter.png | Provided by Zoe (#LatinaGeeks organization logo, shared with the Los Angeles chapter) | 2026-12-30 |
 | Latinas Rise | latinas-rise.png | https://latinasrise.org/wp-content/uploads/2023/05/Latinas-Rise-Full-color.png | 2026-12-30 |
 | Lesbians Who Tech & Allies (LWT) | lesbians-who-tech-and-allies-lwt.png | https://lwtsquad.com/wp-content/uploads/2026/01/26_LWT_Logo_A_stacked-horizontal_WHT.png | 2026-12-30 |
 | Let's Talk Womxn (LTW) | lets-talk-womxn-ltw.png | https://letstalkwomxn.com/wp-content/uploads/2021/02/lt-logo-1200.png | 2026-12-30 |
@@ -89,6 +97,7 @@ Logo files for communities in this registry, collected from each community's own
 | Long Island Center for Business & Professional Women (LI Center) | long-island-center-for-business-and-professional-women-li-center.png | https://images.squarespace-cdn.com/content/v1/59c580d7b078692565b11409/1506116392655-BESAC33AB2G5B6CB0500/New-Website-Logo-72017.png?format=1500w | 2026-12-30 |
 | Luminary | luminary.svg | https://www.weareluminary.com/hubfs/luminary-logo.svg | 2026-12-30 |
 | MASS AWIS (Association for Women in Science, Massachusetts chapter) | mass-awis-association-for-women-in-science-massachusetts-chapter.png | https://static.wixstatic.com/media/17ced2_b2ebbc4f285e432688e44bfa3ac8f15d~mv2.jpg | 2026-12-30 |
+| Monday Girl | monday-girl.png | Provided by Zoe | 2026-12-30 |
 | Montgomery Women | montgomery-women.svg | https://montgomerywomen.org/wp-content/uploads/2023/02/Montgomery-Women-Logo-Tagline.svg | 2026-12-30 |
 | Mountain Women in Business | mountain-women-in-business.png | https://static.wixstatic.com/media/7e6160_a548006b220d4f88bf2e3895df4b8da8~mv2.png | 2026-12-30 |
 | Nanaimo Women's Business Network (NWBN) | nanaimo-womens-business-network-nwbn.png | https://static.wixstatic.com/media/ff4d01_439604f6d9aa4a1fad1fa55e92d0c838~mv2.png | 2026-12-30 |
@@ -122,8 +131,8 @@ Logo files for communities in this registry, collected from each community's own
 | SCWIST (Society for Canadian Women in Science and Technology) | scwist-society-for-canadian-women-in-science-and-technology.svg | https://scwist.ca/wp-content/themes/scwist/img/logo/logo-sm.svg | 2026-12-30 |
 | She Leads AI | she-leads-ai.svg, she-leads-ai-icon.png | https://sheleadsai.ai/ (inline SVG); icon: https://sheleadsai.ai/wp-content/uploads/2026/06/slai-favicon-2026.webp | 2026-12-30 |
 | SHE Leads Group — Colorado region | she-leads-group-colorado-region.png | https://www.sheleadsgroup.com/media/gwedmcdw/website_logo_centered.png | 2026-12-30 |
-| she256 | she256.svg | https://she256.org/_nuxt/img/ec0da77.svg | 2026-12-30 |
 | She's Geeky | shes-geeky.png | https://shesgeeky.org/wp-content/uploads/2026/03/sg_logo_bwsquare.png | 2026-12-30 |
+| she256 | she256.svg | https://she256.org/_nuxt/img/ec0da77.svg | 2026-12-30 |
 | SheTech Explorer (Women Tech Council) | shetech-explorer-women-tech-council.svg | https://www.shetechexplorer.com/shetech-assets/Shetech logo White.svg | 2026-12-30 |
 | Sisters Female Founders | sisters-female-founders.png | https://femsf.com/brand/sisters-word.png | 2026-12-30 |
 | Societelle | societelle.png | https://static.wixstatic.com/media/6208bd_99efd3b7c8f547d5ad558a918ce2ef15~mv2.png | 2026-12-30 |
@@ -135,8 +144,8 @@ Logo files for communities in this registry, collected from each community's own
 | STEM for Her | stem-for-her.png | https://irp.cdn-website.com/c2da6fb6/dms3rep/multi/opt/SFH-logo-1920w.png | 2026-12-30 |
 | SWITCH (formerly Women 2.0) | switch-formerly-women-20.svg | https://switchthefuture.com/wp-content/uploads/logo-white.svg | 2026-12-30 |
 | Table Stakes Media | table-stakes-media.png | https://tablestakesmedia.com/assets/logo-D38McD6g.png | 2026-12-30 |
-| Tech-Moms | tech-moms.png | https://static.wixstatic.com/media/15eee1_cd97cb72e9b1418eb26ad0e5cc4b70f8~mv2.png | 2026-12-30 |
 | Tech Women of ATL | tech-women-of-atl.png | https://cdn.prod.website-files.com/68117f2f4cf6f3ade1e908b4/6ac90383613bf2d588d70e89_TWofATL%20LOGOS%20-%201.png | 2026-12-30 |
+| Tech-Moms | tech-moms.png | https://static.wixstatic.com/media/15eee1_cd97cb72e9b1418eb26ad0e5cc4b70f8~mv2.png | 2026-12-30 |
 | TechGirlz | techgirlz.png | https://www.techgirlz.org/logos/horizontal-color.png | 2026-12-30 |
 | Technolgap, Ottawa | technolgap-ottawa.png | https://technolgap.org/logo.png | 2026-12-30 |
 | Technovation | technovation.svg | https://cdn.prod.website-files.com/6a81e7955aa1892d5f67e381/6a9221418cecebe0e38a2555_Technovation_2026_Logos_TECHNOVATION%20Obsidian.svg | 2026-12-30 |
@@ -171,9 +180,10 @@ Logo files for communities in this registry, collected from each community's own
 | WISE Sudbury (Women in Science, Engineering, Trades and Technology) | wise-sudbury-women-in-science-engineering-trades-and-technology.png | https://img1.wsimg.com/isteam/ip/b925c6c6-6109-4077-8e31-2b3f6b2cc0e8/logo/0ca738cb-c27c-4ca6-a981-5eafe67ff20f.png | 2026-12-30 |
 | WISE Women's Business Center | wise-womens-business-center.png | https://wisecenter.org/wp-content/uploads/2020/10/cropped-Wise-Logo-simple.png | 2026-12-30 |
 | WiSPY (Women in Software & Python) | wispy-women-in-software-and-python.png | http://www.womeninsoftware.com/assets/2025_womeninsoftwarepython-wispy_banner.PNG | 2026-12-30 |
-| Women 2.0 | women-20.png | https://women2.com/wp-content/uploads/2017/10/women2-logo.png | 2026-12-30 |
-| Women Advancing Equity (WAE, formerly The Poderosas) | women-advancing-equity-wae-formerly-the-poderosas.png | https://static.wixstatic.com/media/68dc88_4c2cc0a61d894b66af60155abac421fd~mv2.png | 2026-12-30 |
 | Women + AI | women-ai.png | https://substack-post-media.s3.amazonaws.com/public/images/62b96563-7c73-4895-b6a9-ca8986e80aa2_558x558.png | 2026-12-30 |
+| Women 2.0 | women-20.png | https://women2.com/wp-content/uploads/2017/10/women2-logo.png | 2026-12-30 |
+| Women @ Work | women-work.png | https://womenatworkny.com/wp-content/uploads/2016/06/logo.png | 2026-12-30 |
+| Women Advancing Equity (WAE, formerly The Poderosas) | women-advancing-equity-wae-formerly-the-poderosas.png | https://static.wixstatic.com/media/68dc88_4c2cc0a61d894b66af60155abac421fd~mv2.png | 2026-12-30 |
 | Women Belong | women-belong.png | https://womenbelong.com/wp-content/uploads/2023/04/CI_C_WB_logo_V-Blue.png | 2026-12-30 |
 | Women Coders Inclusive Org (WCIO), San Diego | women-coders-inclusive-org-wcio-san-diego.png | https://womencoders.tech/images/Women_Coders_Banner_Logo.png | 2026-12-30 |
 | Women CyberSecurity Society (WCS2) | women-cybersecurity-society-wcs2.png | https://img1.wsimg.com/isteam/ip/5795f3b9-166b-4f0b-8fe7-c9ea16fe60f7/NEW%202021%20WCS2%20LOGO_v3.png | 2026-12-30 |
@@ -184,27 +194,26 @@ Logo files for communities in this registry, collected from each community's own
 | Women in Business Medicine Hat | women-in-business-medicine-hat.png | https://images.squarespace-cdn.com/content/v1/66c12be9b1e34c11aa6d534a/47c0ef2c-77aa-4393-b304-c005da2f0a64/Full+Logo_Full+Color.png?format=1500w | 2026-12-30 |
 | Women in Communications & Technology (WCT) | women-in-communications-and-technology-wct.png | https://wct-fct.com/wp-content/themes/wct-theme/library/images/wct-logo_dark.png | 2026-12-30 |
 | Women in STEM at UT Austin (WiSTEM) — STEM Girl Day | women-in-stem-at-ut-austin-wistem-stem-girl-day.png | https://girlday.utexas.edu/sites/default/files/STEM%20Girl%20Day%20Words%20Only%20-%20Horizontal.png | 2026-12-30 |
-| Women in Tech® Canada | women-in-tech-canada.png | https://women-in-tech.org/wp-content/uploads/2023/12/womenintech-logo-2024.png | 2026-12-30 |
 | Women in Tech SEO (WTS) | women-in-tech-seo-wts.png | https://cdn.sanity.io/images/6wk7frg9/production/17fce45c74bd3554ecb039a20469d861296a167b-2085x2085.png | 2026-12-30 |
 | Women in Tech WNY (TechBuffalo, Be in Buffalo and 43North) | women-in-tech-wny-techbuffalo-be-in-buffalo-and-43north.png | https://info.techbuffalo.org/hs-fs/hubfs/WIT%20logo%20(1).png?width=587&height=188&name=WIT%20logo%20(1).png | 2026-12-30 |
 | Women in Technology (WIT), Atlanta | women-in-technology-wit-atlanta.svg | https://mywit.org/wp-content/themes/greenmellen-wit/images/wit-logo.svg | 2026-12-30 |
 | Women in Technology (WIT), DC area | women-in-technology-wit-dc-area.png | https://www.womenintechnology.org/assets/images/logos/NEW_WiT%202%20Color%20Logo.png | 2026-12-30 |
+| Women in Tech® Canada | women-in-tech-canada.png | https://women-in-tech.org/wp-content/uploads/2023/12/womenintech-logo-2024.png | 2026-12-30 |
 | Women on Site (WOS) | women-on-site-wos.png | https://static.wixstatic.com/media/558b95_9136e46fa1cd44b79f73e76b6c2ba95c~mv2.png | 2026-12-30 |
 | Women R.I.S.E. (Women Rising In Success & Entrepreneurship) | women-rise-women-rising-in-success-and-entrepreneurship.png | https://images.squarespace-cdn.com/content/v1/66f22ced63546f2e6f4d759d/3e64e9ea-9916-4a47-b9ca-451d724f28ac/2.png?format=1500w | 2026-12-30 |
 | Women Who Code | women-who-code.svg | https://womenwhocode.com/wp-content/uploads/2025/01/25_WomenWhoCode_logo_yllw.svg | 2026-12-30 |
 | Women Who Do Data (W2D2) | women-who-do-data-w2d2.png | https://images.squarespace-cdn.com/content/v1/695f3583ba8e5d3467ccfb79/76d886fe-503c-42bf-9b03-16bfb53cc05e/W2D2+logo+-+color+KO.png?format=1500w | 2026-12-30 |
 | Women Who Network (WWN) | women-who-network-wwn.png | https://vibe.filesafe.space/1794346842144160480/attachments/215decda-b5e8-410d-bc6d-98f3ff85a900.png | 2026-12-30 |
-| Women, Work, & Calling — Professional Women's Network (PWN) | women-work-and-calling-professional-womens-network-pwn.png | https://images.squarespace-cdn.com/content/v1/62b0d2b1c5919e5b610b677d/f71537ed-dec2-409b-b3ed-a8a8cdbc522b/Registered+Trademark+WWC+Logos+%281%29.png?format=1500w | 2026-12-30 |
-| Women @ Work | women-work.png | https://womenatworkny.com/wp-content/uploads/2016/06/logo.png | 2026-12-30 |
-| WomenHack | womenhack.svg | https://womenhack.com/wp-content/plugins/womenhack-core/assets/img/logo-white.svg | 2026-12-30 |
-| Women’s Business Center at ASSETS | womens-business-center-at-assets.svg | https://assetspa.org/womens-business-center/ (inline SVG) | 2026-12-30 |
 | Women's Business Center of Northern Virginia (WBC NoVa) | womens-business-center-of-northern-virginia-wbc-nova.png | https://wbcofnova.org/wp-content/uploads/2025/12/Womens-Business-Center-of-Northern-Virginia-570.jpg | 2026-12-30 |
 | Women's Business Center of Utah (WBCUtah) | womens-business-center-of-utah-wbcutah.png | https://images.squarespace-cdn.com/content/v1/68003651aa21425056794074/ac1ca442-0ab9-4b26-9138-7fb0b95a563d/WBCUtah_Full_Logo.png?format=1500w | 2026-12-30 |
 | Women's Business Enterprise Center East (WBEC-East) | womens-business-enterprise-center-east-wbec-east.svg | https://wbeceast.com/wp-content/themes/wbeceast/assets/images/logo-wbec-east.svg | 2026-12-30 |
 | Women's Entrepreneur Network (WEN) | womens-entrepreneur-network-wen.png | https://files.leadconnectorhq.com/file/6afb3e1f7c3b573a6285b248/263349795-332307681654879-7053345896397948714-n.png | 2026-12-30 |
 | Women's Forum of New York | womens-forum-of-new-york.png | https://www.womensforumny.org/wp-content/uploads/2024/04/WFNY-New.png | 2026-12-30 |
 | Women's High Tech Coalition (WHTC) | womens-high-tech-coalition-whtc.png | https://images.squarespace-cdn.com/content/v1/6425cfa42b684b67a3d0d1f2/1f2067e4-b9c5-4ca8-b9c4-0891ecbe821a/WHTC+horizontal+color%404x.png?format=1500w | 2026-12-30 |
+| Women, Work, & Calling — Professional Women's Network (PWN) | women-work-and-calling-professional-womens-network-pwn.png | https://images.squarespace-cdn.com/content/v1/62b0d2b1c5919e5b610b677d/f71537ed-dec2-409b-b3ed-a8a8cdbc522b/Registered+Trademark+WWC+Logos+%281%29.png?format=1500w | 2026-12-30 |
+| WomenHack | womenhack.svg | https://womenhack.com/wp-content/plugins/womenhack-core/assets/img/logo-white.svg | 2026-12-30 |
 | WomenTech Network | womentech-network.png | https://www.womentech.net/sites/default/files/glazed-cms-media/womentech-network-logo-whit_-_copy_0.png | 2026-12-30 |
+| Women’s Business Center at ASSETS | womens-business-center-at-assets.svg | https://assetspa.org/womens-business-center/ (inline SVG) | 2026-12-30 |
 | Woven (community for women in data and AI) | woven-community-for-women-in-data-and-ai.png | https://static.wixstatic.com/media/ab63a0_fbeae3b7c95a4271ad6bb5fa28295132~mv2.png | 2026-12-30 |
 | WSTEM TO (Women in STEM Toronto) | wstem-to-women-in-stem-toronto.png | https://img1.wsimg.com/isteam/ip/90b0a15e-c566-4cc4-a904-858ddae65b5e/logo/3dd14d58-4b96-4eb2-aba8-c20be17c8399.png | 2026-12-30 |
 | XR Women student chapter, Ringling College | xr-women-student-chapter-ringling-college.png | https://images.squarespace-cdn.com/content/v1/5fbb05a2c20ad074c5e9f5d4/102056d2-4819-43d1-86a6-6eaad55dfe9b/XR+Women+logo+horizontal+dark.png?format=1500w | 2026-12-30 |
