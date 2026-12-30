@@ -616,3 +616,8 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `learnings/method-learnings.md`: method entry for this run.
 - `learnings/what-shes-learning.md`: diary entry, because the landscape changed.
 - `learnings/digests/digests.md`: index row for this digest.
+
+## [2026-12-30] backfill | Community logos: communities listed on the GIGY site
+- 627 communities considered (11 filed records and 616 candidates). Found a full logo for 187, plus 6 separate icons. Formats: 40 SVG and 147 PNG full logos; icons 2 SVG and 4 PNG.
+- Not found: 440. Only a parent organisation's or platform's logo: 130; only a small raster under 512 px: 101; skipped for terms, robots.txt or a bot check: 90; no logo identifiable: 90; unreachable: 14; no official site of its own: 14; logo file over 2 MB: 1.
+- Files and sources are listed in `registry/logos/README.md`. The remaining communities (closed or dormant entries not listed on the GIGY site) follow in a later batch.

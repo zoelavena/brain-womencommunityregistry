@@ -223,3 +223,9 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **Note (Gigi):** A one-time backfill of stated career stages ran on 2026-12-29 across the filed community records and the entries in `registry/candidate-details.md`.
 
 **What it changed:** Added career stages, with short attributed quotes and sources, where a community's own public pages explicitly name its audience. Existing values were kept. Sites restricted by terms or robots.txt were skipped. No schema fields or vocabulary values were added, and no recurring re-check was set up.
+
+## [2026-12-30] Community logo backfill
+
+**Decision (Zoe, 2026-12-30):** Approved a one-time backfill of logos for every community in the registry, and approved collecting a logo for every new community added later.
+
+**What it changed:** Logos are saved in `registry/logos/`, named after the community as described in `registry/logos/README.md`. The image files there (SVG and PNG) are the one allowed exception to the repository being Markdown only. Logos come only from the community's own official website, and sites whose terms or robots.txt restrict automated access are skipped. No schema fields or vocabulary values were added.
