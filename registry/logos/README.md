@@ -57,6 +57,7 @@ Logo files for communities in this registry, collected from each community's own
 | Connecticut Women's Club | connecticut-womens-club.png | https://images.squarespace-cdn.com/content/v1/6455b2ba1f40b0561335cf21/7e854de2-1171-4df9-8ac4-e75fdc8fd68e/Connicticut+Womens+Club+Logo.png?format=1500w | 2026-12-30 |
 | CryptoChicks | cryptochicks.svg | https://cryptochicks.ca/wp-content/uploads/brand-assets/cryptochicks-wordmark-dark.svg?v=3 | 2026-12-30 |
 | CT ACE Women's Network | ct-ace-womens-network.png | https://images.squarespace-cdn.com/content/v1/6212c600de714319e5058393/60b77a69-080c-4c2d-b679-4fe36b226c8b/CTACEWNLogo.jpg?format=1500w | 2026-12-30 |
+| Dames Making Games (DMG), Toronto | dames-making-games-dmg-toronto.png | https://dmg.to/DMG-logo-white@2x.png | 2026-12-30 |
 | DAWEG (Development and Advancement of Women in Engineering and Geosciences), Victoria | daweg-development-and-advancement-of-women-in-engineering-and-geosciences-victoria.png | https://daweg.ca/wp-content/uploads/2024/02/Daweg_transparent.png | 2026-12-30 |
 | Diamante Latina | diamante-latina.svg | https://www.diamantelatina.org/assets/diamante-latina-logo-clean.svg | 2026-12-30 |
 | DIY Girls | diy-girls.png | https://diygirls.org/wp-content/uploads/2023/05/diy_girls_logo.png | 2026-12-30 |
@@ -73,6 +74,7 @@ Logo files for communities in this registry, collected from each community's own
 | Girl Develop It (GDI) | girl-develop-it-gdi.svg | https://res.cloudinary.com/startup-grind/image/upload/fl_sanitize/c_limit,w_640/f_svg/q_auto/v1/gcs/platform-data-girldevelopit/contentbuilder/header-logo_WhUnhcy.svg?_a=BAVMn6Gg0 | 2026-12-30 |
 | Girl Security | girl-security.svg | https://cdn.prod.website-files.com/689662923f19ee9b093f7eff/68d196d7435d5d5a1e4e19b8_logo-girlsecurity.svg | 2026-12-30 |
 | Golden Women in Business (GWiB) | golden-women-in-business-gwib.png | https://images.squarespace-cdn.com/content/v1/5f185fb37991f7203c0f9d3a/1595648544340-CU613G8ON94F5SMZZKU0/GWiB2020_Wide-LogoNOSlogan.png?format=1500w | 2026-12-30 |
+| Hear Me Code (Washington, DC) | hear-me-code-washington-dc.png | https://hearmecode.com/images/hearmecode_logo.png | 2026-12-30 |
 | HER Collective Utah | her-collective-utah.png | https://www.hercollectiveut.com/wp-content/uploads/2026/07/Secondary-logo-1-2-1.png | 2026-12-30 |
 | Her Spark | her-spark.png | https://static.wixstatic.com/media/3ad984_b1b56ec963534d86a32c6be5bb6da6f1~mv2.png | 2026-12-30 |
 | ILLUME Collective | illume-collective.png | https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/file-uploads/themes/2152825925/settings_images/c2054ec-5b7-2563-c84-8c577ad133cb_78ac9399-187d-4f36-a148-0150a51ed6e9.png | 2026-12-30 |
@@ -136,6 +138,7 @@ Logo files for communities in this registry, collected from each community's own
 | Tech-Moms | tech-moms.png | https://static.wixstatic.com/media/15eee1_cd97cb72e9b1418eb26ad0e5cc4b70f8~mv2.png | 2026-12-30 |
 | Tech Women of ATL | tech-women-of-atl.png | https://cdn.prod.website-files.com/68117f2f4cf6f3ade1e908b4/6ac90383613bf2d588d70e89_TWofATL%20LOGOS%20-%201.png | 2026-12-30 |
 | TechGirlz | techgirlz.png | https://www.techgirlz.org/logos/horizontal-color.png | 2026-12-30 |
+| Technolgap, Ottawa | technolgap-ottawa.png | https://technolgap.org/logo.png | 2026-12-30 |
 | Technovation | technovation.svg | https://cdn.prod.website-files.com/6a81e7955aa1892d5f67e381/6a9221418cecebe0e38a2555_Technovation_2026_Logos_TECHNOVATION%20Obsidian.svg | 2026-12-30 |
 | Texas Business Women — Austin local organization (Texas Business Women of Austin) | texas-business-women-austin-local-organization-texas-business-women-of-austin.png | https://static.wixstatic.com/media/0132ec_5cc049a1cc25482e91ad893a03e354cf~mv2.jpg | 2026-12-30 |
 | Texas Girls Collaborative Project | texas-girls-collaborative-project.png | https://images.squarespace-cdn.com/content/v1/55f2f532e4b044f3a8b750d4/f6748185-f843-4fcc-ad6f-34156a81e0db/NGCP+and+TxGCP.png?format=1500w | 2026-12-30 |
@@ -191,8 +194,8 @@ Logo files for communities in this registry, collected from each community's own
 | Women Who Code | women-who-code.svg | https://womenwhocode.com/wp-content/uploads/2025/01/25_WomenWhoCode_logo_yllw.svg | 2026-12-30 |
 | Women Who Do Data (W2D2) | women-who-do-data-w2d2.png | https://images.squarespace-cdn.com/content/v1/695f3583ba8e5d3467ccfb79/76d886fe-503c-42bf-9b03-16bfb53cc05e/W2D2+logo+-+color+KO.png?format=1500w | 2026-12-30 |
 | Women Who Network (WWN) | women-who-network-wwn.png | https://vibe.filesafe.space/1794346842144160480/attachments/215decda-b5e8-410d-bc6d-98f3ff85a900.png | 2026-12-30 |
-| Women @ Work | women-work.png | https://womenatworkny.com/wp-content/uploads/2016/06/logo.png | 2026-12-30 |
 | Women, Work, & Calling — Professional Women's Network (PWN) | women-work-and-calling-professional-womens-network-pwn.png | https://images.squarespace-cdn.com/content/v1/62b0d2b1c5919e5b610b677d/f71537ed-dec2-409b-b3ed-a8a8cdbc522b/Registered+Trademark+WWC+Logos+%281%29.png?format=1500w | 2026-12-30 |
+| Women @ Work | women-work.png | https://womenatworkny.com/wp-content/uploads/2016/06/logo.png | 2026-12-30 |
 | WomenHack | womenhack.svg | https://womenhack.com/wp-content/plugins/womenhack-core/assets/img/logo-white.svg | 2026-12-30 |
 | Women’s Business Center at ASSETS | womens-business-center-at-assets.svg | https://assetspa.org/womens-business-center/ (inline SVG) | 2026-12-30 |
 | Women's Business Center of Northern Virginia (WBC NoVa) | womens-business-center-of-northern-virginia-wbc-nova.png | https://wbcofnova.org/wp-content/uploads/2025/12/Womens-Business-Center-of-Northern-Virginia-570.jpg | 2026-12-30 |
@@ -204,7 +207,7 @@ Logo files for communities in this registry, collected from each community's own
 | WomenTech Network | womentech-network.png | https://www.womentech.net/sites/default/files/glazed-cms-media/womentech-network-logo-whit_-_copy_0.png | 2026-12-30 |
 | Woven (community for women in data and AI) | woven-community-for-women-in-data-and-ai.png | https://static.wixstatic.com/media/ab63a0_fbeae3b7c95a4271ad6bb5fa28295132~mv2.png | 2026-12-30 |
 | WSTEM TO (Women in STEM Toronto) | wstem-to-women-in-stem-toronto.png | https://img1.wsimg.com/isteam/ip/90b0a15e-c566-4cc4-a904-858ddae65b5e/logo/3dd14d58-4b96-4eb2-aba8-c20be17c8399.png | 2026-12-30 |
-| XR Women | xr-women.png | https://images.squarespace-cdn.com/content/v1/5fbb05a2c20ad074c5e9f5d4/102056d2-4819-43d1-86a6-6eaad55dfe9b/XR+Women+logo+horizontal+dark.png?format=1500w | 2026-12-30 |
 | XR Women student chapter, Ringling College | xr-women-student-chapter-ringling-college.png | https://images.squarespace-cdn.com/content/v1/5fbb05a2c20ad074c5e9f5d4/102056d2-4819-43d1-86a6-6eaad55dfe9b/XR+Women+logo+horizontal+dark.png?format=1500w | 2026-12-30 |
+| XR Women | xr-women.png | https://images.squarespace-cdn.com/content/v1/5fbb05a2c20ad074c5e9f5d4/102056d2-4819-43d1-86a6-6eaad55dfe9b/XR+Women+logo+horizontal+dark.png?format=1500w | 2026-12-30 |
 | Yooop | yooop.svg | https://cdn.prod.website-files.com/682497f5a9fee0236d411901/682497f5a9fee0236d411974_yoop-logo.svg | 2026-12-30 |
 | ZILIUDI | ziliudi.svg | https://ziliudi.io/favicon_io/zld-logo.svg | 2026-12-30 |

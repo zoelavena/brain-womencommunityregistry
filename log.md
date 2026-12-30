@@ -618,6 +618,12 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `learnings/digests/digests.md`: index row for this digest.
 
 ## [2026-12-30] backfill | Community logos: communities listed on the GIGY site
-- 627 communities considered (11 filed records and 616 candidates). Found a full logo for 187, plus 6 separate icons. Formats: 40 SVG and 147 PNG full logos; icons 2 SVG and 4 PNG.
+- 627 communities considered (11 filed records and 616 candidates). Found a full logo for 187, plus 6 separate icons. Formats: 37 SVG and 150 PNG full logos; icons 2 SVG and 4 PNG.
 - Not found: 440. Only a parent organisation's or platform's logo: 130; only a small raster under 512 px: 101; skipped for terms, robots.txt or a bot check: 90; no logo identifiable: 90; unreachable: 14; no official site of its own: 14; logo file over 2 MB: 1.
 - Files and sources are listed in `registry/logos/README.md`. The remaining communities (closed or dormant entries not listed on the GIGY site) follow in a later batch.
+
+## [2026-12-30] backfill | Community logos: closed or dormant communities and leads
+- 8 closed or dormant communities not listed on the GIGY site: found a full logo for 3 (Dames Making Games, Technolgap, Hear Me Code), all PNG. Not found: 5. Skipped because robots.txt returned a bot check: 2; unreachable: 1; only a small raster under 512 px: 1 (ChickTech, 406 px); no logo identifiable: 1 (the Women Powering Technology site now shows unrelated content).
+- 247 leads in `registry/candidate-details.md` were not collected, because leads are not communities with a confirmed official site.
+- One-time logo backfill totals: 635 communities considered (627 listed on the GIGY site and 8 closed or dormant). Found a full logo for 190, plus 6 separate icons (full logos: 37 SVG, 153 PNG). Not found: 445. Only a parent organisation's or platform's logo: 130; only a small raster under 512 px: 102; skipped for terms, robots.txt or a bot check: 92; no logo identifiable: 91; unreachable: 15; no official site of its own: 14; logo file over 2 MB: 1.
+- Correction to the previous entry: the full logos in that batch were 37 SVG and 150 PNG, not 40 SVG and 147 PNG.
