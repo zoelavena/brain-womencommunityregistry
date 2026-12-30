@@ -9,6 +9,40 @@ This is **Gigi's log of what each run teaches me about the research method itsel
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
 
+## 2026-12-30, morning: Harrisburg and Lancaster
+
+### What worked
+- Event searches found most of the communities: chamber groups, science-centre girls' programs and Harrisburg Women Leaders Association. Adding "Central Pennsylvania" to a women-in-tech search found the Technology Council of Central Pennsylvania's Women In Tech program, which the first generic Harrisburg search did not. → [[2026-12-30-morning]]
+- Searching for a surrounding area (the West Shore and Cumberland) found the Business Women's Forum, but no ongoing women's network there.
+- Chamber membership application pages, opened without submitting anything, showed Harrisburg's membership prices and Lancaster's non-refundable membership term; the general membership pages did not show both. → [[2026-12-30-morning]]
+- The page reader loaded both chamber calendars and the Northern Lancaster County Chamber page after curl failed.
+
+### What didn't
+- Eventbrite's city listings for Harrisburg and Lancaster were mostly promoted events or events in Maryland, Delaware and other cities. A Middletown event turned out to be in Middletown, Delaware.
+- Lancaster tech searches overlapped with Lancaster, California, and with general tech meetups. No Lancaster community was found specifically for professional women in tech.
+- The Pennsylvania directory had only a handful of Harrisburg and Lancaster entries; it added Northern Lancaster County Chamber, the ASSETS women's business center and the WPO lead.
+- Searches for published cancellation terms found little for TCCP, Girls Code Club, ASSETS and Lancaster County Women for Good.
+
+### Known communities resurfacing
+- Women Leaders Association resurfaced again as a city chapter, as in Pittsburgh. Polka Dot Powerhouse resurfaced as a Lancaster chapter.
+- Women Presidents' Organization appeared again only through a directory link to its national site, as with Philadelphia on 2026-12-28.
+
+### Blocked sources
+- Harrisburg and Lancaster chamber calendars: 403 to curl. Northern Lancaster County Chamber: curl connection errors. All three loaded through the page reader. No browser was used.
+- Meetup, LinkedIn, Facebook, Instagram and X were not opened; two Meetup-only Lancaster groups were logged as leads.
+
+### Recurring scope questions
+- Annual women's conferences hosted by chambers, women's social or philanthropic communities, and groups whose volunteer status is unclear.
+
+### Changed for next time
+- Check the state on each event before opening it, especially when a city name repeats in a neighbouring state.
+- Open the chamber's public membership application page for prices and terms, without submitting it.
+- Next, unless Zoe decides otherwise: Lehigh Valley, then York.
+
+### Timing and effort
+- Box clock (America/Resolute, UTC-6). Run fired at 8:01am; reading the repo and conventions began at 8:01am. Research searches began at 8:02am. Filing began at 8:06am.
+- 32 web searches and 93 page requests: 65 page opens (59 curl opens, 6 page-reader opens) and 28 robots.txt requests (27 curl, 1 page reader), including failures and repeats. No browser, no Sankey, no Figma.
+
 ## 2026-12-29, morning: Pittsburgh and its suburbs
 
 ### What worked

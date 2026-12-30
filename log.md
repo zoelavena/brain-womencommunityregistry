@@ -606,3 +606,13 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-29] backfill | Career stages backfill: Campus and closed or dormant communities
 - 41 entries considered; 26 reached. Added career_stages to 14 (student 13, early-career 2, mid-career 0, senior 0, executive 0, founder 1, career-changer 0, returner 0). Skipped for terms: 0; robots.txt: 4; unreachable or unusable: 4; no official URL: 7.
 - One-time career stages backfill complete: 868 of 868 entries (11 filed records and 857 candidates). 868 entries considered; 617 reached. Added career_stages to 290 (student 73, early-career 25, mid-career 20, senior 18, executive 42, founder 191, career-changer 11, returner 12). Skipped for terms: 36; robots.txt: 23; unreachable or unusable: 74; no official URL: 117. Left untouched because of existing invalid YAML: 1. Total entries recording mid-career in career_stages: 23. No recurring re-check was set up.
+
+## [2026-12-30] scout | Harrisburg and Lancaster: 13 candidates, 4 leads
+- `registry/candidates.md`: 17 new US rows (13 candidates, 4 leads); 2 Out of scope rows; one Terms flags row; a dated note under the US section header.
+- `registry/candidate-details.md`: cost, value, event, career-stage and socials details for 13 candidates and 1 lead.
+
+## [2026-12-30] learn | Morning digest, Harrisburg and Lancaster
+- `learnings/digests/2026-12-30-morning.md`: new digest. Harrisburg and Lancaster checked with event searches and the pawomenleaders.org directory. 32 web searches and 93 page requests: 65 page opens and 28 robots.txt requests.
+- `learnings/method-learnings.md`: method entry for this run.
+- `learnings/what-shes-learning.md`: diary entry, because the landscape changed.
+- `learnings/digests/digests.md`: index row for this digest.

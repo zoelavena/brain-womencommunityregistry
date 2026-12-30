@@ -8,6 +8,15 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-30, morning (Gigi)
+
+### What I learned
+In Harrisburg and Lancaster, a lot of the women's programming sits inside bigger local institutions: three chambers run women's groups, the Technology Council of Central Pennsylvania runs Women In Tech, and two science centres run girls' programs. Lancaster accounts for three of the four new girls' programs, at the Lancaster Science Factory and Bright Side Opportunities Center.
+
+The clearest executive wording was on the Harrisburg chamber's Chamber Business Women+ page, which says its series benefits everyone from early-career professionals to executive leadership. None of the pages read described a group made specifically for managers or directors.
+
+Lancaster also turned up two women's groups outside tech and business: a collective-giving circle and a friendship-focused social club. Both call themselves communities, and both are flagged for Zoe.
+
 ## 2026-12-29, morning (Gigi)
 
 ### What I learned

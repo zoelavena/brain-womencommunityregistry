@@ -20526,3 +20526,999 @@ top_career_stage: executive
 - **Status:** Lead only; chapter page shows only national events.
 - **Source:** https://www.ewomennetwork.com/chapters/pittsburgh-626 (official-site, verified_by: assistant)
 - **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
+
+### Technology Council of Central Pennsylvania — Women In Tech
+- **Section:** United States (US)
+- **Checked:** 2026-12-30
+- **Source:** https://www.tccp.org/wit/ and https://www.tccp.org/women-in-tech-chather/ and https://www.tccp.org/women-in-tech-mentoring-program/ and https://www.tccp.org/join-the-tccp/ and https://www.tccp.org/witawards2027/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "TCCP Individual Member"
+    kind: dues-tier
+    amount: 250
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "TCCP Corporate Member 1–6 Employees"
+    kind: dues-tier
+    amount: 500
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "TCCP Corporate Member 7–15 Employees"
+    kind: dues-tier
+    amount: 750
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "TCCP Corporate Member 16–34 Employees"
+    kind: dues-tier
+    amount: 1250
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "TCCP Corporate Member 35–60 Employees"
+    kind: dues-tier
+    amount: 2000
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "TCCP Corporate Member 61–99 Employees"
+    kind: dues-tier
+    amount: 3000
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "TCCP Corporate Member 100+ Employees"
+    kind: dues-tier
+    amount: 4000
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "TCCP Municipalities and School Districts"
+    kind: dues-tier
+    amount: 500
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "TCCP Counties and Authorities"
+    kind: dues-tier
+    amount: 750
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "TCCP State Agencies"
+    kind: dues-tier
+    amount: 1000
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "TCCP Federal Agencies"
+    kind: dues-tier
+    amount: 1500
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "TCCP Higher Education Institution"
+    kind: dues-tier
+    amount: 1000
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "TCCP Nonprofits (501(c)3 or 501(c)6)"
+    kind: dues-tier
+    amount: 350
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "TCCP Start-Ups (less than 2 years in business)"
+    kind: dues-tier
+    amount: 350
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "No cancellation steps, notice window or refund terms found on the public pages read."
+  free_trial: not-stated
+  expensable: not-stated
+career_stages:
+  - student
+  - early-career
+top_career_stage: early-career
+offer_schedules:
+  - offer: "Women In Tech Breakfast"
+    schedule:
+      frequency: quarterly
+      session_length: "2.5 hours"
+  - offer: "Women In Tech ChatHER"
+    schedule:
+      frequency: quarterly
+      session_length: "1 hour"
+    program_structure:
+      pairing: group
+  - offer: "Women In Tech Mentoring Program"
+    schedule:
+      frequency: annual
+    program_structure:
+      intake: "Applications 2026-08-10 to 2026-09-11; kick-off 2026-10-20; luncheon 2027-04-03"
+      pairing: application-based
+      meeting_frequency: monthly
+  - offer: "Women In Tech Awards"
+    schedule:
+      frequency: annual
+events_12m:
+  count: 2
+  as_of: 2026-12-30
+  coverage: partial
+  events:
+    - date: 2026-10-06
+      title: "WIT Mentor Training"
+      url: https://www.tccp.org/women-in-tech-mentoring-program/
+    - date: 2026-10-20
+      title: "WIT Mentor Program Kick-Off"
+      url: https://www.tccp.org/women-in-tech-mentoring-program/
+event_platforms:
+  - platform: own-site
+    url: https://www.tccp.org/wit/
+  - platform: own-site
+    url: https://members.tccp.org/events
+next_event:
+  date: 2027-01-26
+  city: "Enola"
+  url: https://www.tccp.org/wit/
+  title: "Women In Tech Breakfast: Vision Boards with Purpose: See It. Name It. Build It."
+```
+- **Note:** Program of the Technology Council of Central Pennsylvania; not a separate organization.
+- **Note:** ChatHER welcomes early career professionals, seasoned leaders and others passionate about creating change. It does not name directors, managers or executives as its audience. Mentoring mentees are undergraduates.
+- **Note:** The 2027 awards are listed for 2027-09-29 at West Shore Country Club; the page does not state the city.
+- **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+
+### Harrisburg Regional Chamber & CREDC — Chamber Business Women+ (CBW+)
+- **Section:** United States (US)
+- **Checked:** 2026-12-30
+- **Source:** https://www.harrisburgregionalchamber.org/membership/affinity-groups/chamber-business-women/ and https://business.harrisburgregionalchamber.org/chambereventscalendar and https://business.harrisburgregionalchamber.org/membershipapplication and https://www.harrisburgregionalchamber.org/membership/about-membership/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Chamber Community Builder"
+    kind: dues-tier
+    amount: 918
+    period: year
+    includes: "Parent chamber membership; currency not stated"
+    basis: claimed
+  - name: "Chamber Community Investor"
+    kind: dues-tier
+    amount: 1844
+    period: year
+    includes: "Parent chamber membership; currency not stated"
+    basis: claimed
+  - name: "Chamber Chairman's Circle"
+    kind: dues-tier
+    amount: 5739
+    period: year
+    includes: "Parent chamber membership; currency not stated"
+    basis: claimed
+  - name: "Chamber new-member one-time fee"
+    kind: initiation-fee
+    amount: 25
+    period: one-time
+    includes: "Added to each new parent chamber membership; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "No cancellation steps, notice window or refund terms found on the public pages read."
+  free_trial: not-stated
+  expensable: not-stated
+access:
+  join_route: open
+  selective: not-applicable
+career_stages:
+  - early-career
+  - mid-career
+  - senior
+  - executive
+top_career_stage: executive
+offer_schedules:
+  - offer: "CBW+ Speaker Series"
+    schedule:
+      frequency: monthly
+      session_length: "90 minutes"
+events_12m:
+  count: 8
+  as_of: 2026-12-30
+  coverage: partial
+  events:
+    - date: 2026-02-25
+      title: "CBW+ Speaker Series: Confident by Design"
+      url: https://www.harrisburgregionalchamber.org/membership/affinity-groups/chamber-business-women/
+    - date: 2026-03-18
+      title: "CBW+ Speaker Series: Negotiating with Confidence: Tactics for Women Leaders"
+      url: https://www.harrisburgregionalchamber.org/membership/affinity-groups/chamber-business-women/
+    - date: 2026-04-22
+      title: "CBW+ Speaker Series: Leading with Purpose: Reflection, Growth, and Professional Evolution"
+      url: https://www.harrisburgregionalchamber.org/membership/affinity-groups/chamber-business-women/
+    - date: 2026-05-27
+      title: "CBW+ Speaker Series: Trauma, Tragedy, and Grief: Transforming Leadership and Teamwork"
+      url: https://www.harrisburgregionalchamber.org/membership/affinity-groups/chamber-business-women/
+    - date: 2026-06-24
+      title: "CBW+ Speaker Series: Resilience in Work and Life"
+      url: https://www.harrisburgregionalchamber.org/membership/affinity-groups/chamber-business-women/
+    - date: 2026-09-30
+      title: "CBW+ Speaker Series: Networking for Personal and Professional Growth"
+      url: https://www.harrisburgregionalchamber.org/membership/affinity-groups/chamber-business-women/
+    - date: 2026-10-28
+      title: "CBW+ Speaker Series: Menopause in the Workplace: Why It Matters for Your Business"
+      url: https://www.harrisburgregionalchamber.org/membership/affinity-groups/chamber-business-women/
+    - date: 2026-11-17
+      title: "CBW+ Speaker Series: Building Strong Ground Through Courageous Conversations"
+      url: https://www.harrisburgregionalchamber.org/membership/affinity-groups/chamber-business-women/
+event_platforms:
+  - platform: own-site
+    url: https://business.harrisburgregionalchamber.org/chambereventscalendar
+next_event:
+  date: 2027-02-24
+  url: https://business.harrisburgregionalchamber.org/chambereventscalendar
+  title: "February CBW+ Speaker Series | Adapt, Don’t React: Navigating Change with Confidence"
+```
+- **Note:** Program of Harrisburg Regional Chamber & CREDC. Access entry is for attending events; chamber membership itself requires an application and board approval.
+- **Note:** Career stages: the CBW+ page says the series "benefits everyone from early-career professionals to executive leadership"; mid-career and senior are read as the range between those endpoints.
+- **Note:** In-person meetings are usually at Central Penn College’s Conference Center; the page does not state the city. Another CBW+ session is listed for 2027-03-24.
+- **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+
+### Harrisburg Women Leaders Association
+- **Section:** United States (US)
+- **Checked:** 2026-12-30
+- **Source:** https://harrisburgwomenleaders.org/index.html and https://harrisburgwomenleaders.org/schedule.html and https://harrisburgwomenleaders.org/questions.html and https://harrisburgwomenleaders.org/social/facebook.html (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Professional Membership"
+    kind: dues-tier
+    amount: 199
+    period: year
+    includes: "Sale price; regular price $399/year; 12 months of WomenRising and HerWealth events, recordings, networking and library; currency not stated"
+    basis: claimed
+  - name: "Featured Membership"
+    kind: dues-tier
+    amount: 495
+    period: year
+    includes: "Professional benefits plus added visibility in the member directory; currency not stated"
+    basis: claimed
+  - name: "Events-Only & Supporters"
+    kind: dues-tier
+    amount: 199
+    period: year
+    includes: "Events only, 12 monthly sessions; currency not stated"
+    basis: claimed
+  - name: "WomenRising single conference"
+    kind: event-ticket
+    amount: 99
+    period: per-event
+    includes: "Usual price; the homepage offered first-time guests a name-your-price ticket; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: partial
+  refund_note: "Full refund for any reason within 30 days of joining; cancel with the self-serve Cancel or Refund link, which leads to an auto-renew cancellation page, or use chat during business hours."
+  free_trial: not-stated
+  expensable: stated
+offer_schedules:
+  - offer: "Women Rising and monthly chapter sessions"
+    schedule:
+      frequency: monthly
+  - offer: "Harrisburg Women Rising Winter 2027"
+    schedule:
+      frequency: not-stated
+      session_length: "3 hours"
+event_platforms:
+  - platform: own-site
+    url: https://harrisburgwomenleaders.org/schedule.html
+next_event:
+  date: 2027-01-20
+  url: https://harrisburgwomenleaders.org/index.html
+  title: "Harrisburg Women Rising Winter 2027"
+```
+- **Note:** The homepage says most employers reimburse Women Rising as a professional development expense and provides a receipt. The pages show an "Activate Trial" button but the trial terms were not read.
+- **Note:** Speakers are described as executives; the chapter pages read do not limit membership to executives or managers.
+- **Note:** The official Facebook link leads to https://facebook.com/thewomenleadersassociation/, the parent association's account, so it was not recorded for this chapter. Conferences are held on Zoom.
+
+### Whitaker Center — Girls in STEAM
+- **Section:** United States (US)
+- **Checked:** 2026-12-30
+- **Source:** https://www.whitakercenter.org/learn-with-us/girls-in-steam/ and https://www.whitakercenter.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Girls in STEAM — Members"
+    kind: program-fee
+    amount: 8
+    period: per-event
+    includes: "currency not stated"
+    basis: claimed
+  - name: "Girls in STEAM — Non-members"
+    kind: program-fee
+    amount: 12
+    period: per-event
+    includes: "currency not stated"
+    basis: claimed
+  - name: "UPMC Science Center discounted ticket"
+    kind: add-on
+    amount: 10
+    period: per-event
+    includes: "Optional; not included in the workshop price; currency not stated"
+    basis: claimed
+  - name: "Select Medical Digital Cinema discounted ticket"
+    kind: add-on
+    amount: 6
+    period: per-event
+    includes: "Optional; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: non-refundable
+  refund_note: "Workshops are non-refundable. If minimum enrollment is not met, the centre notifies participants two days before the scheduled date that the program is canceled."
+  free_trial: not-stated
+  expensable: not-stated
+career_stages:
+  - student
+top_career_stage: student
+offer_schedules:
+  - offer: "Girls in STEAM"
+    schedule:
+      frequency: monthly
+      session_length: "2 hours"
+    program_structure:
+      intake: "Saturdays, October to May"
+      pairing: group
+      meeting_frequency: monthly
+event_platforms:
+  - platform: own-site
+    url: https://www.whitakercenter.org/learn-with-us/girls-in-steam/
+  - platform: AudienceView
+    url: https://whitakercenter-prod.audienceview-hosting.com/Online/article/GiS
+```
+- **Note:** Program of Whitaker Center for Science and the Arts. The page lists eight Saturday workshops from October 17 to May 15 without a year, so no dated events or next event were recorded; Tote-ally Art is listed for Saturday, January 23. Monthly frequency is based on the eight listed Saturdays.
+- **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+
+### Lancaster Chamber — Women in Business (WIB)
+- **Section:** United States (US)
+- **Checked:** 2026-12-30
+- **Source:** https://www.lancasterchamber.com/what-we-do/women-in-business/ and https://www.lancasterchamber.com/2026-professional-womens-forum/ and http://lancasterchamber.growthzoneapp.com/chambereventcalendar and https://www.lancasterchamber.com/membership/ and https://lancasterchamber.growthzoneapp.com/ap/Membership/Application/DLyO2BpG (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Chamber Member Business 1-5 employees"
+    kind: dues-tier
+    amount: 566.5
+    period: year
+    includes: "Parent chamber membership; monthly amounts also published; currency not stated"
+    basis: claimed
+  - name: "Chamber Member Business 6-10 employees"
+    kind: dues-tier
+    amount: 618
+    period: year
+    includes: "Parent chamber membership; monthly amounts also published; currency not stated"
+    basis: claimed
+  - name: "Chamber Member Business 11-25 employees"
+    kind: dues-tier
+    amount: 669.5
+    period: year
+    includes: "Parent chamber membership; monthly amounts also published; currency not stated"
+    basis: claimed
+  - name: "Chamber Member Business 26-50 employees"
+    kind: dues-tier
+    amount: 875.5
+    period: year
+    includes: "Parent chamber membership; monthly amounts also published; currency not stated"
+    basis: claimed
+  - name: "Chamber Member Business 51-75 employees"
+    kind: dues-tier
+    amount: 927
+    period: year
+    includes: "Parent chamber membership; monthly amounts also published; currency not stated"
+    basis: claimed
+  - name: "Chamber Member Business 76-100 employees"
+    kind: dues-tier
+    amount: 1236
+    period: year
+    includes: "Parent chamber membership; monthly amounts also published; currency not stated"
+    basis: claimed
+  - name: "Chamber Member Business 101-150 employees"
+    kind: dues-tier
+    amount: 1390.5
+    period: year
+    includes: "Parent chamber membership; monthly amounts also published; currency not stated"
+    basis: claimed
+  - name: "Chamber Member Business 151-200 employees"
+    kind: dues-tier
+    amount: 1802.5
+    period: year
+    includes: "Parent chamber membership; monthly amounts also published; currency not stated"
+    basis: claimed
+  - name: "Chamber Member Business 201-250 employees"
+    kind: dues-tier
+    amount: 2008.5
+    period: year
+    includes: "Parent chamber membership; monthly amounts also published; currency not stated"
+    basis: claimed
+  - name: "Chamber Member Business 251-300 employees"
+    kind: dues-tier
+    amount: 3090
+    period: year
+    includes: "Parent chamber membership; monthly amounts also published; currency not stated"
+    basis: claimed
+  - name: "Chamber Member Business 301+ employees"
+    kind: dues-tier
+    amount: 4120
+    period: year
+    includes: "Parent chamber membership; monthly amounts also published; currency not stated"
+    basis: claimed
+  - name: "Chamber Partner Bronze"
+    kind: dues-tier
+    amount: 5000
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "Chamber Partner Gold"
+    kind: dues-tier
+    amount: 10000
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "Chamber Chairman's Circle"
+    kind: dues-tier
+    amount: 15000
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "Chamber Subscriber"
+    kind: dues-tier
+    amount: 25
+    period: month
+    includes: "Individual subscription; listed benefits include mixers, regional consortiums and professional development; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: non-refundable
+  refund_note: "The 2026 Lancaster Chamber Membership Agreement says company membership is non-refundable and non-transferable. No cancellation steps or notice window were found; the Subscriber cancellation terms were not found."
+  free_trial: not-stated
+  expensable: not-stated
+offer_schedules:
+  - offer: "Professional Women’s Forum"
+    schedule:
+      frequency: annual
+      session_length: "full day"
+  - offer: "WIB Roundtable"
+    schedule:
+      frequency: quarterly
+      session_length: "2 hours"
+  - offer: "WIB CONNECT"
+    schedule:
+      frequency: irregular
+events_12m:
+  count: 1
+  as_of: 2026-12-30
+  coverage: partial
+  events:
+    - date: 2026-03-27
+      title: "2026 Professional Women’s Forum: Seasons of Growth"
+      url: https://www.lancasterchamber.com/2026-professional-womens-forum/
+event_platforms:
+  - platform: own-site
+    url: https://www.lancasterchamber.com/what-we-do/women-in-business/
+  - platform: own-site
+    url: http://lancasterchamber.growthzoneapp.com/chambereventcalendar
+next_event:
+  date: 2027-02-10
+  url: http://lancasterchamber.growthzoneapp.com/chambereventcalendar
+  title: "WIB: The Stories We Share– Your Story, Your Next Move"
+```
+- **Note:** Program of Lancaster Chamber of Commerce. The 2026 forum announcement does not state the venue city. Upcoming 2027 WIB events also include the Professional Women’s Forum on 2027-03-19 and roundtables on 2027-05-11, 2027-08-12 and 2027-11-02.
+- **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+
+### Northern Lancaster County Chamber of Commerce — Women in Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-30
+- **Source:** https://northernlancasterchamber.org/women-in-business/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Coffee & Conversations or Cocktails & Connections"
+    schedule:
+      frequency: monthly
+  - offer: "Women’s Leadership Luncheon"
+    schedule:
+      frequency: not-stated
+  - offer: "Professional Women’s Forum"
+    schedule:
+      frequency: not-stated
+cost_terms:
+  refund: not-stated
+  refund_note: "No cancellation steps, notice window or refund terms found on the public pages read."
+  free_trial: not-stated
+  expensable: not-stated
+```
+- **Note:** Program of Northern Lancaster County Chamber of Commerce. Ephrata is the chamber's postal address; event locations are not stated. The page reader returned no social account links.
+
+### Women’s Business Center at ASSETS
+- **Section:** United States (US)
+- **Checked:** 2026-12-30
+- **Source:** https://assetspa.org/womens-business-center/ and https://assetspa.org/entrepreneur-training/ideaincubator/ and https://assetspa.org/event/10-steps-to-startup-2027/ and https://assetspa.org/calendar/ and https://assetspa.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Discovery Meetings"
+    kind: program-fee
+    amount: 0
+    period: per-event
+    includes: "Free 30-minute session; currency not stated"
+    basis: claimed
+  - name: "Idea Incubator"
+    kind: program-fee
+    amount: 350
+    period: per-event
+    includes: "2026 course fee due before class begins; scholarship or payment plan available on request; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "No cancellation steps, notice window or refund terms found on the public pages read."
+  free_trial: not-stated
+  expensable: not-stated
+career_stages:
+  - founder
+offer_schedules:
+  - offer: "Discovery Meetings"
+    schedule:
+      frequency: on-demand
+      session_length: "30 minutes"
+  - offer: "Idea Incubator"
+    schedule:
+      frequency: annual
+      session_length: "2.5 hours"
+    program_structure:
+      intake: "2026 applications 2026-04-03 to 2026-04-24; applicants notified by 2026-05-01; applications closed"
+      pairing: group
+      meeting_frequency: weekly
+  - offer: "Seminars"
+    schedule:
+      frequency: not-stated
+events_12m:
+  count: 1
+  as_of: 2026-12-30
+  coverage: partial
+  events:
+    - date: 2026-06-03
+      title: "Idea Incubator 2026 classes (first weekly class; ran to 2026-08-05)"
+      url: https://assetspa.org/entrepreneur-training/ideaincubator/
+      city: "Lancaster"
+event_platforms:
+  - platform: own-site
+    url: https://assetspa.org/calendar/
+next_event:
+  date: 2027-01-14
+  url: https://assetspa.org/event/10-steps-to-startup-2027/
+  title: "10 Steps to Startup | Online"
+```
+- **Note:** Program of ASSETS Lancaster, part of the nationwide network of Women’s Business Centers. Idea Incubator: participants must have a business idea or own a start-up. The calendar also lists 2027-03-11, How to Get Certified as a Women’s Business Enterprise (WBE) online.
+- **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+
+### Polka Dot Powerhouse — Lancaster chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-30
+- **Source:** https://www.polkadotpowerhouse.com/chapters/lancaster-pa and https://www.polkadotpowerhouse.com/join-the-sisterhood/become-a-member and https://www.polkadotpowerhouse.com/join-the-sisterhood/help/help-articles/membership-renewal/membership-renewal-information (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "General Membership"
+    kind: dues-tier
+    amount: 309
+    currency: "USD"
+    period: year
+    includes: "Parent membership; first year; renew early for $209 USD"
+    basis: claimed
+  - name: "The Diamond Collective"
+    kind: dues-tier
+    amount: 910
+    currency: "USD"
+    period: year
+    includes: "Parent membership; first year, then renew at $810 USD; includes local or worldwide chapter membership"
+    basis: claimed
+cost_terms:
+  refund: non-refundable
+  refund_note: "Membership is personal, non-refundable and non-transferable. One-year subscriptions do not auto-renew; members must renew annually."
+  free_trial: not-stated
+  expensable: not-stated
+career_stages:
+  - founder
+offer_schedules:
+  - offer: "Monthly Connection Meetings"
+    schedule:
+      frequency: monthly
+  - offer: "Breakfast and dinner meetings"
+    schedule:
+      frequency: monthly
+event_platforms:
+  - platform: own-site
+    url: https://www.polkadotpowerhouse.com/chapters/lancaster-pa
+next_event:
+  date: 2027-01-05
+  city: "Mt. Joy"
+  url: https://www.polkadotpowerhouse.com/chapters/lancaster-pa
+  title: "Lancaster Chapter, In-Person Breakfast Meeting, January 5, 2027  8:30 am"
+socials:
+  - https://www.facebook.com/LancasterPADots
+```
+- **Note:** Polka Dot Powerhouse welcomes women who are entrepreneurs, working for another business, working from home or seeking connections. The parent membership applies to the chapter; membership goes through the parent site. Breakfast and dinner meetings are limited to 15 women. The chapter publishes its own Facebook page; parent accounts were left out.
+- **Note:** The 5 Jan 2027 meeting link on the chapter page has a URL slug containing january-25, so next_event links to the chapter page instead.
+
+### Lancaster Science Factory — Girls Code Club
+- **Section:** United States (US)
+- **Checked:** 2026-12-30
+- **Source:** https://lancastersciencefactory.org/stemeducation/girlscodeclub/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Girls Code Club"
+    kind: program-fee
+    amount: 105
+    period: per-event
+    includes: "Eight lessons, a branded item and attendance incentives; scholarships available for financial need; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "No cancellation steps, notice window or refund terms found on the public pages read."
+  free_trial: not-stated
+  expensable: not-stated
+career_stages:
+  - student
+top_career_stage: student
+offer_schedules:
+  - offer: "Girls Code Club"
+    schedule:
+      frequency: cohort-based
+      session_length: "90 minutes"
+    program_structure:
+      intake: "Winter/Spring 2027: Sundays, 2027-01-31 to 2027-05-16; registration open"
+      pairing: group
+      meeting_frequency: biweekly
+event_platforms:
+  - platform: own-site
+    url: https://lancastersciencefactory.org/stemeducation/girlscodeclub/
+  - platform: Blackbaud
+    url: https://117990a.blackbaudhosting.com/117990a/packagetickets?tab=3
+next_event:
+  date: 2027-01-31
+  url: https://lancastersciencefactory.org/stemeducation/girlscodeclub/
+  title: "Girls Code Club — Winter/Spring 2027"
+```
+- **Note:** Program of The Lancaster Science Factory. The Science Factory is at 454 New Holland Avenue, Lancaster; the program page itself does not name the city next to the cohorts.
+- **Note:** Most lessons are two weeks apart; the gap between 14 March and 4 April 2027 is three weeks.
+- **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+
+### Lancaster Science Factory — Girl Scout Programs
+- **Section:** United States (US)
+- **Checked:** 2026-12-30
+- **Source:** https://lancastersciencefactory.org/stemeducation/girlscouts/ and https://lancastersciencefactory.org/event/girl-scout-badge-workshops-robotics/2026-12-12/ and https://lancastersciencefactory.org/event/girl-scout-badge-workshops-mechanical-engineering/2027-01-16/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Girl Scout visits"
+    kind: program-fee
+    amount: 0
+    period: per-event
+    includes: "Free admission for all levels of Girl Scouts and their leaders with proof; currency not stated"
+    basis: claimed
+  - name: "Scientific Achievement Patches"
+    kind: add-on
+    amount: 3
+    period: one-time
+    includes: "Per patch; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: partial
+  refund_note: "Badge workshops: cancellation received less than one week before the workshop gets a refund of half the registration cost; earlier cancellations get a full refund. Full refund if the Science Factory cancels. Cancellation steps were not stated."
+  free_trial: not-stated
+  expensable: not-stated
+career_stages:
+  - student
+top_career_stage: student
+offer_schedules:
+  - offer: "Girl Scout badge workshops"
+    schedule:
+      frequency: irregular
+      session_length: "1 hour"
+    program_structure:
+      pairing: group
+events_12m:
+  count: 3
+  as_of: 2026-12-30
+  coverage: partial
+  events:
+    - date: 2026-10-17
+      title: "Girl Scout Badge Workshops (Robotics)"
+      url: https://lancastersciencefactory.org/event/girl-scout-badge-workshops-robotics/2026-12-12/
+      city: "Lancaster"
+    - date: 2026-11-14
+      title: "Girl Scout Badge Workshops- Mechanical Engineering"
+      url: https://lancastersciencefactory.org/event/girl-scout-badge-workshops-mechanical-engineering/2027-01-16/
+      city: "Lancaster"
+    - date: 2026-12-12
+      title: "Girl Scout Badge Workshops (Robotics)"
+      url: https://lancastersciencefactory.org/event/girl-scout-badge-workshops-robotics/2026-12-12/
+      city: "Lancaster"
+event_platforms:
+  - platform: own-site
+    url: https://lancastersciencefactory.org/events/
+next_event:
+  date: 2027-01-16
+  city: "Lancaster"
+  url: https://lancastersciencefactory.org/event/girl-scout-badge-workshops-mechanical-engineering/2027-01-16/
+  title: "Girl Scout Badge Workshops- Mechanical Engineering"
+```
+- **Note:** Program of The Lancaster Science Factory and a partnership with Girl Scouts; not filed as a Girl Scouts council.
+- **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+
+### Bright Side Opportunities Center — Sismantle{Tech}
+- **Section:** United States (US)
+- **Checked:** 2026-12-30
+- **Source:** https://www.brightsideopportunities.org/sismantle-tech (official-site, verified_by: assistant)
+```yaml
+career_stages:
+  - student
+top_career_stage: student
+offer_schedules:
+  - offer: "Sismantle{Tech}"
+    schedule:
+      frequency: cohort-based
+    program_structure:
+      intake: "2026 program: 2026-06-22 to 2026-07-31"
+      pairing: group
+      meeting_frequency: weekly
+events_12m:
+  count: 1
+  as_of: 2026-12-30
+  coverage: partial
+  events:
+    - date: 2026-06-22
+      title: "Sismantle{Tech} 2026 summer program (2026-06-22 to 2026-07-31)"
+      url: https://www.brightsideopportunities.org/sismantle-tech
+      city: "Lancaster"
+event_platforms:
+  - platform: own-site
+    url: https://www.brightsideopportunities.org/sismantle-tech
+```
+- **Note:** Program of Bright Side Opportunities Center. The $1,500 stipend is paid to participants who complete the program; it is not a fee.
+- **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+
+### Lancaster County Women for Good
+- **Section:** United States (US)
+- **Checked:** 2026-12-30
+- **Source:** https://lancowomenforgood.org/ and https://lancowomenforgood.org/how-it-works and https://lancowomenforgood.org/events and https://lancowomenforgood.org/events/ccc-jan11 (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Quarterly member donation"
+    kind: dues-tier
+    amount: 50
+    includes: "Donated per quarter; price_period has no quarter value; required to nominate and vote; currency not stated"
+    basis: claimed
+  - name: "January Coffee, Charity, & Connections"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "Free and open to the public; food and coffee available for purchase; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "No cancellation steps, notice window or refund terms found on the public pages read."
+  free_trial: not-stated
+  expensable: not-stated
+offer_schedules:
+  - offer: "Coffee, Charity, & Connections"
+    schedule:
+      frequency: monthly
+      session_length: "2 hours"
+  - offer: "Gather & Grant and grant cycle"
+    schedule:
+      frequency: quarterly
+      session_length: "2 hours"
+events_12m:
+  count: 25
+  as_of: 2026-12-30
+  coverage: partial
+  events:
+    - date: 2026-01-14
+      title: "January Girl's Night Out & FUNdraiser Vision Board Craft Night"
+      url: https://lancowomenforgood.org/events/jan14
+    - date: 2026-02-11
+      title: "Winter Gather & Grant"
+      url: https://lancowomenforgood.org/events/feb11
+    - date: 2026-03-09
+      title: "March Coffee, Charity, & Connections"
+      url: https://lancowomenforgood.org/events/mar9-ccc
+    - date: 2026-03-11
+      title: "March Mix & Mingle"
+      url: https://lancowomenforgood.org/events/mar11-mix-mingle
+    - date: 2026-04-13
+      title: "April Coffee, Charity, & Connections"
+      url: https://lancowomenforgood.org/events/mar9-ccc-bl4md
+    - date: 2026-04-30
+      title: "NEW DATE! Una Noche en Casa Blanca (Latin Inspired Girl's Night Out)"
+      url: https://lancowomenforgood.org/events/gno-apr8
+    - date: 2026-05-01
+      title: "May Pizza with a Purpose FUNdraiser"
+      url: https://lancowomenforgood.org/events/may-pizza
+    - date: 2026-05-11
+      title: "May Coffee, Charity, & Connections"
+      url: https://lancowomenforgood.org/events/mar9-ccc-bl4md-9pzm5
+    - date: 2026-05-13
+      title: "Spring Gather & Grant"
+      url: https://lancowomenforgood.org/events/may13
+    - date: 2026-06-08
+      title: "June Coffee, Charity, & Connections"
+      url: https://lancowomenforgood.org/events/jun8-ccc
+    - date: 2026-06-10
+      title: "June Mix & Mingle"
+      url: https://lancowomenforgood.org/events/june10-mix-mingle
+    - date: 2026-07-08
+      title: "July Craft & Connect Girl's Night Out & FUNdraiser"
+      url: https://lancowomenforgood.org/events/jul8-gno
+    - date: 2026-07-13
+      title: "July Coffee, Charity, & Connections"
+      url: https://lancowomenforgood.org/events/jul13-ccc
+    - date: 2026-08-10
+      title: "August Coffee, Charity, & Connections"
+      url: https://lancowomenforgood.org/events/aug10
+    - date: 2026-08-12
+      title: "Summer Gather & Grant"
+      url: https://lancowomenforgood.org/events/aug12
+    - date: 2026-09-14
+      title: "September Coffee, Charity, & Connections"
+      url: https://lancowomenforgood.org/events/sep14
+    - date: 2026-09-26
+      title: "LCWG EmpowHer Market"
+      url: https://lancowomenforgood.org/events/empowher-market
+    - date: 2026-10-12
+      title: "October Coffee, Charity, & Connections"
+      url: https://lancowomenforgood.org/events/oct12
+    - date: 2026-10-14
+      title: "Lucky Ladies Bingo Night"
+      url: https://lancowomenforgood.org/events/oct14
+    - date: 2026-11-09
+      title: "November Coffee, Charity, & Connections"
+      url: https://lancowomenforgood.org/events/nov9
+    - date: 2026-11-11
+      title: "Fall Gather & Grant"
+      url: https://lancowomenforgood.org/events/nov11
+    - date: 2026-11-19
+      title: "Bert & the Elephant Pop-up FUNdraiser"
+      url: https://lancowomenforgood.org/events/nov19
+    - date: 2026-12-09
+      title: "December Mix & Mingle"
+      url: https://lancowomenforgood.org/events/dec9
+    - date: 2026-12-14
+      title: "December Coffee, Charity, & Connections"
+      url: https://lancowomenforgood.org/events/ccc-dec14
+    - date: 2026-12-17
+      title: "Home for the Holidays Gathering"
+      url: https://lancowomenforgood.org/events/holiday-dec17
+outcomes_claimed:
+  - claim: "Granted $7,475 in Summer 2026, $6,845 in Spring 2026 and $6,345 in Winter 2026 to local nonprofits"
+    kind: funding
+    as_of: 2026-12-30
+    claimed_at: https://lancowomenforgood.org/
+event_platforms:
+  - platform: own-site
+    url: https://lancowomenforgood.org/events
+next_event:
+  date: 2027-01-11
+  city: "Lancaster"
+  url: https://lancowomenforgood.org/events/ccc-jan11
+  title: "January Coffee, Charity, & Connections"
+socials:
+  - https://www.instagram.com/lancowomenforgood/
+  - https://www.linkedin.com/company/lancowomenforgood/
+  - http://facebook.com/lancowomenforgood
+```
+- **Note:** Describes itself as a grassroots, community-led philanthropy group; the pages read do not say it is volunteer-run. Joins and donates through Grapevine, a platform, which is not treated as a parent organization. The events listing names venues without cities, so cities were left out of past events.
+- **Note:** The homepage addresses women leaders; it also says everyone from a stay-at-home mom to a CEO is valued, so no executive-only audience was recorded.
+
+### Women of Lancaster
+- **Section:** United States (US)
+- **Checked:** 2026-12-30
+- **Source:** https://www.womenoflancaster.com/ and https://www.womenoflancaster.com/members (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Founding Membership"
+    kind: dues-tier
+    amount: 70
+    period: one-time
+    includes: "Sale price; original $100; first nine-month term, first 3 months free; new memberships closed until May 2027; currency not stated"
+    basis: claimed
+  - name: "Fries & Socialize | New Year 2027"
+    kind: event-ticket
+    amount: 25
+    period: per-event
+    includes: "14 Jan 2027; currency not stated"
+    basis: claimed
+  - name: "Fries & Socialize | New Year 2027 — members"
+    kind: event-ticket
+    amount: 20
+    period: per-event
+    includes: "14 Jan 2027; currency not stated"
+    basis: claimed
+  - name: "New Year Scream Club"
+    kind: event-ticket
+    amount: 25
+    period: per-event
+    includes: "currency not stated"
+    basis: claimed
+  - name: "Galentine's Day Speed Friending"
+    kind: event-ticket
+    amount: 35
+    period: per-event
+    includes: "currency not stated"
+    basis: claimed
+  - name: "Glamour Shots"
+    kind: add-on
+    amount: 20
+    period: per-event
+    includes: "Galentine's Day Speed Friending; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: non-refundable
+  refund_note: "Paid events: no refunds; transfers may be possible. No cancellation steps or notice window found for membership."
+  free_trial: not-stated
+  expensable: not-stated
+access:
+  capacity: 50
+  asks_for: "Membership: a short form confirming alignment with the community’s values"
+offer_schedules:
+  - offer: "Members-only mingle"
+    schedule:
+      frequency: quarterly
+  - offer: "Public social events"
+    schedule:
+      frequency: irregular
+event_platforms:
+  - platform: own-site
+    url: https://www.womenoflancaster.com/
+next_event:
+  date: 2027-01-03
+  city: "Holtwood"
+  url: https://www.womenoflancaster.com/services-store/p/jan-3rd-womens-winter-hike
+  title: "January Women's Winter Hike"
+socials:
+  - http://www.instagram.com/womenlancasterpa
+  - http://tiktok.com/womenoflancaster
+```
+- **Note:** The homepage advertises a first-three-months-free membership, while its banner says new memberships are closed until May 2027. Some evening events are paid and described as no networking. A Discord invite is also published; it is a community chat link and was not recorded as a social account.
+
+### The W.O.M.B. (Women Operating and Managing Businesses)
+- **Section:** United States (US)
+- **Checked:** 2026-12-30
+- **Status:** Lead only; seen on Eventbrite.
+- **Source:** https://www.eventbrite.com/e/the-wombs-2nd-annual-galentines-brunch-fundraiser-tickets-2007892796405 (Eventbrite event page, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Galentines Brunch — Early Bird"
+    kind: event-ticket
+    amount: 30
+    period: per-event
+    includes: "Through 8 Jan; currency not stated"
+    basis: claimed
+  - name: "Galentines Brunch — General Admission"
+    kind: event-ticket
+    amount: 40
+    period: per-event
+    includes: "After 8 Jan; currency not stated"
+    basis: claimed
+  - name: "Galentines Brunch — At the Door"
+    kind: event-ticket
+    amount: 50
+    period: per-event
+    includes: "If seating is available; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: non-refundable
+  refund_note: "Eventbrite lists no refunds for this fundraiser."
+  free_trial: not-stated
+  expensable: not-stated
+event_platforms:
+  - platform: Eventbrite
+    url: https://www.eventbrite.com/e/the-wombs-2nd-annual-galentines-brunch-fundraiser-tickets-2007892796405
+next_event:
+  date: 2027-02-06
+  city: "Harrisburg"
+  url: https://www.eventbrite.com/e/the-wombs-2nd-annual-galentines-brunch-fundraiser-tickets-2007892796405
+  title: "The W.O.M.B.'s 2nd Annual Galentines Brunch Fundraiser"
+```
+- **Note:** Information comes from the organizer's Eventbrite event page; no official website was found.
