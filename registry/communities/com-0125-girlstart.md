@@ -1,10 +1,10 @@
 ---
 id: com-0125
 type: community
-name: "Girlstart"
+name: Girlstart
 url: https://girlstart.org/
 regions: [US]
-cities: ["Austin"]
+cities: [Austin]
 reach: local
 format: in-person
 cost_model: unverified
@@ -51,12 +51,12 @@ sources:
   - url: https://girlstart.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://girlstart.org/news-events/event-calendar/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://girlstart.org/
     kind: official-site
@@ -121,5 +121,5 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- Skipped on 2026-12-31: robots.txt HTTP 403.
 - From first-touch notes (unverified): the conference year on the page (a search excerpt dates it 2026); headquarters (its event calendar lists Austin events, and AWT names "the local Austin chapters of GirlStart").

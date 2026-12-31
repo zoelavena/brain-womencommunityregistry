@@ -4,7 +4,7 @@ type: community
 name: "DivInc — Women in Tech Accelerator"
 url: https://divinc.org/active-accelerators/women-in-tech
 regions: [US]
-cities: ["Austin"]
+cities: [Austin]
 reach: local
 format: in-person
 cost_model: unverified
@@ -17,17 +17,21 @@ access:
 offers:
   - type: courses-training
     claim: "Women in Tech Accelerator"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: cohort-based
     program_structure:
       duration: "10-week program, including two in-person weeks in Austin, Texas"
       intake: "Begins September 21st, 2026; applications closed Friday, September 4"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://divinc.org/active-accelerators/women-in-tech
+    note: "Confirmed on official page (https://divinc.org/active-accelerators/women-in-tech) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Austin women founders search on Luma; DivInc Women in Tech Accelerator: Demo Day, Fri 11 Dec 2026, 1–5pm CST, Indeed Tower, Austin (Luma, opened) (found 2026-12-19; filed from candidates.md during December 2026 clean-up)"
@@ -40,12 +44,27 @@ sources:
   - url: https://divinc.org/internships
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
     verified_by: assistant
   - url: https://divinc.org/active-accelerators/women-in-tech
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://divinc.org/active-accelerators/women-in-tech
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://divinc.org/internships
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://divinc.org/about
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
@@ -54,15 +73,19 @@ cohorts:
   - entry_id: com-0097-coh-001
     name: "Women in Tech Accelerator"
     kind: program
-    city: "Austin"
+    city: Austin
     closes_date: 2026-09-04
     starts_date: 2026-09-21
     cycle_status: started
     source_url: https://divinc.org/active-accelerators/women-in-tech
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+contact_url: https://divinc.org/contact-us
 ---
 
 # DivInc — Women in Tech Accelerator
@@ -119,5 +142,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): whether alumni stay connected as a community.

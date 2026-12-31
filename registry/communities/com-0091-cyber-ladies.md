@@ -15,10 +15,18 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.cyberladies.org/
+    note: "Confirmed on official page (https://www.cyberladies.org/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.cyberladies.org/
+    note: "Confirmed on official page (https://www.cyberladies.org/) on 2026-12-31."
 events_12m:
   count: 2
   as_of: 2026-12-25
@@ -32,7 +40,7 @@ events_12m:
       title: "Cyber Ladies Holiday Reception (Washington, DC)"
       url: https://www.cyberladies.org/
       city: "Washington, DC"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Washington DC women in cybersecurity search (events page in results) (found 2026-12-16; filed from candidates.md during December 2026 clean-up)"
@@ -45,12 +53,30 @@ sources:
   - url: https://www.cyberladies.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "events_12m"]
+    supports: [event_platforms, events_12m]
+    verified_by: assistant
+  - url: https://www.cyberladies.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.cyberladies.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.cyberladies.org/about
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
 ---
 
 # Cyber Ladies
@@ -102,5 +128,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost, legal form, which events page is current.

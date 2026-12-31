@@ -5,7 +5,7 @@ name: "eWomenNetwork — Denver chapter"
 url: https://www.ewomennetwork.com/chapters/denver-654
 org_type: chapter
 regions: [US]
-cities: ["Denver"]
+cities: [Denver]
 reach: local
 format: in-person
 cost_model: unverified
@@ -15,12 +15,16 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.ewomennetwork.com/event
+    note: "Confirmed on official page (https://www.ewomennetwork.com/event) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: denverwomenleaders.org Colorado directory (opened) (found 2026-12-20; filed from candidates.md during December 2026 clean-up)"
@@ -33,12 +37,31 @@ sources:
   - url: https://www.ewomennetwork.com/chapters/denver-654
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://www.ewomennetwork.com/chapters/denver-654
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.ewomennetwork.com/event
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.ewomennetwork.com/page/opt-in/denver-654
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.ewomennetwork.com/join-platinum
+contact_url: https://www.ewomennetwork.com/contactus
 ---
 
 # eWomenNetwork — Denver chapter
@@ -93,5 +116,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost.

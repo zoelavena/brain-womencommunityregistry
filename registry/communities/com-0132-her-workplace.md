@@ -9,19 +9,19 @@ reach: local
 format: hybrid
 cost_model: membership
 price_tiers:
-  - name: "Connect"
+  - name: Connect
     kind: dues-tier
     amount: 250
     period: year
     includes: "Payment plans available; monthly mentorship; currency not stated"
     basis: claimed
-  - name: "Rise"
+  - name: Rise
     kind: dues-tier
     amount: 480
     period: year
     includes: "Payment plans available; twice-monthly mentorship; currency not stated"
     basis: claimed
-  - name: "Lead"
+  - name: Lead
     kind: dues-tier
     amount: 1200
     period: year
@@ -44,14 +44,18 @@ socials:
 event_platforms:
   - platform: own-site
     url: https://www.herworkplace.com/events
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/herworkplace
 offers:
   - type: mentorship
     claim: "Mentorship cohort"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: cohort-based
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.herworkplace.com/
+    note: "Confirmed on official page (https://www.herworkplace.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -61,7 +65,7 @@ next_event:
   city: "New York City"
   url: https://www.herworkplace.com/elevatehersummit
   title: "The Mentor Summit"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Boston women's networking events search on Luma; Her Connect - Meet Your Match, Boston, 125 High Street (Luma, opened; date 11 Feb 2026 from the URL, not confirmed in the text read) (found 2026-12-18; filed from candidates.md during December 2026 clean-up)"
@@ -74,12 +78,12 @@ sources:
   - url: https://www.herworkplace.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
     verified_by: assistant
   - url: https://www.herworkplace.com/events
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.herworkplace.com/
     kind: official-site
@@ -89,18 +93,33 @@ sources:
   - url: https://www.herworkplace.com/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://www.herworkplace.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.herworkplace.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/herworkplace
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors:
   - entry_id: com-0132-cm-001
     name: "Meenakshi Lala"
     role: mentor
-    company: "UrbanStems"
-    title: "CEO"
+    company: UrbanStems
+    title: CEO
     source_url: https://www.herworkplace.com/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0132-cm-002
@@ -110,7 +129,7 @@ coaches_mentors:
     title: "Vice President of Consumer Data"
     source_url: https://www.herworkplace.com/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0132-cm-003
@@ -120,7 +139,7 @@ coaches_mentors:
     title: "EVP, Growth (Social & Creator)"
     source_url: https://www.herworkplace.com/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0132-cm-004
@@ -130,27 +149,27 @@ coaches_mentors:
     title: "Global Head of Marketing & Communications"
     source_url: https://www.herworkplace.com/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0132-cm-005
     name: "Camila Luis"
     role: mentor
-    company: "Google"
+    company: Google
     title: "Creative Strategy & AI Content Creation, Chief People Officer Office"
     source_url: https://www.herworkplace.com/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0132-cm-006
     name: "Anuradha Muralidharan"
     role: mentor
-    company: "Expensify"
+    company: Expensify
     title: "Strategic Advisor, Breakout & Board Member"
     source_url: https://www.herworkplace.com/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
 city_ambassadors: []
@@ -162,9 +181,15 @@ cohorts:
     cycle_status: open
     source_url: https://www.herworkplace.com/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+who_can_join: women-focused-open-to-all
+join_url: https://www.herworkplace.com/membership
+contact_url: https://www.herworkplace.com/contact
 ---
 
 # Her Workplace
@@ -220,5 +245,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): whether Boston events recur.

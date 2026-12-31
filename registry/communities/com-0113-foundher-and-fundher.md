@@ -24,14 +24,18 @@ socials:
   - https://www.youtube.com/@FoundHERFundHER
   - https://www.tiktok.com/@foundherandfundher
 event_platforms:
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/6q91k5l2
 offers:
   - type: networking-events
     claim: "Monthly founder lunches"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://luma.com/6q91k5l2
+    note: "Confirmed on official page (https://luma.com/6q91k5l2) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -41,7 +45,7 @@ next_event:
   city: "Los Angeles"
   url: https://luma.com/cvl624hl
   title: "Reset, Refocus & Rise Los Angeles FoundHER & FundHER Lunch"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Los Angeles women founders search; Women Founders Holiday Lunch (Dec 2026) and the February 2027 \"Know Your Numbers\" lunch (Luma, February page opened) (found 2026-12-15; filed from candidates.md during December 2026 clean-up)"
@@ -54,12 +58,12 @@ sources:
   - url: https://luma.com/6q91k5l2
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://luma.com/femalefounderandfunder?k=c
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://luma.com/6q91k5l2
     kind: event-listing
@@ -69,12 +73,29 @@ sources:
   - url: https://luma.com/6q91k5l2
     kind: event-listing
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://luma.com/6q91k5l2
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/discover
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/pricing
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # FoundHER & FundHER
@@ -130,5 +151,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): size, membership, whether volunteer-run or a company.

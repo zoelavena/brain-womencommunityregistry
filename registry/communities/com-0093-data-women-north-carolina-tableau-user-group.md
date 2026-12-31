@@ -4,7 +4,7 @@ type: community
 name: "Data + Women North Carolina (Tableau User Group)"
 url: https://usergroups.tableau.com/data-women-north-carolina/
 regions: [US]
-cities: ["Cary", "Raleigh"]
+cities: [Cary, Raleigh]
 reach: local
 format: in-person
 cost_model: unverified
@@ -17,7 +17,11 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://usergroups.tableau.com/data-women-north-carolina/
+    note: "Confirmed on official page (https://usergroups.tableau.com/data-women-north-carolina/) on 2026-12-31."
 events_12m:
   count: 4
   as_of: 2026-12-25
@@ -26,19 +30,19 @@ events_12m:
     - date: 2026-07-28
       title: "Ice Cream Social with Data + Women NC"
       url: https://usergroups.tableau.com/events/details/tableau-data-women-north-carolina-presents-ice-cream-social-with-data-women-nc/
-      city: "Cary"
+      city: Cary
     - date: 2026-08-20
       title: "Design Your Next Career Move: From Curiosity to Action"
       url: https://usergroups.tableau.com/events/details/tableau-data-women-north-carolina-presents-design-your-next-career-move-from-curiosity-to-action/
     - date: 2026-09-30
       title: "From Stuck to Standout: A Job Search Evening"
       url: https://usergroups.tableau.com/events/details/tableau-data-women-north-carolina-presents-from-stuck-to-standout-a-job-search-evening/
-      city: "Raleigh"
+      city: Raleigh
     - date: 2026-12-02
       title: "Data in Good Company: A Year-End Celebration"
       url: https://usergroups.tableau.com/events/details/tableau-data-women-north-carolina-presents-data-in-good-company-a-year-end-celebration/cohost-data-women-north-carolina
-      city: "Cary"
-status: unverified
+      city: Cary
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Triangle women in data, product or UX search (found 2026-12-20; filed from candidates.md during December 2026 clean-up)"
@@ -51,32 +55,50 @@ sources:
   - url: https://usergroups.tableau.com/data-women-north-carolina/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://usergroups.tableau.com/events/details/tableau-data-women-north-carolina-presents-ice-cream-social-with-data-women-nc/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["events_12m"]
+    supports: [events_12m]
     verified_by: assistant
   - url: https://usergroups.tableau.com/events/details/tableau-data-women-north-carolina-presents-from-stuck-to-standout-a-job-search-evening/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["events_12m"]
+    supports: [events_12m]
     verified_by: assistant
   - url: https://usergroups.tableau.com/events/details/tableau-data-women-north-carolina-presents-data-in-good-company-a-year-end-celebration/cohost-data-women-north-carolina/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["events_12m"]
+    supports: [events_12m]
     verified_by: assistant
   - url: https://usergroups.tableau.com/data-women-north-carolina/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://usergroups.tableau.com/data-women-north-carolina/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://usergroups.tableau.com/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://usergroups.tableau.com/events/details/tableau-data-women-north-carolina-presents-data-in-good-company-a-year-end-celebration/cohost-data-women-north-carolina/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://usergroups.tableau.com/chapters/
 ---
 
 # Data + Women North Carolina (Tableau User Group)
@@ -131,4 +153,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

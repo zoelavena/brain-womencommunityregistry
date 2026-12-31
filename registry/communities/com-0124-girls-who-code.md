@@ -7,7 +7,7 @@ regions: [US]
 reach: national
 cost_model: free
 price_tiers:
-  - name: "Programs"
+  - name: Programs
     kind: program-fee
     amount: 0
     period: one-time
@@ -26,7 +26,11 @@ socials:
 offers:
   - type: courses-training
     claim: "Structured training, courses or camps described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://girlswhocode.com/
+    note: "Confirmed on official page (https://girlswhocode.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -36,7 +40,7 @@ outcomes_claimed:
     kind: other
     as_of: 2026-12-25
     claimed_at: https://girlswhocode.com/
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: New York girls' coding search; a free \"Girls Who Code program\" run by the United Cultural Association in Brooklyn, Saturdays from 17 Oct 2026, 1–3pm, 829 63rd St (Eventbrite, opened); Girls Who Code was also named as a partner at the Intrepid Museum day (found 2026-12-10; filed from candidates.md during December 2026 clean-up)"
@@ -54,12 +58,32 @@ sources:
   - url: https://girlswhocode.com/programs
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://girlswhocode.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://girlswhocode.com/about-us/strategic-plan
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://girlswhocode.com/programs
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+format: hybrid
+contact_url: https://girlswhocode.com/contact-us
 ---
 
 # Girls Who Code
@@ -115,5 +139,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): headquarters, New York clubs, and whether the United Cultural Association program is an official club.

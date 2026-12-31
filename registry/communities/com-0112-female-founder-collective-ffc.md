@@ -20,21 +20,35 @@ socials:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: not-found
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://femalefoundercollective.com/)."
   - type: courses-training
     claim: "Structured training, courses or camps described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://femalefoundercollective.com/
+    note: "Confirmed on official page (https://femalefoundercollective.com/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: not-found
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://femalefoundercollective.com/)."
   - type: grants-funding
     claim: "Grants, pitch competitions or funding access described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://femalefoundercollective.com/
+    note: "Confirmed on official page (https://femalefoundercollective.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Tech Week official calendar (Tech Week MCP); Vibe Code Lab: Build with AI by Female Founder Collective x Vibe Code Mama, Thu 15 Oct 2026, LA ([Tech Week](https://www.tech-week.com/calendar/la/events/vibe-code-lab-build-with-ai-by-female-founder-collective-x-vibe-code-mama-5f859713-4c5d-4855-8fa9-c56700846756)); also a virtual Voice Build Lab, 8 Oct 2026 (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -47,7 +61,7 @@ sources:
   - url: https://femalefoundercollective.com/terms-and-conditions
     kind: official-site
     accessed: 2026-12-27
-    supports: ["cost_terms"]
+    supports: [cost_terms]
     verified_by: assistant
   - url: https://femalefoundercollective.com/
     kind: official-site
@@ -57,12 +71,20 @@ sources:
   - url: https://femalefoundercollective.com/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://femalefoundercollective.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://femalefoundercollective.com/contact-us
 ---
 
 # Female Founder Collective (FFC)
@@ -120,5 +142,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): price, home city.

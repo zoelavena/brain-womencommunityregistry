@@ -19,12 +19,16 @@ event_platforms:
 offers:
   - type: leadership-program
     claim: "Leadership program described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://bostonchamber.com/networks/womens-network/
+    note: "Confirmed on official page (https://bostonchamber.com/networks/womens-network/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Boston chamber women's network search; 2027 Pinnacle Awards (named on the page; date not in the text read) (found 2026-12-13; filed from candidates.md during December 2026 clean-up)"
@@ -37,7 +41,7 @@ sources:
   - url: https://bostonchamber.com/networks/womens-network/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://bostonchamber.com/networks/womens-network/
     kind: official-site
@@ -47,17 +51,38 @@ sources:
   - url: https://bostonchamber.com/networks/womens-network/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
     verified_by: assistant
   - url: https://bostonchamber.com/event/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://bostonchamber.com/networks/womens-network/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://bostonchamber.com/event/calendar/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://bostonchamber.com/event/calendar/?_upcoming=upcoming&_topic_filter=chamber-foundation
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+format: in-person
+join_url: https://bostonchamber.com/become-a-member/
+contact_url: https://bostonchamber.com/contact-us/
+newsletter_url: https://bostonchamber.com/newsletter-signup/
 ---
 
 # Greater Boston Chamber of Commerce — Women's Network
@@ -115,5 +140,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost (chamber membership).

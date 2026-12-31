@@ -4,7 +4,7 @@ type: community
 name: "HER Collective Utah"
 url: https://www.hercollectiveut.com/
 regions: [US]
-cities: ["Lehi"]
+cities: [Lehi]
 reach: local
 format: in-person
 cost_model: unverified
@@ -15,14 +15,18 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Monthly networking"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.hercollectiveut.com/
+    note: "Confirmed on official page (https://www.hercollectiveut.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Utah women's business search; The Profit Room, Tue 5 Jan 2027, 12–2pm, HAVN Sanctuary, Lehi (seen only in a LinkedIn search excerpt; LinkedIn not opened) (found 2026-12-12; filed from candidates.md during December 2026 clean-up)"
@@ -35,12 +39,31 @@ sources:
   - url: https://www.hercollectiveut.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://www.hercollectiveut.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.hercollectiveut.com/her-upcoming-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.hercollectiveut.com/member-directory/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://hercollectiveut.com/packages/
+contact_url: https://www.hercollectiveut.com/contact-us/
 ---
 
 # HER Collective Utah
@@ -94,5 +117,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): the January event (LinkedIn excerpt only), legal form.

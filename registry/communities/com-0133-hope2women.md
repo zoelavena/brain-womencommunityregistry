@@ -1,12 +1,12 @@
 ---
 id: com-0133
 type: community
-name: "HOPE2Women"
+name: HOPE2Women
 url: https://hope2women.org/
 regions: [US]
 reach: national
 format: in-person
-cost_model: unverified
+cost_model: free
 sectors: [cross-industry]
 socials:
   - https://www.instagram.com/hopetowomen
@@ -17,14 +17,18 @@ event_platforms:
 offers:
   - type: workshops
     claim: "Free webinars"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: on-demand
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://hope2women.org/
+    note: "Confirmed on official page (https://hope2women.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Denver women founders search; Annual Founder Summit 2026, 15–17 Sep 2026, Hyatt Regency Denver Tech Center (summit page, opened) (found 2026-12-20; filed from candidates.md during December 2026 clean-up)"
@@ -37,17 +41,32 @@ sources:
   - url: https://hope2women.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://hope2women.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://hope2women.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://hope2women.org/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://hope2women.org/join-newsletter/
+newsletter_url: https://lp.constantcontactpages.com/sl/aJfLYBO
 ---
 
 # HOPE2Women
@@ -102,5 +121,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership, cost of joining.

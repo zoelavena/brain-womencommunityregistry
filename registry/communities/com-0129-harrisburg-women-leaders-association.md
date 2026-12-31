@@ -127,5 +127,5 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- Left unverified on 2026-12-31: official site (https://harrisburgwomenleaders.org/index.html) is JS-rendered and returned no readable text without a browser.
 - From first-touch notes (unverified): whether the chapter as a whole is volunteer-run.

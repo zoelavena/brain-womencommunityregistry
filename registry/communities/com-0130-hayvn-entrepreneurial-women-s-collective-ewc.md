@@ -33,14 +33,18 @@ event_platforms:
     url: https://hayvn.com/events/
   - platform: own-site
     url: https://hayvn.com/podcasts-and-more/webinars/
-  - platform: "Humanitix"
+  - platform: Humanitix
     url: https://events.humanitix.com/host/hayvn-coworking
 offers:
   - type: networking-events
     claim: "Monthly meetings"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://hayvn.com/ewc_entrepreneur_women/
+    note: "Confirmed on official page (https://hayvn.com/ewc_entrepreneur_women/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-27
@@ -49,7 +53,7 @@ next_event:
   date: 2026-12-29
   url: https://hayvn.com/event/morning-meditation-walk-2026/2026-12-29/
   title: "Morning Meditation & Walk"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Stamford women in tech event search (Nucamp list naming HAYVN HerStory and POWERUp series) and Stamford or Greenwich women founders search (found 2026-12-27; filed from candidates.md during December 2026 clean-up)"
@@ -62,27 +66,48 @@ sources:
   - url: https://hayvn.com/ewc_entrepreneur_women/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://events.humanitix.com/entrepreneurial-women-s-collective-ewc?accesscode=HAYVNGUEST
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://hayvn.com/events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://hayvn.com/ewc_entrepreneur_women/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://hayvn.com/ewc_entrepreneur_women/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://hayvn.com/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://hayvn.com/podcasts-and-more/webinars/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+who_can_join: women-focused-open-to-all
+join_url: https://hayvn.com/event-membership/
+contact_url: https://hayvn.com/contact-us/
+newsletter_url: https://nell3d.substack.com/
 ---
 
 # HAYVN Entrepreneurial Women's Collective (EWC)
@@ -138,4 +163,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

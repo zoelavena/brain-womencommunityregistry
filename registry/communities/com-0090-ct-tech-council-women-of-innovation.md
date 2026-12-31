@@ -5,7 +5,7 @@ name: "CT Tech Council — Women of Innovation"
 url: https://www.ct.org/womenofinnovation
 org_type: professional-association
 regions: [US]
-cities: ["Connecticut"]
+cities: [Connecticut]
 reach: provincial-state
 format: in-person
 cost_model: unverified
@@ -16,14 +16,17 @@ event_platforms:
     url: https://www.ct.org/copy-of-events
   - platform: own-site
     url: https://www.ct.org/event-details/ai-at-work-in-ct-work-in-the-genai-era-from-ai-pilots-to-ai-native-organizations
-  - platform: "Tickettailor"
+  - platform: Tickettailor
     url: https://www.tickettailor.com/events/ctc/1317952
 offers:
   - type: conference
     claim: "Women of Innovation Awards event"
-    delivered: unchecked
+    delivered: not-found
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://www.ct.org/womenofinnovation, https://www.ct.org/copy-of-events, https://www.ct.org/event-details/ai-at-work-in-ct-work-in-the-genai-era-from-ai-pilots-to-ai-native-organizations)."
 events_12m:
   count: 1
   as_of: 2026-12-27
@@ -32,7 +35,7 @@ events_12m:
     - date: 2026-10-27
       title: "21st Women of Innovation Awards Event, Branford"
       url: https://www.ct.org/womenofinnovation
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Hartford women in tech event search (found 2026-12-27; filed from candidates.md during December 2026 clean-up)"
@@ -45,17 +48,37 @@ sources:
   - url: https://www.ct.org/womenofinnovation
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.ct.org/copy-of-events
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://www.ct.org/womenofinnovation
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.ct.org/copy-of-events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.ct.org/event-details/ai-at-work-in-ct-work-in-the-genai-era-from-ai-pilots-to-ai-native-organizations
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.ct.org/membership
+contact_url: https://www.ct.org/contact
+newsletter_url: https://lp.constantcontactpages.com/su/WvLaAuI
 ---
 
 # CT Tech Council — Women of Innovation
@@ -110,4 +133,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

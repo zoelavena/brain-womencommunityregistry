@@ -5,7 +5,7 @@ name: "Design Like a Girl Mentor Program (Washington Architectural Foundation / 
 url: https://dcarchcenter.org/program/design-girl-program
 org_type: professional-association
 regions: [US]
-cities: ["Washington"]
+cities: [Washington]
 reach: local
 format: in-person
 cost_model: paid
@@ -23,17 +23,21 @@ access:
 offers:
   - type: mentorship
     claim: "Design Like a Girl Mentor Program"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: cohort-based
     program_structure:
       duration: "Four full mentoring days on Fridays during DCPS days off, 2026-2027 school year"
       cohort_size: 12
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://dcarchcenter.org/program/design-girl-program
+    note: "Confirmed on official page (https://dcarchcenter.org/program/design-girl-program) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Washington DC girls STEM program search (found 2026-12-23; filed from candidates.md during December 2026 clean-up)"
@@ -43,10 +47,29 @@ sources:
     accessed: 2026-12-25
     supports: [offers]
     verified_by: assistant
+  - url: https://dcarchcenter.org/program/design-girl-program
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://dcarchcenter.org/events-exhibitions
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://dcarchcenter.org/membership
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://dcarchcenter.org/membership
+contact_url: https://dcarchcenter.org/page/contact
 ---
 
 # Design Like a Girl Mentor Program (Washington Architectural Foundation / AIA DC)
@@ -101,4 +124,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

@@ -5,7 +5,7 @@ name: "getWITit — Pittsburgh chapter"
 url: https://getwitit.org/chapters/pittsburgh
 org_type: chapter
 regions: [US]
-cities: ["Pittsburgh"]
+cities: [Pittsburgh]
 reach: local
 format: in-person
 cost_model: unverified
@@ -18,13 +18,25 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://getwitit.org/chapters/pittsburgh
+    note: "Confirmed on official page (https://getwitit.org/chapters/pittsburgh) on 2026-12-31."
   - type: online-community
     claim: "Online community or member portal described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://getwitit.org/chapters/pittsburgh
+    note: "Confirmed on official page (https://getwitit.org/chapters/pittsburgh) on 2026-12-31."
   - type: newsletter
     claim: "Newsletter described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://getwitit.org/chapters/pittsburgh
+    note: "Confirmed on official page (https://getwitit.org/chapters/pittsburgh) on 2026-12-31."
 events_12m:
   count: 3
   as_of: 2026-12-29
@@ -33,16 +45,16 @@ events_12m:
     - date: 2026-09-24
       title: "Building the Future with CMUiii: Women's Pathways to Innovation"
       url: https://getwitit.org/events
-      city: "Pittsburgh"
+      city: Pittsburgh
     - date: 2026-11-05
       title: "Pittsburgh WITCON 2026: Ten Years of Unifying Tech"
       url: https://getwitit.org/events
-      city: "Pittsburgh"
+      city: Pittsburgh
     - date: 2026-12-16
       title: "getWITit PGH: Merry Mentoring"
       url: https://getwitit.org/events
-      city: "Pittsburgh"
-status: unverified
+      city: Pittsburgh
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: getWITit Pittsburgh event search (Merry Mentoring); Women in Technology: Perspectives Across Career Stages on Humanitix (found 2026-12-29; filed from candidates.md during December 2026 clean-up)"
@@ -52,10 +64,27 @@ sources:
     accessed: 2026-12-29
     supports: [offers]
     verified_by: assistant
+  - url: https://getwitit.org/chapters/pittsburgh
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://getwitit.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://getwitit.org/catalyst-leadership-program
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # getWITit — Pittsburgh chapter
@@ -110,5 +139,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost.

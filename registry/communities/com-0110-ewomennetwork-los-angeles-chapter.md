@@ -15,15 +15,22 @@ event_platforms:
 offers:
   - type: conference
     claim: "Annual conference, summit or flagship forum described on official pages"
-    delivered: unchecked
+    delivered: not-found
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://www.ewomennetwork.com/chapters/los-angeles-588, https://www.ewomennetwork.com/event, https://www.ewomennetwork.com/page/opt-in/los-angeles-588)."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.ewomennetwork.com/event
+    note: "Confirmed on official page (https://www.ewomennetwork.com/event) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: lawomenleaders.org Los Angeles directory (opened) (found 2026-12-23; filed from candidates.md during December 2026 clean-up)"
@@ -36,12 +43,31 @@ sources:
   - url: https://www.ewomennetwork.com/chapters/los-angeles-588
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://www.ewomennetwork.com/chapters/los-angeles-588
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.ewomennetwork.com/event
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.ewomennetwork.com/page/opt-in/los-angeles-588
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.ewomennetwork.com/join-platinum
+contact_url: https://www.ewomennetwork.com/contactus
 ---
 
 # eWomenNetwork — Los Angeles Chapter
@@ -96,5 +122,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost, chapter meeting place.

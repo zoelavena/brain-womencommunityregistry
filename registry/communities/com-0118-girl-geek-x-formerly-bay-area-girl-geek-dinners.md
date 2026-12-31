@@ -24,12 +24,16 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://girlgeek.io/
+    note: "Confirmed on official page (https://girlgeek.io/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: web-search
 found_via_note: "GitHub directory sweep: maggiewhite/bayareawomenintech (archived; last push 2019), listed as Bay Area Girl Geek Dinners and Bay Area Girls; also erinjerri/women-in-tech-groups (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -42,17 +46,37 @@ sources:
   - url: https://girlgeek.io/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://girlgeek.io/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://girlgeek.io/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://girlgeek.io/attend/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://girlgeek.io/conferences/elevate-2026/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://girlgeek.io/subscribe/
+newsletter_url: https://girlgeek.io/subscribe/
 ---
 
 # Girl Geek X (formerly Bay Area Girl Geek Dinners)
@@ -107,4 +131,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

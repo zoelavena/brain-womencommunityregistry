@@ -20,17 +20,21 @@ socials:
   - https://www.facebook.com/DSTPghAlumnae
   - https://www.instagram.com/dstpghalumnae
 event_platforms:
-  - platform: "Eventbrite"
+  - platform: Eventbrite
     url: https://www.eventbrite.com/e/entrepreneurship-mindset-series-2026-2027-tickets-2003247636607
 offers:
   - type: networking-events
     claim: "Entrepreneurship Mindset Series 2026-2027"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: cohort-based
       session_length: "90 minutes"
     program_structure:
       intake: "Workshops on 2026-10-29, 2026-11-30 and 2027-01-28; pitch competition on 2027-05-15"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://dstpghalumnae.org/
+    note: "Confirmed on official page (https://dstpghalumnae.org/) on 2026-12-31."
 events_12m:
   count: 2
   as_of: 2026-12-29
@@ -46,7 +50,7 @@ next_event:
   date: 2027-01-28
   url: https://www.eventbrite.com/e/entrepreneurship-mindset-series-2026-2027-tickets-2003247636607
   title: "Entrepreneurship Mindset Series – Funding Strategy and Financial Projections"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Pittsburgh Black women entrepreneur network search (Entrepreneurship Mindset Series 2026-2027, Eventbrite) (found 2026-12-29; filed from candidates.md during December 2026 clean-up)"
@@ -61,10 +65,29 @@ sources:
     accessed: 2026-12-29
     supports: [offers]
     verified_by: assistant
+  - url: https://dstpghalumnae.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.eventbrite.com/e/entrepreneurship-mindset-series-2026-2027-tickets-2003247636607
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://dstpghalumnae.org/?post_type=tribe_events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://dstpghalumnae.org/membership/
+contact_url: https://dstpghalumnae.org/contact-us/
 ---
 
 # Delta Sigma Theta — Pittsburgh Alumnae Chapter
@@ -119,4 +142,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

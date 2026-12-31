@@ -1,7 +1,7 @@
 ---
 id: com-0100
 type: community
-name: "EchoHer"
+name: EchoHer
 url: https://echoher.org/
 org_type: registered-charity
 regions: [US]
@@ -10,7 +10,7 @@ reach: local
 format: in-person
 cost_model: free
 price_tiers:
-  - name: "Community"
+  - name: Community
     kind: dues-tier
     amount: 0
     includes: "'Join the free community'"
@@ -28,21 +28,36 @@ socials:
 event_platforms:
   - platform: own-site
     url: https://echoher.org/events
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/echoher
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://echoher.org/
+    note: "Confirmed on official page (https://echoher.org/) on 2026-12-31."
   - type: courses-training
     claim: "Structured training, courses or camps described on official pages"
-    delivered: unchecked
+    delivered: not-found
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://echoher.org/, https://echoher.org/events, https://luma.com/echoher)."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://echoher.org/events
+    note: "Confirmed on official page (https://echoher.org/events) on 2026-12-31."
   - type: grants-funding
     claim: "Grants, pitch competitions or funding access described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://echoher.org/
+    note: "Confirmed on official page (https://echoher.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -52,7 +67,7 @@ next_event:
   city: "San Jose"
   url: https://luma.com/zfy6o08s
   title: "Beyond CES 2027: Hardware Founder Showcase"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Tech Week official calendar (Tech Week MCP); Coffee Rave for AI Builders, Mon 5 Oct 2026, SF ([Tech Week](https://www.tech-week.com/calendar/sf/events/coffee-rave-for-ai-builders-729327e7-adb9-47b8-b22d-92750c1ea95f)); also Women-Led Startups Pitch & Network (6 Oct, SF), Builders Beyond Barriers (5 Oct, SF) and Founders & Investors Pitch Jam (12 Oct, LA) (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -65,17 +80,17 @@ sources:
   - url: https://echoher.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://echoher.org/events
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://luma.com/echoher
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://echoher.org/
     kind: official-site
@@ -85,17 +100,37 @@ sources:
   - url: https://echoher.org/programs
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
     verified_by: assistant
   - url: https://echoher.org/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://echoher.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://echoher.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/echoher
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://echoher.org/membership
+contact_url: https://echoher.org/contact
+newsletter_url: https://echoherorg.substack.com/
 ---
 
 # EchoHer
@@ -154,5 +189,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): home city.

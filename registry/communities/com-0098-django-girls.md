@@ -26,16 +26,20 @@ event_platforms:
 offers:
   - type: workshops
     claim: "One-day programming workshop"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: irregular
     program_structure:
       duration: one-day
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://djangogirls.org/en/
+    note: "Confirmed on official page (https://djangogirls.org/en/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: web-search
 found_via_note: "GitHub directory sweep: cristianoliveira/awesome4girls; also folkswhocode/awesome-diversity (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -48,17 +52,37 @@ sources:
   - url: https://djangogirls.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://djangogirls.org/en/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://djangogirls.org/en/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://djangogirls.org/en/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://djangogirls.org/en/events/map/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+format: hybrid
+contact_url: https://djangogirls.org/en/contact/
+newsletter_url: https://djangogirls.org/en/newsletter/
 ---
 
 # Django Girls
@@ -113,4 +137,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

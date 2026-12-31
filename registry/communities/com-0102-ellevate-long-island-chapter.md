@@ -18,7 +18,11 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://ellevatenetwork.com/events/310207
+    note: "Confirmed on official page (https://ellevatenetwork.com/events/310207) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -27,7 +31,7 @@ next_event:
   date: 2027-01-06
   url: https://ellevatenetwork.com/events/314860
   title: "Ellevate: 2026 in Review, 2027 in Focus"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: seen on Ellevate's chapter events list while tracing Ellevate New York (found 2026-12-22; filed from candidates.md during December 2026 clean-up)"
@@ -40,17 +44,35 @@ sources:
   - url: https://ellevatenetwork.com/events/310207
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://ellevatenetwork.com/events
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
+    verified_by: assistant
+  - url: https://ellevatenetwork.com/events/310207
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://ellevatenetwork.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://ellevatenetwork.com/events?categories_or_fulltext=%5B102679%5D
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://ellevatenetwork.com/signup
 ---
 
 # Ellevate — Long Island Chapter
@@ -105,5 +127,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): chapter page, cost.

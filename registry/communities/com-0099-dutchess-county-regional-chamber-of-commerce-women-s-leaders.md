@@ -4,7 +4,7 @@ type: community
 name: "Dutchess County Regional Chamber of Commerce — Women's Leadership Alliance (WLA)"
 url: https://www.dcrcoc.org/womens-leadership-alliance/
 regions: [US]
-cities: ["Poughkeepsie"]
+cities: [Poughkeepsie]
 reach: provincial-state
 format: in-person
 cost_model: unverified
@@ -19,12 +19,16 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.dcrcoc.org/womens-leadership-alliance/
+    note: "Confirmed on official page (https://www.dcrcoc.org/womens-leadership-alliance/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: nywomenleaders.org New York directory (opened) (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -37,7 +41,7 @@ sources:
   - url: https://www.dcrcoc.org/womens-leadership-alliance/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.dcrcoc.org/womens-leadership-alliance/
     kind: official-site
@@ -47,12 +51,32 @@ sources:
   - url: https://www.dcrcoc.org/womens-leadership-alliance/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.dcrcoc.org/womens-leadership-alliance/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://business.dcrcoc.org/member/newmemberapp
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.dcrcoc.org/the-chamber-foundation/leadership-dutchess-program/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.dcrcoc.org/membership-benefits/
+contact_url: https://business.dcrcoc.org/contact
+newsletter_url: https://www.dcrcoc.org/56890-2/
 ---
 
 # Dutchess County Regional Chamber of Commerce — Women's Leadership Alliance (WLA)
@@ -110,5 +134,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost.

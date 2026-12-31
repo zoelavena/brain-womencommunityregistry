@@ -1,11 +1,11 @@
 ---
 id: com-0114
 type: community
-name: "GeekGirlCon"
+name: GeekGirlCon
 url: https://geekgirlcon.com/
 org_type: registered-charity
 regions: [US]
-cities: ["Seattle"]
+cities: [Seattle]
 reach: local
 format: in-person
 cost_model: unverified
@@ -20,9 +20,13 @@ socials:
 offers:
   - type: conference
     claim: "GeekGirlCon convention"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://geekgirlcon.com/
+    note: "Confirmed on official page (https://geekgirlcon.com/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -31,8 +35,8 @@ events_12m:
     - date: 2026-10-24
       title: "GeekGirlCon '26 (October 24 & 25, 2026, Seattle Convention Center)"
       url: https://geekgirlcon.com/
-      city: "Seattle"
-status: unverified
+      city: Seattle
+status: active
 added: 2026-12-31
 found_via: web-search
 found_via_note: "Seattle women founders events list in search named GeekGirlCon, \"Seattle's yearly convention for women in tech and games, held in October\" (found 2026-12-18; filed from candidates.md during December 2026 clean-up)"
@@ -45,17 +49,36 @@ sources:
   - url: https://geekgirlcon.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["events_12m"]
+    supports: [events_12m]
     verified_by: assistant
   - url: https://geekgirlcon.com/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://geekgirlcon.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://geekgirlcon.com/featured-contributors-join-the-ggc-magic/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://geekgirlcon.com/about-us/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://geekgirlcon.com/featured-contributors-join-the-ggc-magic/
+contact_url: https://geekgirlcon.com/contact-us/
 ---
 
 # GeekGirlCon
@@ -112,5 +135,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): pass prices, membership (none seen).

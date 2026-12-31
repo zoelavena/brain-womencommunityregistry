@@ -4,7 +4,7 @@ type: community
 name: "Georgetown Chamber — Women in Business Alliance (Georgetown, Texas)"
 url: https://business.georgetownchamber.org/events/details/wib-women-in-business-alliance-9672
 regions: [US]
-cities: ["Georgetown", "Austin"]
+cities: [Georgetown, Austin]
 reach: local
 format: in-person
 cost_model: unverified
@@ -91,5 +91,5 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- Skipped on 2026-12-31: official site returned HTTP 403 (automated access restricted/blocked).
 - From first-touch notes (unverified): chamber membership cost.

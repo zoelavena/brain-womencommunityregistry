@@ -4,7 +4,7 @@ type: community
 name: "Da Vinci Science Center — Women in Science & Engineering (WISE) Initiative"
 url: https://www.davincisciencecenter.org/wise-initiative-3/
 regions: [US]
-cities: ["Allentown"]
+cities: [Allentown]
 reach: local
 format: in-person
 cost_model: paid
@@ -39,15 +39,22 @@ event_platforms:
 offers:
   - type: conference
     claim: "WISE Forum"
-    delivered: unchecked
+    delivered: not-found
     schedule:
       frequency: annual
       session_length: "2.5 hours"
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://www.davincisciencecenter.org/wise-initiative-3/, https://www.davincisciencecenter.org/series/scout-programs/, https://www.davincisciencecenter.org/private-events/)."
   - type: networking-events
     claim: "WISE Network events"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: irregular
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.davincisciencecenter.org/wise-initiative-3/
+    note: "Confirmed on official page (https://www.davincisciencecenter.org/wise-initiative-3/) on 2026-12-31."
 events_12m:
   count: 4
   as_of: 2026-12-31
@@ -56,23 +63,23 @@ events_12m:
     - date: 2026-11-18
       title: "2026 WISE Forum"
       url: https://www.davincisciencecenter.org/wise-initiative-3/wise-forum/
-      city: "Allentown"
+      city: Allentown
     - date: 2026-12-19
       title: "Girl Code"
       url: https://www.davincisciencecenter.org/scout-programs/scout-day-programs/
     - date: 2027-03-13
       title: "Nighttime in the Daytime Girl Scout Day"
       url: https://www.davincisciencecenter.org/event/nighttime-in-the-daytime-girl-scout-day/
-      city: "Allentown"
+      city: Allentown
     - date: 2027-04-10
       title: "Otter Craft Girl Scout Day"
       url: https://www.davincisciencecenter.org/series/scout-programs/
 next_event:
   date: 2027-03-13
-  city: "Allentown"
+  city: Allentown
   url: https://www.davincisciencecenter.org/event/nighttime-in-the-daytime-girl-scout-day/
   title: "Nighttime in the Daytime Girl Scout Day"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Allentown girls coding and women technology event search; Da Vinci Science Center Girl Code program for Girl Scouts, 19 Dec 2026 (found 2026-12-31; filed from candidates.md during December 2026 clean-up)"
@@ -82,10 +89,24 @@ sources:
     accessed: 2026-12-31
     supports: [offers]
     verified_by: assistant
+  - url: https://www.davincisciencecenter.org/series/scout-programs/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.davincisciencecenter.org/private-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.davincisciencecenter.org/membership/
+contact_url: https://www.davincisciencecenter.org/contact-us/
 ---
 
 # Da Vinci Science Center — Women in Science & Engineering (WISE) Initiative
@@ -142,5 +163,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): WISE Forum ticket price, whether the WISE Network charges fees.

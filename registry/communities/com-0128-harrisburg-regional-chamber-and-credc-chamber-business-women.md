@@ -4,7 +4,7 @@ type: community
 name: "Harrisburg Regional Chamber & CREDC — Chamber Business Women+ (CBW+)"
 url: https://www.harrisburgregionalchamber.org/membership/affinity-groups/chamber-business-women/
 regions: [US]
-cities: ["Harrisburg"]
+cities: [Harrisburg]
 reach: local
 format: in-person
 cost_model: membership
@@ -50,10 +50,14 @@ event_platforms:
 offers:
   - type: workshops
     claim: "CBW+ Speaker Series"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
       session_length: "90 minutes"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.harrisburgregionalchamber.org/membership/affinity-groups/chamber-business-women/
+    note: "Confirmed on official page (https://www.harrisburgregionalchamber.org/membership/affinity-groups/chamber-business-women/) on 2026-12-31."
 events_12m:
   count: 8
   as_of: 2026-12-30
@@ -87,7 +91,7 @@ next_event:
   date: 2027-02-24
   url: https://business.harrisburgregionalchamber.org/chambereventscalendar
   title: "February CBW+ Speaker Series | Adapt, Don’t React: Navigating Change with Confidence"
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Harrisburg women's business networking event search; also in the pawomenleaders.org directory (found 2026-12-30; filed from candidates.md during December 2026 clean-up)"
@@ -97,10 +101,31 @@ sources:
     accessed: 2026-12-30
     supports: [offers]
     verified_by: assistant
+  - url: https://www.harrisburgregionalchamber.org/membership/affinity-groups/chamber-business-women/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.harrisburgregionalchamber.org/about-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.harrisburgregionalchamber.org/membership/about-membership/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+who_can_join: women-focused-open-to-all
+join_url: https://www.harrisburgregionalchamber.org/membership/about-membership/
+contact_url: https://www.harrisburgregionalchamber.org/contact-us/
 ---
 
 # Harrisburg Regional Chamber & CREDC — Chamber Business Women+ (CBW+)
@@ -158,5 +183,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): non-member fee, cancellation terms.
