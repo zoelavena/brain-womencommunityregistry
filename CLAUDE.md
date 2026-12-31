@@ -160,6 +160,8 @@ Slash commands live in `.claude/commands/`.
 6. `/reflect` only when the records support it (for example a third record for a pattern, or a new gap). Touch only `From the records`, never Zoe's notes.
 7. Housekeeping: if any record changed, check every touched record by hand against SCHEMA.md and vocabulary.md; append `log.md`; list the files you changed. Report to Zoe only on changes or failures.
 
+**Monthly candidate clean-up (Zoe, 31 December 2026):** at the end of every month, clear `registry/candidates.md` (To research and Campus) to zero using four outcomes: file as full records (`status: unverified`) when the official site is verified, activity is visible in the last 6 months (183 days), and at least one offer is recorded; move unverified or offer-less rows to **Leads**; archive 6+ month quiet verified rows in **Stale** and closed/paused/on-hold/dormant rows in **Closed or dormant**; archive out-of-scope rows in **Out of scope**. Always classify and present counts to Zoe first; never file or archive without her say-so. See [[decisions]].
+
 Gigi owns commits to this repo. Push to `main`. Every commit message ends with a final line `-Gigi`.
 
 ## Always (curator mode)

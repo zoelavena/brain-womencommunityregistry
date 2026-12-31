@@ -20,7 +20,7 @@ Curated by **Zoe Lavena**.
 | [What delivers](learnings/delivers-vs-looks-good.md) | What separates a community that delivers from one that only looks good |
 | [Gaps](learnings/gaps.md) | Where women don't have a community yet |
 | [Patterns](learnings/patterns.md) | What shows up across communities |
-| [Candidates](registry/candidates.md) | Communities found, not yet filed, including campus (tertiary) |
+| [Candidates](registry/candidates.md) | Communities found, not yet filed, plus Leads, Stale, Closed or dormant, and Out of scope (cleared to zero at month-end) |
 | [Future reach](registry/future-reach.md) | Communities outside the current rollout, documented and on hold |
 | [Digests](learnings/digests/digests.md) | What changed in each scheduled run |
 | [What she's learning](learnings/what-shes-learning.md) | Gigi's diary (not Zoe's words) |

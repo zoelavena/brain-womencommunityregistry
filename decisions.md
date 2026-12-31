@@ -263,3 +263,16 @@ Later the same day, Zoe answered the open questions from the people backfill.
 **What it changed:** On `past_speaker`, an optional text field `event_date_as_published` was added next to `event_date`, and `event_date` is now required unless `event_date_as_published` is present. A partial date that includes a year, such as "2025", "Spring 2026" or "2026-05", is copied exactly as published into `event_date_as_published`, and `event_date` is left out. Seasons cannot be written as YYYY or YYYY-MM, so the text field was chosen instead of widening `event_date`. An entry with no year at all is still not recorded.
 
 **Not decided:** whether candidate entries get an `entry_id`. Candidate entries still have none.
+
+## [2026-12-31] Monthly candidate clean-up to zero and December 2026 filing
+
+Zoe approved the first clean-up option and its December 2026 application, establishing a monthly end-of-month clean-up rule so the candidate list returns to zero each month.
+
+- **Filing rule (Zoe, 2026-12-31):** "Okay let’s do the first option" — file a candidate when its official site is verified, it shows visible activity within the last 6 months (183 days), and at least one offer is recorded. Otherwise, every candidate leaves the list in one of three other ways: back to **Leads** (site never verified, or verified and active with no offer recorded), archived in **Stale** or **Closed or dormant** (verified site with no activity for 6+ months, or closed/dormant/paused/on hold), or archived in **Out of scope** (outside Zoe's tiers). Nothing is deleted; every row moves with its notes.
+- **Monthly cadence (Zoe, 2026-12-31):** "Clean up the candidate list and turn that to a zero list. Let's do this 'Candidate clean up' every end of the month." Runs at the end of every month: classify first and present counts to Zoe before filing or archiving.
+- **December 2026 decisions (Zoe, 2026-12-31):**
+  - "Yes, file all 305" (minus the 11 held below) -> **294** candidates filed as full records (`com-0012` through `com-0305`).
+  - "Hold Lean In Calgary, Women on Site and the 9 campus groups as leads until I decide." -> 11 held in **Leads** with a dated hold note.
+  - "Status: unverified." -> every newly filed record gets `status: unverified`, omitting `last_verified` and `last_verified_by` per `schema/SCHEMA.md`.
+  - "Put stale ones in a new Stale section and closed ones in the Closed or dormant section." -> new **Leads** (295) and **Stale** (304) sections added to `registry/candidates.md`; closed/paused/on-hold/dormant rows go to **Closed or dormant** (10); DemoChicks moved to **Out of scope** (76). No dead records or story pages created without Zoe's approval.
+- **Vocabulary proposals collected for Zoe:** US state region codes (`US-CA`, `US-NY`, etc. — US records currently use `US`), `latina-women` under `audience_focus`, and non-tech business/entrepreneurship focus areas under `focus_area` (e.g. `business-entrepreneurship`, `general-networking`).

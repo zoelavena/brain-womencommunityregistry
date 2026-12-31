@@ -663,3 +663,318 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - She Means Business: the 12 entries are kept and marked `basis: unverified`, with a note that the role is not confirmed.
 - Cohorts: 15 entries across 14 candidates. Every other checked community and candidate has `cohorts: []`.
 - Candidate `entry_id` is unchanged, because it is not decided.
+
+## [2026-12-31] add | com-0012 to com-0305 (December 2026 candidate clean-up to zero)
+
+Applied Zoe's 2026-12-31 December candidate clean-up decisions to `registry/candidates.md` (904 candidates cleared to zero: To research = 0, Campus = 0).
+
+- **Filed as full records (`status: unverified`):** 294 communities (`com-0012` through `com-0305`), carrying all recorded facts from `registry/candidates.md` and `registry/candidate-details.md` and assigning PRD `entry_id`s to people and cohorts entries (64 speakers/moderators, 81 coaches/mentors, 62 ambassadors, 15 cohorts):
+  - **CA-AB (7):** com-0012 to com-0018
+  - **CA-ON (11):** com-0019 to com-0029
+  - **CA-BC (9):** com-0030 to com-0038
+  - **National / multi-province (6):** com-0039 to com-0044
+  - **US (261):** com-0045 to com-0305
+- **Moved to Leads:** 295 rows (284 unverified/no-offer leads + 11 held pending Zoe's decision: Lean In Calgary, Women on Site, and 9 active campus groups).
+- **Moved to Stale:** 304 rows (verified sites with no dated activity on or after 2026-07-01; 13 flagged as >548 days old / possibly dead).
+- **Closed or dormant:** 10 rows total (8 existing + 2 moved: Greater Washington Women's Network [paused], BW NICE — Lehigh Valley Chapter [on hold]). No dead records or stories created.
+- **Out of scope:** 76 rows total (75 existing + 1 moved: DemoChicks, architecture/construction/engineering).
+
+<details>
+<summary>All 294 records filed (com-0012 to com-0305)</summary>
+
+- `com-0012` Alberta Women Entrepreneurs (AWE) (CA-AB) — `registry/communities/com-0012-alberta-women-entrepreneurs-awe.md`
+- `com-0013` Alberta Women's Science Network (AWSN) (CA-AB) — `registry/communities/com-0013-alberta-women-s-science-network-awsn.md`
+- `com-0014` Edmonton Unlimited — Women in Tech & Innovation series and Wired for Potential (CA-AB) — `registry/communities/com-0014-edmonton-unlimited-women-in-tech-and-innovation-series-and-w.md`
+- `com-0015` PayTech Women — Calgary, AB, Canada Chapter (CA-AB) — `registry/communities/com-0015-paytech-women-calgary-ab-canada-chapter.md`
+- `com-0016` Southern Alberta Women in Business (SAWIB) (CA-AB) — `registry/communities/com-0016-southern-alberta-women-in-business-sawib.md`
+- `com-0017` Tech Connect Alberta (CA-AB) — `registry/communities/com-0017-tech-connect-alberta.md`
+- `com-0018` Women in Business Medicine Hat (CA-AB) — `registry/communities/com-0018-women-in-business-medicine-hat.md`
+- `com-0019` All Women Entrepreneurship Circuit (AWEC Canada), Kingston (CA-ON) — `registry/communities/com-0019-all-women-entrepreneurship-circuit-awec-canada-kingston.md`
+- `com-0020` EmpowHER Niagara (EmpowHER Niagara Business Club) (CA-ON) — `registry/communities/com-0020-empowher-niagara-empowher-niagara-business-club.md`
+- `com-0021` FutureHer (Adelois Consulting) (CA-ON) — `registry/communities/com-0021-futureher-adelois-consulting.md`
+- `com-0022` Guelph-Wellington Women in Networking (GWWIN) (CA-ON) — `registry/communities/com-0022-guelph-wellington-women-in-networking-gwwin.md`
+- `com-0023` IEEE Hamilton Section — Women in Engineering (WIE) (CA-ON) — `registry/communities/com-0023-ieee-hamilton-section-women-in-engineering-wie.md`
+- `com-0024` Tech x Women (Communitech) (CA-ON) — `registry/communities/com-0024-tech-x-women-communitech.md`
+- `com-0025` The Glow Collective (GLOW), Guelph (CA-ON) — `registry/communities/com-0025-the-glow-collective-glow-guelph.md`
+- `com-0026` WEtech Alliance — InnovateHER event series, Windsor (CA-ON) — `registry/communities/com-0026-wetech-alliance-innovateher-event-series-windsor.md`
+- `com-0027` WinTECH (Women in TECH) (CA-ON) — `registry/communities/com-0027-wintech-women-in-tech.md`
+- `com-0028` WISE Sudbury (Women in Science, Engineering, Trades and Technology) (CA-ON) — `registry/communities/com-0028-wise-sudbury-women-in-science-engineering-trades-and-technol.md`
+- `com-0029` Woven (community for women in data and AI) (CA-ON) — `registry/communities/com-0029-woven-community-for-women-in-data-and-ai.md`
+- `com-0030` Chilliwack Chamber Women's Leadership Collective (CA-BC) — `registry/communities/com-0030-chilliwack-chamber-women-s-leadership-collective.md`
+- `com-0031` Comox Valley Women's Business Network (CVWBN) (CA-BC) — `registry/communities/com-0031-comox-valley-women-s-business-network-cvwbn.md`
+- `com-0032` iWIST (Island Women in Science and Technology) (CA-BC) — `registry/communities/com-0032-iwist-island-women-in-science-and-technology.md`
+- `com-0033` Kootenay Women in Business (KWIB) (CA-BC) — `registry/communities/com-0033-kootenay-women-in-business-kwib.md`
+- `com-0034` Langley Women's Business Network (CA-BC) — `registry/communities/com-0034-langley-women-s-business-network.md`
+- `com-0035` Nanaimo Women's Business Network (NWBN) (CA-BC) — `registry/communities/com-0035-nanaimo-women-s-business-network-nwbn.md`
+- `com-0036` PayTech Women — Vancouver Chapter (CA-BC) — `registry/communities/com-0036-paytech-women-vancouver-chapter.md`
+- `com-0037` Vancouver Island Women Connect (VIWC) (CA-BC) — `registry/communities/com-0037-vancouver-island-women-connect-viwc.md`
+- `com-0038` WeBC (Women's enterprise organization of BC) (CA-BC) — `registry/communities/com-0038-webc-women-s-enterprise-organization-of-bc.md`
+- `com-0039` Black Kids Code (Girls) (National / multi-province) — `registry/communities/com-0039-black-kids-code-girls.md`
+- `com-0040` Canada Learning Code (Career Collective) (National / multi-province) — `registry/communities/com-0040-canada-learning-code-career-collective.md`
+- `com-0041` WiCyS Western Canada Affiliate (National / multi-province) — `registry/communities/com-0041-wicys-western-canada-affiliate.md`
+- `com-0042` Women Shaping Data + AI, Canada (Databricks User Groups) (National / multi-province) — `registry/communities/com-0042-women-shaping-data-ai-canada-databricks-user-groups.md`
+- `com-0043` WomenHack (National / multi-province) — `registry/communities/com-0043-womenhack.md`
+- `com-0044` WomenTech Network (National / multi-province) — `registry/communities/com-0044-womentech-network.md`
+- `com-0045` #LatinaGeeks — Los Angeles Chapter (US) — `registry/communities/com-0045-latinageeks-los-angeles-chapter.md`
+- `com-0046` #LatinaGeeks — Silicon Valley Chapter (US) — `registry/communities/com-0046-latinageeks-silicon-valley-chapter.md`
+- `com-0047` 3percentclub (US) — `registry/communities/com-0047-3percentclub.md`
+- `com-0048` AAUW Seattle Branch — Tech Trek (US) — `registry/communities/com-0048-aauw-seattle-branch-tech-trek.md`
+- `com-0049` ABWA Cities by the Bay Chapter (US) — `registry/communities/com-0049-abwa-cities-by-the-bay-chapter.md`
+- `com-0050` ACE Women's Business Center Atlanta (US) — `registry/communities/com-0050-ace-women-s-business-center-atlanta.md`
+- `com-0051` AI After 5 (US) — `registry/communities/com-0051-ai-after-5.md`
+- `com-0052` AI Snack Club (US) — `registry/communities/com-0052-ai-snack-club.md`
+- `com-0053` AI-Powered Women — Philadelphia chapter (US) — `registry/communities/com-0053-ai-powered-women-philadelphia-chapter.md`
+- `com-0054` Asian Girls Ignite (AGI) (US) — `registry/communities/com-0054-asian-girls-ignite-agi.md`
+- `com-0055` Atlanta Tech Village — Women + Tech (US) — `registry/communities/com-0055-atlanta-tech-village-women-tech.md`
+- `com-0056` Atlanta Women in AI (US) — `registry/communities/com-0056-atlanta-women-in-ai.md`
+- `com-0057` Audacious AF (Audacious AI Friends) (US) — `registry/communities/com-0057-audacious-af-audacious-ai-friends.md`
+- `com-0058` Austin Indian Women in Business (AIWB) (US) — `registry/communities/com-0058-austin-indian-women-in-business-aiwb.md`
+- `com-0059` Austin Women in Technology (AWT) (US) — `registry/communities/com-0059-austin-women-in-technology-awt.md`
+- `com-0060` AWIS-PHL (Association for Women in Science, Philadelphia chapter) (US) — `registry/communities/com-0060-awis-phl-association-for-women-in-science-philadelphia-chapt.md`
+- `com-0061` Ayana Foundation (US) — `registry/communities/com-0061-ayana-foundation.md`
+- `com-0062` Babes In Business Long Island (US) — `registry/communities/com-0062-babes-in-business-long-island.md`
+- `com-0063` BioHive — Women in Technology & Science (WITS) (US) — `registry/communities/com-0063-biohive-women-in-technology-and-science-wits.md`
+- `com-0064` BizBestie Walk (US) — `registry/communities/com-0064-bizbestie-walk.md`
+- `com-0065` Black Girls Code (US) — `registry/communities/com-0065-black-girls-code.md`
+- `com-0066` Black Women in Data (BWD) (US) — `registry/communities/com-0066-black-women-in-data-bwd.md`
+- `com-0067` Black Women NJ (BWNJ) (US) — `registry/communities/com-0067-black-women-nj-bwnj.md`
+- `com-0068` Black Women's Network (BWN) (US) — `registry/communities/com-0068-black-women-s-network-bwn.md`
+- `com-0069` Blackbird House (Blackbird Collective) (US) — `registry/communities/com-0069-blackbird-house-blackbird-collective.md`
+- `com-0070` blackcomputeHER (US) — `registry/communities/com-0070-blackcomputeher.md`
+- `com-0071` Bloom Society (PNW) (US) — `registry/communities/com-0071-bloom-society-pnw.md`
+- `com-0072` Boston Business Women (BBW) (US) — `registry/communities/com-0072-boston-business-women-bbw.md`
+- `com-0073` Boulder Chamber — Business Women's Leadership Group (BWLG) (US) — `registry/communities/com-0073-boulder-chamber-business-women-s-leadership-group-bwlg.md`
+- `com-0074` Bright Side Opportunities Center — Sismantle{Tech} (US) — `registry/communities/com-0074-bright-side-opportunities-center-sismantle-tech.md`
+- `com-0075` Brown Girl Angels (US) — `registry/communities/com-0075-brown-girl-angels.md`
+- `com-0076` Business and Professional Women of Colorado (BPW Colorado) (US) — `registry/communities/com-0076-business-and-professional-women-of-colorado-bpw-colorado.md`
+- `com-0077` BW NICE (Business Women Networking Involving Charity & Education) (US) — `registry/communities/com-0077-bw-nice-business-women-networking-involving-charity-and-educ.md`
+- `com-0078` Cambridge Women's Commission — Women's Entrepreneurship Network (WEN) (US) — `registry/communities/com-0078-cambridge-women-s-commission-women-s-entrepreneurship-networ.md`
+- `com-0079` Center for Women & Enterprise (CWE) (US) — `registry/communities/com-0079-center-for-women-and-enterprise-cwe.md`
+- `com-0080` Center for Women's Entrepreneurship at Chatham University (CWE) (US) — `registry/communities/com-0080-center-for-women-s-entrepreneurship-at-chatham-university-cw.md`
+- `com-0081` Chapel Hill-Carrboro Chamber — Women's Networking (US) — `registry/communities/com-0081-chapel-hill-carrboro-chamber-women-s-networking.md`
+- `com-0082` Chicago Women in AI (US) — `registry/communities/com-0082-chicago-women-in-ai.md`
+- `com-0083` CNY Women's Network (US) — `registry/communities/com-0083-cny-women-s-network.md`
+- `com-0084` Cobb Women in Business (US) — `registry/communities/com-0084-cobb-women-in-business.md`
+- `com-0085` Colorado Technology Association — Women in Technology (WIT-CO) and the WIT Conference (US) — `registry/communities/com-0085-colorado-technology-association-women-in-technology-wit-co-a.md`
+- `com-0086` Colorado Women's Chamber of Commerce (CWCC) (US) — `registry/communities/com-0086-colorado-women-s-chamber-of-commerce-cwcc.md`
+- `com-0087` Connecticut Society for Women Environmental Professionals (SWEP-CT) (US) — `registry/communities/com-0087-connecticut-society-for-women-environmental-professionals-sw.md`
+- `com-0088` Creative Collective (US) — `registry/communities/com-0088-creative-collective.md`
+- `com-0089` CT ACE Women's Network (US) — `registry/communities/com-0089-ct-ace-women-s-network.md`
+- `com-0090` CT Tech Council — Women of Innovation (US) — `registry/communities/com-0090-ct-tech-council-women-of-innovation.md`
+- `com-0091` Cyber Ladies (US) — `registry/communities/com-0091-cyber-ladies.md`
+- `com-0092` Da Vinci Science Center — Women in Science & Engineering (WISE) Initiative (US) — `registry/communities/com-0092-da-vinci-science-center-women-in-science-and-engineering-wis.md`
+- `com-0093` Data + Women North Carolina (Tableau User Group) (US) — `registry/communities/com-0093-data-women-north-carolina-tableau-user-group.md`
+- `com-0094` Data + Women NYC (Tableau User Group) (US) — `registry/communities/com-0094-data-women-nyc-tableau-user-group.md`
+- `com-0095` Delta Sigma Theta — Pittsburgh Alumnae Chapter (US) — `registry/communities/com-0095-delta-sigma-theta-pittsburgh-alumnae-chapter.md`
+- `com-0096` Design Like a Girl Mentor Program (Washington Architectural Foundation / AIA DC) (US) — `registry/communities/com-0096-design-like-a-girl-mentor-program-washington-architectural-f.md`
+- `com-0097` DivInc — Women in Tech Accelerator (US) — `registry/communities/com-0097-divinc-women-in-tech-accelerator.md`
+- `com-0098` Django Girls (US) — `registry/communities/com-0098-django-girls.md`
+- `com-0099` Dutchess County Regional Chamber of Commerce — Women's Leadership Alliance (WLA) (US) — `registry/communities/com-0099-dutchess-county-regional-chamber-of-commerce-women-s-leaders.md`
+- `com-0100` EchoHer (US) — `registry/communities/com-0100-echoher.md`
+- `com-0101` ElevateHER Network (US) — `registry/communities/com-0101-elevateher-network.md`
+- `com-0102` Ellevate — Long Island Chapter (US) — `registry/communities/com-0102-ellevate-long-island-chapter.md`
+- `com-0103` Entreprenista (Entreprenista League) (US) — `registry/communities/com-0103-entreprenista-entreprenista-league.md`
+- `com-0104` Evanston Chamber of Commerce — Women in Business (US) — `registry/communities/com-0104-evanston-chamber-of-commerce-women-in-business.md`
+- `com-0105` eWomenNetwork — Albany/Greater Capital Region Chapter (US) — `registry/communities/com-0105-ewomennetwork-albany-greater-capital-region-chapter.md`
+- `com-0106` eWomenNetwork — Central New Jersey Chapter (US) — `registry/communities/com-0106-ewomennetwork-central-new-jersey-chapter.md`
+- `com-0107` eWomenNetwork — Denver chapter (US) — `registry/communities/com-0107-ewomennetwork-denver-chapter.md`
+- `com-0108` eWomenNetwork — Greater Hartford Chapter (US) — `registry/communities/com-0108-ewomennetwork-greater-hartford-chapter.md`
+- `com-0109` eWomenNetwork — Long Island Chapter (US) — `registry/communities/com-0109-ewomennetwork-long-island-chapter.md`
+- `com-0110` eWomenNetwork — Los Angeles Chapter (US) — `registry/communities/com-0110-ewomennetwork-los-angeles-chapter.md`
+- `com-0111` Farmingdale Chamber of Commerce — Mind Your Business (MYB) Women in Business group (US) — `registry/communities/com-0111-farmingdale-chamber-of-commerce-mind-your-business-myb-women.md`
+- `com-0112` Female Founder Collective (FFC) (US) — `registry/communities/com-0112-female-founder-collective-ffc.md`
+- `com-0113` FoundHER & FundHER (US) — `registry/communities/com-0113-foundher-and-fundher.md`
+- `com-0114` GeekGirlCon (US) — `registry/communities/com-0114-geekgirlcon.md`
+- `com-0115` Georgetown Chamber — Women in Business Alliance (Georgetown, Texas) (US) — `registry/communities/com-0115-georgetown-chamber-women-in-business-alliance-georgetown-tex.md`
+- `com-0116` getWITit (NY & NJ chapter) (US) — `registry/communities/com-0116-getwitit-ny-and-nj-chapter.md`
+- `com-0117` getWITit — Pittsburgh chapter (US) — `registry/communities/com-0117-getwitit-pittsburgh-chapter.md`
+- `com-0118` Girl Geek X (formerly Bay Area Girl Geek Dinners) (US) — `registry/communities/com-0118-girl-geek-x-formerly-bay-area-girl-geek-dinners.md`
+- `com-0119` Girl Security (US) — `registry/communities/com-0119-girl-security.md`
+- `com-0120` Girls Inc. of the Island City (US) — `registry/communities/com-0120-girls-inc-of-the-island-city.md`
+- `com-0121` Girls Inc. of the Washington, DC Metropolitan Area (US) — `registry/communities/com-0121-girls-inc-of-the-washington-dc-metropolitan-area.md`
+- `com-0122` Girls Make Games (GMG) (US) — `registry/communities/com-0122-girls-make-games-gmg.md`
+- `com-0123` Girls Set Go (US) — `registry/communities/com-0123-girls-set-go.md`
+- `com-0124` Girls Who Code (US) — `registry/communities/com-0124-girls-who-code.md`
+- `com-0125` Girlstart (US) — `registry/communities/com-0125-girlstart.md`
+- `com-0126` Greater Boston Chamber of Commerce — Women's Network (US) — `registry/communities/com-0126-greater-boston-chamber-of-commerce-women-s-network.md`
+- `com-0127` Gwinnett Chamber — Gwinnett Leadership Organization for Women (GLOW) (US) — `registry/communities/com-0127-gwinnett-chamber-gwinnett-leadership-organization-for-women.md`
+- `com-0128` Harrisburg Regional Chamber & CREDC — Chamber Business Women+ (CBW+) (US) — `registry/communities/com-0128-harrisburg-regional-chamber-and-credc-chamber-business-women.md`
+- `com-0129` Harrisburg Women Leaders Association (US) — `registry/communities/com-0129-harrisburg-women-leaders-association.md`
+- `com-0130` HAYVN Entrepreneurial Women's Collective (EWC) (US) — `registry/communities/com-0130-hayvn-entrepreneurial-women-s-collective-ewc.md`
+- `com-0131` HER Collective Utah (US) — `registry/communities/com-0131-her-collective-utah.md`
+- `com-0132` Her Workplace (US) — `registry/communities/com-0132-her-workplace.md`
+- `com-0133` HOPE2Women (US) — `registry/communities/com-0133-hope2women.md`
+- `com-0134` International Women's Forum Massachusetts (IWF/MA) (US) — `registry/communities/com-0134-international-women-s-forum-massachusetts-iwf-ma.md`
+- `com-0135` International Women's Forum of Washington D.C. (IWF-DC) (US) — `registry/communities/com-0135-international-women-s-forum-of-washington-d-c-iwf-dc.md`
+- `com-0136` Junior Achievement of Western PA — Empower Her Summit (US) — `registry/communities/com-0136-junior-achievement-of-western-pa-empower-her-summit.md`
+- `com-0137` Ladies that UX — Boston chapter (US) — `registry/communities/com-0137-ladies-that-ux-boston-chapter.md`
+- `com-0138` Ladies Who Launch (US) — `registry/communities/com-0138-ladies-who-launch.md`
+- `com-0139` Lancaster Chamber — Women in Business (WIB) (US) — `registry/communities/com-0139-lancaster-chamber-women-in-business-wib.md`
+- `com-0140` Lancaster County Women for Good (US) — `registry/communities/com-0140-lancaster-county-women-for-good.md`
+- `com-0141` Lancaster Science Factory — Girl Scout Programs (US) — `registry/communities/com-0141-lancaster-science-factory-girl-scout-programs.md`
+- `com-0142` Lancaster Science Factory — Girls Code Club (US) — `registry/communities/com-0142-lancaster-science-factory-girls-code-club.md`
+- `com-0143` Latinas in Tech — Boston chapter (LiT Boston) (US) — `registry/communities/com-0143-latinas-in-tech-boston-chapter-lit-boston.md`
+- `com-0144` Latinas in Tech — Denver chapter (US) — `registry/communities/com-0144-latinas-in-tech-denver-chapter.md`
+- `com-0145` Lehigh Valley Chamber — Women’s Business Council (WBC) (US) — `registry/communities/com-0145-lehigh-valley-chamber-women-s-business-council-wbc.md`
+- `com-0146` Lehigh Valley Girls Rock (US) — `registry/communities/com-0146-lehigh-valley-girls-rock.md`
+- `com-0147` Lesbians Who Tech & Allies (LWT) (US) — `registry/communities/com-0147-lesbians-who-tech-and-allies-lwt.md`
+- `com-0148` Life Science Women's Network — NJ Chapter (US) — `registry/communities/com-0148-life-science-women-s-network-nj-chapter.md`
+- `com-0149` Life Science Women's Network — Philadelphia chapter (US) — `registry/communities/com-0149-life-science-women-s-network-philadelphia-chapter.md`
+- `com-0150` Lone Star Women's Alliance (LSWA) (US) — `registry/communities/com-0150-lone-star-women-s-alliance-lswa.md`
+- `com-0151` Long Island Center for Business & Professional Women (LI Center) (US) — `registry/communities/com-0151-long-island-center-for-business-and-professional-women-li-ce.md`
+- `com-0152` Longmont Area Chamber — Connecting Longmont Area Women (CLAW) (US) — `registry/communities/com-0152-longmont-area-chamber-connecting-longmont-area-women-claw.md`
+- `com-0153` Loudoun Chamber — Business Women of Loudoun Committee (US) — `registry/communities/com-0153-loudoun-chamber-business-women-of-loudoun-committee.md`
+- `com-0154` Luminary (US) — `registry/communities/com-0154-luminary.md`
+- `com-0155` MACNY Future Women in STEM (MOST, Syracuse) (US) — `registry/communities/com-0155-macny-future-women-in-stem-most-syracuse.md`
+- `com-0156` Maryland Women's Business Center (MWBC) (US) — `registry/communities/com-0156-maryland-women-s-business-center-mwbc.md`
+- `com-0157` MassRobotics Jumpstart Fellowship (US) — `registry/communities/com-0157-massrobotics-jumpstart-fellowship.md`
+- `com-0158` Montgomery Women (US) — `registry/communities/com-0158-montgomery-women.md`
+- `com-0159` Morris County Chamber — Women in Business Program (US) — `registry/communities/com-0159-morris-county-chamber-women-in-business-program.md`
+- `com-0160` Mountain Women in Business (US) — `registry/communities/com-0160-mountain-women-in-business.md`
+- `com-0161` Moxxie Mentoring Foundation (US) — `registry/communities/com-0161-moxxie-mentoring-foundation.md`
+- `com-0162` NAWBO Austin chapter (US) — `registry/communities/com-0162-nawbo-austin-chapter.md`
+- `com-0163` NAWBO Buffalo Niagara (US) — `registry/communities/com-0163-nawbo-buffalo-niagara.md`
+- `com-0164` NAWBO Chicago (US) — `registry/communities/com-0164-nawbo-chicago.md`
+- `com-0165` NAWBO Greater Raleigh chapter (US) — `registry/communities/com-0165-nawbo-greater-raleigh-chapter.md`
+- `com-0166` NAWBO Los Angeles (NAWBO-LA) (US) — `registry/communities/com-0166-nawbo-los-angeles-nawbo-la.md`
+- `com-0167` NAWBO New York City (NAWBO NYC) (US) — `registry/communities/com-0167-nawbo-new-york-city-nawbo-nyc.md`
+- `com-0168` NAWBO Philadelphia (US) — `registry/communities/com-0168-nawbo-philadelphia.md`
+- `com-0169` NAWBO San Francisco Bay Area chapter (NAWBO-SFBA) (US) — `registry/communities/com-0169-nawbo-san-francisco-bay-area-chapter-nawbo-sfba.md`
+- `com-0170` NAWBO Silicon Valley (US) — `registry/communities/com-0170-nawbo-silicon-valley.md`
+- `com-0171` NAWBO South Jersey (US) — `registry/communities/com-0171-nawbo-south-jersey.md`
+- `com-0172` Network of Executive Women (NEW) (US) — `registry/communities/com-0172-network-of-executive-women-new.md`
+- `com-0173` NEW Women's Business Center (New Economics for Women) (US) — `registry/communities/com-0173-new-women-s-business-center-new-economics-for-women.md`
+- `com-0174` NEW Women's Business Center (NEW-WBC) (US) — `registry/communities/com-0174-new-women-s-business-center-new-wbc.md`
+- `com-0175` New York Women's Chamber of Commerce (NYWCC) (US) — `registry/communities/com-0175-new-york-women-s-chamber-of-commerce-nywcc.md`
+- `com-0176` New York Women's Council (US) — `registry/communities/com-0176-new-york-women-s-council.md`
+- `com-0177` NEWofMarin (Networking Entrepreneurial Women of Marin) (US) — `registry/communities/com-0177-newofmarin-networking-entrepreneurial-women-of-marin.md`
+- `com-0178` NextUp — New York region (US) — `registry/communities/com-0178-nextup-new-york-region.md`
+- `com-0179` No Code Girl (US) — `registry/communities/com-0179-no-code-girl.md`
+- `com-0180` North Shore Women Connect (NSWC) (US) — `registry/communities/com-0180-north-shore-women-connect-nswc.md`
+- `com-0181` NYSCATE Women in Technology (US) — `registry/communities/com-0181-nyscate-women-in-technology.md`
+- `com-0182` Oak Park-River Forest Chamber of Commerce — Women in Business affinity group (US) — `registry/communities/com-0182-oak-park-river-forest-chamber-of-commerce-women-in-business.md`
+- `com-0183` Ogden-Weber Chamber — Women in Business Committee (US) — `registry/communities/com-0183-ogden-weber-chamber-women-in-business-committee.md`
+- `com-0184` Our Third Place (O3P) (US) — `registry/communities/com-0184-our-third-place-o3p.md`
+- `com-0185` PAGES (Philadelphia Area Girls Exploring Science) (US) — `registry/communities/com-0185-pages-philadelphia-area-girls-exploring-science.md`
+- `com-0186` Pennsylvania Women Work (US) — `registry/communities/com-0186-pennsylvania-women-work.md`
+- `com-0187` Pittsburgh Professional Women (PPW) (US) — `registry/communities/com-0187-pittsburgh-professional-women-ppw.md`
+- `com-0188` Pittsburgh Women Leaders Association (US) — `registry/communities/com-0188-pittsburgh-women-leaders-association.md`
+- `com-0189` Polka Dot Powerhouse — Lancaster chapter (US) — `registry/communities/com-0189-polka-dot-powerhouse-lancaster-chapter.md`
+- `com-0190` Polka Dot Powerhouse — San Mateo chapter (US) — `registry/communities/com-0190-polka-dot-powerhouse-san-mateo-chapter.md`
+- `com-0191` Powered by Women (US) — `registry/communities/com-0191-powered-by-women.md`
+- `com-0192` Products by Women (Women in Product Hub) (US) — `registry/communities/com-0192-products-by-women-women-in-product-hub.md`
+- `com-0193` Professional Women of Williamson County (PWOW) (US) — `registry/communities/com-0193-professional-women-of-williamson-county-pwow.md`
+- `com-0194` Professional Women's Club of Chicago (PWCC) (US) — `registry/communities/com-0194-professional-women-s-club-of-chicago-pwcc.md`
+- `com-0195` Queens Women's Chamber of Commerce (QWCC) (US) — `registry/communities/com-0195-queens-women-s-chamber-of-commerce-qwcc.md`
+- `com-0196` Raleigh Professional Women's Forum (RPWF) (US) — `registry/communities/com-0196-raleigh-professional-women-s-forum-rpwf.md`
+- `com-0197` REFACTR.TECH (US) — `registry/communities/com-0197-refactr-tech.md`
+- `com-0198` Renaissance Women's Business Center (San Francisco SoMa) (US) — `registry/communities/com-0198-renaissance-women-s-business-center-san-francisco-soma.md`
+- `com-0199` Retail Women in Tech (RWIT, Retail Connections) (US) — `registry/communities/com-0199-retail-women-in-tech-rwit-retail-connections.md`
+- `com-0200` Rewriting the Code (RTC) (US) — `registry/communities/com-0200-rewriting-the-code-rtc.md`
+- `com-0201` RISE2GETHER (US) — `registry/communities/com-0201-rise2gether.md`
+- `com-0202` Rochester Women's Network (RWN) (US) — `registry/communities/com-0202-rochester-women-s-network-rwn.md`
+- `com-0203` Rockland Business Women's Network (RBWN) (US) — `registry/communities/com-0203-rockland-business-women-s-network-rbwn.md`
+- `com-0204` Rooftop Global (US) — `registry/communities/com-0204-rooftop-global.md`
+- `com-0205` Salt Lake Chamber — Business Women's Forum (US) — `registry/communities/com-0205-salt-lake-chamber-business-women-s-forum.md`
+- `com-0206` Salt Lake City Women Leaders Association (US) — `registry/communities/com-0206-salt-lake-city-women-leaders-association.md`
+- `com-0207` Schenectady Business & Professional Women's Club (BPW) (US) — `registry/communities/com-0207-schenectady-business-and-professional-women-s-club-bpw.md`
+- `com-0208` Seattle AWIS (Association for Women in Science, Seattle chapter) (US) — `registry/communities/com-0208-seattle-awis-association-for-women-in-science-seattle-chapte.md`
+- `com-0209` She Leads AI (US) — `registry/communities/com-0209-she-leads-ai.md`
+- `com-0210` SheTech Explorer (Women Tech Council) (US) — `registry/communities/com-0210-shetech-explorer-women-tech-council.md`
+- `com-0211` SheTek (US) — `registry/communities/com-0211-shetek.md`
+- `com-0212` Silicon Valley Women Leaders Association (US) — `registry/communities/com-0212-silicon-valley-women-leaders-association.md`
+- `com-0213` Sisters Female Founders (US) — `registry/communities/com-0213-sisters-female-founders.md`
+- `com-0214` Society of Professional Women (SPW) (US) — `registry/communities/com-0214-society-of-professional-women-spw.md`
+- `com-0215` Society of Women Engineers — New York (SWE New York) (US) — `registry/communities/com-0215-society-of-women-engineers-new-york-swe-new-york.md`
+- `com-0216` South Shore Women's Business Network (SSWBN) (US) — `registry/communities/com-0216-south-shore-women-s-business-network-sswbn.md`
+- `com-0217` South Valley Chamber — Women in Business (US) — `registry/communities/com-0217-south-valley-chamber-women-in-business.md`
+- `com-0218` Startup Boston — She Builds Boston (US) — `registry/communities/com-0218-startup-boston-she-builds-boston.md`
+- `com-0219` Staten Island Chamber of Commerce — Leading Ladies Collective (US) — `registry/communities/com-0219-staten-island-chamber-of-commerce-leading-ladies-collective.md`
+- `com-0220` Steel City UX Ladies (US) — `registry/communities/com-0220-steel-city-ux-ladies.md`
+- `com-0221` STEM Like a Girl (US) — `registry/communities/com-0221-stem-like-a-girl.md`
+- `com-0222` Suffolk County Women's Business Enterprise Coalition (SCWBEC) (US) — `registry/communities/com-0222-suffolk-county-women-s-business-enterprise-coalition-scwbec.md`
+- `com-0223` Table Stakes Media (US) — `registry/communities/com-0223-table-stakes-media.md`
+- `com-0224` Tech Women of ATL (US) — `registry/communities/com-0224-tech-women-of-atl.md`
+- `com-0225` Technology Council of Central Pennsylvania — Women In Tech (US) — `registry/communities/com-0225-technology-council-of-central-pennsylvania-women-in-tech.md`
+- `com-0226` Techtonica (US) — `registry/communities/com-0226-techtonica.md`
+- `com-0227` The Agora Initiative (US) — `registry/communities/com-0227-the-agora-initiative.md`
+- `com-0228` The Chamber ALX — Professional Women's Network (PWN) (US) — `registry/communities/com-0228-the-chamber-alx-professional-women-s-network-pwn.md`
+- `com-0229` The Forum of Executive Women (US) — `registry/communities/com-0229-the-forum-of-executive-women.md`
+- `com-0230` The Latina Foundation — Jefas on the Move (US) — `registry/communities/com-0230-the-latina-foundation-jefas-on-the-move.md`
+- `com-0231` The Latina Speaking Network (US) — `registry/communities/com-0231-the-latina-speaking-network.md`
+- `com-0232` The New Haven Club of NANBPWC (US) — `registry/communities/com-0232-the-new-haven-club-of-nanbpwc.md`
+- `com-0233` The Nova — Denver and Boulder Constellations (US) — `registry/communities/com-0233-the-nova-denver-and-boulder-constellations.md`
+- `com-0234` The NY Network (US) — `registry/communities/com-0234-the-ny-network.md`
+- `com-0235` The SWELL (Seattle women entrepreneurs leading and lifting) (US) — `registry/communities/com-0235-the-swell-seattle-women-entrepreneurs-leading-and-lifting.md`
+- `com-0236` The WICT Network: Southern California (US) — `registry/communities/com-0236-the-wict-network-southern-california.md`
+- `com-0237` The Woman’s Club of York (US) — `registry/communities/com-0237-the-woman-s-club-of-york.md`
+- `com-0238` The Women's CLUB of Silicon Valley (The CLUB) (US) — `registry/communities/com-0238-the-women-s-club-of-silicon-valley-the-club.md`
+- `com-0239` Triangle Women's Network (TWN) (US) — `registry/communities/com-0239-triangle-women-s-network-twn.md`
+- `com-0240` Union County Women Mean Business (UCWMB) (US) — `registry/communities/com-0240-union-county-women-mean-business-ucwmb.md`
+- `com-0241` United Way of the Greater Lehigh Valley — Women United (US) — `registry/communities/com-0241-united-way-of-the-greater-lehigh-valley-women-united.md`
+- `com-0242` United Way of York County — Women United (US) — `registry/communities/com-0242-united-way-of-york-county-women-united.md`
+- `com-0243` United Women in Business (UWIB, United Women in Business Foundation) (US) — `registry/communities/com-0243-united-women-in-business-uwib-united-women-in-business-found.md`
+- `com-0244` UpWiSE (Upstate Women in Software Engineering) (US) — `registry/communities/com-0244-upwise-upstate-women-in-software-engineering.md`
+- `com-0245` Utah Valley Chamber — Women's Business Network (WBN) (US) — `registry/communities/com-0245-utah-valley-chamber-women-s-business-network-wbn.md`
+- `com-0246` Vibe Code Mama (US) — `registry/communities/com-0246-vibe-code-mama.md`
+- `com-0247` WBG Connects (Women's Business Group Connects) (US) — `registry/communities/com-0247-wbg-connects-women-s-business-group-connects.md`
+- `com-0248` WE NYC (Women Entrepreneurs NYC) (US) — `registry/communities/com-0248-we-nyc-women-entrepreneurs-nyc.md`
+- `com-0249` WEbiz Collective (US) — `registry/communities/com-0249-webiz-collective.md`
+- `com-0250` WEDLI — Women Economic Developers of Long Island (US) — `registry/communities/com-0250-wedli-women-economic-developers-of-long-island.md`
+- `com-0251` Wednesday Women (US) — `registry/communities/com-0251-wednesday-women.md`
+- `com-0252` WEDO Pittsburgh (WEDO PGH) (US) — `registry/communities/com-0252-wedo-pittsburgh-wedo-pgh.md`
+- `com-0253` WEST (Women in the Enterprise of Science and Technology) (US) — `registry/communities/com-0253-west-women-in-the-enterprise-of-science-and-technology.md`
+- `com-0254` WIB-Connecticut (Women In Bio) (US) — `registry/communities/com-0254-wib-connecticut-women-in-bio.md`
+- `com-0255` WIB-Greater Boston (Women In Bio) (US) — `registry/communities/com-0255-wib-greater-boston-women-in-bio.md`
+- `com-0256` WIB-Los Angeles (Women In Bio) (US) — `registry/communities/com-0256-wib-los-angeles-women-in-bio.md`
+- `com-0257` WIB-Seattle (Women In Bio) (US) — `registry/communities/com-0257-wib-seattle-women-in-bio.md`
+- `com-0258` WiCyS Chicago Affiliate (US) — `registry/communities/com-0258-wicys-chicago-affiliate.md`
+- `com-0259` WiCyS Los Angeles Affiliate (US) — `registry/communities/com-0259-wicys-los-angeles-affiliate.md`
+- `com-0260` WiCyS NY Metro Affiliate (US) — `registry/communities/com-0260-wicys-ny-metro-affiliate.md`
+- `com-0261` WiCyS Silicon Valley Affiliate (US) — `registry/communities/com-0261-wicys-silicon-valley-affiliate.md`
+- `com-0262` WiCyS Western Washington Affiliate (US) — `registry/communities/com-0262-wicys-western-washington-affiliate.md`
+- `com-0263` WiDS Cambridge (US) — `registry/communities/com-0263-wids-cambridge.md`
+- `com-0264` WiDS Chicago (US) — `registry/communities/com-0264-wids-chicago.md`
+- `com-0265` WISDOM (Women In Science Demonstrating Outstanding Merits) (US) — `registry/communities/com-0265-wisdom-women-in-science-demonstrating-outstanding-merits.md`
+- `com-0266` WISE Women's Business Center (US) — `registry/communities/com-0266-wise-women-s-business-center.md`
+- `com-0267` Women Applying AI (WAAI) — North Carolina (US) — `registry/communities/com-0267-women-applying-ai-waai-north-carolina.md`
+- `com-0268` Women Belong (US) — `registry/communities/com-0268-women-belong.md`
+- `com-0269` Women Defining AI (WDAI) (US) — `registry/communities/com-0269-women-defining-ai-wdai.md`
+- `com-0270` Women Entrepreneurs Boston (WE BOS), City of Boston (US) — `registry/communities/com-0270-women-entrepreneurs-boston-we-bos-city-of-boston.md`
+- `com-0271` Women in Big Data (WiBD) — Bay Area chapter (US) — `registry/communities/com-0271-women-in-big-data-wibd-bay-area-chapter.md`
+- `com-0272` Women In Bio — RTP chapter (WIB-RTP) (US) — `registry/communities/com-0272-women-in-bio-rtp-chapter-wib-rtp.md`
+- `com-0273` Women in Cleantech and Sustainability (WCS) — Colorado Chapter (US) — `registry/communities/com-0273-women-in-cleantech-and-sustainability-wcs-colorado-chapter.md`
+- `com-0274` Women in Cleantech and Sustainability (WCS) — Los Angeles Chapter (US) — `registry/communities/com-0274-women-in-cleantech-and-sustainability-wcs-los-angeles-chapte.md`
+- `com-0275` Women in Cleantech and Sustainability (WCS) — San Francisco Bay Area Chapter (US) — `registry/communities/com-0275-women-in-cleantech-and-sustainability-wcs-san-francisco-bay.md`
+- `com-0276` Women In Networking (WIN) (US) — `registry/communities/com-0276-women-in-networking-win.md`
+- `com-0277` Women In Product — Los Angeles chapter (US) — `registry/communities/com-0277-women-in-product-los-angeles-chapter.md`
+- `com-0278` Women In Product — New York City chapter (US) — `registry/communities/com-0278-women-in-product-new-york-city-chapter.md`
+- `com-0279` Women in Security and Privacy (WISP) (US) — `registry/communities/com-0279-women-in-security-and-privacy-wisp.md`
+- `com-0280` Women in Tech SEO (WTS) (US) — `registry/communities/com-0280-women-in-tech-seo-wts.md`
+- `com-0281` Women in Tech WNY (TechBuffalo, Be in Buffalo and 43North) (US) — `registry/communities/com-0281-women-in-tech-wny-techbuffalo-be-in-buffalo-and-43north.md`
+- `com-0282` Women in Technology (WIT), Atlanta (US) — `registry/communities/com-0282-women-in-technology-wit-atlanta.md`
+- `com-0283` Women in Technology (WIT), DC area (US) — `registry/communities/com-0283-women-in-technology-wit-dc-area.md`
+- `com-0284` Women Of Color Entrepreneurs (WOCE) (US) — `registry/communities/com-0284-women-of-color-entrepreneurs-woce.md`
+- `com-0285` Women of Lancaster (US) — `registry/communities/com-0285-women-of-lancaster.md`
+- `com-0286` Women of Prince George's (WPG) (US) — `registry/communities/com-0286-women-of-prince-george-s-wpg.md`
+- `com-0287` Women of SaaS (WoS) — Los Angeles hub (US) — `registry/communities/com-0287-women-of-saas-wos-los-angeles-hub.md`
+- `com-0288` Women R.I.S.E. (Women Rising In Success & Entrepreneurship) (US) — `registry/communities/com-0288-women-r-i-s-e-women-rising-in-success-and-entrepreneurship.md`
+- `com-0289` Women Tech Council (WTC) (US) — `registry/communities/com-0289-women-tech-council-wtc.md`
+- `com-0290` Women Tech Meetup (US) — `registry/communities/com-0290-women-tech-meetup.md`
+- `com-0291` Women Who Do Data (W2D2) (US) — `registry/communities/com-0291-women-who-do-data-w2d2.md`
+- `com-0292` WOMEN x AI (WxAI) (US) — `registry/communities/com-0292-women-x-ai-wxai.md`
+- `com-0293` Women X Foundation (US) — `registry/communities/com-0293-women-x-foundation.md`
+- `com-0294` Women's Business Development Center (WBDC), Chicago (US) — `registry/communities/com-0294-women-s-business-development-center-wbdc-chicago.md`
+- `com-0295` Women's Business Development Council (WBDC) (US) — `registry/communities/com-0295-women-s-business-development-council-wbdc.md`
+- `com-0296` Women's Business League (WBL) — Boston and Massachusetts chapters (US) — `registry/communities/com-0296-women-s-business-league-wbl-boston-and-massachusetts-chapter.md`
+- `com-0297` Women's Business Network, Inc. (WBN) (US) — `registry/communities/com-0297-women-s-business-network-inc-wbn.md`
+- `com-0298` Women's Enterprise Development Center (WEDC) (US) — `registry/communities/com-0298-women-s-enterprise-development-center-wedc.md`
+- `com-0299` Women's Network of York (US) — `registry/communities/com-0299-women-s-network-of-york.md`
+- `com-0300` Women's Networking Alliance (WNA) (US) — `registry/communities/com-0300-women-s-networking-alliance-wna.md`
+- `com-0301` Women, Work, & Calling — Professional Women's Network (PWN) (US) — `registry/communities/com-0301-women-work-and-calling-professional-women-s-network-pwn.md`
+- `com-0302` Women’s Business Center at ASSETS (US) — `registry/communities/com-0302-women-s-business-center-at-assets.md`
+- `com-0303` Womxn Built (US) — `registry/communities/com-0303-womxn-built.md`
+- `com-0304` York County Economic Alliance — Women’s Business Center Organization (WBCO) (US) — `registry/communities/com-0304-york-county-economic-alliance-women-s-business-center-organi.md`
+- `com-0305` YWCA Allentown (US) — `registry/communities/com-0305-ywca-allentown.md`
+
+</details>
