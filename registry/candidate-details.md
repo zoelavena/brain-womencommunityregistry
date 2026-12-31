@@ -21522,3 +21522,720 @@ next_event:
   title: "The W.O.M.B.'s 2nd Annual Galentines Brunch Fundraiser"
 ```
 - **Note:** Information comes from the organizer's Eventbrite event page; no official website was found.
+
+### WISDOM (Women In Science Demonstrating Outstanding Merits)
+- **Section:** United States (US)
+- **Checked:** 2026-12-31
+- **Source:** https://www.womenin.science/ and https://www.womenin.science/women-in-stem/ and https://www.womenin.science/share/ and https://www.womenin.science/include/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Student attendance, Connecting our Talents"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "currency not stated"
+    basis: claimed
+  - name: "WISDOM Industry Professional"
+    kind: event-ticket
+    amount: 75
+    period: per-event
+    includes: "ticket only; currency not stated"
+    basis: claimed
+  - name: "WISDOM Advocate"
+    kind: event-ticket
+    amount: 100
+    period: per-event
+    includes: "sponsorship; currency not stated"
+    basis: claimed
+  - name: "WISDOM Champion"
+    kind: event-ticket
+    amount: 500
+    period: per-event
+    includes: "sponsorship; currency not stated"
+    basis: claimed
+  - name: "WISDOM Ambassador"
+    kind: event-ticket
+    amount: 1000
+    period: per-event
+    includes: "sponsorship; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "No cancellation steps, notice window or refund terms found on the public pages read."
+  free_trial: not-stated
+  expensable: not-stated
+career_stages:
+  - student
+  - career-changer
+top_career_stage: student
+offer_schedules:
+  - offer: "Connecting our Talents Women in STEM"
+    schedule:
+      session_length: "6 hours"
+events_12m:
+  count: 1
+  as_of: 2026-12-31
+  coverage: partial
+  events:
+    - date: 2026-10-08
+      title: "Connecting our Talents Women in STEM"
+      url: https://www.womenin.science/women-in-stem/
+event_platforms:
+  - platform: own-site
+    url: https://www.womenin.science/women-in-stem/
+socials:
+  - https://www.instagram.com/women_in_science/
+  - https://www.facebook.com/womenindotscience
+  - https://www.linkedin.com/company/womenindotscience/
+  - https://www.youtube.com/channel/UCu73Ud9Rnev4qt8dUp50zdw
+```
+- **Note:** Career stages: the event page addresses female undergraduate and graduate students; the homepage supports women transitioning from academia to industry. No senior or manager-specific audience is stated.
+- **Note:** The homepage footer shows © 2021, but the event page documents activity in October 2026.
+
+### Lehigh Valley Chamber — Women’s Business Council (WBC)
+- **Section:** United States (US)
+- **Checked:** 2026-12-31
+- **Source:** https://www.lehighvalleychamber.org/womensbusinesscouncil.html and https://www.lehighvalleychamber.org/womentowomenmentoring.html and https://web.lehighvalleychamber.org/events/comeventsstartpage.aspx?month=1&Year=2027 and https://web.lehighvalleychamber.org/atlas/events/coffee-community-presented-by-the-womens-business-council-841622/details and https://web.lehighvalleychamber.org/atlas/events/winter-social-presented-by-the-womens-business-council-841621/details and https://lehighvalleywomen.com/ and https://www.lehighvalleychamber.org/join.html and https://www.lehighvalleychamber.org/uploads/1/1/6/3/116374903/2026_investment_levels__1_.pdf and https://www.lehighvalleychamber.org/wbc-committees.html and https://www.lehighvalleychamber.org/faqs.html (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Coffee & Community"
+    kind: event-ticket
+    amount: 10
+    period: per-event
+    includes: "currency not stated"
+    basis: claimed
+  - name: "Winter Social"
+    kind: event-ticket
+    amount: 25
+    period: per-event
+    includes: "currency not stated"
+    basis: claimed
+  - name: "Women2Women Leadership Development Course"
+    kind: program-fee
+    amount: 699
+    period: per-event
+    includes: "all-inclusive; Invest in Her Fund covers half for those facing a cost barrier; currency not stated"
+    basis: claimed
+  - name: "Lehigh Valley Women’s Summit 2027 regular ticket"
+    kind: event-ticket
+    amount: 199
+    period: per-event
+    includes: "currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "No cancellation steps, notice window or refund terms found on the public pages read."
+  free_trial: not-stated
+  expensable: not-stated
+career_stages:
+  - senior
+  - founder
+top_career_stage: senior
+offer_schedules:
+  - offer: "Lehigh Valley Women’s Summit"
+    schedule:
+      frequency: annual
+  - offer: "Women2Women Leadership Development Course"
+    schedule:
+      frequency: monthly
+      session_length: "2.5 hours"
+    program_structure:
+      intake: "2027 cohort applications due 2026-10-31"
+      pairing: group
+      meeting_frequency: monthly
+events_12m:
+  count: 3
+  as_of: 2026-12-31
+  coverage: partial
+  events:
+    - date: 2026-06-04
+      title: "Lehigh Valley Women’s Summit 2026"
+      url: https://lehighvalleywomen.com/
+    - date: 2027-01-12
+      title: "Coffee & Community presented by the Women's Business Council"
+      url: https://web.lehighvalleychamber.org/atlas/events/coffee-community-presented-by-the-womens-business-council-841622/details
+      city: "Center Valley"
+    - date: 2027-01-28
+      title: "Winter Social presented by the Women's Business Council"
+      url: https://web.lehighvalleychamber.org/atlas/events/winter-social-presented-by-the-womens-business-council-841621/details
+      city: "Bethlehem"
+next_event:
+  date: 2027-01-12
+  city: "Center Valley"
+  url: https://web.lehighvalleychamber.org/atlas/events/coffee-community-presented-by-the-womens-business-council-841622/details
+  title: "Coffee & Community presented by the Women's Business Council"
+event_platforms:
+  - platform: own-site
+    url: https://web.lehighvalleychamber.org/atlas/calendar
+socials:
+  - https://www.facebook.com/wbclv/
+  - https://www.instagram.com/wbclv/
+  - https://www.instagram.com/wbclehighvalley/
+  - https://www.linkedin.com/showcase/womensbusinesscouncil/
+  - https://twitter.com/wbclehighvalley
+```
+- **Note:** Career stages: the council page welcomes members “managing a team, growing your own business, or excelling in your profession”; senior is read from managing a team.
+- **Note:** The 2027 summit heading and text give Thursday, June 3 without repeating the year on that line; it is not recorded as a dated event. The 2026 summit date comes from the summit page's calendar links, which place it on 2026-06-04.
+- **Note:** The council page links to two different Instagram accounts, wbclv and wbclehighvalley; both are recorded.
+- **Note:** Parent chamber 2026 membership levels, billing period not stated: Business from $440, Executive $1,750, Premium $3,500, Elite $6,000, Presidential $12,000, Visionary from $15,000.
+
+### BW NICE — Lehigh Valley Chapter
+- **Section:** United States (US)
+- **Checked:** 2026-12-31
+- **Source:** https://bwnice.org/bwnice-chapter/lehigh-valley-chapter/ and https://bwnice.org/how-to-join-2-2-2-/ and https://bwnice.org/managing-your-subscription-and-auto-renewal/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "BW NICE Individual Annual Membership — Pay Annually"
+    kind: dues-tier
+    amount: 200
+    period: year
+    includes: "parent membership; currency not stated"
+    basis: claimed
+  - name: "BW NICE Individual Annual Membership — Pay Quarterly"
+    kind: dues-tier
+    amount: 220
+    period: year
+    includes: "parent membership; four payments of $55; currency not stated"
+    basis: claimed
+  - name: "BW NICE Individual Annual Membership — Pay Monthly"
+    kind: dues-tier
+    amount: 20
+    period: month
+    includes: "parent membership; 12 payments, $240 total; currency not stated"
+    basis: claimed
+  - name: "BW NICE Corporate Annual Membership"
+    kind: dues-tier
+    amount: 525
+    period: year
+    includes: "parent membership; 3 employees; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "Auto-renewal can be cancelled at any time: PayPal users use the Unsubscribe button on the parent's subscription page; non-PayPal users contact BW NICE. No notice window or refund terms stated."
+  free_trial: "yes"
+  expensable: not-stated
+offer_schedules:
+  - offer: "Chapter networking meetings"
+    schedule:
+      frequency: monthly
+socials:
+  - https://www.instagram.com/bwnicelehighvalley/
+  - https://www.facebook.com/bwnicelehighvalley
+  - https://www.facebook.com/groups/bwnicelvmembers
+  - https://www.facebook.com/209973922409710/
+```
+- **Note:** The chapter is on hold; no current dated chapter events were published on the page.
+- **Note:** The page also links to the parent organization's social accounts, which were not recorded.
+
+### YWCA Allentown
+- **Section:** United States (US)
+- **Checked:** 2026-12-31
+- **Source:** https://www.ywcaallentown.org/ and https://www.ywcaallentown.org/we360 and https://www.ywcaallentown.org/events and https://www.ywcaallentown.org/terms-conditions (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "WE360"
+    kind: program-fee
+    amount: 0
+    period: per-event
+    includes: "10-week virtual program; currency not stated"
+    basis: claimed
+career_stages:
+  - founder
+access:
+  join_route: application
+  selective: selective
+offer_schedules:
+  - offer: "WE360"
+    schedule:
+      frequency: weekly
+    program_structure:
+      intake: "Winter 2027 class 2027-01-12 to 2027-03-19; applications until December 15"
+      pairing: application-based
+      meeting_frequency: weekly
+events_12m:
+  count: 1
+  as_of: 2026-12-31
+  coverage: partial
+  events:
+    - date: 2027-01-12
+      title: "WE360 Winter 2027 Class"
+      url: https://www.ywcaallentown.org/we360
+next_event:
+  date: 2027-01-12
+  url: https://www.ywcaallentown.org/we360
+  title: "WE360 Winter 2027 Class"
+event_platforms:
+  - platform: own-site
+    url: https://www.ywcaallentown.org/events
+socials:
+  - https://www.facebook.com/YWCAAllentown
+  - https://www.instagram.com/ywca_allentown
+  - https://www.linkedin.com/company/ywca-allentown
+```
+- **Note:** Other programs and their details were seen only as summaries on the homepage, except WE360.
+- **Note:** Access describes WE360, which accepts applicants.
+
+### Da Vinci Science Center — Women in Science & Engineering (WISE) Initiative
+- **Section:** United States (US)
+- **Checked:** 2026-12-31
+- **Source:** https://www.davincisciencecenter.org/wise-initiative-3/ and https://www.davincisciencecenter.org/wise-initiative-3/wise-forum/ and https://www.davincisciencecenter.org/wise-initiative-3/wise-events/ and https://www.davincisciencecenter.org/series/scout-programs/ and https://www.davincisciencecenter.org/scout-programs/scout-day-programs/ and https://www.davincisciencecenter.org/event/nighttime-in-the-daytime-girl-scout-day/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Nighttime in the Daytime Girl Scout Day — scout"
+    kind: event-ticket
+    amount: 34
+    period: per-event
+    includes: "patch, materials and exhibit admission; currency not stated"
+    basis: claimed
+  - name: "Nighttime in the Daytime Girl Scout Day — adult"
+    kind: event-ticket
+    amount: 20
+    period: per-event
+    includes: "currency not stated"
+    basis: claimed
+cost_terms:
+  refund: partial
+  refund_note: "Scout Day Programs: cancellation or transfer with a full refund minus the 25% non-refundable deposit up to 30 days before the program; 15–29 days before, 50% refund; 14 days or less, no refund; the centre must be notified at least two weeks in advance for a no-show refund. If the centre cancels, groups can transfer or receive a full refund."
+  free_trial: not-stated
+  expensable: not-stated
+career_stages:
+  - student
+top_career_stage: student
+offer_schedules:
+  - offer: "WISE Forum"
+    schedule:
+      frequency: annual
+      session_length: "2.5 hours"
+  - offer: "WISE Network events"
+    schedule:
+      frequency: irregular
+events_12m:
+  count: 4
+  as_of: 2026-12-31
+  coverage: partial
+  events:
+    - date: 2026-11-18
+      title: "2026 WISE Forum"
+      url: https://www.davincisciencecenter.org/wise-initiative-3/wise-forum/
+      city: "Allentown"
+    - date: 2026-12-19
+      title: "Girl Code"
+      url: https://www.davincisciencecenter.org/scout-programs/scout-day-programs/
+    - date: 2027-03-13
+      title: "Nighttime in the Daytime Girl Scout Day"
+      url: https://www.davincisciencecenter.org/event/nighttime-in-the-daytime-girl-scout-day/
+      city: "Allentown"
+    - date: 2027-04-10
+      title: "Otter Craft Girl Scout Day"
+      url: https://www.davincisciencecenter.org/series/scout-programs/
+next_event:
+  date: 2027-03-13
+  city: "Allentown"
+  url: https://www.davincisciencecenter.org/event/nighttime-in-the-daytime-girl-scout-day/
+  title: "Nighttime in the Daytime Girl Scout Day"
+event_platforms:
+  - platform: own-site
+    url: https://www.davincisciencecenter.org/series/scout-programs/
+socials:
+  - https://www.linkedin.com/showcase/women-in-science-and-engineering-wise-/
+```
+- **Note:** Career stages: the WISE Forum is for high school and college students; the WISE Network is for current and aspiring STEM professionals. No dedicated manager or executive audience is stated.
+- **Note:** Girl Code on 2026-12-19 appears on Scout Day Programs for Girl Scouts; the Scout Programs series page lists upcoming events only.
+- **Note:** Other social accounts on the pages belong to Da Vinci Science Center as a whole and were not recorded.
+
+### Lehigh Valley Girls Rock
+- **Section:** United States (US)
+- **Checked:** 2026-12-31
+- **Source:** https://www.lvgirlsrock.org/ and https://www.lvgirlsrock.org/getloudcamp and https://www.lvgirlsrock.org/faqs (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Get LOUD Camp"
+    schedule:
+      frequency: annual
+      session_length: "1 week"
+events_12m:
+  count: 1
+  as_of: 2026-12-31
+  coverage: partial
+  events:
+    - date: 2026-07-13
+      title: "Get LOUD Camp 2026 (July 13–18, 2026)"
+      url: https://www.lvgirlsrock.org/getloudcamp
+      city: "Bethlehem"
+event_platforms:
+  - platform: own-site
+    url: https://www.lvgirlsrock.org/events
+socials:
+  - https://www.facebook.com/lvgirlsrock
+  - https://www.instagram.com/lvgirlsrock
+```
+- **Note:** Costs are not published on the pages read; the camp is not recorded as free.
+
+### United Way of the Greater Lehigh Valley — Women United
+- **Section:** United States (US)
+- **Checked:** 2026-12-31
+- **Source:** https://www.unitedwayglv.org/women-united/ and https://www.unitedwayglv.org/events/women-united-annual-event/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Women United membership"
+    kind: dues-tier
+    amount: 1000
+    period: year
+    includes: "minimum annual contribution; currency not stated"
+    basis: claimed
+  - name: "Step-Up"
+    kind: dues-tier
+    amount: 500
+    period: one-time
+    includes: "initial pledge, with commitment to reach $1,000 over three years; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "No cancellation steps, notice window or refund terms found on the public pages read."
+  free_trial: not-stated
+  expensable: not-stated
+events_12m:
+  count: 1
+  as_of: 2026-12-31
+  coverage: partial
+  events:
+    - date: 2026-10-14
+      title: "Women United Annual Event"
+      url: https://www.unitedwayglv.org/events/women-united-annual-event/
+      city: "Tatamy"
+event_platforms:
+  - platform: own-site
+    url: https://www.unitedwayglv.org/events/women-united-annual-event/
+outcomes_claimed:
+  - claim: "Nearly 100 guests attended the 2026 annual fall meeting"
+    kind: other
+    as_of: 2026-12-31
+    claimed_at: https://www.unitedwayglv.org/women-united/
+socials:
+  - https://www.facebook.com/groups/87170046220/
+```
+- **Note:** Other social accounts on the pages belong to United Way of the Greater Lehigh Valley as a whole and were not recorded. The recorded Facebook group is linked on the page as Women United Facebook Group.
+
+### Women's Network of York
+- **Section:** United States (US)
+- **Checked:** 2026-12-31
+- **Source:** https://womensnetworkofyork.com/ and https://womensnetworkofyork.com/membership/ and https://womensnetworkofyork.com/about/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Yearly Membership"
+    kind: dues-tier
+    amount: 100
+    period: year
+    includes: "individual; currency not stated"
+    basis: claimed
+  - name: "Multi-Person Membership"
+    kind: dues-tier
+    amount: 150
+    period: year
+    includes: "up to three people in one organization; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "Membership will not auto-renew; members are notified before the renewal due date. No cancellation steps, notice window or refund terms found on the public pages read."
+  free_trial: not-stated
+  expensable: not-stated
+career_stages:
+  - founder
+access:
+  join_route: application
+  selective: not-stated
+offer_schedules:
+  - offer: "Monthly Luncheon"
+    schedule:
+      frequency: monthly
+      session_length: "1 hour 45 minutes"
+events_12m:
+  count: 1
+  as_of: 2026-12-31
+  coverage: partial
+  events:
+    - date: 2027-01-19
+      title: "January 2027 Luncheon"
+      url: https://womensnetworkofyork.com/
+      city: "York"
+next_event:
+  date: 2027-01-19
+  city: "York"
+  url: https://womensnetworkofyork.com/
+  title: "January 2027 Luncheon"
+event_platforms:
+  - platform: own-site
+    url: https://womensnetworkofyork.com/
+socials:
+  - https://www.facebook.com/wnyork/
+  - https://www.linkedin.com/in/women-s-network-of-york-5b023b298
+```
+- **Note:** Career stages: the about page describes fellow female entrepreneurs.
+- **Note:** Its LinkedIn account uses a /in/ address but carries the organization's name and is linked from its homepage as the organization's LinkedIn.
+
+### York County Economic Alliance — Women’s Business Center Organization (WBCO)
+- **Section:** United States (US)
+- **Checked:** 2026-12-31
+- **Source:** https://www.yceapa.org/events/wbco-athena/ and https://www.yceapa.org/wbco-membership-application/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "WBCO Membership"
+    kind: dues-tier
+    amount: 300
+    period: year
+    includes: "January–December 2026; luncheons, networking and mentorship; currency not stated"
+    basis: claimed
+  - name: "WBCO prorated membership"
+    kind: dues-tier
+    amount: 150
+    period: one-time
+    includes: "September–December 2026; currency not stated"
+    basis: claimed
+  - name: "Non-WBCO member luncheon"
+    kind: event-ticket
+    amount: 40
+    period: per-event
+    includes: "currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "No cancellation steps, notice window or refund terms found on the public pages read."
+  free_trial: not-stated
+  expensable: not-stated
+access:
+  join_route: application
+  selective: not-stated
+offer_schedules:
+  - offer: "Educational Lunches"
+    schedule:
+      frequency: monthly
+      session_length: "90 minutes"
+  - offer: "Mentorship Program"
+    program_structure:
+      cohort_size: 10
+event_platforms:
+  - platform: own-site
+    url: http://business.ycea-pa.org/events/mc/34-33-12-31-32-28-36-30-42-29-35-39-45?q=wbco&c=&Lookahead=360%C2%A0
+```
+- **Note:** The two official pages describe different luncheon seasons: September through May on the main page, and January–June and October–December on the membership application.
+- **Note:** The first mentoring cohort, with 10 participants, launched in an unspecified year.
+- **Note:** No dated upcoming WBCO events were found on the YCEA pages that loaded; the business.ycea-pa.org event pages returned a browser challenge.
+- **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+
+### YWCA Hanover — Women of Hanover Network
+- **Section:** United States (US)
+- **Checked:** 2026-12-31
+- **Source:** https://ywcahanover.org/women-of-hanover-network/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: "Women of Hanover Network"
+    schedule:
+      session_length: "1 hour"
+```
+- **Note:** The four listed dates fall on Wednesdays in 2027 and refer to 2027 sponsorships on the same page, but the page does not explicitly state the year, so no dated events were recorded.
+- **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+
+### York County Community Foundation — Women’s Giving Circle
+- **Section:** United States (US)
+- **Checked:** 2026-12-31
+- **Source:** https://yccf.org/our-work/womens-giving-circle/ and https://yccf.org/womens-giving-circle-of-york-county-community-foundation-awards-carolyn-eyster-steinhauser-prize/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Senior Member"
+    kind: dues-tier
+    amount: 1000
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "Junior Member"
+    kind: dues-tier
+    amount: 500
+    period: year
+    includes: "for those who cannot contribute $1,000 at this time; currency not stated"
+    basis: claimed
+  - name: "Supporting Member"
+    kind: dues-tier
+    amount: 1001
+    period: year
+    includes: "$1,001 to $1,499; currency not stated"
+    basis: claimed
+  - name: "Sustaining Member"
+    kind: dues-tier
+    amount: 1500
+    period: year
+    includes: "$1,500 and above; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "No cancellation steps, notice window or refund terms found on the public pages read."
+  free_trial: not-stated
+  expensable: not-stated
+outcomes_claimed:
+  - claim: "$1.34M cumulative grants"
+    kind: funding
+    as_of: 2026-12-31
+    claimed_at: https://yccf.org/our-work/womens-giving-circle/
+  - claim: "70+ current members"
+    kind: other
+    as_of: 2026-12-31
+    claimed_at: https://yccf.org/our-work/womens-giving-circle/
+```
+- **Note:** Senior and Junior are contribution levels, not stated career stages.
+- **Note:** The foundation's Annual Meeting on 7 May 2026, where its prize was conferred, is a foundation event and was not recorded as an event of the circle.
+- **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+
+### The Woman’s Club of York
+- **Section:** United States (US)
+- **Checked:** 2026-12-31
+- **Source:** https://thewomansclubofyork.org/all-events/ and https://thewomansclubofyork.org/about/ and https://thewomansclubofyork.org/membership/ and https://thewomansclubofyork.org/wp-content/uploads/2026/06/Membership-Application.pdf (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Membership dues"
+    kind: dues-tier
+    amount: 50
+    period: year
+    includes: "currency not stated"
+    basis: claimed
+  - name: "Lunch, Meeting & Program — Members"
+    kind: event-ticket
+    amount: 29
+    period: per-event
+    includes: "currency not stated"
+    basis: claimed
+  - name: "Lunch, Meeting & Program — Guests"
+    kind: event-ticket
+    amount: 35
+    period: per-event
+    includes: "currency not stated"
+    basis: claimed
+  - name: "Meeting and program without lunch — Members"
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "currency not stated"
+    basis: claimed
+  - name: "Fall Fundraiser Luncheon — Members"
+    kind: event-ticket
+    amount: 55
+    period: per-event
+    includes: "currency not stated"
+    basis: claimed
+  - name: "Fall Fundraiser Luncheon — Guests"
+    kind: event-ticket
+    amount: 60
+    period: per-event
+    includes: "currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "No cancellation steps, notice window or refund terms found on the public pages read."
+  free_trial: not-stated
+  expensable: not-stated
+access:
+  join_route: application
+  selective: not-stated
+offer_schedules:
+  - offer: "Monthly luncheon, meeting and program"
+    schedule:
+      frequency: monthly
+events_12m:
+  count: 9
+  as_of: 2026-12-31
+  coverage: partial
+  events:
+    - date: 2026-09-18
+      title: "New Member Welcome Reception: “Getting to Know You”"
+      url: https://thewomansclubofyork.org/all-events/
+    - date: 2026-10-15
+      title: "Fall Fundraiser Luncheon and Card Party"
+      url: https://thewomansclubofyork.org/all-events/
+      city: "York"
+    - date: 2026-11-20
+      title: "Leg Up Farm"
+      url: https://thewomansclubofyork.org/all-events/
+    - date: 2026-12-15
+      title: "Christmas Musical Luncheon: “Bringing Tidings to One and All”"
+      url: https://thewomansclubofyork.org/all-events/
+    - date: 2027-01-15
+      title: "Luncheon and Card/Games Party"
+      url: https://thewomansclubofyork.org/all-events/
+      city: "York"
+    - date: 2027-02-19
+      title: "February Luncheon: Katallasso Family Health Center"
+      url: https://thewomansclubofyork.org/all-events/
+    - date: 2027-03-19
+      title: "March Luncheon: Entrepreneurship"
+      url: https://thewomansclubofyork.org/all-events/
+    - date: 2027-04-16
+      title: "Do You See What EYE See: Pollinator Vision"
+      url: https://thewomansclubofyork.org/all-events/
+    - date: 2027-05-21
+      title: "Woman’s Club of York Annual Spring Luncheon"
+      url: https://thewomansclubofyork.org/all-events/
+next_event:
+  date: 2027-01-15
+  city: "York"
+  url: https://thewomansclubofyork.org/all-events/
+  title: "Luncheon and Card/Games Party"
+event_platforms:
+  - platform: own-site
+    url: https://thewomansclubofyork.org/all-events/
+```
+- **Note:** Years for the calendar entries follow the heading 2026-2027 Event Calendar. Cities are recorded only where the event entry itself names the city; the page says most events are at the Country Club of York.
+- **Note:** No social account links were found on the pages read.
+
+### United Way of York County — Women United
+- **Section:** United States (US)
+- **Checked:** 2026-12-31
+- **Source:** https://www.unitedway-york.org/women-united and https://www.unitedway-york.org/women-united-annual-symposium-1 (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Women United Member"
+    kind: dues-tier
+    amount: 500
+    period: year
+    includes: "annual gift of $500 or more; Step-Up Program allows growth to $500 over three years; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "No cancellation steps, notice window or refund terms found on the public pages read."
+  free_trial: not-stated
+  expensable: not-stated
+access:
+  join_route: open
+  selective: not-applicable
+offer_schedules:
+  - offer: "Member events"
+    schedule:
+      frequency: quarterly
+  - offer: "Annual Symposium"
+    schedule:
+      frequency: annual
+      session_length: "2 hours"
+events_12m:
+  count: 1
+  as_of: 2026-12-31
+  coverage: partial
+  events:
+    - date: 2026-11-19
+      title: "Women United Annual Symposium"
+      url: https://www.unitedway-york.org/women-united-annual-symposium-1
+      city: "York"
+event_platforms:
+  - platform: own-site
+    url: https://www.unitedway-york.org/women-united-annual-symposium-1
+```
+- **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+- **Note:** Joining is described as completing a form and making an annual gift.
+
+### Lehigh Valley Women Do Business
+- **Section:** United States (US)
+- **Checked:** 2026-12-31
+- **Status:** Lead only.
+- **Source:** https://www.eventbrite.com/o/lehigh-valley-women-do-business-78249991343 (event-listing, verified_by: assistant)
+```yaml
+event_platforms:
+  - platform: "Eventbrite"
+    url: https://www.eventbrite.com/o/lehigh-valley-women-do-business-78249991343
+```
+- **Note:** Information comes from the organizer's Eventbrite page; no official website was found. The Eventbrite organizer page shows 2 January without a year.

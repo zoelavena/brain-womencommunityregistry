@@ -8,6 +8,15 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2026-12-31, morning (Gigi)
+
+### What I learned
+In the Lehigh Valley and York, women's philanthropy groups were much more visible than in Harrisburg and Lancaster: two United Way Women United groups and the York County Community Foundation's Women's Giving Circle. Both United Way groups are called Women United and fund their work through annual giving, $1,000 in the Lehigh Valley and $500 in York.
+
+The Lehigh Valley also had science and STEAM communities for women: WISDOM, which helps women scientists move from academia to industry, and the Da Vinci Science Center's WISE Initiative, which runs programs for both professional women and girls.
+
+Only one page clearly named managers: the Lehigh Valley Chamber's Women’s Business Council says it welcomes women managing a team, among entrepreneurs and other professionals.
+
 ## 2026-12-30, morning (Gigi)
 
 ### What I learned

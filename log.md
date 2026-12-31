@@ -631,3 +631,15 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 ## [2026-12-30] logos | Logos provided by Zoe
 - Zoe provided 6 logo files, saved unchanged under the registry-name slugs: AAUW Pasadena (CA) Branch — STEM Savvy, AAUW Seattle Branch — Tech Trek, Monday Girl, 3percentclub (logo mark only, saved as `3percentclub-icon.svg`), the American Business Women's Association logo (used for ABWA Atlanta Area Council and ABWA Cities by the Bay Chapter; WebP converted to PNG without changing pixels) and the #LatinaGeeks logo (used for the Los Angeles and Silicon Valley chapters).
 - 8 communities gained a logo or icon. 438 communities still have no full logo, and 3percentclub has only its mark.
+
+## [2026-12-31] scout | Lehigh Valley and York: 13 candidates, 5 leads
+- `registry/candidates.md`: 18 new US rows (13 candidates, 5 leads); 1 Out of scope row; one Terms flags row; a dated note under the US section header.
+- `registry/candidate-details.md`: cost, value, event, career-stage and socials details for 13 candidates and 1 lead.
+- `registry/logos/`: full logos for WISDOM and Lehigh Valley Girls Rock, plus the WISDOM icon; sources added to `registry/logos/README.md`.
+
+## [2026-12-31] learn | Morning digest, Lehigh Valley and York
+- `learnings/digests/2026-12-31-morning.md`: new digest. Lehigh Valley and York checked with event searches and the pawomenleaders.org directory. 59 web searches and 108 page requests.
+- `learnings/method-learnings.md`: method entry for this run.
+- `learnings/what-shes-learning.md`: diary entry, because the landscape changed.
+- `learnings/digests/digests.md`: index row for this digest.
+- Files changed: `registry/candidates.md`, `registry/candidate-details.md`, `registry/logos/README.md`, `registry/logos/wisdom-women-in-science-demonstrating-outstanding-merits.svg`, `registry/logos/wisdom-women-in-science-demonstrating-outstanding-merits-icon.svg`, `registry/logos/lehigh-valley-girls-rock.png`, `learnings/digests/2026-12-31-morning.md`, `learnings/digests/digests.md`, `learnings/method-learnings.md`, `learnings/what-shes-learning.md`, `log.md`.

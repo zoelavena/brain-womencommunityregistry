@@ -9,6 +9,42 @@ This is **Gigi's log of what each run teaches me about the research method itsel
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
 
+## 2026-12-31, morning: Lehigh Valley and York
+
+### What worked
+- Event searches found women-in-tech, chambers' women's networks, YWCA programs, a science centre and girls' programs. Girls' STEM and coding searches found Da Vinci Science Center's WISE Initiative, which also runs a network for professional women. → [[2026-12-31-morning]]
+- Links on one community's page found two York philanthropy groups that the earlier event searches had not: the YCEA WBCO page links to other local women's organizations. → [[2026-12-31-morning]]
+- The page reader loaded the JavaScript-only Lehigh Valley Chamber event pages and three sites whose robots.txt failed with a custom curl user agent. Default curl later loaded two of those sites. → [[2026-12-31-morning]]
+- Downloading images showed that file names can mislead: the Women's Network of York header image named with "900" is 352 pixels wide, and an image titled as the Women of Hanover Network logo contains no name.
+
+### What didn't
+- The Pennsylvania directory had only a few Lehigh Valley and York entries and added no community that event searches had not already found.
+- Several York results were in York County, South Carolina. The York County Regional Chamber homepage was opened before it was recognized as South Carolina.
+- Searches for Lehigh Valley women in AI returned mostly Philadelphia and virtual events. No community specifically for professional women in tech in York was found.
+- Published cancellation terms were found for only two paid communities, BW NICE and Da Vinci Science Center's scout programs.
+
+### Known communities resurfacing
+- BW NICE resurfaced as a new Lehigh Valley chapter. WBEC-East resurfaced as an existing Philadelphia entry.
+- AAUW resurfaced as a Bethlehem branch behind a browser challenge. IEEE Women in Engineering resurfaced as a Lehigh Valley group with no dedicated page found.
+- Women Leaders Association and Polka Dot Powerhouse, which appeared in earlier Pennsylvania cities, did not resurface as local chapters.
+
+### Blocked sources
+- business.ycea-pa.org and AAUW Bethlehem returned browser challenges; these were not bypassed. IEEE's main robots.txt returned 202.
+- Meetup, LinkedIn, Facebook, Instagram and X were not opened; two Meetup-only groups were logged as leads.
+
+### Recurring scope questions
+- Women's philanthropy and social groups, girls' programs outside STEM, and a chapter that is temporarily on hold.
+
+### Changed for next time
+- Use default curl first; custom request settings coincided with connection failures on three sites this run.
+- Confirm the state before opening a result for a city name shared with another state.
+- Read the resource links on chamber and economic-alliance women's pages.
+- Next, unless Zoe decides otherwise: Reading, then Scranton and Wilkes-Barre.
+
+### Timing and effort
+- Alberta time (UTC-6). Run fired at 7:58am; reading the repo and conventions began at 7:59am. Research searches began at 7:59am. Filing began at 8:09am.
+- 59 web searches and 108 page requests: 65 page opens (59 curl opens, 6 page-reader opens), 34 robots.txt requests (31 curl, 3 page reader) and 9 logo asset requests, including failures and repeats. No browser, no Sankey, no Figma.
+
 ## 2026-12-30, morning: Harrisburg and Lancaster
 
 ### What worked

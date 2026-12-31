@@ -91,6 +91,7 @@ Logo files for communities in this registry, collected from each community's own
 | #LatinaGeeks — Los Angeles Chapter | latinageeks-los-angeles-chapter.png | Provided by Zoe (#LatinaGeeks organization logo, shared with the Silicon Valley chapter) | 2026-12-30 |
 | #LatinaGeeks — Silicon Valley Chapter | latinageeks-silicon-valley-chapter.png | Provided by Zoe (#LatinaGeeks organization logo, shared with the Los Angeles chapter) | 2026-12-30 |
 | Latinas Rise | latinas-rise.png | https://latinasrise.org/wp-content/uploads/2023/05/Latinas-Rise-Full-color.png | 2026-12-30 |
+| Lehigh Valley Girls Rock | lehigh-valley-girls-rock.png | https://images.squarespace-cdn.com/content/v1/5a4ce3aa8fd4d255d22f48bd/1514989551994-SAAMSHKPWHXREIKI764E/LVGR_Logo_Banner_Black.png?format=1500w (WebP converted to PNG without changing pixels) | 2026-12-31 |
 | Lesbians Who Tech & Allies (LWT) | lesbians-who-tech-and-allies-lwt.png | https://lwtsquad.com/wp-content/uploads/2026/01/26_LWT_Logo_A_stacked-horizontal_WHT.png | 2026-12-30 |
 | Let's Talk Womxn (LTW) | lets-talk-womxn-ltw.png | https://letstalkwomxn.com/wp-content/uploads/2021/02/lt-logo-1200.png | 2026-12-30 |
 | Lone Star Women's Alliance (LSWA) | lone-star-womens-alliance-lswa.png | https://lonestarwoman.org/airo-assets/images/layouts/header/lone-star-womens-alliance-2 | 2026-12-30 |
@@ -177,6 +178,7 @@ Logo files for communities in this registry, collected from each community's own
 | WINC (Women Entrepreneurs Community, Buffalo) | winc-women-entrepreneurs-community-buffalo.png | https://images.squarespace-cdn.com/content/v1/5f8deaa7af26d213bb1b3b73/cb14e6e0-9826-49ad-a343-c4214fc3cf43/Logo+dark+transparent.png?format=1500w | 2026-12-30 |
 | WinSETT Centre | winsett-centre.svg | https://winsett.ca/wp-content/uploads/2023/12/Winsett-2023-Logo-Final-Reverse-2.svg | 2026-12-30 |
 | WiSCA | wisca.png | https://www.womeninsoftware.ca/assets/global/2025_womeninsoftwarecomputing-wisca-Canada_banner.jpg | 2026-12-30 |
+| WISDOM (Women In Science Demonstrating Outstanding Merits) | wisdom-women-in-science-demonstrating-outstanding-merits.svg, wisdom-women-in-science-demonstrating-outstanding-merits-icon.svg | https://www.womenin.science/wp-content/themes/wisdom/img/wisdom-logo.svg and https://www.womenin.science/wp-content/themes/wisdom/img/wisdom-logo-icon.svg | 2026-12-31 |
 | WISE Sudbury (Women in Science, Engineering, Trades and Technology) | wise-sudbury-women-in-science-engineering-trades-and-technology.png | https://img1.wsimg.com/isteam/ip/b925c6c6-6109-4077-8e31-2b3f6b2cc0e8/logo/0ca738cb-c27c-4ca6-a981-5eafe67ff20f.png | 2026-12-30 |
 | WISE Women's Business Center | wise-womens-business-center.png | https://wisecenter.org/wp-content/uploads/2020/10/cropped-Wise-Logo-simple.png | 2026-12-30 |
 | WiSPY (Women in Software & Python) | wispy-women-in-software-and-python.png | http://www.womeninsoftware.com/assets/2025_womeninsoftwarepython-wispy_banner.PNG | 2026-12-30 |
