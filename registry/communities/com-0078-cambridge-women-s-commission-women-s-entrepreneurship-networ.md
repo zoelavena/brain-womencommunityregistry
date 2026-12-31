@@ -1,0 +1,99 @@
+---
+id: com-0078
+type: community
+name: "Cambridge Women's Commission — Women's Entrepreneurship Network (WEN)"
+url: https://www.cambridgema.gov/departments/womenscommission
+regions: [US]
+cities: ["Cambridge"]
+reach: local
+format: in-person
+cost_model: unverified
+sectors: [cross-industry]
+event_platforms:
+  - platform: own-site
+    url: https://www.cambridgema.gov/citycalendar
+  - platform: own-site
+    url: https://www.cambridgema.gov/Departments/womenscommission/Calendar?start=20261228
+offers:
+  - type: networking-events
+    claim: "Networking events or meetups described on official pages"
+    delivered: unchecked
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+status: unverified
+added: 2026-12-31
+found_via: event
+found_via_note: "event-first: Cambridge women in business search; WEN Fall Meet Up, Wed 14 Oct 2026, 3–4:30pm, Vida Coffee, 222 Broadway, free ([city calendar page](https://www.cambridgema.gov/Departments/womenscommission/Calendar/view.aspx?guid=508eb3bbc460450dab504c6ed65f15d4), opened) (found 2026-12-13; filed from candidates.md during December 2026 clean-up)"
+sources:
+  - url: https://www.cambridgema.gov/departments/womenscommission
+    kind: official-site
+    accessed: 2026-12-25
+    supports: [offers]
+    verified_by: assistant
+  - url: https://www.cambridgema.gov/departments/womenscommission
+    kind: official-site
+    accessed: 2026-12-27
+    supports: ["event_platforms"]
+    verified_by: assistant
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+---
+
+# Cambridge Women's Commission — Women's Entrepreneurship Network (WEN)
+
+## The spill
+
+Filed from `registry/candidates.md` (US (Cambridge, Massachusetts), found 2026-12-13) during the December 2026 candidate clean-up.
+
+V (official city calendar page, opened 2026-12-13 morning): run by the Cambridge Women's Commission with the city's Economic Opportunity & Development Division; "WEN welcomes Cambridge women entrepreneurs and business owners from all industries, stages, and backgrounds to share needs and connect"; "This event is free". A city-government women's program (primary under the 2026-12-10 decision). U: how often it meets.
+
+Additional notes from backfill:
+- Page does not mention the Women's Entrepreneurship Network (WEN). It lists Cambridge Girls in Sports Night, a free event, with a day but no month or year visible, so it is not counted.
+
+## Promised vs delivered
+
+```dataview
+TABLE WITHOUT ID o.type AS "Offer", o.claim AS "They say", o.delivered AS "Delivered?", o.note AS "What we found", o.checked AS "Checked", o.verified_by AS "By"
+WHERE file.path = this.file.path
+FLATTEN offers AS o
+```
+
+## Events
+
+```dataview
+TABLE WITHOUT ID file.link AS "Event", start AS "Date", event_type AS "Type", status AS "Status", format AS "Format"
+WHERE type = "event" AND community_id = this.id
+SORT start DESC
+```
+
+## What members say
+
+```dataview
+TABLE WITHOUT ID file.link AS "Review", posted AS "Posted", platform AS "Where", sentiment AS "Vibe", summary AS "What they said"
+WHERE type = "review" AND community_id = this.id
+SORT posted DESC
+```
+
+## Chapters
+
+```dataview
+LIST
+WHERE type = "community" AND parent_id = this.id
+```
+
+## Sources
+
+```dataview
+TABLE WITHOUT ID s.url AS "Source", s.kind AS "Kind", s.accessed AS "Accessed", s.supports AS "Backs up", s.verified_by AS "Verified by"
+WHERE file.path = this.file.path
+FLATTEN sources AS s
+```
+
+## Still checking
+
+- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- From first-touch notes (unverified): how often it meets.

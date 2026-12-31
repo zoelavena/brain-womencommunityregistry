@@ -1,0 +1,105 @@
+---
+id: com-0119
+type: community
+name: "Girl Security"
+url: https://girlsecurity.org/
+regions: [US]
+reach: national
+cost_model: unverified
+career_stages: [mid-career, career-changer]
+top_career_stage: student
+socials:
+  - https://www.linkedin.com/company/girl-security/
+  - https://www.instagram.com/girlsecurity_
+offers:
+  - type: networking-events
+    claim: "Community events or programs described on official pages"
+    delivered: unchecked
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+status: unverified
+added: 2026-12-31
+found_via: web-search
+found_via_note: "GitHub directory sweep: alamba3890/Women-in-Tech-Resources (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
+sources:
+  - url: https://girlsecurity.org/
+    kind: official-site
+    accessed: 2026-12-25
+    supports: [offers]
+    verified_by: assistant
+  - url: https://girlsecurity.org/
+    kind: official-site
+    accessed: 2026-12-27
+    supports: [socials]
+    verified_by: assistant
+  - url: https://girlsecurity.org/programs
+    kind: official-site
+    accessed: 2026-12-29
+    supports: ["career_stages"]
+    verified_by: assistant
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+---
+
+# Girl Security
+
+## The spill
+
+Filed from `registry/candidates.md` (US (national), found 2026-12-24) during the December 2026 candidate clean-up.
+
+V (official [homepage](https://girlsecurity.org/), opened 2026-12-24): "helps girls and young women build meaningful careers and shape the future of national security"; programs, community, Design Lab. Girls' program.
+
+Additional notes from backfill:
+- Audience is girls and young women. Latest news items are announcements (November 3, 2026 and July 31, 2026), not events. Impact figures are the community's own claim. No prices shown.
+- Career stages (2026-12-29): Girl Security says "We also reserve a small part of our cohort for mid-career mentees who are aged 27+." (`mid-career`). Source: https://girlsecurity.org/programs
+- Career stages (2026-12-29): Girl Security says "Mid-Career: For those aged 27+ exploring career changes or seeking specific career advice." (`career-changer`). Source: https://girlsecurity.org/programs
+- Career stages (2026-12-29): Existing top_career_stage (student) kept; the pages checked now also state mid-career.
+
+Logo on file: `registry/logos/girl-security.svg`.
+
+## Promised vs delivered
+
+```dataview
+TABLE WITHOUT ID o.type AS "Offer", o.claim AS "They say", o.delivered AS "Delivered?", o.note AS "What we found", o.checked AS "Checked", o.verified_by AS "By"
+WHERE file.path = this.file.path
+FLATTEN offers AS o
+```
+
+## Events
+
+```dataview
+TABLE WITHOUT ID file.link AS "Event", start AS "Date", event_type AS "Type", status AS "Status", format AS "Format"
+WHERE type = "event" AND community_id = this.id
+SORT start DESC
+```
+
+## What members say
+
+```dataview
+TABLE WITHOUT ID file.link AS "Review", posted AS "Posted", platform AS "Where", sentiment AS "Vibe", summary AS "What they said"
+WHERE type = "review" AND community_id = this.id
+SORT posted DESC
+```
+
+## Chapters
+
+```dataview
+LIST
+WHERE type = "community" AND parent_id = this.id
+```
+
+## Sources
+
+```dataview
+TABLE WITHOUT ID s.url AS "Source", s.kind AS "Kind", s.accessed AS "Accessed", s.supports AS "Backs up", s.verified_by AS "Verified by"
+WHERE file.path = this.file.path
+FLATTEN sources AS s
+```
+
+## Still checking
+
+- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.

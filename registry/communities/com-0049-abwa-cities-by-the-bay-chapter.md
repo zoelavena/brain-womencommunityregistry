@@ -1,0 +1,99 @@
+---
+id: com-0049
+type: community
+name: "ABWA Cities by the Bay Chapter"
+url: https://www.abwacitiesbythebay.org
+org_type: chapter
+regions: [US]
+cities: ["East Bay", "Oakland"]
+reach: local
+format: in-person
+cost_model: unverified
+sectors: [cross-industry]
+event_platforms:
+  - platform: own-site
+    url: https://www.abwacitiesbythebay.org/events
+offers:
+  - type: newsletter
+    claim: "Monthly newsletter"
+    delivered: unchecked
+    schedule:
+      frequency: monthly
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+status: unverified
+added: 2026-12-31
+found_via: directory-or-list
+found_via_note: "directory: cawomenleaders.org California directory (opened) (found 2026-12-21; filed from candidates.md during December 2026 clean-up)"
+sources:
+  - url: https://www.abwacitiesbythebay.org
+    kind: official-site
+    accessed: 2026-12-25
+    supports: [offers]
+    verified_by: assistant
+  - url: https://www.abwacitiesbythebay.org
+    kind: official-site
+    accessed: 2026-12-27
+    supports: ["event_platforms"]
+    verified_by: assistant
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+---
+
+# ABWA Cities by the Bay Chapter
+
+## The spill
+
+Filed from `registry/candidates.md` (US (East Bay; Oakland, CA), found 2026-12-21) during the December 2026 candidate clean-up.
+
+V, thin (official [homepage](https://www.abwacitiesbythebay.org/), opened 2026-12-21 morning through the page reader): shows "OAKLAND, CA 94601", "WOY2026 ABWA" and a monthly newsletter, with December 2026 and November 2026 newsletters. Chapter of the American Business Women's Association. U: meetings, cost, programs.
+
+Logo on file: `registry/logos/abwa-cities-by-the-bay-chapter.png`.
+
+## Promised vs delivered
+
+```dataview
+TABLE WITHOUT ID o.type AS "Offer", o.claim AS "They say", o.delivered AS "Delivered?", o.note AS "What we found", o.checked AS "Checked", o.verified_by AS "By"
+WHERE file.path = this.file.path
+FLATTEN offers AS o
+```
+
+## Events
+
+```dataview
+TABLE WITHOUT ID file.link AS "Event", start AS "Date", event_type AS "Type", status AS "Status", format AS "Format"
+WHERE type = "event" AND community_id = this.id
+SORT start DESC
+```
+
+## What members say
+
+```dataview
+TABLE WITHOUT ID file.link AS "Review", posted AS "Posted", platform AS "Where", sentiment AS "Vibe", summary AS "What they said"
+WHERE type = "review" AND community_id = this.id
+SORT posted DESC
+```
+
+## Chapters
+
+```dataview
+LIST
+WHERE type = "community" AND parent_id = this.id
+```
+
+## Sources
+
+```dataview
+TABLE WITHOUT ID s.url AS "Source", s.kind AS "Kind", s.accessed AS "Accessed", s.supports AS "Backs up", s.verified_by AS "Verified by"
+WHERE file.path = this.file.path
+FLATTEN sources AS s
+```
+
+## Still checking
+
+- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- From first-touch notes (unverified): meetings, cost, programs.

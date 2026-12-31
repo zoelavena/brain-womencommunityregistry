@@ -1,0 +1,104 @@
+---
+id: com-0072
+type: community
+name: "Boston Business Women (BBW)"
+url: https://bostonbusinesswomen.com/
+regions: [US]
+cities: ["Boston", "New England"]
+reach: local
+format: hybrid
+cost_model: unverified
+career_stages: [founder]
+sectors: [cross-industry]
+offers:
+  - type: workshops
+    claim: "Weekly Business Support Sessions for Members"
+    delivered: unchecked
+    schedule:
+      frequency: weekly
+  - type: networking-events
+    claim: "Quarterly Marketing Strategy Calls (VIP Only)"
+    delivered: unchecked
+    schedule:
+      frequency: quarterly
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+status: unverified
+added: 2026-12-31
+found_via: event
+found_via_note: "event-first: Boston women founders search; Wild Wealth Summit, Mon 11 Jan 2027, 9am–5pm, Four Seasons Hotel Boston (homepage banner; Eventbrite in search) (found 2026-12-13; filed from candidates.md during December 2026 clean-up)"
+sources:
+  - url: https://bostonbusinesswomen.com/
+    kind: official-site
+    accessed: 2026-12-25
+    supports: [offers]
+    verified_by: assistant
+  - url: https://bostonbusinesswomen.com/
+    kind: official-site
+    accessed: 2026-12-29
+    supports: ["career_stages"]
+    verified_by: assistant
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+---
+
+# Boston Business Women (BBW)
+
+## The spill
+
+Filed from `registry/candidates.md` (US (Boston; New England), found 2026-12-13) during the December 2026 candidate clean-up.
+
+V (official [homepage](https://bostonbusinesswomen.com/) and [Inner Circle page](https://bostonbusinesswomen.com/the-inner-circle-membership/), opened 2026-12-13 morning, through a page reader; plain fetch got HTTP 202): "The #1 networking group for Women in New England"; members promote to "55k+ women entrepreneurs" in its Facebook group, weekly business support sessions, local in-person events and virtual speed networking. Inner Circle prices shown with a Black Friday offer: "$297/year (reg. $497)" or "NOW $24/M"; a higher tier "$797/year (reg. $997)".
+
+Additional notes from backfill:
+- Page claims "We host hundreds of events each year" (community's own claim); no dated events or prices shown. Testimonials ignored.
+- Career stages (2026-12-29): Boston Business Women (BBW) says "Boston Business Women cultivates growth for female entrepreneurs through networking, events, workshops, and our membership program." (`founder`). Source: https://bostonbusinesswomen.com/
+
+Logo on file: `registry/logos/boston-business-women-bbw.svg`.
+
+## Promised vs delivered
+
+```dataview
+TABLE WITHOUT ID o.type AS "Offer", o.claim AS "They say", o.delivered AS "Delivered?", o.note AS "What we found", o.checked AS "Checked", o.verified_by AS "By"
+WHERE file.path = this.file.path
+FLATTEN offers AS o
+```
+
+## Events
+
+```dataview
+TABLE WITHOUT ID file.link AS "Event", start AS "Date", event_type AS "Type", status AS "Status", format AS "Format"
+WHERE type = "event" AND community_id = this.id
+SORT start DESC
+```
+
+## What members say
+
+```dataview
+TABLE WITHOUT ID file.link AS "Review", posted AS "Posted", platform AS "Where", sentiment AS "Vibe", summary AS "What they said"
+WHERE type = "review" AND community_id = this.id
+SORT posted DESC
+```
+
+## Chapters
+
+```dataview
+LIST
+WHERE type = "community" AND parent_id = this.id
+```
+
+## Sources
+
+```dataview
+TABLE WITHOUT ID s.url AS "Source", s.kind AS "Kind", s.accessed AS "Accessed", s.supports AS "Backs up", s.verified_by AS "Verified by"
+WHERE file.path = this.file.path
+FLATTEN sources AS s
+```
+
+## Still checking
+
+- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.

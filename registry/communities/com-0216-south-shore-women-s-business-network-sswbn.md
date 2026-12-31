@@ -1,0 +1,106 @@
+---
+id: com-0216
+type: community
+name: "South Shore Women's Business Network (SSWBN)"
+url: https://sswbn.org/
+regions: [US]
+cities: ["Weymouth", "Plymouth"]
+reach: local
+format: hybrid
+cost_model: unverified
+career_stages: [founder]
+sectors: [cross-industry]
+event_platforms:
+  - platform: own-site
+    url: https://sswbn.org/events/
+offers:
+  - type: networking-events
+    claim: "Networking events or meetups described on official pages"
+    delivered: unchecked
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+status: unverified
+added: 2026-12-31
+found_via: directory-or-list
+found_via_note: "directory: mawomenleaders.org Massachusetts directory (opened), which names it for Plymouth / South Shore (found 2026-12-19; filed from candidates.md during December 2026 clean-up)"
+sources:
+  - url: https://sswbn.org/
+    kind: official-site
+    accessed: 2026-12-25
+    supports: [offers]
+    verified_by: assistant
+  - url: https://sswbn.org/
+    kind: official-site
+    accessed: 2026-12-27
+    supports: ["event_platforms"]
+    verified_by: assistant
+  - url: https://sswbn.org/
+    kind: official-site
+    accessed: 2026-12-29
+    supports: ["career_stages"]
+    verified_by: assistant
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+---
+
+# South Shore Women's Business Network (SSWBN)
+
+## The spill
+
+Filed from `registry/candidates.md` (US (south of Boston: Hanover, Weymouth, Plymouth), found 2026-12-19) during the December 2026 candidate clean-up.
+
+V (official [homepage](https://sswbn.org/) and [membership](https://sswbn.org/membership/) pages, opened 2026-12-19 morning): "a dynamic community of professionals, entrepreneurs, and business leaders"; "For over 30 years, SSWBN has brought together individuals from across industries"; in-person and virtual events. Recent: "Getting connected over Coffee", Thu 17 Dec 2026, 9am, Panera Bread, Hanover. Membership: Individual/Solopreneur $99; additional membership $50; company 5–9 employees about $250; company 10+ employees about $500. Women's business community outside tech. U: upcoming dated events after December.
+
+Additional notes from backfill:
+- Listed items dated December 31, 2026 are labelled "TEMPLATE - COPY to CREATE EVENT", so they are not counted as events.
+- Career stages (2026-12-29): South Shore Women's Business Network (SSWBN) says "a dynamic community of professionals, entrepreneurs, and business leaders committed to building meaningful connections and supporting one another’s growth." (`founder`). Source: https://sswbn.org/
+
+Logo on file: `registry/logos/south-shore-womens-business-network-sswbn.png`.
+
+## Promised vs delivered
+
+```dataview
+TABLE WITHOUT ID o.type AS "Offer", o.claim AS "They say", o.delivered AS "Delivered?", o.note AS "What we found", o.checked AS "Checked", o.verified_by AS "By"
+WHERE file.path = this.file.path
+FLATTEN offers AS o
+```
+
+## Events
+
+```dataview
+TABLE WITHOUT ID file.link AS "Event", start AS "Date", event_type AS "Type", status AS "Status", format AS "Format"
+WHERE type = "event" AND community_id = this.id
+SORT start DESC
+```
+
+## What members say
+
+```dataview
+TABLE WITHOUT ID file.link AS "Review", posted AS "Posted", platform AS "Where", sentiment AS "Vibe", summary AS "What they said"
+WHERE type = "review" AND community_id = this.id
+SORT posted DESC
+```
+
+## Chapters
+
+```dataview
+LIST
+WHERE type = "community" AND parent_id = this.id
+```
+
+## Sources
+
+```dataview
+TABLE WITHOUT ID s.url AS "Source", s.kind AS "Kind", s.accessed AS "Accessed", s.supports AS "Backs up", s.verified_by AS "Verified by"
+WHERE file.path = this.file.path
+FLATTEN sources AS s
+```
+
+## Still checking
+
+- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- From first-touch notes (unverified): upcoming dated events after December.

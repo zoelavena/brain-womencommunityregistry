@@ -1,0 +1,121 @@
+---
+id: com-0219
+type: community
+name: "Staten Island Chamber of Commerce — Leading Ladies Collective"
+url: https://www.sichamber.com/leadingladies
+regions: [US]
+cities: ["New York City"]
+reach: provincial-state
+format: in-person
+cost_model: unverified
+career_stages: [founder]
+sectors: [cross-industry]
+access:
+  join_route: application
+  selective: selective
+  capacity: 12
+event_platforms:
+  - platform: own-site
+    url: https://www.sichamber.com/events
+  - platform: own-site
+    url: https://www.sichamber.com/events/bota-supper-club-grand-opening-ribbon-cutting
+offers:
+  - type: networking-events
+    claim: "Leading Ladies Collective"
+    delivered: unchecked
+    schedule:
+      frequency: monthly
+    program_structure:
+      duration: "Once per month, in person, for six months"
+      cohort_size: 12
+      meeting_frequency: monthly
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+status: unverified
+added: 2026-12-31
+found_via: event
+found_via_note: "event-first: Staten Island women in business search; the chamber's news page on the second cohort's closing celebration, Thu 29 Jan 2026 (search only) (found 2026-12-17; filed from candidates.md during December 2026 clean-up)"
+sources:
+  - url: https://www.sichamber.com/leadingladies
+    kind: official-site
+    accessed: 2026-12-25
+    supports: [offers]
+    verified_by: assistant
+  - url: https://www.sichamber.com/leadingladies
+    kind: official-site
+    accessed: 2026-12-27
+    supports: ["event_platforms"]
+    verified_by: assistant
+  - url: https://www.sichamber.com/events
+    kind: official-site
+    accessed: 2026-12-27
+    supports: ["event_platforms"]
+    verified_by: assistant
+  - url: https://www.sichamber.com/join-the-chamber
+    kind: official-site
+    accessed: 2026-12-29
+    supports: ["career_stages"]
+    verified_by: assistant
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+---
+
+# Staten Island Chamber of Commerce — Leading Ladies Collective
+
+## The spill
+
+Filed from `registry/candidates.md` (US (New York City, Staten Island), found 2026-12-17) during the December 2026 candidate clean-up.
+
+V (official [Leading Ladies Collective page](https://www.sichamber.com/leadingladies), opened 2026-12-17 morning through the page reader; plain fetch showed only navigation): "a first-of-its-kind initiative for the organization"; selects "twelve Staten Island women business owners" for monthly in-person sessions for six months on leadership, financial and digital literacy, networking; mentorship from local experts. "Applications for 2027 are open until 12/27/2026." Chamber women's program, so primary (Zoe, 2026-12-09). U: cost to participants.
+
+Additional notes from backfill:
+- Program selects twelve Staten Island women business owners. "Applications that pass the initial screening will be evaluated based on selection criteria." Applications for 2027 are open until 12/27/2026. No price shown.
+- Career stages (2026-12-29): Staten Island Chamber of Commerce — Leading Ladies Collective says "Built for the passionate and relentless small business owners who never clock out" (`founder`). Source: https://www.sichamber.com/join-the-chamber
+
+## Promised vs delivered
+
+```dataview
+TABLE WITHOUT ID o.type AS "Offer", o.claim AS "They say", o.delivered AS "Delivered?", o.note AS "What we found", o.checked AS "Checked", o.verified_by AS "By"
+WHERE file.path = this.file.path
+FLATTEN offers AS o
+```
+
+## Events
+
+```dataview
+TABLE WITHOUT ID file.link AS "Event", start AS "Date", event_type AS "Type", status AS "Status", format AS "Format"
+WHERE type = "event" AND community_id = this.id
+SORT start DESC
+```
+
+## What members say
+
+```dataview
+TABLE WITHOUT ID file.link AS "Review", posted AS "Posted", platform AS "Where", sentiment AS "Vibe", summary AS "What they said"
+WHERE type = "review" AND community_id = this.id
+SORT posted DESC
+```
+
+## Chapters
+
+```dataview
+LIST
+WHERE type = "community" AND parent_id = this.id
+```
+
+## Sources
+
+```dataview
+TABLE WITHOUT ID s.url AS "Source", s.kind AS "Kind", s.accessed AS "Accessed", s.supports AS "Backs up", s.verified_by AS "Verified by"
+WHERE file.path = this.file.path
+FLATTEN sources AS s
+```
+
+## Still checking
+
+- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- From first-touch notes (unverified): cost to participants.

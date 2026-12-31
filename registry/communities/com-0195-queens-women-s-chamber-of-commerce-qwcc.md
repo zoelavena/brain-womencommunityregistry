@@ -1,0 +1,114 @@
+---
+id: com-0195
+type: community
+name: "Queens Women's Chamber of Commerce (QWCC)"
+url: https://qwcc.nyc/
+org_type: nonprofit
+regions: [US]
+cities: ["New York City", "Queens"]
+reach: local
+format: in-person
+cost_model: unverified
+career_stages: [founder]
+sectors: [cross-industry]
+socials:
+  - https://www.facebook.com/qwcc.nyc
+  - https://www.instagram.com/qwcc__
+event_platforms:
+  - platform: own-site
+    url: https://qwcc.nyc/events/
+offers:
+  - type: conference
+    claim: "Annual awards and recognition programs"
+    delivered: unchecked
+    schedule:
+      frequency: annual
+events_12m:
+  count: 0
+  as_of: 2026-12-25
+  coverage: not-visible
+status: unverified
+added: 2026-12-31
+found_via: event
+found_via_note: "event-first: Queens Women's Chamber of Commerce 14th Annual Gala: Rise Together, Impact, Fri 11 Dec 2026, Terrace On The Park, Queens (Eventbrite, opened; organized by QWCC) (found 2026-12-10; filed from candidates.md during December 2026 clean-up)"
+sources:
+  - url: https://qwcc.nyc/
+    kind: official-site
+    accessed: 2026-12-25
+    supports: [offers]
+    verified_by: assistant
+  - url: https://qwcc.nyc/
+    kind: official-site
+    accessed: 2026-12-27
+    supports: ["event_platforms"]
+    verified_by: assistant
+  - url: https://qwcc.nyc/
+    kind: official-site
+    accessed: 2026-12-27
+    supports: [socials]
+    verified_by: assistant
+  - url: https://qwcc.nyc/
+    kind: official-site
+    accessed: 2026-12-29
+    supports: ["career_stages"]
+    verified_by: assistant
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+---
+
+# Queens Women's Chamber of Commerce (QWCC)
+
+## The spill
+
+Filed from `registry/candidates.md` (US (New York City, Queens), found 2026-12-10) during the December 2026 candidate clean-up.
+
+V (official [about page](https://qwcc.nyc/about/) and the Eventbrite page, opened 2026-12-10 morning): "a not-for-profit organization since 2013"; "the voice of the Women Owned businesses that contribute to the Queens economy"; open to business owners, aspiring entrepreneurs and professionals; membership. The gala page lists 7–11:30pm, doors at 6pm. A women's chamber, like NYWCC, so primary. U: membership cost, other events.
+
+Additional notes from backfill:
+- Career stages (2026-12-29): Queens Women's Chamber of Commerce (QWCC) says "Connecting Entrepreneurs to organizations, allies and the community to grow and strengthen their business!" (`founder`). Source: https://qwcc.nyc/
+
+## Promised vs delivered
+
+```dataview
+TABLE WITHOUT ID o.type AS "Offer", o.claim AS "They say", o.delivered AS "Delivered?", o.note AS "What we found", o.checked AS "Checked", o.verified_by AS "By"
+WHERE file.path = this.file.path
+FLATTEN offers AS o
+```
+
+## Events
+
+```dataview
+TABLE WITHOUT ID file.link AS "Event", start AS "Date", event_type AS "Type", status AS "Status", format AS "Format"
+WHERE type = "event" AND community_id = this.id
+SORT start DESC
+```
+
+## What members say
+
+```dataview
+TABLE WITHOUT ID file.link AS "Review", posted AS "Posted", platform AS "Where", sentiment AS "Vibe", summary AS "What they said"
+WHERE type = "review" AND community_id = this.id
+SORT posted DESC
+```
+
+## Chapters
+
+```dataview
+LIST
+WHERE type = "community" AND parent_id = this.id
+```
+
+## Sources
+
+```dataview
+TABLE WITHOUT ID s.url AS "Source", s.kind AS "Kind", s.accessed AS "Accessed", s.supports AS "Backs up", s.verified_by AS "Verified by"
+WHERE file.path = this.file.path
+FLATTEN sources AS s
+```
+
+## Still checking
+
+- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- From first-touch notes (unverified): membership cost, other events.
