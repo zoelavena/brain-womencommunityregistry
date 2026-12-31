@@ -4,10 +4,10 @@ type: community
 name: "Women in Tech SEO (WTS)"
 url: https://www.womenintechseo.com/
 regions: [US]
-cities: ["Philadelphia", "WTSFest Philadelphia"]
+cities: [Philadelphia, "WTSFest Philadelphia"]
 reach: international
 format: in-person
-cost_model: unverified
+cost_model: free
 sectors: [tech]
 focus_areas: [general-tech]
 socials:
@@ -21,13 +21,17 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Community events or programs described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.womenintechseo.com/
+    note: "Confirmed on official page (https://www.womenintechseo.com/) on 2026-12-31."
 next_event:
   date: 2027-09-28
-  city: "Philadelphia"
+  city: Philadelphia
   url: https://www.womenintechseo.com/conference/philadelphia
   title: "WTSFest Philadelphia 2027"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Philadelphia women in tech community search (WTSFest Philadelphia) (found 2026-12-28; filed from candidates.md during December 2026 clean-up)"
@@ -42,10 +46,30 @@ sources:
     accessed: 2026-12-28
     supports: [offers]
     verified_by: assistant
+  - url: https://www.womenintechseo.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.womenintechseo.com/conference/philadelphia
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.womenintechseo.com/conference/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+who_can_join: women-focused-open-to-all
+join_url: https://www.womenintechseo.com/join/
+newsletter_url: https://www.womenintechseo.com/newsletter/
 ---
 
 # Women in Tech SEO (WTS)
@@ -102,4 +126,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

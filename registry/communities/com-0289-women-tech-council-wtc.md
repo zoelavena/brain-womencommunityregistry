@@ -23,15 +23,23 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://womentechcouncil.com/
+    note: "Confirmed on official page (https://womentechcouncil.com/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://womentechcouncil.com/
+    note: "Confirmed on official page (https://womentechcouncil.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Utah women in tech search; Women Tech Awards, Thu 17 Sep 2026, 3–5pm, The Grand America Hotel (homepage) (found 2026-12-11; filed from candidates.md during December 2026 clean-up)"
@@ -44,7 +52,7 @@ sources:
   - url: https://www.womentechcouncil.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://womentechcouncil.com/
     kind: official-site
@@ -54,12 +62,32 @@ sources:
   - url: https://womentechcouncil.com/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://womentechcouncil.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://womentechcouncil.com/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://womentechcouncil.com/events/shetech-stem-program/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://womentechcouncil.com/awards-2/become-a-member/
+contact_url: https://womentechcouncil.com/contact-us/
 ---
 
 # Women Tech Council (WTC)
@@ -115,5 +143,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership terms, cost.

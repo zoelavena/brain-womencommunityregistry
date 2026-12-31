@@ -4,7 +4,7 @@ type: community
 name: "Women X Foundation"
 url: https://luma.com/dd29yl9o
 regions: [US]
-cities: ["Boston"]
+cities: [Boston]
 reach: local
 format: in-person
 cost_model: free
@@ -21,18 +21,29 @@ socials:
   - https://www.instagram.com/womenx_official
   - https://www.linkedin.com/company/womenx-foundation/
 event_platforms:
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/dd29yl9o
 offers:
   - type: courses-training
     claim: "Structured training, courses or camps described on official pages"
-    delivered: unchecked
+    delivered: not-found
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://luma.com/dd29yl9o, https://luma.com/discover, https://luma.com/pricing)."
   - type: conference
     claim: "Annual conference, summit or flagship forum described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://luma.com/dd29yl9o
+    note: "Confirmed on official page (https://luma.com/dd29yl9o) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://luma.com/dd29yl9o
+    note: "Confirmed on official page (https://luma.com/dd29yl9o) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -41,8 +52,8 @@ events_12m:
     - date: 2026-12-11
       title: "Boston AI Impact Summit 2026"
       url: https://luma.com/dd29yl9o
-      city: "Boston"
-status: unverified
+      city: Boston
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Boston women in AI search; Boston AI Impact Summit 2026, Fri 11 Dec 2026, 1–6pm ET, Boston University Center for Computing & Data Sciences, free (community-run [Luma page](https://luma.com/dd29yl9o), opened) (found 2026-12-13; filed from candidates.md during December 2026 clean-up)"
@@ -55,17 +66,34 @@ sources:
   - url: https://luma.com/dd29yl9o
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms", "events_12m"]
+    supports: [event_platforms, events_12m]
     verified_by: assistant
   - url: https://luma.com/dd29yl9o
     kind: event-listing
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://luma.com/dd29yl9o
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/discover
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/pricing
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # Women X Foundation
@@ -117,5 +145,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): own site, membership, cost.

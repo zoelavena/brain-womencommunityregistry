@@ -4,10 +4,10 @@ type: community
 name: "Women's Business Development Council (WBDC)"
 url: https://ctwbdc.org/
 regions: [US]
-cities: ["Connecticut", "Stamford"]
+cities: [Connecticut, Stamford]
 reach: provincial-state
 format: in-person
-cost_model: unverified
+cost_model: free
 career_stages: [founder]
 sectors: [cross-industry]
 socials:
@@ -20,21 +20,37 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://ctwbdc.org/
+    note: "Confirmed on official page (https://ctwbdc.org/) on 2026-12-31."
   - type: conference
     claim: "Annual conference, summit or flagship forum described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://ctwbdc.org/
+    note: "Confirmed on official page (https://ctwbdc.org/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://ctwbdc.org/
+    note: "Confirmed on official page (https://ctwbdc.org/) on 2026-12-31."
   - type: grants-funding
     claim: "Grants, pitch competitions or funding access described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://ctwbdc.org/
+    note: "Confirmed on official page (https://ctwbdc.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: nywomenleaders.org New York directory (opened) (found 2026-12-27; filed from candidates.md during December 2026 clean-up)"
@@ -47,7 +63,7 @@ sources:
   - url: https://ctwbdc.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://ctwbdc.org/
     kind: official-site
@@ -57,12 +73,31 @@ sources:
   - url: https://ctwbdc.org/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://ctwbdc.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://ctwbdc.org/events/past-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://ctwbdc.org/events/networking-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://ctwbdc.org/about/contact/
+newsletter_url: https://ctwbdc.org/community/subscribe/
 ---
 
 # Women's Business Development Council (WBDC)
@@ -118,4 +153,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

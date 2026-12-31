@@ -4,7 +4,7 @@ type: community
 name: "Women's Business League (WBL) — Boston and Massachusetts chapters"
 url: https://womensbusinessleague.com/
 regions: [US]
-cities: ["Maine", "New Hampshire"]
+cities: [Maine, "New Hampshire"]
 reach: local
 format: hybrid
 cost_model: unverified
@@ -20,9 +20,13 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "WBL Monday Morning Meeting"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://womensbusinessleague.com/
+    note: "Confirmed on official page (https://womensbusinessleague.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -31,7 +35,7 @@ next_event:
   date: 2027-01-04
   url: https://womensbusinessleague.com/event/wbl-monday-morning-meeting-11/
   title: "WBL Monday Morning Meeting"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Boston women entrepreneurs networking search (Eventbrite listing \"New Year, New Connections!\", by Women's Business League, Thu 21 Jan 2027, Davio's Lynnfield; search only) (found 2026-12-19; filed from candidates.md during December 2026 clean-up)"
@@ -44,7 +48,7 @@ sources:
   - url: https://womensbusinessleague.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
     verified_by: assistant
   - url: https://womensbusinessleague.com/
     kind: official-site
@@ -54,12 +58,32 @@ sources:
   - url: https://womensbusinessleague.com/membership-options/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://womensbusinessleague.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://womensbusinessleague.com/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://womensbusinessleague.com/the-wbl-store/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://womensbusinessleague.com/the-wbl-store/
+contact_url: https://womensbusinessleague.com/contact/
+newsletter_url: https://favorite-hat-72811.myflodesk.com/q29lanimy2
 ---
 
 # Women's Business League (WBL) — Boston and Massachusetts chapters
@@ -115,5 +139,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost (the membership page URL tried returned "page can't be found").

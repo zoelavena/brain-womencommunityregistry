@@ -4,7 +4,7 @@ type: community
 name: "York County Economic Alliance — Women’s Business Center Organization (WBCO)"
 url: https://www.yceapa.org/events/wbco-athena/
 regions: [US]
-cities: ["York"]
+cities: [York]
 reach: local
 format: in-person
 cost_model: membership
@@ -42,16 +42,24 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Educational Lunches"
-    delivered: unchecked
+    delivered: members-only
     schedule:
       frequency: monthly
       session_length: "90 minutes"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.yceapa.org/events/wbco-athena/
+    note: "Confirmed on official page (https://www.yceapa.org/events/wbco-athena/) on 2026-12-31, gated behind membership/portal."
   - type: mentorship
     claim: "Mentorship Program"
-    delivered: unchecked
+    delivered: verified
     program_structure:
       cohort_size: 10
-status: unverified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.yceapa.org/events/wbco-athena/
+    note: "Confirmed on official page (https://www.yceapa.org/events/wbco-athena/) on 2026-12-31."
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: York chamber women event search; Regional Women's Business Mixer on the Green, 23 Sep 2026; also in the pawomenleaders.org directory (found 2026-12-31; filed from candidates.md during December 2026 clean-up)"
@@ -61,10 +69,24 @@ sources:
     accessed: 2026-12-31
     supports: [offers]
     verified_by: assistant
+  - url: https://www.yceapa.org/events/member-ribbon-cuttings/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.yceapa.org/who-we-are/join-our-team/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://www.yceapa.org/who-we-are/join-our-team/
 ---
 
 # York County Economic Alliance — Women’s Business Center Organization (WBCO)
@@ -122,5 +144,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): 2027 membership price, cancellation terms.

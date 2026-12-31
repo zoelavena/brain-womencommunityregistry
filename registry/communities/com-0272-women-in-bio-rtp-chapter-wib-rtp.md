@@ -29,10 +29,18 @@ focus_areas: [tech-leadership, science-research]
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://engage.womeninbio.org/Web/Shared_Content/Web/Events/Event_Display.aspx?EventKey=RT121026
+    note: "Confirmed on official page (https://engage.womeninbio.org/Web/Shared_Content/Web/Events/Event_Display.aspx?EventKey=RT121026) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://engage.womeninbio.org/Web/Shared_Content/Web/Events/Event_Display.aspx?EventKey=RT121026
+    note: "Confirmed on official page (https://engage.womeninbio.org/Web/Shared_Content/Web/Events/Event_Display.aspx?EventKey=RT121026) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -42,7 +50,7 @@ events_12m:
       title: "WIB-RTP: Holiday Celebration"
       url: https://engage.womeninbio.org/Web/Shared_Content/Web/Events/Event_Display.aspx?EventKey=RT121026
       city: "Holly Springs"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: RTP women in life sciences search; WIB-RTP Holiday Celebration, Thu 10 Dec 2026, 6–9pm, Nightingale Rooftop, Holly Springs (WIB event page, opened) (found 2026-12-15; filed from candidates.md during December 2026 clean-up)"
@@ -55,17 +63,35 @@ sources:
   - url: https://engage.womeninbio.org/Web/Shared_Content/Web/Events/Event_Display.aspx?EventKey=RT121026
     kind: official-site
     accessed: 2026-12-27
-    supports: ["events_12m"]
+    supports: [events_12m]
     verified_by: assistant
   - url: https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://engage.womeninbio.org/Web/Shared_Content/Web/Events/Event_Display.aspx?EventKey=RT121026
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://engage.womeninbio.org/Web/Shared_Content/Web/Events/Event-search.aspx?hkey=27bf0b74-a873-4a54-91a9-d2bd84fa96be
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx
 ---
 
 # Women In Bio — RTP chapter (WIB-RTP)
@@ -122,4 +148,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

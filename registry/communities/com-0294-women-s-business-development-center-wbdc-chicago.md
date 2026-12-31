@@ -4,7 +4,7 @@ type: community
 name: "Women's Business Development Center (WBDC), Chicago"
 url: https://www.wbdc.org/
 regions: [US]
-cities: ["Chicago"]
+cities: [Chicago]
 reach: local
 format: in-person
 cost_model: unverified
@@ -81,5 +81,5 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- Left unverified on 2026-12-31: official site unreachable (HTTP 307).
 - From first-touch notes (unverified): SBA funding not stated on the homepage, cost.

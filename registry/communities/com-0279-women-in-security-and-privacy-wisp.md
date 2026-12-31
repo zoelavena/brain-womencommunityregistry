@@ -18,23 +18,35 @@ socials:
 event_platforms:
   - platform: own-site
     url: https://www.wisporg.com/upcoming-events
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/user/usr-KFPxn02L9vuFBVP
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.wisporg.com/
+    note: "Confirmed on official page (https://www.wisporg.com/) on 2026-12-31."
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.wisporg.com/
+    note: "Confirmed on official page (https://www.wisporg.com/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.wisporg.com/
+    note: "Confirmed on official page (https://www.wisporg.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: women-in-cybersecurity New York search; WISP's events page lists the Financial Services AI Security Forum (partner), Wed 9 Dec 2026, New York Hilton Midtown (found 2026-12-09; filed from candidates.md during December 2026 clean-up)"
@@ -47,22 +59,41 @@ sources:
   - url: https://www.wisporg.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://luma.com/3svbqv18
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.wisporg.com/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.wisporg.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.wisporg.com/upcoming-events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/user/usr-KFPxn02L9vuFBVP
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://www.wisporg.com/contact-us
+newsletter_url: https://www.wisporg.com/newsletter-subscribe
 ---
 
 # Women in Security and Privacy (WISP)
@@ -117,5 +148,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): headquarters, legal form, chapter list.

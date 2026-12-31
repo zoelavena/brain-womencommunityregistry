@@ -7,22 +7,26 @@ org_type: chapter
 regions: [US]
 reach: local
 format: hybrid
-cost_model: unverified
+cost_model: membership
 career_stages: [student]
 top_career_stage: student
 event_platforms:
   - platform: own-site
     url: https://www.womenincleantechsustainability.org/events/
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/user/womencleantech
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/wcs
   - platform: "Google Calendar"
     url: https://calendar.google.com/calendar?cid=d29tZW5jbGVhbnRlY2hzdXN0YWluYWJpbGl0eS5vcmdfNDBra3I1OG5yZXZvOG41b2pwdnFmbm45Y29AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.womenincleantechsustainability.org/chapters/la-chapter/
+    note: "Confirmed on official page (https://www.womenincleantechsustainability.org/chapters/la-chapter/) on 2026-12-31."
 events_12m:
   count: 12
   as_of: 2026-12-25
@@ -68,7 +72,7 @@ next_event:
   date: 2027-01-08
   url: https://luma.com/kbg6gitg
   title: "Monthly Virtual Networking (Members Only)"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Tech Week official calendar (Tech Week MCP); Women in Cleantech & Sustainability Hike and Network, Sun 18 Oct 2026, Baldwin Hills Scenic Overlook, LA ([Tech Week](https://www.tech-week.com/calendar/la/events/women-in-cleantech-and-sustainability-hike-and-network-c27b7e26-48c0-4d67-90d8-cebb7a6d999d)); also The Impact of AI: Exploring a Sustainable Path Forward (13 Oct, LA) (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -81,27 +85,49 @@ sources:
   - url: https://www.womenincleantechsustainability.org/chapters/la-chapter/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://luma.com/kbg6gitg
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
     verified_by: assistant
   - url: https://www.womenincleantechsustainability.org/events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.womenincleantechsustainability.org/wcs-membership/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://www.womenincleantechsustainability.org/chapters/la-chapter/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.womenincleantechsustainability.org/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/user/womencleantech
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+price: 8000
+price_period: year
+price_notes: "Observed on 2026-12-31 (https://www.womenincleantechsustainability.org/chapters/la-chapter/): \"$8,000 / year\" (currency not explicitly labeled on page)."
+join_url: https://www.womenincleantechsustainability.org/wcs-membership/corporate-membership/
+contact_url: https://www.womenincleantechsustainability.org/contact/
 ---
 
 # Women in Cleantech and Sustainability (WCS) — Los Angeles Chapter
@@ -157,5 +183,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost.

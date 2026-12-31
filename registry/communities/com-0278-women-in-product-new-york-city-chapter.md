@@ -15,18 +15,30 @@ focus_areas: [software-engineering, product-management]
 offers:
   - type: leadership-program
     claim: "Leadership program described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://womenpm.org/join-our-community/
+    note: "Confirmed on official page (https://womenpm.org/join-our-community/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://womenpm.org/join-our-community/new-york-city/
+    note: "Confirmed on official page (https://womenpm.org/join-our-community/new-york-city/) on 2026-12-31."
   - type: newsletter
     claim: "Newsletter described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://womenpm.org/join-our-community/new-york-city/
+    note: "Confirmed on official page (https://womenpm.org/join-our-community/new-york-city/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: women-in-product New York search; the parent's homepage lists a November/December Book Club on 8 Dec 2026 (found 2026-12-09; filed from candidates.md during December 2026 clean-up)"
@@ -39,12 +51,32 @@ sources:
   - url: https://womenpm.org/programs/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://womenpm.org/join-our-community/new-york-city/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://womenpm.org/conference/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://womenpm.org/join-our-community/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+who_can_join: women-and-gender-diverse
+join_url: https://womenpm.org/join-our-community/
+contact_url: https://womenpm.org/contact-us/
 ---
 
 # Women In Product — New York City chapter
@@ -101,5 +133,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost, dated New York events.

@@ -4,7 +4,7 @@ type: community
 name: "Women’s Business Center at ASSETS"
 url: https://assetspa.org/womens-business-center/
 regions: [US]
-cities: ["Lancaster"]
+cities: [Lancaster]
 reach: local
 format: hybrid
 cost_model: paid
@@ -35,13 +35,17 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Discovery Meetings"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: on-demand
       session_length: "30 minutes"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://assetspa.org/womens-business-center/
+    note: "Confirmed on official page (https://assetspa.org/womens-business-center/) on 2026-12-31."
   - type: networking-events
     claim: "Idea Incubator"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
       session_length: "2.5 hours"
@@ -49,11 +53,19 @@ offers:
       intake: "2026 applications 2026-04-03 to 2026-04-24; applicants notified by 2026-05-01; applications closed"
       pairing: group
       meeting_frequency: weekly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://assetspa.org/womens-business-center/
+    note: "Confirmed on official page (https://assetspa.org/womens-business-center/) on 2026-12-31."
   - type: workshops
-    claim: "Seminars"
-    delivered: unchecked
+    claim: Seminars
+    delivered: verified
     schedule:
       frequency: not-stated
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://assetspa.org/womens-business-center/
+    note: "Confirmed on official page (https://assetspa.org/womens-business-center/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-30
@@ -62,12 +74,12 @@ events_12m:
     - date: 2026-06-03
       title: "Idea Incubator 2026 classes (first weekly class; ran to 2026-08-05)"
       url: https://assetspa.org/entrepreneur-training/ideaincubator/
-      city: "Lancaster"
+      city: Lancaster
 next_event:
   date: 2027-01-14
   url: https://assetspa.org/event/10-steps-to-startup-2027/
   title: "10 Steps to Startup | Online"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: pawomenleaders.org Pennsylvania directory (opened); also an Eventbrite workshop listing in search (found 2026-12-30; filed from candidates.md during December 2026 clean-up)"
@@ -77,10 +89,24 @@ sources:
     accessed: 2026-12-30
     supports: [offers]
     verified_by: assistant
+  - url: https://assetspa.org/womens-business-center/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://assetspa.org/calendar/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+contact_url: https://assetspa.org/contact/
 ---
 
 # Women’s Business Center at ASSETS
@@ -138,5 +164,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): next event price, cancellation terms.

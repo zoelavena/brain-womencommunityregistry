@@ -42,14 +42,18 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Chapter meetings"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: biweekly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://wbninc.com/
+    note: "Confirmed on official page (https://wbninc.com/) on 2026-12-31."
 next_event:
   date: 2027-01-11
   url: https://wbninc.com/
   title: "Lunch and Learn: Planning with Clarity and Purpose"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Pittsburgh women's business network meetings search (South Hills chapter meetings and Lunch and Learn events); also in the pawomenleaders.org directory (found 2026-12-29; filed from candidates.md during December 2026 clean-up)"
@@ -59,10 +63,31 @@ sources:
     accessed: 2026-12-29
     supports: [offers]
     verified_by: assistant
+  - url: https://wbninc.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://wbninc.com/wbn-event-calendar/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://wbninc.com/chapter-meeting-calendar/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: chapter
+join_url: https://wbninc.com/wbn-membership-benefits/
+contact_url: https://wbninc.com/contact/
+newsletter_url: https://wbninc.com/subscribe-now
 ---
 
 # Women's Business Network, Inc. (WBN)
@@ -118,4 +143,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

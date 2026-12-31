@@ -22,10 +22,18 @@ event_platforms:
 offers:
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://wedcbiz.org/
+    note: "Confirmed on official page (https://wedcbiz.org/) on 2026-12-31."
   - type: courses-training
     claim: "Structured training, courses or camps described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://wedcbiz.org/
+    note: "Confirmed on official page (https://wedcbiz.org/) on 2026-12-31."
 events_12m:
   count: 2
   as_of: 2026-12-25
@@ -41,7 +49,7 @@ next_event:
   date: 2027-01-05
   url: https://wedcbiz.org/event/talents-into-side-hustle/
   title: "Ready to Turn Your Talents into a Side Hustle?"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: nywomenleaders.org New York directory (opened), listed under White Plains / Westchester County; reached while tracing Westchester women's business searches (found 2026-12-21; filed from candidates.md during December 2026 clean-up)"
@@ -54,12 +62,12 @@ sources:
   - url: https://wedcbiz.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://wedcbiz.org/events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://wedcbiz.org/
     kind: official-site
@@ -69,12 +77,30 @@ sources:
   - url: https://wedcbiz.org/entrepreneur/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://wedcbiz.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://wedcbiz.org/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://wedcbiz.org/entrepreneur/webinars/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+format: hybrid
 ---
 
 # Women's Enterprise Development Center (WEDC)
@@ -130,5 +156,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost, whether it is an SBA women's business center.

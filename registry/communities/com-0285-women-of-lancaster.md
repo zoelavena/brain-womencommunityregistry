@@ -4,7 +4,7 @@ type: community
 name: "Women of Lancaster"
 url: https://www.womenoflancaster.com/
 regions: [US]
-cities: ["Holtwood", "Lancaster"]
+cities: [Holtwood, Lancaster]
 reach: local
 format: in-person
 cost_model: membership
@@ -62,20 +62,28 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Members-only mingle"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: quarterly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.womenoflancaster.com/
+    note: "Confirmed on official page (https://www.womenoflancaster.com/) on 2026-12-31."
   - type: networking-events
     claim: "Public social events"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: irregular
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.womenoflancaster.com/
+    note: "Confirmed on official page (https://www.womenoflancaster.com/) on 2026-12-31."
 next_event:
   date: 2027-01-03
-  city: "Holtwood"
+  city: Holtwood
   url: https://www.womenoflancaster.com/services-store/p/jan-3rd-womens-winter-hike
   title: "January Women's Winter Hike"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Lancaster women in tech and women’s networking event searches (found 2026-12-30; filed from candidates.md during December 2026 clean-up)"
@@ -85,10 +93,27 @@ sources:
     accessed: 2026-12-30
     supports: [offers]
     verified_by: assistant
+  - url: https://www.womenoflancaster.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.womenoflancaster.com/workwithus
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.womenoflancaster.com/home
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # Women of Lancaster
@@ -143,4 +168,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

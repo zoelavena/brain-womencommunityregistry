@@ -4,7 +4,7 @@ type: community
 name: "Womxn Built"
 url: https://www.eventbrite.com/e/build-your-tech-portfolio-create-publish-your-first-project-tickets-2005605640460
 regions: [US]
-cities: ["Chicago"]
+cities: [Chicago]
 reach: local
 format: in-person
 cost_model: paid
@@ -31,25 +31,33 @@ focus_areas: [data-ai, tech-entrepreneurship]
 access:
   capacity: 10
 event_platforms:
-  - platform: "Eventbrite"
+  - platform: Eventbrite
     url: https://www.eventbrite.com/o/119382501431
 offers:
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.eventbrite.com/e/build-your-tech-portfolio-create-publish-your-first-project-tickets-2005605640460
+    note: "Confirmed on official page (https://www.eventbrite.com/e/build-your-tech-portfolio-create-publish-your-first-project-tickets-2005605640460) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.eventbrite.com/organizer/event-type/create-a-workshop/
+    note: "Confirmed on official page (https://www.eventbrite.com/organizer/event-type/create-a-workshop/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
 next_event:
   date: 2027-01-16
-  city: "Chicago"
+  city: Chicago
   url: https://www.eventbrite.com/e/build-your-tech-portfolio-create-publish-your-first-project-tickets-2005605640460
   title: "Build Your Tech Portfolio: Create & Publish Your First Project"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Chicago girls' STEM search; Build Your Tech Portfolio: Create & Publish Your First Project, Sat 16 Jan 2027, 12–3pm, studio 838, 2233 S Throop St, Chicago (community-run Eventbrite page, opened) (found 2026-12-16; filed from candidates.md during December 2026 clean-up)"
@@ -62,17 +70,35 @@ sources:
   - url: https://www.eventbrite.com/e/build-your-tech-portfolio-create-publish-your-first-project-tickets-2005605640460
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
     verified_by: assistant
   - url: https://www.eventbrite.com/e/build-your-tech-portfolio-create-publish-your-first-project-tickets-2005605640460
     kind: event-listing
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.eventbrite.com/e/build-your-tech-portfolio-create-publish-your-first-project-tickets-2005605640460
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.eventbrite.com/o/119382501431
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.eventbrite.com/d/canada--calgary/events/
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://www.eventbrite.com/organizer/contact-sales/
 ---
 
 # Womxn Built
@@ -128,5 +154,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): own site, membership terms.

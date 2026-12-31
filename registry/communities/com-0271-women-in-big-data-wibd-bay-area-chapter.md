@@ -13,18 +13,30 @@ focus_areas: [data-ai, tech-entrepreneurship, tech-leadership]
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.womeninbigdata.org/
+    note: "Confirmed on official page (https://www.womeninbigdata.org/) on 2026-12-31."
   - type: leadership-program
     claim: "Leadership program described on official pages"
-    delivered: unchecked
+    delivered: partial
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.womeninbigdata.org/
+    note: "Mentioned briefly on https://www.womeninbigdata.org/ on 2026-12-31, without full program details or schedule."
   - type: conference
     claim: "Annual conference, summit or flagship forum described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.womeninbigdata.org/events/
+    note: "Confirmed on official page (https://www.womeninbigdata.org/events/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Bay Area women in data search; WiBD Bay Area 10-Year Innovation Summit, Fri 8 May 2026 (blog recap); co-host of WxAI's 12 Nov 2026 evening; Meet & Greet coffee chats in Sunnyvale/Cupertino/Mountain View (Eventbrite organizer page, search only) (found 2026-12-11; filed from candidates.md during December 2026 clean-up)"
@@ -34,10 +46,30 @@ sources:
     accessed: 2026-12-25
     supports: [offers]
     verified_by: assistant
+  - url: https://www.womeninbigdata.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.womeninbigdata.org/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.womeninbigdata.org/membership/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.womeninbigdata.org/membership/
+contact_url: https://www.womeninbigdata.org/contact-us/
+newsletter_url: https://www.womeninbigdata.org/newsletter/
 ---
 
 # Women in Big Data (WiBD) — Bay Area chapter
@@ -92,4 +124,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

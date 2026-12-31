@@ -28,23 +28,35 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Building Blocks for Starting Your Business"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: biweekly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://wisecenter.org/
+    note: "Confirmed on official page (https://wisecenter.org/) on 2026-12-31."
   - type: networking-events
     claim: "Accelerate: Business Plan Intensive"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: cohort-based
     program_structure:
       intake: "Fall 2026 classes start September 24; application for Spring '27 cohort opens in February 2027"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://wisecenter.org/
+    note: "Confirmed on official page (https://wisecenter.org/) on 2026-12-31."
   - type: networking-events
     claim: "Accelerate: Financial Management Series"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: cohort-based
     program_structure:
       intake: "Spring 2027 cohort starts in March"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://wisecenter.org/
+    note: "Confirmed on official page (https://wisecenter.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-26
@@ -53,7 +65,7 @@ next_event:
   date: 2027-01-12
   url: https://wisecenter.org/event/wise-womens-business-center-orientation-5/
   title: "WISE Women’s Business Center Orientation"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: albanywomenleaders.org New York directory (opened) (found 2026-12-26; filed from candidates.md during December 2026 clean-up)"
@@ -66,12 +78,12 @@ sources:
   - url: https://wisecenter.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://wisecenter.org/calendar/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://wisecenter.org/
     kind: official-site
@@ -81,7 +93,22 @@ sources:
   - url: https://wisecenter.org/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://wisecenter.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://wisecenter.org/calendar/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://wisecenter.org/resources/plan-your-business/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
@@ -94,7 +121,7 @@ cohorts:
     cycle_status: unknown
     source_url: https://wisecenter.org/programs/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0266-coh-002
@@ -104,9 +131,13 @@ cohorts:
     cycle_status: unknown
     source_url: https://wisecenter.org/programs/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://wisecenter.org/contact/
+newsletter_url: https://wisecenter.org/subscribe/
 ---
 
 # WISE Women's Business Center
@@ -164,5 +195,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): dated events (event calendar URL returned 404).

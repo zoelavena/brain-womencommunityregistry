@@ -7,7 +7,7 @@ regions: [US]
 reach: international
 cost_model: free
 price_tiers:
-  - name: "Membership"
+  - name: Membership
     kind: dues-tier
     amount: 0
     includes: "'No membership dues or paywalls'"
@@ -27,13 +27,25 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.w2d2.org/membership
+    note: "Confirmed on official page (https://www.w2d2.org/membership) on 2026-12-31."
   - type: courses-training
     claim: "Structured training, courses or camps described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.w2d2.org/about-us
+    note: "Confirmed on official page (https://www.w2d2.org/about-us) on 2026-12-31."
   - type: online-community
     claim: "Online community or member portal described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.w2d2.org/
+    note: "Confirmed on official page (https://www.w2d2.org/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -46,7 +58,7 @@ next_event:
   date: 2026-12-27
   url: https://www.w2d2.org/all-events/prism-2027a-qa2
   title: "PRISM 2027 Research Project Spotlights + Q&A Session 2 — W2D2"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: web-search
 found_via_note: "GitHub directory sweep: WWCode legacy list (gravitytrope/wwcode-legacygroups), Women Who Code Data Science spinoff (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -59,22 +71,41 @@ sources:
   - url: https://www.w2d2.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.w2d2.org/all-events/prism-2027a-qa2
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://www.w2d2.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.w2d2.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.w2d2.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.w2d2.org/membership
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+format: hybrid
+join_url: https://www.w2d2.org/membership
 ---
 
 # Women Who Do Data (W2D2)
@@ -131,4 +162,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

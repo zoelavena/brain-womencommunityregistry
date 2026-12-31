@@ -4,7 +4,7 @@ type: community
 name: "Women's Network of York"
 url: https://womensnetworkofyork.com/
 regions: [US]
-cities: ["York"]
+cities: [York]
 reach: local
 format: in-person
 cost_model: membership
@@ -40,10 +40,14 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Monthly Luncheon"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
       session_length: "1 hour 45 minutes"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://womensnetworkofyork.com/
+    note: "Confirmed on official page (https://womensnetworkofyork.com/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-31
@@ -52,13 +56,13 @@ events_12m:
     - date: 2027-01-19
       title: "January 2027 Luncheon"
       url: https://womensnetworkofyork.com/
-      city: "York"
+      city: York
 next_event:
   date: 2027-01-19
-  city: "York"
+  city: York
   url: https://womensnetworkofyork.com/
   title: "January 2027 Luncheon"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: York Pennsylvania women's business networking event search; January 2027 Luncheon, 19 Jan 2027; also in the pawomenleaders.org directory (found 2026-12-31; filed from candidates.md during December 2026 clean-up)"
@@ -68,10 +72,24 @@ sources:
     accessed: 2026-12-31
     supports: [offers]
     verified_by: assistant
+  - url: https://womensnetworkofyork.com/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://womensnetworkofyork.com/membership/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://womensnetworkofyork.com/membership/
+contact_url: https://womensnetworkofyork.com/contact/
 ---
 
 # Women's Network of York
@@ -127,5 +145,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cancellation and refund terms, whether volunteer-run.

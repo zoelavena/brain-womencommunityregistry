@@ -5,12 +5,12 @@ name: "YWCA Allentown"
 url: https://www.ywcaallentown.org/
 org_type: registered-charity
 regions: [US]
-cities: ["Allentown"]
+cities: [Allentown]
 reach: local
 format: hybrid
 cost_model: free
 price_tiers:
-  - name: "WE360"
+  - name: WE360
     kind: program-fee
     amount: 0
     period: per-event
@@ -33,14 +33,18 @@ event_platforms:
     url: https://www.ywcaallentown.org/events
 offers:
   - type: networking-events
-    claim: "WE360"
-    delivered: unchecked
+    claim: WE360
+    delivered: verified
     schedule:
       frequency: weekly
     program_structure:
       intake: "Winter 2027 class 2027-01-12 to 2027-03-19; applications until December 15"
       pairing: application-based
       meeting_frequency: weekly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.ywcaallentown.org/events
+    note: "Confirmed on official page (https://www.ywcaallentown.org/events) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-31
@@ -53,7 +57,7 @@ next_event:
   date: 2027-01-12
   url: https://www.ywcaallentown.org/we360
   title: "WE360 Winter 2027 Class"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Allentown girls coding and women technology event search led to its Computer Basics course; WE360 program dates traced through a [listing of the WE360 Business Essentials Program](https://www.thecliftontimes.com/events/yw-we360-business-essentials-program/) (found 2026-12-31; filed from candidates.md during December 2026 clean-up)"
@@ -63,21 +67,33 @@ sources:
     accessed: 2026-12-31
     supports: [offers]
     verified_by: assistant
+  - url: https://www.ywcaallentown.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.ywcaallentown.org/what-we-do
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts:
   - entry_id: com-0305-coh-001
-    name: "WE360"
+    name: WE360
     kind: program
     starts_date: 2027-01-12
     dates_note: "Winter 2027 class 2027-01-12 to 2027-03-19; applications until December 15"
     cycle_status: unknown
     source_url: https://www.ywcaallentown.org/we360
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # YWCA Allentown
@@ -133,5 +149,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost of programs other than WE360.

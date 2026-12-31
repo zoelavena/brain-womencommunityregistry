@@ -21,14 +21,22 @@ socials:
 offers:
   - type: peer-circles
     claim: "Cohort program"
-    delivered: unchecked
+    delivered: partial
     schedule:
       frequency: cohort-based
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://boldfounders.co/
+    note: "Mentioned briefly on https://boldfounders.co/ on 2026-12-31, without full program details or schedule."
   - type: networking-events
     claim: "Monthly peer meetings"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://boldfounders.co/
+    note: "Confirmed on official page (https://boldfounders.co/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -38,7 +46,7 @@ outcomes_claimed:
     kind: business-growth
     as_of: 2026-12-25
     claimed_at: https://www.woce.us/
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Boston Asian women professionals search (a Meetup event page in search, not opened, named WOCE's \"Asian Women Making an Impact\" panel, 25 Mar 2026); WOCE convenings page lists Asian Women Making an Impact 2026, Wed 25 Mar 2026, Boston Foundation, and Startup Party with a Purpose 2026, Wed 7 Oct 2026, Fidelity Labs (found 2026-12-19; filed from candidates.md during December 2026 clean-up)"
@@ -56,12 +64,24 @@ sources:
   - url: https://boldfounders.co/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://boldfounders.co/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://boldfounders.co/our-mission
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # Women Of Color Entrepreneurs (WOCE)
@@ -117,5 +137,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): whether non-cohort women can join events.

@@ -6,7 +6,7 @@ url: https://www.womendefiningai.org/
 org_type: nonprofit
 regions: [US]
 reach: national
-cost_model: unverified
+cost_model: membership
 cost_terms:
   refund_note: "Cancel membership at any time through account settings or by contacting the organization; access continues until the end of the current billing period."
 sectors: [tech]
@@ -16,19 +16,23 @@ socials:
   - https://www.twitter.com/womendefiningai
   - https://www.instagram.com/womendefiningai
 event_platforms:
-  - platform: "Zeffy"
+  - platform: Zeffy
     url: https://www.zeffy.com/en-US/donation-form/donate-to-enable-more-accessible-ai-learning-for-everyone
 offers:
   - type: workshops
     claim: "Quarterly AI strategy sessions"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: quarterly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.womendefiningai.org/
+    note: "Confirmed on official page (https://www.womendefiningai.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Skills Share with Women Defining AI, Tue 17 Nov 2026, New York, co-hosted by Audacious AF ([Audacious AF event page](https://www.audaciousaf.com/events/women-defining-ai-skills-share-11-2026), opened) (found 2026-12-17; filed from candidates.md during December 2026 clean-up)"
@@ -41,22 +45,44 @@ sources:
   - url: https://www.womendefiningai.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.womendefiningai.org/terms
     kind: official-site
     accessed: 2026-12-27
-    supports: ["cost_terms"]
+    supports: [cost_terms]
     verified_by: assistant
   - url: https://www.womendefiningai.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.womendefiningai.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.womendefiningai.org/membership
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.womendefiningai.org/about
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+who_can_join: women-and-gender-diverse
+price: 100
+price_period: year
+price_notes: "Observed on 2026-12-31 (https://www.womendefiningai.org/): \"$ 100 / year\" (currency not explicitly labeled on page)."
+join_url: https://www.womendefiningai.org/membership
 ---
 
 # Women Defining AI (WDAI)
@@ -113,5 +139,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): monthly price, location, dated upcoming events.

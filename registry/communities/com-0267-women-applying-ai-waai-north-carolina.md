@@ -5,7 +5,7 @@ name: "Women Applying AI (WAAI) — North Carolina"
 url: https://luma.com/waaiprograms
 org_type: nonprofit
 regions: [US]
-cities: ["Raleigh"]
+cities: [Raleigh]
 reach: local
 format: in-person
 cost_model: free
@@ -22,17 +22,21 @@ socials:
   - https://www.youtube.com/@WomenApplyingAI
   - https://www.linkedin.com/company/women-applying-ai/
 event_platforms:
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/waaiprograms
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://luma.com/waaiprograms
+    note: "Confirmed on official page (https://luma.com/waaiprograms) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Raleigh women in tech events search on Luma; Women Applying AI NC Launch Event! and Women Applying AI Live - Raleigh, NC (Luma, opened) (found 2026-12-20; filed from candidates.md during December 2026 clean-up)"
@@ -45,17 +49,29 @@ sources:
   - url: https://luma.com/waaiprograms
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://luma.com/waaiprograms
     kind: event-listing
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://luma.com/waaiprograms
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/discover
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # Women Applying AI (WAAI) — North Carolina
@@ -110,5 +126,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): own site (not opened this run), cost of joining.

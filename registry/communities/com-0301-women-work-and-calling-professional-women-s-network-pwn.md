@@ -19,17 +19,21 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Small groups (5-6 weeks)"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: cohort-based
     program_structure:
       duration: "5-6 weeks"
       intake: "Spring 2027, week of February 15th through late March"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.womenworkandcalling.com/in-colorado
+    note: "Confirmed on official page (https://www.womenworkandcalling.com/in-colorado) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: denverwomenleaders.org Colorado directory (opened) (found 2026-12-20; filed from candidates.md during December 2026 clean-up)"
@@ -42,7 +46,22 @@ sources:
   - url: https://www.womenworkandcalling.com/in-colorado
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://www.womenworkandcalling.com/in-colorado
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.womenworkandcalling.com/webinars-26
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.womenworkandcalling.com/leadership-summit
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
@@ -55,9 +74,13 @@ cohorts:
     cycle_status: unknown
     source_url: https://www.womenworkandcalling.com/in-colorado
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://www.womenworkandcalling.com/contact-26
+newsletter_url: https://www.womenworkandcalling.com/contact-26
 ---
 
 # Women, Work, & Calling — Professional Women's Network (PWN)
@@ -111,5 +134,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost, dated events.

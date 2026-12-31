@@ -4,7 +4,7 @@ type: community
 name: "Women R.I.S.E. (Women Rising In Success & Entrepreneurship)"
 url: https://www.womenrise.co/
 regions: [US]
-cities: ["Boulder"]
+cities: [Boulder]
 reach: local
 format: in-person
 cost_model: unverified
@@ -19,19 +19,27 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Monthly mingle"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.womenrise.co/
+    note: "Confirmed on official page (https://www.womenrise.co/) on 2026-12-31."
   - type: networking-events
     claim: "Weekly coworking hour"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: weekly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.womenrise.co/
+    note: "Confirmed on official page (https://www.womenrise.co/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Boulder women entrepreneurs search; Women R.I.S.E. Networking + Community Event for Entrepreneurs, 5 Jan 2027, 2100 Central Ave, Boulder (AllEvents listing, search only) (found 2026-12-14; filed from candidates.md during December 2026 clean-up)"
@@ -44,7 +52,7 @@ sources:
   - url: https://www.womenrise.co/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.womenrise.co/
     kind: official-site
@@ -54,12 +62,30 @@ sources:
   - url: https://www.womenrise.co/events
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.womenrise.co/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.womenrise.co/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.womenrise.co/aboutwomenrise
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://www.womenrise.co/contact
 ---
 
 # Women R.I.S.E. (Women Rising In Success & Entrepreneurship)
@@ -116,5 +142,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost, schedule.
