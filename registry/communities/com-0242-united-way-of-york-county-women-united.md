@@ -4,7 +4,7 @@ type: community
 name: "United Way of York County — Women United"
 url: https://www.unitedway-york.org/women-united
 regions: [US]
-cities: ["York"]
+cities: [York]
 reach: local
 format: in-person
 cost_model: membership
@@ -29,15 +29,23 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Member events"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: quarterly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.unitedway-york.org/women-united
+    note: "Confirmed on official page (https://www.unitedway-york.org/women-united) on 2026-12-31."
   - type: conference
     claim: "Annual Symposium"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
       session_length: "2 hours"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.unitedway-york.org/women-united-annual-symposium-1
+    note: "Confirmed on official page (https://www.unitedway-york.org/women-united-annual-symposium-1) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-31
@@ -46,8 +54,8 @@ events_12m:
     - date: 2026-11-19
       title: "Women United Annual Symposium"
       url: https://www.unitedway-york.org/women-united-annual-symposium-1
-      city: "York"
-status: unverified
+      city: York
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: United Way York women events search; Women United Annual Symposium, 19 Nov 2026; also linked from the YCEA WBCO page (found 2026-12-31; filed from candidates.md during December 2026 clean-up)"
@@ -57,10 +65,24 @@ sources:
     accessed: 2026-12-31
     supports: [offers]
     verified_by: assistant
+  - url: https://www.unitedway-york.org/women-united-annual-symposium-1
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.unitedway-york.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+contact_url: https://www.unitedway-york.org/contact-us
 ---
 
 # United Way of York County — Women United
@@ -116,5 +138,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cancellation terms.

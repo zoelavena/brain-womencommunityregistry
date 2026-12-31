@@ -16,21 +16,36 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.thelatinafoundation.org/
+    note: "Confirmed on official page (https://www.thelatinafoundation.org/) on 2026-12-31."
   - type: courses-training
     claim: "Structured training, courses or camps described on official pages"
-    delivered: unchecked
+    delivered: not-found
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://www.thelatinafoundation.org/, https://www.thelatinafoundation.org/events.html, https://www.thelatinafoundation.org/events.html)."
   - type: conference
     claim: "Annual conference, summit or flagship forum described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.thelatinafoundation.org/events.html
+    note: "Confirmed on official page (https://www.thelatinafoundation.org/events.html) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.thelatinafoundation.org/
+    note: "Confirmed on official page (https://www.thelatinafoundation.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Austin Latina entrepreneurs search; The 2026 Jefas Summit, 11 July 2026 (program page, opened) (found 2026-12-19; filed from candidates.md during December 2026 clean-up)"
@@ -43,17 +58,30 @@ sources:
   - url: https://www.thelatinafoundation.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.thelatinafoundation.org/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.thelatinafoundation.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.thelatinafoundation.org/events.html
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://www.thelatinafoundation.org/contact.html
 ---
 
 # The Latina Foundation — Jefas on the Move
@@ -109,5 +137,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): home city, cost, dated upcoming events.

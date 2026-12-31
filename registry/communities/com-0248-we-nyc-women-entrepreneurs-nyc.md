@@ -15,16 +15,20 @@ socials:
 event_platforms:
   - platform: own-site
     url: https://we.nyc/events/
-  - platform: "Eventbrite"
+  - platform: Eventbrite
     url: https://www.eventbrite.com/o/women-entrepreneurs-nyc-we-nyc-8061499227
-  - platform: "Eventbrite"
+  - platform: Eventbrite
     url: https://www.eventbrite.com/o/8061499227
 offers:
   - type: workshops
     claim: "Weekly sessions with women entrepreneurs"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: weekly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://we.nyc/
+    note: "Confirmed on official page (https://we.nyc/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -33,7 +37,7 @@ next_event:
   date: 2027-01-11
   url: https://www.eventbrite.com/e/we-connect-we-nyc-orientation-mentorship-support-tickets-2001067009292
   title: "WE Connect: WE NYC Orientation & Mentorship Support"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: We Built This Together: WE NYC Mentorship Celebration, Wed 9 Dec 2026, 5–6:30pm, Anew, New York (Eventbrite) (found 2026-12-09; filed from candidates.md during December 2026 clean-up)"
@@ -46,17 +50,17 @@ sources:
   - url: https://we.nyc/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://we.nyc/events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.eventbrite.com/e/we-connect-we-nyc-orientation-mentorship-support-tickets-2005716690614
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
     verified_by: assistant
   - url: https://we.nyc/
     kind: official-site
@@ -66,12 +70,31 @@ sources:
   - url: https://we.nyc/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://we.nyc/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://we.nyc/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.eventbrite.com/o/women-entrepreneurs-nyc-we-nyc-8061499227
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+who_can_join: women-focused-open-to-all
+newsletter_url: https://visitor.r20.constantcontact.com/manage/optin?v=001oO3WPVQi2L1_yH0w-QTuS8uwKtQPGwrxOTu1zhH98ilX4asWPNUoJD3e35CGSDzRtUeSHjuOiiLdGA66XgnRs9xlRv4WW5pY4peVumsNgGU%3D
 ---
 
 # WE NYC (Women Entrepreneurs NYC)
@@ -127,4 +150,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

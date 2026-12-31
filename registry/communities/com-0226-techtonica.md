@@ -1,7 +1,7 @@
 ---
 id: com-0226
 type: community
-name: "Techtonica"
+name: Techtonica
 url: https://techtonica.org/
 regions: [US]
 cost_model: free
@@ -24,17 +24,25 @@ socials:
   - https://www.instagram.com/TechtonicaOrg
   - https://www.youtube.com/channel/UCZHRjd_jS91oEj0ecJ0kZsg
 event_platforms:
-  - platform: "Eventbrite"
+  - platform: Eventbrite
     url: https://www.eventbrite.com/o/techtonica-11297022451
-  - platform: "Eventbrite"
+  - platform: Eventbrite
     url: https://www.eventbrite.com/o/11297022451
 offers:
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://techtonica.org/
+    note: "Confirmed on official page (https://techtonica.org/) on 2026-12-31."
   - type: courses-training
     claim: "Structured training, courses or camps described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://techtonica.org/
+    note: "Confirmed on official page (https://techtonica.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -43,7 +51,7 @@ next_event:
   date: 2027-01-19
   url: https://www.eventbrite.com/e/techtonicas-javascript-study-group-night-tickets-1106007812139
   title: "Techtonica's JavaScript Study Group Night"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: web-search
 found_via_note: "GitHub directory sweep: maggiewhite/bayareawomenintech (archived; last push 2019); also folkswhocode/awesome-diversity (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -56,12 +64,12 @@ sources:
   - url: https://techtonica.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.eventbrite.com/e/techtonicas-javascript-study-group-night-tickets-1994847217728
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
     verified_by: assistant
   - url: https://techtonica.org/
     kind: official-site
@@ -71,12 +79,32 @@ sources:
   - url: https://techtonica.org/software-engineering-program/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://techtonica.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.eventbrite.com/o/techtonica-11297022451
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.eventbrite.com/o/11297022451
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+format: online
+newsletter_url: https://mailchimp.com/
 ---
 
 # Techtonica
@@ -132,4 +160,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

@@ -19,9 +19,13 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Safe Space Sundays, every 4th Sunday on Zoom"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.thenewhavenclub.org/
+    note: "Confirmed on official page (https://www.thenewhavenclub.org/) on 2026-12-31."
 events_12m:
   count: 2
   as_of: 2026-12-27
@@ -34,7 +38,7 @@ events_12m:
     - date: 2026-04-21
       title: "Thrive360 (April 21-25, 2026)"
       url: https://www.thenewhavenclub.org/
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: nywomenleaders.org New York directory (opened) (found 2026-12-27; filed from candidates.md during December 2026 clean-up)"
@@ -47,17 +51,36 @@ sources:
   - url: https://www.thenewhavenclub.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "events_12m"]
+    supports: [event_platforms, events_12m]
     verified_by: assistant
   - url: https://www.thenewhavenclub.org/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://www.thenewhavenclub.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.thenewhavenclub.org/programs-events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.thenewhavenclub.org/copy-of-upcoming-events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.thenewhavenclub.org/2026membership
+contact_url: https://www.thenewhavenclub.org/blank-5
 ---
 
 # The New Haven Club of NANBPWC
@@ -113,5 +136,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): dues.

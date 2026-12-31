@@ -4,7 +4,7 @@ type: community
 name: "WiDS Cambridge"
 url: https://www.widscambridge.org/
 regions: [US]
-cities: ["Cambridge"]
+cities: [Cambridge]
 reach: local
 format: in-person
 cost_model: unverified
@@ -15,17 +15,21 @@ socials:
 offers:
   - type: networking-events
     claim: "Community events or programs described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.widscambridge.org/
+    note: "Confirmed on official page (https://www.widscambridge.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
 next_event:
   date: 2027-03-05
-  city: "Cambridge"
+  city: Cambridge
   url: https://www.widscambridge.org/
   title: "WiDS Cambridge 2027"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Boston women in data search; WiDS Cambridge 2027, Fri 5 Mar 2027, Microsoft New England (NERD Center); registration opens 25 Jan 2027 (found 2026-12-13; filed from candidates.md during December 2026 clean-up)"
@@ -38,48 +42,63 @@ sources:
   - url: https://www.widscambridge.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://www.widscambridge.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.widscambridge.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.widscambridge.org/conference-planning-team
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.widscambridge.org/program2026
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers:
   - entry_id: com-0263-spk-001
     name: "Priyanka Kulkarni"
     role: speaker
-    company: "Casium"
+    company: Casium
     title: "Founder and CEO"
     event_date_as_published: 2026
     event_title: "Featured Speakers 2026"
     source_url: https://www.widscambridge.org/featured-speakers-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0263-spk-002
     name: "Christine Ortiz"
     role: moderator
-    company: "MIT"
+    company: MIT
     title: "Morris Cohen Professor of Materials Science and Engineering and the Director of the Technology and Policy Program (TPP) within IDSS"
     event_date_as_published: 2026
     event_title: "Featured Speakers 2026"
     source_url: https://www.widscambridge.org/featured-speakers-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0263-spk-003
     name: "Lindsey Batteast"
     role: speaker
-    company: "Google"
+    company: Google
     title: "Senior Strategist in Responsible AI"
     event_date_as_published: 2026
     event_title: "Featured Speakers 2026"
     source_url: https://www.widscambridge.org/featured-speakers-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0263-spk-004
@@ -91,43 +110,43 @@ past_speakers:
     event_title: "Featured Speakers 2026"
     source_url: https://www.widscambridge.org/featured-speakers-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0263-spk-005
     name: "Bailey Flanigan"
     role: speaker
-    company: "MIT"
+    company: MIT
     title: "Assistant Professor of Political Science and Computer Science"
     event_date_as_published: 2026
     event_title: "Featured Speakers 2026"
     source_url: https://www.widscambridge.org/featured-speakers-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0263-spk-006
     name: "Abigail Bowering"
     role: moderator
-    company: "MIT"
+    company: MIT
     title: "Doctoral Student, Social and Engineering Systems at the Institute for Data, Systems, and Society; and the Center for Sustainability Science and Strategy"
     event_date_as_published: 2026
     event_title: "Featured Speakers 2026"
     source_url: https://www.widscambridge.org/featured-speakers-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0263-spk-007
     name: "Arlene Fiore"
     role: speaker
-    company: "MIT"
+    company: MIT
     title: "Professor, Department of Earth, Atmospheric + Planetary Sciences"
     event_date_as_published: 2026
     event_title: "Featured Speakers 2026"
     source_url: https://www.widscambridge.org/featured-speakers-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0263-spk-008
@@ -139,19 +158,19 @@ past_speakers:
     event_title: "Featured Speakers 2026"
     source_url: https://www.widscambridge.org/featured-speakers-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0263-spk-009
     name: "Desirée Plata"
     role: speaker
-    company: "MIT"
+    company: MIT
     title: "School of Engineering Distinguished Professor of Climate and Energy"
     event_date_as_published: 2026
     event_title: "Featured Speakers 2026"
     source_url: https://www.widscambridge.org/featured-speakers-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
 coaches_mentors: []
@@ -162,7 +181,7 @@ city_ambassadors:
     active_as_of: 2026-12-31
     source_url: https://www.widscambridge.org/volunteers-and-boston-area-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0263-amb-002
@@ -171,7 +190,7 @@ city_ambassadors:
     active_as_of: 2026-12-31
     source_url: https://www.widscambridge.org/volunteers-and-boston-area-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0263-amb-003
@@ -180,7 +199,7 @@ city_ambassadors:
     active_as_of: 2026-12-31
     source_url: https://www.widscambridge.org/volunteers-and-boston-area-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0263-amb-004
@@ -189,10 +208,13 @@ city_ambassadors:
     active_as_of: 2026-12-31
     source_url: https://www.widscambridge.org/volunteers-and-boston-area-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+who_can_join: women-focused-open-to-all
 ---
 
 # WiDS Cambridge
@@ -247,4 +269,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

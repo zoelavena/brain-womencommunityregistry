@@ -21,13 +21,25 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.wicys.org/initiatives/programs/
+    note: "Confirmed on official page (https://www.wicys.org/initiatives/programs/) on 2026-12-31."
   - type: conference
     claim: "Annual conference, summit or flagship forum described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.wicys.org/organizer/wicys-los-angeles/
+    note: "Confirmed on official page (https://www.wicys.org/organizer/wicys-los-angeles/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.wicys.org/organizer/wicys-los-angeles/
+    note: "Confirmed on official page (https://www.wicys.org/organizer/wicys-los-angeles/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -36,7 +48,7 @@ next_event:
   date: 2027-01-07
   url: https://www.wicys.org/event/webinar-reskilling-cybersecurity-roles-and-teams-in-the-ai-era/
   title: "Webinar | Reskilling Cybersecurity Roles and Teams in the AI Era"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Los Angeles women in cybersecurity search; WiCyS Los Angeles Affiliate Open House, Tue 19 May 2026, 8–9pm, virtual (WiCyS event page, opened), and Reboot and Reconnect!, Sat 13 Jun 2026, 10am–1:30pm, Microsoft office at Playa Vista, free (WiCyS event page, opened) (found 2026-12-16; filed from candidates.md during December 2026 clean-up)"
@@ -49,22 +61,44 @@ sources:
   - url: https://www.wicys.org/organizer/wicys-los-angeles/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.wicys.org/events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://www.wicys.org/organizer/wicys-los-angeles/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.wicys.org/organizer/wicys-los-angeles/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.wicys.org/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.wicys.org/wicys-2027-sponsorship/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: chapter
+who_can_join: women-focused-open-to-all
+join_url: https://www.wicys.org/benefits/
+contact_url: https://www.wicys.org/contact/
+newsletter_url: https://www.wicys.org/subscribe/
 ---
 
 # WiCyS Los Angeles Affiliate
@@ -119,5 +153,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost, cadence, volunteer status.

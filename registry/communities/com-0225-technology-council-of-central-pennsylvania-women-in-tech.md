@@ -4,7 +4,7 @@ type: community
 name: "Technology Council of Central Pennsylvania — Women In Tech"
 url: https://www.tccp.org/wit/
 regions: [US]
-cities: ["Enola", "Harrisburg office"]
+cities: [Enola, "Harrisburg office"]
 reach: local
 format: hybrid
 cost_model: membership
@@ -111,32 +111,47 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Women In Tech Breakfast"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: quarterly
       session_length: "2.5 hours"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.tccp.org/wit/
+    note: "Confirmed on official page (https://www.tccp.org/wit/) on 2026-12-31."
   - type: networking-events
     claim: "Women In Tech ChatHER"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: quarterly
       session_length: "1 hour"
     program_structure:
       pairing: group
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.tccp.org/wit/
+    note: "Confirmed on official page (https://www.tccp.org/wit/) on 2026-12-31."
   - type: mentorship
     claim: "Women In Tech Mentoring Program"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
     program_structure:
       intake: "Applications 2026-08-10 to 2026-09-11; kick-off 2026-10-20; luncheon 2027-04-03"
       pairing: application-based
       meeting_frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.tccp.org/wit/
+    note: "Confirmed on official page (https://www.tccp.org/wit/) on 2026-12-31."
   - type: conference
     claim: "Women In Tech Awards"
-    delivered: unchecked
+    delivered: not-found
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://www.tccp.org/wit/, https://www.tccp.org/holidayparty/, https://www.tccp.org/women-in-tech-mentoring-program/)."
 events_12m:
   count: 2
   as_of: 2026-12-30
@@ -150,10 +165,10 @@ events_12m:
       url: https://www.tccp.org/women-in-tech-mentoring-program/
 next_event:
   date: 2027-01-26
-  city: "Enola"
+  city: Enola
   url: https://www.tccp.org/wit/
   title: "Women In Tech Breakfast: Vision Boards with Purpose: See It. Name It. Build It."
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Central Pennsylvania women technology AI networking event search (found 2026-12-30; filed from candidates.md during December 2026 clean-up)"
@@ -163,10 +178,28 @@ sources:
     accessed: 2026-12-30
     supports: [offers]
     verified_by: assistant
+  - url: https://www.tccp.org/wit/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.tccp.org/holidayparty/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.tccp.org/women-in-tech-mentoring-program/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.tccp.org/join-the-tccp/
 ---
 
 # Technology Council of Central Pennsylvania — Women In Tech
@@ -224,5 +257,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): breakfast ticket price, cancellation terms.

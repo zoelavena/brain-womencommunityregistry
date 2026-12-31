@@ -22,21 +22,37 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.westorg.org/
+    note: "Confirmed on official page (https://www.westorg.org/) on 2026-12-31."
   - type: peer-circles
     claim: "Peer circles or roundtables described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.westorg.org/
+    note: "Confirmed on official page (https://www.westorg.org/) on 2026-12-31."
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.westorg.org/
+    note: "Confirmed on official page (https://www.westorg.org/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.westorg.org/
+    note: "Confirmed on official page (https://www.westorg.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Boston women in tech events search (a Boston startup-events calendar in search named WEST and an event at LabCentral on 20 Jan 2027); \"When Yes Isn't Leadership: The Challenge of Saying No\", Wed 20 Jan 2027, 6–8pm ET, Lab Central, Cambridge (upcoming events page, opened) (found 2026-12-19; filed from candidates.md during December 2026 clean-up)"
@@ -49,17 +65,37 @@ sources:
   - url: https://www.westorg.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.westorg.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.westorg.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.westorg.org/upcoming-events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.westorg.org/past-events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.westorg.org/membership
+contact_url: https://www.westorg.org/contact
+newsletter_url: http://info.westorg.org/newsletter-request?hs_preview=HaVwMFbh-4463998145%20
 ---
 
 # WEST (Women in the Enterprise of Science and Technology)
@@ -116,5 +152,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): Mentoring Program, Executive Peer Circles, Event Scholarships.

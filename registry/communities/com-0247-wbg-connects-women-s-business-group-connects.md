@@ -5,7 +5,7 @@ name: "WBG Connects (Women's Business Group Connects)"
 url: https://www.wbgconnects.org/
 org_type: nonprofit
 regions: [US]
-cities: ["MetroWest"]
+cities: [MetroWest]
 reach: local
 format: hybrid
 cost_model: unverified
@@ -20,14 +20,18 @@ event_platforms:
 offers:
   - type: newsletter
     claim: "Monthly newsletter"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.wbgconnects.org/
+    note: "Confirmed on official page (https://www.wbgconnects.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: mawomenleaders.org Massachusetts directory (opened), which names it for Greater Boston (found 2026-12-19; filed from candidates.md during December 2026 clean-up)"
@@ -40,7 +44,7 @@ sources:
   - url: https://www.wbgconnects.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.wbgconnects.org/
     kind: official-site
@@ -50,12 +54,31 @@ sources:
   - url: https://www.wbgconnects.org/become-a-member
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.wbgconnects.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.wbgconnects.org/upcoming-events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.wbgconnects.org/summit
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.wbgconnects.org/become-a-member
+contact_url: https://www.wbgconnects.org/contact
 ---
 
 # WBG Connects (Women's Business Group Connects)
@@ -113,5 +136,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost.

@@ -8,7 +8,7 @@ regions: [US]
 cities: ["San Carlos", "Palo Alto PO box"]
 reach: provincial-state
 format: in-person
-cost_model: unverified
+cost_model: membership
 sectors: [cross-industry]
 access:
   join_route: application
@@ -22,12 +22,16 @@ event_platforms:
     url: https://theclubsv.org/events
   - platform: own-site
     url: https://theclubsv.org/Calendar
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/if368cw7
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://theclubsv.org/
+    note: "Confirmed on official page (https://theclubsv.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -37,7 +41,7 @@ next_event:
   city: "San Carlos"
   url: https://luma.com/if368cw7
   title: "The First Thread : An Afternoon Of New Beginnings In 2027"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: cawomenleaders.org California directory (opened) (found 2026-12-22; filed from candidates.md during December 2026 clean-up)"
@@ -50,27 +54,50 @@ sources:
   - url: https://theclubsv.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://theclubsv.org/events
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://luma.com/if368cw7
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://theclubsv.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://theclubsv.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://theclubsv.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://theclubsv.org/Calendar
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+who_can_join: women-focused-open-to-all
+price: 250
+price_period: year
+price_notes: "Observed on 2026-12-31 (https://theclubsv.org/): \"$250 per year\" (currency not explicitly labeled on page)."
+join_url: https://theclubsv.org/join
+contact_url: https://theclubsv.org/Contact
 ---
 
 # The Women's CLUB of Silicon Valley (The CLUB)
@@ -125,5 +152,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost, current activity, dated events.

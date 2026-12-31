@@ -4,10 +4,10 @@ type: community
 name: "Triangle Women's Network (TWN)"
 url: https://www.trianglewomensnetwork.com/
 regions: [US]
-cities: ["Raleigh and the Triangle", "Clayton"]
+cities: ["Raleigh and the Triangle", Clayton]
 reach: local
 format: in-person
-cost_model: unverified
+cost_model: membership
 cost_terms:
   refund_note: "Monthly and annual memberships continue until canceled."
 career_stages: [founder]
@@ -22,12 +22,16 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.trianglewomensnetwork.com/
+    note: "Confirmed on official page (https://www.trianglewomensnetwork.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: raleighwomenleaders.org North Carolina women's business networking directory (opened) (found 2026-12-20; filed from candidates.md during December 2026 clean-up)"
@@ -40,12 +44,12 @@ sources:
   - url: https://www.trianglewomensnetwork.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.trianglewomensnetwork.com/join
     kind: official-site
     accessed: 2026-12-27
-    supports: ["cost_terms"]
+    supports: [cost_terms]
     verified_by: assistant
   - url: https://www.trianglewomensnetwork.com/
     kind: official-site
@@ -55,12 +59,33 @@ sources:
   - url: https://www.trianglewomensnetwork.com/join
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.trianglewomensnetwork.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.trianglewomensnetwork.com/calendar
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.trianglewomensnetwork.com/join
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+price: 349.99
+price_period: year
+price_notes: "Observed on 2026-12-31 (https://www.trianglewomensnetwork.com/): \"Annual Membership $349.99\" (currency not explicitly labeled on page)."
+join_url: https://www.trianglewomensnetwork.com/join
 ---
 
 # Triangle Women's Network (TWN)
@@ -116,5 +141,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): upcoming events that are not canceled.

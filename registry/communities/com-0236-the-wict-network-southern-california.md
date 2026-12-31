@@ -15,14 +15,18 @@ socials:
   - https://www.linkedin.com/groups/90502/
   - https://www.facebook.com/WICTSoCal
 event_platforms:
-  - platform: "Eventbrite"
+  - platform: Eventbrite
     url: https://www.eventbrite.com/o/29098101817
 offers:
   - type: newsletter
     claim: "Monthly newsletter"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.socalwict.org/
+    note: "Confirmed on official page (https://www.socalwict.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -32,7 +36,7 @@ next_event:
   city: "Beverly Hills"
   url: https://www.eventbrite.com/e/31st-annual-lea-awards-celebrating-leadership-excellence-advocacy-tickets-2005497623378
   title: "31st Annual LEA Awards: Celebrating Leadership, Excellence & Advocacy"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: lawomenleaders.org Los Angeles directory (opened) (found 2026-12-23; filed from candidates.md during December 2026 clean-up)"
@@ -45,17 +49,36 @@ sources:
   - url: https://www.eventbrite.com/e/31st-annual-lea-awards-celebrating-leadership-excellence-advocacy-tickets-2005497623378
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
     verified_by: assistant
   - url: https://www.socalwict.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.socalwict.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.eventbrite.com/o/29098101817
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.socalwict.org/about-membership
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.socalwict.org/about-membership
+newsletter_url: https://us5.list-manage.com/survey?u=68e93eaf9fb2148830bfe8e1a&amp;id=6268ff50da&amp;attribution=false
 ---
 
 # The WICT Network: Southern California
@@ -112,4 +135,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

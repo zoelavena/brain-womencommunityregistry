@@ -4,7 +4,7 @@ type: community
 name: "WiDS Chicago"
 url: https://widschicago.org/
 regions: [US]
-cities: ["Chicago"]
+cities: [Chicago]
 reach: international
 format: in-person
 cost_model: free
@@ -21,14 +21,18 @@ socials:
   - https://www.linkedin.com/groups/14649018/
   - https://www.instagram.com/widschicago
 event_platforms:
-  - platform: "Eventbrite"
+  - platform: Eventbrite
     url: https://www.eventbrite.com/o/women-in-data-science-chicago-18485710470
 offers:
   - type: networking-events
     claim: "Annual in-person event"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://widschicago.org/
+    note: "Confirmed on official page (https://widschicago.org/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -37,7 +41,7 @@ events_12m:
     - date: 2026-10-27
       title: "WiDS Chicago event (October 27, 2026)"
       url: https://widschicago.org/
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Chicago women in data search; WiDS Chicago regional conference, Tue 27 Oct 2026 (found 2026-12-15; filed from candidates.md during December 2026 clean-up)"
@@ -50,23 +54,38 @@ sources:
   - url: https://widschicago.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://widschicago.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://widschicago.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.eventbrite.com/o/women-in-data-science-chicago-18485710470
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.eventbrite.com/e/wids-chicago-burtch-works-know-your-market-own-your-search-tickets-2002148774882
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers:
   - entry_id: com-0264-spk-001
     name: "Sanghamitra Goswami"
-    company: "Capgemini"
+    company: Capgemini
     title: "Senior Director, Global Head Gen AI Solutions"
     event_date: 2026-10-27
     event_title: "WiDS Chicago Speakers"
     source_url: https://widschicago.org/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0264-spk-002
@@ -77,7 +96,7 @@ past_speakers:
     event_title: "WiDS Chicago Speakers"
     source_url: https://widschicago.org/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0264-spk-003
@@ -87,12 +106,14 @@ past_speakers:
     event_title: "WiDS Chicago Speakers"
     source_url: https://widschicago.org/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # WiDS Chicago
@@ -146,5 +167,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost.

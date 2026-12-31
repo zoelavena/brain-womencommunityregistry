@@ -5,7 +5,7 @@ name: "WEDO Pittsburgh (WEDO PGH)"
 url: https://wedopgh.com/
 org_type: chapter
 regions: [US]
-cities: ["Pittsburgh"]
+cities: [Pittsburgh]
 reach: local
 format: in-person
 cost_model: pay-what-you-can
@@ -13,14 +13,14 @@ price_tiers:
   - name: "What do WEDO? – minimum ticket"
     kind: event-ticket
     amount: 5
-    currency: "USD"
+    currency: USD
     period: per-event
     includes: "Pay what you can"
     basis: claimed
   - name: "What do WEDO? – maximum suggested ticket"
     kind: event-ticket
     amount: 25
-    currency: "USD"
+    currency: USD
     period: per-event
     includes: "Pay what you can; breakfast, lunch and afternoon drinks and snacks included"
     basis: claimed
@@ -30,18 +30,30 @@ socials:
   - https://www.linkedin.com/company/wedopgh/
   - https://facebook.com/wedopgh
 event_platforms:
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/wedopgh
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: partial
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.wedopgh.com/
+    note: "Mentioned briefly on https://www.wedopgh.com/ on 2026-12-31, without full program details or schedule."
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.wedopgh.com/
+    note: "Confirmed on official page (https://www.wedopgh.com/) on 2026-12-31."
   - type: conference
     claim: "Annual conference, summit or flagship forum described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.wedopgh.com/
+    note: "Confirmed on official page (https://www.wedopgh.com/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-29
@@ -50,8 +62,8 @@ events_12m:
     - date: 2026-11-19
       title: "What do WEDO?"
       url: https://luma.com/sy1jn8tf
-      city: "Pittsburgh"
-status: unverified
+      city: Pittsburgh
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Pittsburgh women founders event search (What do WEDO?, 19 Nov 2026, Luma) (found 2026-12-29; filed from candidates.md during December 2026 clean-up)"
@@ -66,10 +78,23 @@ sources:
     accessed: 2026-12-29
     supports: [offers]
     verified_by: assistant
+  - url: https://www.wedopgh.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/wedopgh
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+newsletter_url: https://wedopgh.com/
 ---
 
 # WEDO Pittsburgh (WEDO PGH)
@@ -125,4 +150,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

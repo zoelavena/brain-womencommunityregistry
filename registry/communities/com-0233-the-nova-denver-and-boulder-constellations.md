@@ -4,7 +4,7 @@ type: community
 name: "The Nova — Denver and Boulder Constellations"
 url: https://thenovaglobal.com/denver-nova-constellation/
 regions: [US]
-cities: ["Denver and Boulder", "East Bay", "NW Chicagoland", "Austin"]
+cities: ["Denver and Boulder", "East Bay", "NW Chicagoland", Austin]
 format: in-person
 cost_model: unverified
 career_stages: [founder]
@@ -14,9 +14,13 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Constellation gatherings (two to three times a month)"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: irregular
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://thenovaglobal.com/denver-nova-constellation/
+    note: "Confirmed on official page (https://thenovaglobal.com/denver-nova-constellation/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -25,7 +29,7 @@ next_event:
   date: 2026-12-28
   url: https://thenovaglobal.com/event/circle-28553238/
   title: "Weekly Soul Call"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: denverwomenleaders.org Colorado directory (opened) (found 2026-12-20; filed from candidates.md during December 2026 clean-up)"
@@ -38,22 +42,42 @@ sources:
   - url: https://thenovaglobal.com/denver-nova-constellation/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://thenovaglobal.com/events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://thenovaglobal.com/denver-nova-constellation/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://thenovaglobal.com/denver-nova-constellation/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://thenovaglobal.com/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://thenovaglobal.com/nova-themes/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+who_can_join: women-and-gender-diverse
+join_url: https://thenovaglobal.com/apply/
+contact_url: https://thenovaglobal.com/contact/
 ---
 
 # The Nova — Denver and Boulder Constellations
@@ -111,5 +135,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): legal form.

@@ -27,14 +27,18 @@ socials:
   - https://www.instagram.com/vibecodemama
   - https://www.linkedin.com/company/vibecodemama/
 event_platforms:
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/user/vibecodemama
 offers:
   - type: networking-events
     claim: "Demo Nights and monthly showcases"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.vibecodemama.org/
+    note: "Confirmed on official page (https://www.vibecodemama.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -44,7 +48,7 @@ next_event:
   city: "Los Angeles"
   url: https://luma.com/gffq1br3
   title: "Claude SMB Workshop with Vibe Code Mama: Los Angeles"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Tech Week official calendar (Tech Week MCP); Vibe Code Mama Presents: AI Creator Salon with Michelle Phan, Mon 12 Oct 2026, LA ([Tech Week](https://www.tech-week.com/calendar/la/events/vibe-code-mama-presents-ai-creator-salon-with-michelle-phan-e9ad6711-3a67-47bb-a396-a3dd4cda83de)); co-host of Female Founder Collective build labs (8 Oct SF virtual, 15 Oct LA) (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -57,22 +61,41 @@ sources:
   - url: https://www.vibecodemama.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://luma.com/gffq1br3
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://www.vibecodemama.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.vibecodemama.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/user/vibecodemama
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.vibecodemama.org/join/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.vibecodemama.org/join/
+newsletter_url: https://vibecodemama.beehiiv.com/p/edit-019-fall-back-to-yourself-issue
 ---
 
 # Vibe Code Mama
@@ -127,5 +150,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership beyond the free WhatsApp community.

@@ -5,7 +5,7 @@ name: "The Latina Speaking Network"
 url: https://www.latinaspeakingnetwork.com/
 org_type: nonprofit
 regions: [US]
-cities: ["Chicago"]
+cities: [Chicago]
 reach: local
 format: in-person
 cost_model: free
@@ -19,16 +19,20 @@ career_stages: [founder]
 socials:
   - https://www.tiktok.com/@latinaspeakingnetwork
 event_platforms:
-  - platform: "Eventbrite"
+  - platform: Eventbrite
     url: https://www.eventbrite.com/cc/the-latina-speaking-network-4756393/
 offers:
   - type: peer-circles
     claim: "Group coaching cohort"
-    delivered: unchecked
+    delivered: partial
     schedule:
       frequency: cohort-based
     program_structure:
       intake: "Cohort begins September 2026; virtual sessions September 18, October 16 and November 13, 2026"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.eventbrite.com/cc/the-latina-speaking-network-4756393/
+    note: "Mentioned briefly on https://www.eventbrite.com/cc/the-latina-speaking-network-4756393/ on 2026-12-31, without full program details or schedule."
 events_12m:
   count: 3
   as_of: 2026-12-25
@@ -43,7 +47,7 @@ events_12m:
     - date: 2026-11-13
       title: "Virtual group coaching session"
       url: https://www.latinaspeakingnetwork.com/
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Chicago Latina women search; Tu Voz Importa: Virtual Speaking Circle for Latinas, Fri 18 Dec 2026, 11am–1pm, on the &Rise events page (opened) (found 2026-12-16; filed from candidates.md during December 2026 clean-up)"
@@ -56,7 +60,7 @@ sources:
   - url: https://www.latinaspeakingnetwork.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.latinaspeakingnetwork.com/
     kind: official-site
@@ -66,7 +70,17 @@ sources:
   - url: https://www.latinaspeakingnetwork.com/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.latinaspeakingnetwork.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.eventbrite.com/cc/the-latina-speaking-network-4756393/
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
@@ -79,9 +93,11 @@ cohorts:
     cycle_status: started
     source_url: https://www.latinaspeakingnetwork.com/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # The Latina Speaking Network
@@ -137,5 +153,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost, how the free community works.

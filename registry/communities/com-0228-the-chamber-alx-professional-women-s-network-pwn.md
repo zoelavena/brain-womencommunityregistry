@@ -4,7 +4,7 @@ type: community
 name: "The Chamber ALX — Professional Women's Network (PWN)"
 url: https://thechamberalx.com/program/professional-womens-network
 regions: [US]
-cities: ["Alexandria"]
+cities: [Alexandria]
 reach: local
 format: in-person
 cost_model: paid
@@ -28,29 +28,41 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Coffee & Connections"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: quarterly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://thechamberalx.com/program/professional-womens-network
+    note: "Confirmed on official page (https://thechamberalx.com/program/professional-womens-network) on 2026-12-31."
   - type: leadership-program
     claim: "Women's Leadership Forum (every March)"
-    delivered: unchecked
+    delivered: partial
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://thechamberalx.com/program/professional-womens-network
+    note: "Mentioned briefly on https://thechamberalx.com/program/professional-womens-network on 2026-12-31, without full program details or schedule."
   - type: networking-events
     claim: "Year-end celebration"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://thechamberalx.com/program/professional-womens-network
+    note: "Confirmed on official page (https://thechamberalx.com/program/professional-womens-network) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
 next_event:
   date: 2027-01-28
-  city: "Alexandria"
+  city: Alexandria
   url: https://web.alexchamber.com/events/The-Chamber-ALX-s-Professional-Women-s-Network-January-Coffee-Connections-9232/details
   title: "COFFEE & CONNECTIONS"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Alexandria Chamber women's network search; The Chamber ALX Professional Women's Network July Coffee & Connections (chamber newsletter, opened) (found 2026-12-16; filed from candidates.md during December 2026 clean-up)"
@@ -63,12 +75,31 @@ sources:
   - url: https://thechamberalx.com/program/professional-womens-network
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
+    verified_by: assistant
+  - url: https://thechamberalx.com/program/professional-womens-network
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://thechamberalx.com/programs-events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://thechamberalx.com/event/perfect-pairings
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://thechamberalx.com/membership
 ---
 
 # The Chamber ALX — Professional Women's Network (PWN)
@@ -123,4 +154,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

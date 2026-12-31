@@ -5,7 +5,7 @@ name: "WIB-Greater Boston (Women In Bio)"
 url: https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Greater-Boston.aspx
 regions: [US]
 format: in-person
-cost_model: unverified
+cost_model: membership
 career_stages: [student, executive, founder]
 top_career_stage: executive
 sectors: [cross-industry]
@@ -14,10 +14,18 @@ socials:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Greater-Boston.aspx
+    note: "Confirmed on official page (https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Greater-Boston.aspx) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Greater-Boston.aspx
+    note: "Confirmed on official page (https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Greater-Boston.aspx) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -26,7 +34,7 @@ next_event:
   date: 2027-01-08
   url: https://engage.womeninbio.org/EventDetail?EventKey=NA010827
   title: "WIB-National: Power Connect – Exclusive Members-Only Speed Networking"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Boston women in life sciences search; WIB-National Power Connect members-only speed networking, 8 Jan 2027 (chapter page) (found 2026-12-13; filed from candidates.md during December 2026 clean-up)"
@@ -39,7 +47,7 @@ sources:
   - url: https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Greater-Boston.aspx
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Greater-Boston.aspx
     kind: official-site
@@ -49,12 +57,27 @@ sources:
   - url: https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx?hkey=24765db6-ad32-4868-8725-0008074a4141
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
     verified_by: assistant
   - url: https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Greater-Boston.aspx
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Greater-Boston.aspx
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://engage.womeninbio.org/Web/Shared_Content/Web/Events/Event-search.aspx?hkey=27bf0b74-a873-4a54-91a9-d2bd84fa96be
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx?hkey=24765db6-ad32-4868-8725-0008074a4141
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers:
   - entry_id: com-0255-spk-001
@@ -63,7 +86,7 @@ past_speakers:
     event_title: "From Classroom to Boardroom"
     source_url: https://engage.womeninbio.org/Shared_Content/Web/News/BOS_2026/YWIB-EWIB-Greater-Boston-From-Classroom-to-Boardroom.aspx
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0255-spk-002
@@ -72,7 +95,7 @@ past_speakers:
     event_title: "From Classroom to Boardroom"
     source_url: https://engage.womeninbio.org/Shared_Content/Web/News/BOS_2026/YWIB-EWIB-Greater-Boston-From-Classroom-to-Boardroom.aspx
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0255-spk-003
@@ -81,7 +104,7 @@ past_speakers:
     event_title: "From Classroom to Boardroom"
     source_url: https://engage.womeninbio.org/Shared_Content/Web/News/BOS_2026/YWIB-EWIB-Greater-Boston-From-Classroom-to-Boardroom.aspx
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0255-spk-004
@@ -90,7 +113,7 @@ past_speakers:
     event_title: "From Classroom to Boardroom"
     source_url: https://engage.womeninbio.org/Shared_Content/Web/News/BOS_2026/YWIB-EWIB-Greater-Boston-From-Classroom-to-Boardroom.aspx
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0255-spk-005
@@ -99,7 +122,7 @@ past_speakers:
     event_title: "From Classroom to Boardroom"
     source_url: https://engage.womeninbio.org/Shared_Content/Web/News/BOS_2026/YWIB-EWIB-Greater-Boston-From-Classroom-to-Boardroom.aspx
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0255-spk-006
@@ -108,12 +131,19 @@ past_speakers:
     event_title: "From Classroom to Boardroom"
     source_url: https://engage.womeninbio.org/Shared_Content/Web/News/BOS_2026/YWIB-EWIB-Greater-Boston-From-Classroom-to-Boardroom.aspx
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: chapter
+price: 120
+price_period: year
+price_notes: "Observed on 2026-12-31 (https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Greater-Boston.aspx): \"annual membership is regularly $120\" (currency not explicitly labeled on page)."
+join_url: https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx?hkey=24765db6-ad32-4868-8725-0008074a4141
 ---
 
 # WIB-Greater Boston (Women In Bio)
@@ -171,5 +201,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost.

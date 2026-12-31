@@ -4,7 +4,7 @@ type: community
 name: "United Way of the Greater Lehigh Valley — Women United"
 url: https://www.unitedwayglv.org/women-united/
 regions: [US]
-cities: ["Tatamy"]
+cities: [Tatamy]
 reach: provincial-state
 format: in-person
 cost_model: membership
@@ -15,7 +15,7 @@ price_tiers:
     period: year
     includes: "minimum annual contribution; currency not stated"
     basis: claimed
-  - name: "Step-Up"
+  - name: Step-Up
     kind: dues-tier
     amount: 500
     period: one-time
@@ -34,10 +34,18 @@ event_platforms:
 offers:
   - type: conference
     claim: "Annual conference, summit or flagship forum described on official pages"
-    delivered: unchecked
+    delivered: partial
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.unitedwayglv.org/events/women-united-annual-event/
+    note: "Mentioned briefly on https://www.unitedwayglv.org/events/women-united-annual-event/ on 2026-12-31, without full program details or schedule."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.unitedwayglv.org/women-united/
+    note: "Confirmed on official page (https://www.unitedwayglv.org/women-united/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-31
@@ -46,13 +54,13 @@ events_12m:
     - date: 2026-10-14
       title: "Women United Annual Event"
       url: https://www.unitedwayglv.org/events/women-united-annual-event/
-      city: "Tatamy"
+      city: Tatamy
 outcomes_claimed:
   - claim: "Nearly 100 guests attended the 2026 annual fall meeting"
     kind: other
     as_of: 2026-12-31
     claimed_at: https://www.unitedwayglv.org/women-united/
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Lehigh Valley Women United events search; Women United Annual Event, 14 Oct 2026 (found 2026-12-31; filed from candidates.md during December 2026 clean-up)"
@@ -62,10 +70,24 @@ sources:
     accessed: 2026-12-31
     supports: [offers]
     verified_by: assistant
+  - url: https://www.unitedwayglv.org/events/women-united-annual-event/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.unitedwayglv.org/upcoming-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+contact_url: https://www.unitedwayglv.org/contact/
 ---
 
 # United Way of the Greater Lehigh Valley — Women United
@@ -120,5 +142,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cancellation or pledge-change terms.

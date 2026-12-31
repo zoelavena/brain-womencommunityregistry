@@ -4,7 +4,7 @@ type: community
 name: "Utah Valley Chamber — Women's Business Network (WBN)"
 url: https://thechamber.org/initiatives/womens-business-network/
 regions: [US]
-cities: ["Provo"]
+cities: [Provo]
 reach: provincial-state
 format: in-person
 cost_model: unverified
@@ -15,23 +15,35 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://thechamber.org/initiatives/womens-business-network/
+    note: "Confirmed on official page (https://thechamber.org/initiatives/womens-business-network/) on 2026-12-31."
   - type: scholarships
     claim: "Scholarships described on official pages"
-    delivered: unchecked
+    delivered: members-only
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://thechamber.org/initiatives/womens-business-network/
+    note: "Confirmed on official page (https://thechamber.org/initiatives/womens-business-network/) on 2026-12-31, gated behind membership/portal."
   - type: grants-funding
     claim: "Grants, pitch competitions or funding access described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://thechamber.org/initiatives/womens-business-network/
+    note: "Confirmed on official page (https://thechamber.org/initiatives/womens-business-network/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
 next_event:
   date: 2027-04-13
-  city: "Provo"
+  city: Provo
   url: https://thechamber.org/events/pillar-of-the-valley-2027/
   title: "Pillar of the Valley 2027"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Utah chamber women's network search; WBN Holiday Luncheon (annual, date not shown) (found 2026-12-11; filed from candidates.md during December 2026 clean-up)"
@@ -44,17 +56,36 @@ sources:
   - url: https://thechamber.org/initiatives/womens-business-network/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://thechamber.org/resources/events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
+    verified_by: assistant
+  - url: https://thechamber.org/initiatives/womens-business-network/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://thechamber.org/resources/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://thechamber.org/services/networking-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+who_can_join: women-focused-open-to-all
+join_url: https://thechamber.org/memberships/
 ---
 
 # Utah Valley Chamber — Women's Business Network (WBN)
@@ -109,5 +140,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): dues.

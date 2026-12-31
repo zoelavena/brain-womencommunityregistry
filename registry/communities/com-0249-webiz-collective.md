@@ -15,13 +15,25 @@ event_platforms:
 offers:
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.webizcollective.com/
+    note: "Confirmed on official page (https://www.webizcollective.com/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.webizcollective.com/
+    note: "Confirmed on official page (https://www.webizcollective.com/) on 2026-12-31."
   - type: online-community
     claim: "Online community or member portal described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.webizcollective.com/
+    note: "Confirmed on official page (https://www.webizcollective.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -30,7 +42,7 @@ next_event:
   date: 2027-01-06
   url: https://www.webizcollective.com/events/member-meetup-2027-t2abe
   title: "Monthly member meetup"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Eastside women in business search; Speed Networking for Women Business Owners, 5 Nov 2026 (NewsBreak, search only) and a Kirkland/Redmond member meetup, Tue 6 Oct 2026 (events page excerpt, search only) (found 2026-12-13; filed from candidates.md during December 2026 clean-up)"
@@ -43,12 +55,12 @@ sources:
   - url: https://www.webizcollective.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.webizcollective.com/events
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://www.webizcollective.com/
     kind: official-site
@@ -58,12 +70,33 @@ sources:
   - url: https://www.webizcollective.com/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.webizcollective.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.webizcollective.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.webizcollective.com/membership
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+format: hybrid
+join_url: https://www.webizcollective.com/membership
+contact_url: https://www.webizcollective.com/contact
 ---
 
 # WEbiz Collective
@@ -121,5 +154,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost.

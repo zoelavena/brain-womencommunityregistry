@@ -4,7 +4,7 @@ type: community
 name: "The SWELL (Seattle women entrepreneurs leading and lifting)"
 url: https://swellincubator.com/
 regions: [US]
-cities: ["Seattle", "SURF Incubator"]
+cities: [Seattle, "SURF Incubator"]
 reach: local
 format: in-person
 cost_model: free
@@ -25,36 +25,44 @@ socials:
 event_platforms:
   - platform: own-site
     url: https://swellincubator.com/events
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/calendar/cal-TfOAX83yUAxlmUc
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/theswell-7ty7
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/theswell-3o1j
 offers:
   - type: networking-events
     claim: "Thursday Drop-in"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: weekly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://swellincubator.com/events
+    note: "Confirmed on official page (https://swellincubator.com/events) on 2026-12-31."
   - type: courses-training
     claim: "Rhythm Accelerator"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: cohort-based
     program_structure:
       duration: "Eight working weeks, Monday and Friday sessions by video"
       intake: "Applications by December 29, 2026; cohort starts Monday, January 11, 2027"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://swellincubator.com/
+    note: "Confirmed on official page (https://swellincubator.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
 next_event:
   date: 2027-01-05
-  city: "Seattle"
+  city: Seattle
   url: https://luma.com/theswell-7ty7
   title: "Fundraising for the Rest of Us: Ask Me Anything"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Seattle women founders search (a GeekWire story, 6 Oct 2026, opened, named it); accelerator cohort starts Mon 11 Jan 2027, applications by 29 Dec 2026 (homepage) (found 2026-12-12; filed from candidates.md during December 2026 clean-up)"
@@ -67,12 +75,12 @@ sources:
   - url: https://swellincubator.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://swellincubator.com/events
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
     verified_by: assistant
   - url: https://swellincubator.com/
     kind: official-site
@@ -82,7 +90,22 @@ sources:
   - url: https://swellincubator.com/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://swellincubator.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://swellincubator.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/theSWELL?k=c
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
@@ -96,9 +119,14 @@ cohorts:
     cycle_status: closed
     source_url: https://swellincubator.com/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+who_can_join: women-focused-open-to-all
+join_url: https://swellincubator.com/join
 ---
 
 # The SWELL (Seattle women entrepreneurs leading and lifting)
@@ -156,4 +184,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

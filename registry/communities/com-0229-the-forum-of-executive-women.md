@@ -4,7 +4,7 @@ type: community
 name: "The Forum of Executive Women"
 url: https://www.foew.com/
 regions: [US]
-cities: ["Philadelphia"]
+cities: [Philadelphia]
 reach: local
 format: hybrid
 cost_model: membership
@@ -49,14 +49,26 @@ socials:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.foew.com/
+    note: "Confirmed on official page (https://www.foew.com/) on 2026-12-31."
   - type: peer-circles
     claim: "Peer circles or roundtables described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.foew.com/
+    note: "Confirmed on official page (https://www.foew.com/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
-status: unverified
+    delivered: partial
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.foew.com/
+    note: "Mentioned briefly on https://www.foew.com/ on 2026-12-31, without full program details or schedule."
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: pawomenleaders.org Pennsylvania directory (opened) (found 2026-12-28; filed from candidates.md during December 2026 clean-up)"
@@ -71,10 +83,30 @@ sources:
     accessed: 2026-12-28
     supports: [offers]
     verified_by: assistant
+  - url: https://www.foew.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.foew.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.foew.com/membership
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://www.foew.com/membership
+contact_url: https://www.foew.com/contact
 ---
 
 # The Forum of Executive Women
@@ -131,4 +163,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

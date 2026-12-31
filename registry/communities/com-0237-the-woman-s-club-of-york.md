@@ -4,7 +4,7 @@ type: community
 name: "The Woman’s Club of York"
 url: https://thewomansclubofyork.org/about/
 regions: [US]
-cities: ["York"]
+cities: [York]
 reach: local
 format: in-person
 cost_model: membership
@@ -59,9 +59,13 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Monthly luncheon, meeting and program"
-    delivered: unchecked
+    delivered: members-only
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://thewomansclubofyork.org/all-events/
+    note: "Confirmed on official page (https://thewomansclubofyork.org/all-events/) on 2026-12-31, gated behind membership/portal."
 events_12m:
   count: 9
   as_of: 2026-12-31
@@ -73,7 +77,7 @@ events_12m:
     - date: 2026-10-15
       title: "Fall Fundraiser Luncheon and Card Party"
       url: https://thewomansclubofyork.org/all-events/
-      city: "York"
+      city: York
     - date: 2026-11-20
       title: "Leg Up Farm"
       url: https://thewomansclubofyork.org/all-events/
@@ -83,7 +87,7 @@ events_12m:
     - date: 2027-01-15
       title: "Luncheon and Card/Games Party"
       url: https://thewomansclubofyork.org/all-events/
-      city: "York"
+      city: York
     - date: 2027-02-19
       title: "February Luncheon: Katallasso Family Health Center"
       url: https://thewomansclubofyork.org/all-events/
@@ -98,10 +102,10 @@ events_12m:
       url: https://thewomansclubofyork.org/all-events/
 next_event:
   date: 2027-01-15
-  city: "York"
+  city: York
   url: https://thewomansclubofyork.org/all-events/
   title: "Luncheon and Card/Games Party"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: York Pennsylvania women's professional association monthly meeting search; 2026-2027 Event Calendar (found 2026-12-31; filed from candidates.md during December 2026 clean-up)"
@@ -116,10 +120,18 @@ sources:
     accessed: 2026-12-31
     supports: [offers]
     verified_by: assistant
+  - url: https://thewomansclubofyork.org/membership/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://thewomansclubofyork.org/membership/
 ---
 
 # The Woman’s Club of York
@@ -175,5 +187,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cancellation terms, whether volunteer-run.

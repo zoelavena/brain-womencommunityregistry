@@ -10,14 +10,17 @@ cost_model: unverified
 event_platforms:
   - platform: own-site
     url: https://ucnj.org/calendar/
-  - platform: "TicketLeap"
+  - platform: TicketLeap
     url: https://events.ticketleap.com/tickets/summit-chorale/winter-concert-2026
 offers:
   - type: conference
     claim: "Union County Women Mean Business Summit"
-    delivered: unchecked
+    delivered: not-found
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://ucnj.org/department-of-economic-development/office-on-women/union-county-women-mean-business/, https://ucnj.org/calendar/, https://ucnj.org/recovery-plan-performance-reports/)."
 events_12m:
   count: 1
   as_of: 2026-12-27
@@ -30,7 +33,7 @@ next_event:
   date: 2027-01-09
   url: https://concordsingers.org/
   title: "Sit by the Fireside – Concord Singers’ 50th Anniversary Concert"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: nywomenleaders.org New York directory (opened), listed as Union County Women Mean Business and Women in Business Summit (found 2026-12-27; filed from candidates.md during December 2026 clean-up)"
@@ -43,17 +46,35 @@ sources:
   - url: https://ucnj.org/department-of-economic-development/office-on-women/union-county-women-mean-business/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://ucnj.org/calendar/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
+    verified_by: assistant
+  - url: https://ucnj.org/department-of-economic-development/office-on-women/union-county-women-mean-business/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://ucnj.org/calendar/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://ucnj.org/recovery-plan-performance-reports/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://ucnj.org/contact-the-county/
 ---
 
 # Union County Women Mean Business (UCWMB)
@@ -108,5 +129,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost, activity beyond the annual summit.

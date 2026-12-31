@@ -58,9 +58,13 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Connecting our Talents Women in STEM"
-    delivered: unchecked
+    delivered: verified
     schedule:
       session_length: "6 hours"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.womenin.science/women-in-stem/
+    note: "Confirmed on official page (https://www.womenin.science/women-in-stem/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-31
@@ -69,7 +73,7 @@ events_12m:
     - date: 2026-10-08
       title: "Connecting our Talents Women in STEM"
       url: https://www.womenin.science/women-in-stem/
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Lehigh Valley women in technology networking event search; Connecting our Talents Women in STEM, 8 Oct 2026 ([Lehigh University calendar](https://eventscalendar.lehigh.edu/event/wisdom-connecting-our-talents-women-in-stem-in-our-ai-era)) (found 2026-12-31; filed from candidates.md during December 2026 clean-up)"
@@ -79,10 +83,18 @@ sources:
     accessed: 2026-12-31
     supports: [offers]
     verified_by: assistant
+  - url: https://www.womenin.science/women-in-stem/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+format: online
 ---
 
 # WISDOM (Women In Science Demonstrating Outstanding Merits)
@@ -140,5 +152,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost, current activity of the opportunity listings, cancellation terms.
