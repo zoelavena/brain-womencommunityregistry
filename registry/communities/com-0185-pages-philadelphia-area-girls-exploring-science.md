@@ -4,7 +4,7 @@ type: community
 name: "PAGES (Philadelphia Area Girls Exploring Science)"
 url: https://www.pagesprogram.org/about-us
 regions: [US]
-cities: ["Villanova", "Philadelphia"]
+cities: [Villanova, Philadelphia]
 reach: local
 format: in-person
 cost_model: unverified
@@ -15,10 +15,14 @@ socials:
   - https://www.facebook.com/p/Philadelphia-Area-Girls-Enjoying-Science-PAGES-100067492790571/
 offers:
   - type: conference
-    claim: "Mini-conferences"
-    delivered: unchecked
+    claim: Mini-conferences
+    delivered: verified
     schedule:
       frequency: irregular
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.pagesprogram.org/fall2026
+    note: "Confirmed on official page (https://www.pagesprogram.org/fall2026) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-28
@@ -27,8 +31,8 @@ events_12m:
     - date: 2026-11-07
       title: "Fall 2026 Mini-Conference"
       url: https://www.pagesprogram.org/fall2026
-      city: "Villanova"
-status: unverified
+      city: Villanova
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Philadelphia girls STEM nonprofit search (found 2026-12-28; filed from candidates.md during December 2026 clean-up)"
@@ -43,6 +47,16 @@ sources:
     accessed: 2026-12-28
     supports: [offers]
     verified_by: assistant
+  - url: https://www.pagesprogram.org/about-us
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.pagesprogram.org/fall2026
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers:
   - entry_id: com-0185-spk-001
     name: "Dr. Kelly Zaccheo"
@@ -50,7 +64,7 @@ past_speakers:
     event_date_as_published: "Fall 2026"
     source_url: https://www.pagesprogram.org/keynote-speakers
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0185-spk-002
@@ -59,7 +73,7 @@ past_speakers:
     event_date_as_published: "Fall 2025"
     source_url: https://www.pagesprogram.org/keynote-speakers
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0185-spk-003
@@ -68,12 +82,14 @@ past_speakers:
     event_date_as_published: "Spring 2023"
     source_url: https://www.pagesprogram.org/keynote-speakers
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # PAGES (Philadelphia Area Girls Exploring Science)
@@ -130,4 +146,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

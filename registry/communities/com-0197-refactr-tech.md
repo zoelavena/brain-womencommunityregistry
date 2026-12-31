@@ -1,10 +1,10 @@
 ---
 id: com-0197
 type: community
-name: "REFACTR.TECH"
+name: REFACTR.TECH
 url: https://refactr.tech/
 regions: [US]
-cities: ["Atlanta"]
+cities: [Atlanta]
 reach: local
 format: in-person
 cost_model: unverified
@@ -18,35 +18,43 @@ socials:
 event_platforms:
   - platform: own-site
     url: https://refactr.tech/events
-  - platform: "Meetup"
+  - platform: Meetup
     url: https://www.meetup.com/refactr-tech/
-  - platform: "Meetup"
+  - platform: Meetup
     url: https://www.meetup.com/atlantajavascript
-  - platform: "Meetup"
+  - platform: Meetup
     url: https://www.meetup.com/react-atl
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/user/REFACTR_TECH
 offers:
   - type: networking-events
     claim: "Monthly meetups"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://refactr.tech/
+    note: "Confirmed on official page (https://refactr.tech/) on 2026-12-31."
   - type: workshops
     claim: "Monthly code-reading session"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://refactr.tech/
+    note: "Confirmed on official page (https://refactr.tech/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
 next_event:
   date: 2027-01-12
-  city: "Atlanta"
+  city: Atlanta
   url: https://luma.com/2jr7ic52
   title: "Building AI Agents You Can Trust"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: web-search
 found_via_note: "GitHub directory sweep: WWCode legacy list (gravitytrope/wwcode-legacygroups), Women Who Code Atlanta spinoff; also folkswhocode/awesome-diversity (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -59,22 +67,41 @@ sources:
   - url: https://refactr.tech/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://luma.com/2jr7ic52
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
     verified_by: assistant
   - url: https://refactr.tech/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://refactr.tech/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://refactr.tech/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/user/REFACTR_TECH
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://refactr.tech/discord
+newsletter_url: https://refactr.tech/subscribe
 ---
 
 # REFACTR.TECH
@@ -131,5 +158,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost.

@@ -5,7 +5,7 @@ name: "Professional Women of Williamson County (PWOW)"
 url: https://www.pwownetwork.org/
 org_type: registered-charity
 regions: [US]
-cities: ["Austin"]
+cities: [Austin]
 reach: provincial-state
 format: in-person
 cost_model: unverified
@@ -20,24 +20,36 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Monthly luncheons (last Wednesday of most months)"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.pwownetwork.org/
+    note: "Confirmed on official page (https://www.pwownetwork.org/) on 2026-12-31."
   - type: networking-events
     claim: "Quarterly networking events"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: quarterly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.pwownetwork.org/
+    note: "Confirmed on official page (https://www.pwownetwork.org/) on 2026-12-31."
   - type: scholarships
     claim: "Annual Scholarship Luncheon"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.pwownetwork.org/
+    note: "Confirmed on official page (https://www.pwownetwork.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: austinwomenleaders.org Texas directory (opened) (found 2026-12-20; filed from candidates.md during December 2026 clean-up)"
@@ -50,17 +62,37 @@ sources:
   - url: https://www.pwownetwork.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.pwownetwork.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.pwownetwork.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.pwownetwork.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.pwownetwork.org/event-6927663
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+who_can_join: women-focused-open-to-all
+join_url: https://www.pwownetwork.org/join
+contact_url: https://www.pwownetwork.org/Contact
 ---
 
 # Professional Women of Williamson County (PWOW)
@@ -115,5 +147,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost (not stated on the homepage).

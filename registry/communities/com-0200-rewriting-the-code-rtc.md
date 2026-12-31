@@ -4,12 +4,12 @@ type: community
 name: "Rewriting the Code (RTC)"
 url: https://rewritingthecode.org/
 regions: [US]
-cities: ["Paris"]
+cities: [Paris]
 reach: international
 format: in-person
 cost_model: free
 price_tiers:
-  - name: "Membership"
+  - name: Membership
     kind: dues-tier
     amount: 0
     includes: "'Join Now For Free'"
@@ -30,20 +30,28 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://rewritingthecode.org/
+    note: "Confirmed on official page (https://rewritingthecode.org/) on 2026-12-31."
   - type: online-community
     claim: "Online community or member portal described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://rewritingthecode.org/events/
+    note: "Confirmed on official page (https://rewritingthecode.org/events/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
 next_event:
   date: 2027-03-09
-  city: "Paris"
+  city: Paris
   url: https://rewritingthecode.org/events/
   title: "2027 Spring Insight - Global Markets Paris, France"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: web-search
 found_via_note: "GitHub directory sweep: shikha-16/Women-in-Technology (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -56,12 +64,12 @@ sources:
   - url: https://rewritingthecode.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://rewritingthecode.org/events
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://rewritingthecode.org/
     kind: official-site
@@ -71,12 +79,33 @@ sources:
   - url: https://rewritingthecode.org/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://rewritingthecode.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://rewritingthecode.org/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://rewritingthecode.org/virtual-career-summit/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+who_can_join: women-and-gender-diverse
+join_url: https://rewritingthecode.org/join-us/
+contact_url: https://rewritingthecode.org/contact/
 ---
 
 # Rewriting the Code (RTC)
@@ -135,4 +164,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

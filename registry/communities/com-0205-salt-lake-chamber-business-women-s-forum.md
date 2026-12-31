@@ -17,9 +17,13 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Annual Meeting"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://slchamber.com/signature-programs/business-womens-forum/
+    note: "Confirmed on official page (https://slchamber.com/signature-programs/business-womens-forum/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -28,7 +32,7 @@ next_event:
   date: 2027-01-26
   url: https://business.slchamber.com/events/details/business-women-s-forum-2026-from-buzzword-to-tool-how-women-business-leaders-are-actually-using-ai-15866?calendarMonth=2026-10-01
   title: "Generations of Generosity: How Giving Back Strengthens Businesses and Communities"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: utwomenleaders.org Utah women's business networking directory (hosted by the Utah Chapter of the Women Leaders Association; list in an embedded altlink.org iframe), read in a browser; first touch 2026-12-12 on its own page (found 2026-12-11; filed from candidates.md during December 2026 clean-up)"
@@ -41,12 +45,31 @@ sources:
   - url: https://slchamber.com/signature-programs/business-womens-forum/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
+    verified_by: assistant
+  - url: https://slchamber.com/signature-programs/business-womens-forum/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://slchamber.com/events-programs/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://slchamber.com/how-to-use-the-community-calendar/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://slchamber.com/membership/
+contact_url: https://business.slchamber.com/contact
 ---
 
 # Salt Lake Chamber — Business Women's Forum
@@ -101,5 +124,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost, event dates.

@@ -5,7 +5,7 @@ name: "Pittsburgh Women Leaders Association"
 url: https://pittsburghwomenleaders.org/index.html
 org_type: chapter
 regions: [US]
-cities: ["Pittsburgh"]
+cities: [Pittsburgh]
 reach: local
 format: hybrid
 cost_model: membership
@@ -41,20 +41,28 @@ event_platforms:
 offers:
   - type: workshops
     claim: "Women Rising sessions"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://pittsburghwomenleaders.org/benefits.html
+    note: "Confirmed on official page (https://pittsburghwomenleaders.org/benefits.html) on 2026-12-31."
   - type: workshops
     claim: "HerWealth sessions"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
       session_length: "1 hour"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://pittsburghwomenleaders.org/benefits.html
+    note: "Confirmed on official page (https://pittsburghwomenleaders.org/benefits.html) on 2026-12-31."
 next_event:
   date: 2027-01-20
   url: https://pittsburghwomenleaders.org/index.html
   title: "Pittsburgh Women Rising Winter 2027"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Pittsburgh women entrepreneurs and women executives event searches (Pittsburgh Women Rising, 20 Jan 2027) (found 2026-12-29; filed from candidates.md during December 2026 clean-up)"
@@ -67,12 +75,30 @@ sources:
   - url: https://pittsburghwomenleaders.org/schedule.html
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://pittsburghwomenleaders.org/index.html
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://pittsburghwomenleaders.org/schedule.html
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://pittsburghwomenleaders.org/benefits.html
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://pittsburghwomenleaders.org/schedule.html
 ---
 
 # Pittsburgh Women Leaders Association
@@ -128,4 +154,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

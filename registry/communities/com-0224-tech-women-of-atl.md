@@ -4,7 +4,7 @@ type: community
 name: "Tech Women of ATL"
 url: https://www.techwomenofatl.com/
 regions: [US]
-cities: ["Atlanta"]
+cities: [Atlanta]
 reach: local
 format: hybrid
 cost_model: unverified
@@ -23,15 +23,23 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.techwomenofatl.com/
+    note: "Confirmed on official page (https://www.techwomenofatl.com/) on 2026-12-31."
   - type: online-community
     claim: "Online community or member portal described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.techwomenofatl.com/
+    note: "Confirmed on official page (https://www.techwomenofatl.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Atlanta women in cybersecurity search; Tech Women of ATL CoWork - DEC 2026, Mon 28 Dec 2026, 10am–1pm, Condesa Coffee, Grant Park (community-run Eventbrite page, opened) (found 2026-12-16; filed from candidates.md during December 2026 clean-up)"
@@ -44,22 +52,42 @@ sources:
   - url: https://www.techwomenofatl.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.techwomenofatl.com/forward
     kind: official-site
     accessed: 2026-12-27
-    supports: ["cost_terms"]
+    supports: [cost_terms]
     verified_by: assistant
   - url: https://www.techwomenofatl.com/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.techwomenofatl.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.techwomenofatl.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.techwomenofatl.com/forward-member
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.techwomenofatl.com/forward-member
+contact_url: https://www.techwomenofatl.com/contact
+newsletter_url: https://twoa.kit.com/welcome
 ---
 
 # Tech Women of ATL
@@ -116,5 +144,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost of non-member events, legal form.

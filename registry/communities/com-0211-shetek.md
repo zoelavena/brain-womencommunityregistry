@@ -1,10 +1,10 @@
 ---
 id: com-0211
 type: community
-name: "SheTek"
+name: SheTek
 url: https://shetek.net/
 regions: [US]
-cities: ["Princeton"]
+cities: [Princeton]
 reach: local
 format: hybrid
 cost_model: free
@@ -31,14 +31,22 @@ event_platforms:
 offers:
   - type: workshops
     claim: "The Outlet webinar series"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: irregular
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://shetek.net/
+    note: "Confirmed on official page (https://shetek.net/) on 2026-12-31."
   - type: mentorship
     claim: "SheTek Tech Mentorship Program"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: cohort-based
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://shetek.net/
+    note: "Confirmed on official page (https://shetek.net/) on 2026-12-31."
 events_12m:
   count: 8
   as_of: 2026-12-27
@@ -53,7 +61,7 @@ events_12m:
     - date: 2026-03-26
       title: "The AI Advantage: in-person networking night, Princeton"
       url: https://shetek.net/events/
-      city: "Princeton"
+      city: Princeton
     - date: 2026-03-27
       title: "The AI Advantage: virtual conference"
       url: https://shetek.net/events/
@@ -73,7 +81,7 @@ next_event:
   date: 2027-01-14
   url: https://shetek.net/the-outlet-36-human-edge-tech-moves-fast-people-skills-move-you-forward/
   title: "The Outlet 36: Human Edge - Tech moves fast. People skills move you forward."
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: New Jersey women in tech networking event search (The AI Advantage Event 2026) (found 2026-12-27; filed from candidates.md during December 2026 clean-up)"
@@ -86,22 +94,40 @@ sources:
   - url: https://shetek.net/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://shetek.net/events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event", "events_12m"]
+    supports: [next_event, events_12m]
     verified_by: assistant
   - url: https://shetek.net/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://shetek.net/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://shetek.net/our-programs/webinars/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://shetek.net/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://shetek.net/contact/
 ---
 
 # SheTek
@@ -156,5 +182,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost.

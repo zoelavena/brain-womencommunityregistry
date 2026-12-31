@@ -4,10 +4,10 @@ type: community
 name: "Professional Women's Club of Chicago (PWCC)"
 url: https://www.pwcc.org/
 regions: [US]
-cities: ["Chicago"]
+cities: [Chicago]
 reach: local
 format: hybrid
-cost_model: unverified
+cost_model: free
 sectors: [tech, cross-industry]
 focus_areas: [general-tech]
 socials:
@@ -16,10 +16,18 @@ socials:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.pwcc.org/
+    note: "Confirmed on official page (https://www.pwcc.org/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.pwcc.org/
+    note: "Confirmed on official page (https://www.pwcc.org/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -28,7 +36,7 @@ events_12m:
     - date: 2026-12-16
       title: "Health & Wellness SIG: Annual Wellness Gift Exchange"
       url: https://www.pwcc.org/
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: chicagowomenleaders.org Chicago directory (opened) (found 2026-12-23; filed from candidates.md during December 2026 clean-up)"
@@ -43,10 +51,30 @@ sources:
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.pwcc.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.pwcc.org/20262027-events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.pwcc.org/why-join
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://www.pwcc.org/why-join
+contact_url: https://www.pwcc.org/contact
 ---
 
 # Professional Women's Club of Chicago (PWCC)
@@ -103,5 +131,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): dues.

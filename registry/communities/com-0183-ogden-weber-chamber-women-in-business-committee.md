@@ -4,7 +4,7 @@ type: community
 name: "Ogden-Weber Chamber — Women in Business Committee"
 url: https://www.ogdenweberchamber.com/committees/wib/women-in-business-luncheons/
 regions: [US]
-cities: ["Ogden"]
+cities: [Ogden]
 reach: local
 format: in-person
 cost_model: unverified
@@ -15,15 +15,23 @@ event_platforms:
 offers:
   - type: peer-circles
     claim: "Peer circles or roundtables described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.ogdenweberchamber.com/committees/wib/women-in-business-luncheons/
+    note: "Confirmed on official page (https://www.ogdenweberchamber.com/committees/wib/women-in-business-luncheons/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.ogdenweberchamber.com/committees/wib/women-in-business-luncheons/
+    note: "Confirmed on official page (https://www.ogdenweberchamber.com/committees/wib/women-in-business-luncheons/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: partial
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Utah chamber women's network search; Women in Business networking and gift-exchange breakfast, Tue 15 Dec 2026, 8:00am, Jeremiah's Lodge and Garden (luncheon schedule) (found 2026-12-11; filed from candidates.md during December 2026 clean-up)"
@@ -36,12 +44,32 @@ sources:
   - url: https://www.ogdenweberchamber.com/committees/wib/women-in-business-luncheons/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://www.ogdenweberchamber.com/committees/wib/women-in-business-luncheons/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.ogdenweberchamber.com/committees/spikers/spiker-event-request/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.ogdenweberchamber.com/who-we-are/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://members.ogdenweberchamber.com/member/newmemberapp/
+contact_url: https://www.ogdenweberchamber.com/contact-us/
 ---
 
 # Ogden-Weber Chamber — Women in Business Committee
@@ -96,5 +124,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost.

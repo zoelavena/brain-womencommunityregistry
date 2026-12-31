@@ -31,14 +31,22 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Social Saturday"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: weekly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://sheleadsai.ai/
+    note: "Confirmed on official page (https://sheleadsai.ai/) on 2026-12-31."
   - type: conference
     claim: "Annual conference"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://sheleadsai.ai/
+    note: "Confirmed on official page (https://sheleadsai.ai/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -47,7 +55,7 @@ next_event:
   date: 2026-12-30
   url: https://sheleadsai.ai/society/
   title: "The Build, Launch, Scale Lab - Get Clarity Before You Build"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Utah women in AI event search; CREATE Conference 2026, \"The Human-Centered AI Conference for Women\", 16–18 Oct 2026, Hilton Salt Lake City Center (conference pages in search; not opened) (found 2026-12-18; filed from candidates.md during December 2026 clean-up)"
@@ -60,22 +68,35 @@ sources:
   - url: https://sheleadsai.ai/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://sheleadsai.ai/events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://sheleadsai.ai/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://sheleadsai.ai/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://sheleadsai.ai/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
 ---
 
 # She Leads AI
@@ -132,5 +153,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): whether it has in-person gatherings outside CREATE, base location.

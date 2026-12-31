@@ -19,12 +19,16 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Community events or programs described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.polkadotpowerhouse.com/chapters/san-mateo-ca
+    note: "Confirmed on official page (https://www.polkadotpowerhouse.com/chapters/san-mateo-ca) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: San Mateo County women entrepreneurs networking event search (found 2026-12-22; filed from candidates.md during December 2026 clean-up)"
@@ -37,17 +41,35 @@ sources:
   - url: https://www.polkadotpowerhouse.com/chapters/san-mateo-ca
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.polkadotpowerhouse.com/events/celebration-2027/celebration-2027-faq
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "cost_terms"]
+    supports: [event_platforms, cost_terms]
+    verified_by: assistant
+  - url: https://www.polkadotpowerhouse.com/chapters/san-mateo-ca
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.polkadotpowerhouse.com/events/celebration-2027/celebration-2027-faq
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.polkadotpowerhouse.com/join-the-sisterhood
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.polkadotpowerhouse.com/join-the-sisterhood
 ---
 
 # Polka Dot Powerhouse — San Mateo chapter
@@ -102,5 +124,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): guest fees.

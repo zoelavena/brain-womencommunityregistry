@@ -8,7 +8,7 @@ reach: provincial-state
 format: hybrid
 cost_model: free
 price_tiers:
-  - name: "Workshops"
+  - name: Workshops
     kind: event-ticket
     amount: 0
     period: per-event
@@ -23,15 +23,23 @@ event_platforms:
 offers:
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: members-only
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://femsf.com/
+    note: "Confirmed on official page (https://femsf.com/) on 2026-12-31, gated behind membership/portal."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://femsf.com/events
+    note: "Confirmed on official page (https://femsf.com/events) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Powered by Women name search; Sisters Female Founders events page in results; Sisters Female Founders Breakfast, 16–17 Dec 2026, San Francisco (found 2026-12-17; filed from candidates.md during December 2026 clean-up)"
@@ -44,12 +52,29 @@ sources:
   - url: https://femsf.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://femsf.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://femsf.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://femsf.com/about
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # Sisters Female Founders
@@ -106,5 +131,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): legal form.

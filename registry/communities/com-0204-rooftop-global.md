@@ -4,7 +4,7 @@ type: community
 name: "Rooftop Global"
 url: https://rooftop.global/
 regions: [US]
-cities: ["Seattle"]
+cities: [Seattle]
 reach: international
 format: in-person
 cost_model: unverified
@@ -16,15 +16,23 @@ socials:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://rooftop.global/
+    note: "Confirmed on official page (https://rooftop.global/) on 2026-12-31."
   - type: online-community
     claim: "Online community or member portal described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://rooftop.global/
+    note: "Confirmed on official page (https://rooftop.global/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Seattle women in tech search (GeekWire calendar); AI Ladies Build + Show Night, Tue 15 Dec 2026, 5–8pm, Seattle, approval required (community-run [Luma page](https://luma.com/r9zm3caa), opened) (found 2026-12-13; filed from candidates.md during December 2026 clean-up)"
@@ -39,10 +47,18 @@ sources:
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://rooftop.global/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+newsletter_url: https://rooftopviews.substack.com/
 ---
 
 # Rooftop Global
@@ -99,5 +115,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost.

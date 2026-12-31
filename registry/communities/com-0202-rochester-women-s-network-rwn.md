@@ -4,12 +4,12 @@ type: community
 name: "Rochester Women's Network (RWN)"
 url: https://rwn.org/
 regions: [US]
-cities: ["Rochester", "Fairport"]
+cities: [Rochester, Fairport]
 reach: local
 format: in-person
 cost_model: membership
 price_tiers:
-  - name: "Networker"
+  - name: Networker
     kind: dues-tier
     amount: 150
     period: year
@@ -21,13 +21,13 @@ price_tiers:
     period: month
     includes: "'Pay $13.95 monthly for one year'; currency not stated; 'cannot be canceled mid-year'"
     basis: claimed
-  - name: "Supporter"
+  - name: Supporter
     kind: dues-tier
     amount: 250
     period: year
     includes: "'$250 Annually'; currency not stated"
     basis: claimed
-  - name: "Promoter"
+  - name: Promoter
     kind: dues-tier
     amount: 400
     period: year
@@ -62,9 +62,13 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Monthly No Fee Networking"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://rwn.org/
+    note: "Confirmed on official page (https://rwn.org/) on 2026-12-31."
 events_12m:
   count: 5
   as_of: 2026-12-26
@@ -73,11 +77,11 @@ events_12m:
     - date: 2026-03-18
       title: "March Explore & More/Meet & Mingle"
       url: https://rwn.org/events/march-explore-more-meet-mingle-2/
-      city: "Rochester"
+      city: Rochester
     - date: 2026-04-14
       title: "April Meet & Mingle"
       url: https://rwn.org/events/april-meet-mingle/
-      city: "Fairport"
+      city: Fairport
     - date: 2026-04-01
       title: "Lunch Bunch (SIG)"
       url: https://rwn.org/events/lunch-bunch/
@@ -87,7 +91,7 @@ events_12m:
     - date: 2026-09-18
       title: "Leadership from Within SIG"
       url: https://rwn.org/events/leading-from-within/
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: albanywomenleaders.org New York directory (opened) (found 2026-12-26; filed from candidates.md during December 2026 clean-up)"
@@ -100,22 +104,42 @@ sources:
   - url: https://rwn.org/events/march-explore-more-meet-mingle-2/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "events_12m"]
+    supports: [event_platforms, events_12m]
     verified_by: assistant
   - url: https://rwn.org/events/april-meet-mingle/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "events_12m"]
+    supports: [event_platforms, events_12m]
     verified_by: assistant
   - url: https://rwn.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://rwn.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://rwn.org/events/march-explore-more-meet-mingle-2/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://rwn.org/events/april-meet-mingle/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://rwn.org/membership/membership-levels-benefits/
+contact_url: https://rwn.org/contact/
+newsletter_url: https://rwn.org/forms/sig-central-submission-form/
 ---
 
 # Rochester Women's Network (RWN)
@@ -170,5 +194,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): December 2026 Jingle Mingle (seen in search only).

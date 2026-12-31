@@ -18,18 +18,26 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "New Choices"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: cohort-based
       session_length: "Five-day virtual workshop"
     program_structure:
       intake: "Twice monthly throughout the year"
       meeting_frequency: not-stated
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.pawomenwork.org/
+    note: "Confirmed on official page (https://www.pawomenwork.org/) on 2026-12-31."
   - type: networking-events
     claim: "3 Cups of Coffee"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: not-stated
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.pawomenwork.org/
+    note: "Confirmed on official page (https://www.pawomenwork.org/) on 2026-12-31."
 next_event:
   date: 2027-01-11
   url: https://www.pawomenwork.org/event/new-choices-44/
@@ -43,7 +51,7 @@ outcomes_claimed:
     kind: other
     as_of: 2026-12-29
     claimed_at: https://www.pawomenwork.org/
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: pawomenleaders.org Pennsylvania directory (opened) (found 2026-12-29; filed from candidates.md during December 2026 clean-up)"
@@ -53,10 +61,28 @@ sources:
     accessed: 2026-12-29
     supports: [offers]
     verified_by: assistant
+  - url: https://www.pawomenwork.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.pawomenwork.org/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.pawomenwork.org/events/photo/page/2/?shortcode=58058c59
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://www.pawomenwork.org/contact-us/
 ---
 
 # Pennsylvania Women Work
@@ -112,5 +138,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost.

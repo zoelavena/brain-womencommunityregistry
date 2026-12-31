@@ -16,12 +16,16 @@ socials:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://retailwomenintech.org/
+    note: "Confirmed on official page (https://retailwomenintech.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Tech Week official calendar (Tech Week MCP); Retail Rewired: Women Building What's Next, Tue 6 Oct 2026, SF ([Tech Week](https://www.tech-week.com/calendar/sf/events/retail-rewired-women-building-what-s-next-5b9373e4-e426-42f8-8733-26334b697ea9)) (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -36,10 +40,22 @@ sources:
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://retailwomenintech.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://retailwomenintech.org/our-mission
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # Retail Women in Tech (RWIT, Retail Connections)
@@ -94,5 +110,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): how to join, home city.

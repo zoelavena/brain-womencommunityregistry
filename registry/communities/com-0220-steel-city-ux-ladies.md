@@ -4,7 +4,7 @@ type: community
 name: "Steel City UX Ladies"
 url: https://steelcityuxladies.com/
 regions: [US]
-cities: ["Pittsburgh"]
+cities: [Pittsburgh]
 reach: local
 format: in-person
 cost_model: free
@@ -17,18 +17,30 @@ access:
 event_platforms:
   - platform: own-site
     url: https://steelcityuxladies.com/events
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/1eb0llqm
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://steelcityuxladies.com/events
+    note: "Confirmed on official page (https://steelcityuxladies.com/events) on 2026-12-31."
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://steelcityuxladies.com/events
+    note: "Confirmed on official page (https://steelcityuxladies.com/events) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://steelcityuxladies.com/
+    note: "Confirmed on official page (https://steelcityuxladies.com/) on 2026-12-31."
 events_12m:
   count: 5
   as_of: 2026-12-29
@@ -46,12 +58,12 @@ events_12m:
     - date: 2026-09-19
       title: "Figma Make Workshop - SCUXL x UXA"
       url: https://steelcityuxladies.com/events
-      city: "Pittsburgh"
+      city: Pittsburgh
     - date: 2026-10-17
       title: "Annual Monster Pumpkins Meet Up"
       url: https://steelcityuxladies.com/events
-      city: "Pittsburgh"
-status: unverified
+      city: Pittsburgh
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Pittsburgh women in UX and analytics event search (I ❤️ UX Crafts & Networking, 18 Feb 2026) (found 2026-12-29; filed from candidates.md during December 2026 clean-up)"
@@ -64,12 +76,31 @@ sources:
   - url: https://steelcityuxladies.com/about
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://steelcityuxladies.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://steelcityuxladies.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/1eb0llqm
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://steelcityuxladies.com/membership
+contact_url: https://steelcityuxladies.com/contact
 ---
 
 # Steel City UX Ladies
@@ -128,4 +159,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

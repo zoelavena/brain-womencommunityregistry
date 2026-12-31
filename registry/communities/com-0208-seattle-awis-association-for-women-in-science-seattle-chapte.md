@@ -5,7 +5,7 @@ name: "Seattle AWIS (Association for Women in Science, Seattle chapter)"
 url: https://seattleawis.org/
 org_type: chapter
 regions: [US]
-cities: ["Seattle"]
+cities: [Seattle]
 reach: local
 format: in-person
 cost_model: free
@@ -30,24 +30,32 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Monthly Events Series"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://seattleawis.org/
+    note: "Confirmed on official page (https://seattleawis.org/) on 2026-12-31."
   - type: mentorship
     claim: "Group Mentoring Program"
-    delivered: unchecked
+    delivered: verified
     program_structure:
       pairing: group
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://seattleawis.org/
+    note: "Confirmed on official page (https://seattleawis.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
 next_event:
   date: 2027-01-20
-  city: "Seattle"
+  city: Seattle
   url: https://seattleawis.org/event/alternative-careers-in-science-panel-discussion-with-science-professionals/
   title: "Alternative Careers in Science – Panel Discussion with Science Professionals"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Seattle women in STEM search; Seattle AWIS Holiday Social, Wed 16 Dec 2026, 6–8pm, Ravenna Brewing Co ([events page](https://seattleawis.org/events/), opened; also its Luma page in search) (found 2026-12-13; filed from candidates.md during December 2026 clean-up)"
@@ -60,22 +68,40 @@ sources:
   - url: https://seattleawis.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://seattleawis.org/events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://seattleawis.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://seattleawis.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://seattleawis.org/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://seattleawis.org/past-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://seattleawis.org/membership/
 ---
 
 # Seattle AWIS (Association for Women in Science, Seattle chapter)
@@ -130,5 +156,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): chapter membership cost.

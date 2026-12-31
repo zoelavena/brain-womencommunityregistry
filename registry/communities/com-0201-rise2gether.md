@@ -1,14 +1,14 @@
 ---
 id: com-0201
 type: community
-name: "RISE2GETHER"
+name: RISE2GETHER
 url: https://www.rise2gether.co/
 org_type: nonprofit
 regions: [US]
-cities: ["Seattle"]
+cities: [Seattle]
 reach: local
 format: in-person
-cost_model: unverified
+cost_model: membership
 career_stages: [early-career, mid-career, senior]
 top_career_stage: senior
 sectors: [tech]
@@ -27,16 +27,20 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Leadership Program (small-cohort mentorship)"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: cohort-based
     program_structure:
       duration: "6-month in-person cohort"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.rise2gether.co/
+    note: "Confirmed on official page (https://www.rise2gether.co/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Seattle Asian women in tech search; 2026 Asian Women Summit, Sat 12 Sep 2026, Seattle, in person and online (summit page, opened) (found 2026-12-18; filed from candidates.md during December 2026 clean-up)"
@@ -49,7 +53,7 @@ sources:
   - url: https://www.rise2gether.co/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.rise2gether.co/
     kind: official-site
@@ -59,118 +63,133 @@ sources:
   - url: https://www.rise2gether.co/leadership-program-2026
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://www.rise2gether.co/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.rise2gether.co/event
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.rise2gether.co/thrive-in-the-ai-era-summit-2026
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors:
   - entry_id: com-0201-cm-001
     name: "Phoebe Wang"
     role: mentor
-    company: "Nuvini"
+    company: Nuvini
     title: "Chief AI Officer"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-002
     name: "Ling Niu"
     role: mentor
-    company: "ex-Snapchat"
-    title: "TPM"
+    company: ex-Snapchat
+    title: TPM
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-003
     name: "Evelyn Chen"
     role: mentor
-    company: "Rocket"
+    company: Rocket
     title: "Marketing Technology"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-004
     name: "Tina Xu"
     role: mentor
-    company: "Apple"
+    company: Apple
     title: "Senior TPM"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-005
     name: "Qiaofei Ye"
     role: mentor
-    company: "Salesforce"
+    company: Salesforce
     title: "Engineering Manager"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-006
     name: "Qinwei Zhu"
     role: mentor
-    company: "Meta"
+    company: Meta
     title: "Product Manager"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-007
     name: "Vivian Sun"
     role: mentor
-    company: "Amazon"
+    company: Amazon
     title: "Senior Product Manager"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-008
     name: "Anting Chen"
     role: mentor
-    company: "Google"
+    company: Google
     title: "Staff UX Researcher"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-009
     name: "Allison Pan"
     role: mentor
-    company: "Stackline"
-    title: "Director"
+    company: Stackline
+    title: Director
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-010
     name: "Jia Liu"
     role: mentor
-    company: "Microsoft"
+    company: Microsoft
     title: "Principal Engineering Manager"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-011
     name: "Xin Sun"
     role: mentor
-    company: "Google"
+    company: Google
     title: "Engineering Manager"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-012
@@ -180,17 +199,17 @@ coaches_mentors:
     title: "Senior Manager"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-013
     name: "Demi Zhou"
     role: mentor
-    company: "Amazon"
+    company: Amazon
     title: "Engineering Manager"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-014
@@ -200,7 +219,7 @@ coaches_mentors:
     title: "Principal Architect"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-015
@@ -210,37 +229,37 @@ coaches_mentors:
     title: "Managing Director"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-016
     name: "Shimin Ni"
     role: mentor
-    company: "Amazon"
+    company: Amazon
     title: "Senior Manager"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-017
     name: "Yikun Zhao"
     role: mentor
-    company: "FlyHomes"
+    company: FlyHomes
     title: "VP of Marketing"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-018
     name: "Claire Fang"
     role: mentor
-    company: "Fullstory"
-    title: "CPTO"
+    company: Fullstory
+    title: CPTO
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-019
@@ -250,27 +269,27 @@ coaches_mentors:
     title: "Senior Director"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-020
     name: "Christina Li Spence"
     role: mentor
-    company: "Oracle"
+    company: Oracle
     title: "VP of Finance"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0201-cm-021
     name: "Sherry Zhou"
     role: mentor
-    company: "Orrick"
+    company: Orrick
     title: "Managing Associate"
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
 city_ambassadors: []
@@ -284,9 +303,17 @@ cohorts:
     cycle_status: started
     source_url: https://www.rise2gether.co/leadership-program-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
+last_verified: 2026-12-31
+last_verified_by: assistant
+price: 149
+price_period: year
+price_notes: "Observed on 2026-12-31 (https://www.rise2gether.co/): \"$149/year\" (currency not explicitly labeled on page)."
+join_url: https://www.rise2gether.co/membership
+contact_url: https://www.rise2gether.co/contactus
+newsletter_url: https://www.rise2gether.co/subscribe
 ---
 
 # RISE2GETHER
@@ -346,5 +373,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership prices, dated upcoming events.

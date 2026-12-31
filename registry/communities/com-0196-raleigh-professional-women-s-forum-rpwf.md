@@ -4,10 +4,10 @@ type: community
 name: "Raleigh Professional Women's Forum (RPWF)"
 url: https://rpwf.net/
 regions: [US]
-cities: ["Raleigh"]
+cities: [Raleigh]
 reach: local
 format: in-person
-cost_model: unverified
+cost_model: membership
 sectors: [cross-industry]
 socials:
   - https://www.facebook.com/raleighprofwf
@@ -20,9 +20,13 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Monthly luncheons"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://rpwf.net/
+    note: "Confirmed on official page (https://rpwf.net/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -31,7 +35,7 @@ next_event:
   date: 2027-01-14
   url: https://rpwf.net/event/jan-14-luncheon-lights-phone-action/
   title: "Jan. 14 2027 Luncheon: New Year, New Visibility: Lights, Phone, Action!"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Raleigh Black women professionals search (about page in results) (found 2026-12-20; filed from candidates.md during December 2026 clean-up)"
@@ -44,22 +48,45 @@ sources:
   - url: https://rpwf.net/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
     verified_by: assistant
   - url: https://rpwf.net/events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://rpwf.net/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://rpwf.net/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://rpwf.net/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://rpwf.net/events/?past_events=1
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+price: 400
+price_period: year
+price_notes: "Observed on 2026-12-31 (https://rpwf.net/): \"$400 per year\" (currency not explicitly labeled on page)."
+join_url: https://rpwf.net/join/
+contact_url: https://rpwf.net/contact-us/
+newsletter_url: https://rpwf.net/?page_id=603
 ---
 
 # Raleigh Professional Women's Forum (RPWF)
@@ -114,5 +141,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost (the join page returned 404).

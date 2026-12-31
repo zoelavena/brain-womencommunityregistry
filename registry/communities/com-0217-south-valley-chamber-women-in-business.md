@@ -15,18 +15,30 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.southvalleychamber.com/women-in-business/
+    note: "Confirmed on official page (https://www.southvalleychamber.com/women-in-business/) on 2026-12-31."
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.southvalleychamber.com/women-in-business/
+    note: "Confirmed on official page (https://www.southvalleychamber.com/women-in-business/) on 2026-12-31."
   - type: scholarships
     claim: "Scholarships described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.southvalleychamber.com/women-in-business/
+    note: "Confirmed on official page (https://www.southvalleychamber.com/women-in-business/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: utwomenleaders.org Utah women's business networking directory (hosted by the Utah Chapter of the Women Leaders Association; list in an embedded altlink.org iframe), read in a browser; first touch 2026-12-12 on its own page (found 2026-12-11; filed from candidates.md during December 2026 clean-up)"
@@ -39,7 +51,22 @@ sources:
   - url: https://www.southvalleychamber.com/women-in-business/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://www.southvalleychamber.com/women-in-business/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://business.southvalleychamber.com/member/newmemberapp
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.southvalleychamber.com/what-we-do/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers:
   - entry_id: com-0217-spk-001
@@ -47,7 +74,7 @@ past_speakers:
     event_date: 2026-02-24
     source_url: https://www.southvalleychamber.com/women-in-business/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0217-spk-002
@@ -56,7 +83,7 @@ past_speakers:
     event_date: 2026-03-24
     source_url: https://www.southvalleychamber.com/women-in-business/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0217-spk-003
@@ -64,7 +91,7 @@ past_speakers:
     event_date: 2026-05-19
     source_url: https://www.southvalleychamber.com/women-in-business/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0217-spk-004
@@ -73,7 +100,7 @@ past_speakers:
     event_date: 2026-08-25
     source_url: https://www.southvalleychamber.com/women-in-business/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0217-spk-005
@@ -82,12 +109,18 @@ past_speakers:
     event_date: 2026-11-03
     source_url: https://www.southvalleychamber.com/women-in-business/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+format: online
+join_url: https://business.southvalleychamber.com/member/newmemberapp
+contact_url: https://business.southvalleychamber.com/contact
+newsletter_url: https://lp.constantcontactpages.com/sl/5n1Qr4M
 ---
 
 # South Valley Chamber — Women in Business
@@ -139,5 +172,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost; who Jr.

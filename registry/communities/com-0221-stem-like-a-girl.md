@@ -4,12 +4,12 @@ type: community
 name: "STEM Like a Girl"
 url: https://stemlikeagirl.org/
 regions: [US]
-cities: ["Oregon", "Seattle workshops"]
+cities: [Oregon, "Seattle workshops"]
 reach: local
 format: in-person
 cost_model: paid
 price_tiers:
-  - name: "Workshop"
+  - name: Workshop
     kind: program-fee
     amount: 30
     includes: "Shown on most workshop listings; currency not stated"
@@ -34,15 +34,23 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: partial
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://stemlikeagirl.org/upcoming-events/
+    note: "Mentioned briefly on https://stemlikeagirl.org/upcoming-events/ on 2026-12-31, without full program details or schedule."
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://stemlikeagirl.org/
+    note: "Confirmed on official page (https://stemlikeagirl.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Seattle girls STEM search; STEM Like a Girl Workshop, Sun 15 Nov 2026, 1–4pm, MG2 Architecture and Design, Seattle (Seattle's Child listing, search only) (found 2026-12-12; filed from candidates.md during December 2026 clean-up)"
@@ -55,22 +63,40 @@ sources:
   - url: https://stemlikeagirl.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://stemlikeagirl.org/faqs/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["cost_terms"]
+    supports: [cost_terms]
     verified_by: assistant
   - url: https://stemlikeagirl.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://stemlikeagirl.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://stemlikeagirl.org/upcoming-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://stemlikeagirl.org/about-the-workshops/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
 ---
 
 # STEM Like a Girl
@@ -125,5 +151,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost, base city.

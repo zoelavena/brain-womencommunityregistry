@@ -13,14 +13,14 @@ price_tiers:
   - name: "General Membership"
     kind: dues-tier
     amount: 309
-    currency: "USD"
+    currency: USD
     period: year
     includes: "Parent membership; first year; renew early for $209 USD"
     basis: claimed
   - name: "The Diamond Collective"
     kind: dues-tier
     amount: 910
-    currency: "USD"
+    currency: USD
     period: year
     includes: "Parent membership; first year, then renew at $810 USD; includes local or worldwide chapter membership"
     basis: claimed
@@ -38,20 +38,28 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Monthly Connection Meetings"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.polkadotpowerhouse.com/chapters/lancaster-pa
+    note: "Confirmed on official page (https://www.polkadotpowerhouse.com/chapters/lancaster-pa) on 2026-12-31."
   - type: networking-events
     claim: "Breakfast and dinner meetings"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.polkadotpowerhouse.com/chapters/lancaster-pa
+    note: "Confirmed on official page (https://www.polkadotpowerhouse.com/chapters/lancaster-pa) on 2026-12-31."
 next_event:
   date: 2027-01-05
   city: "Mt. Joy"
   url: https://www.polkadotpowerhouse.com/chapters/lancaster-pa
   title: "Lancaster Chapter, In-Person Breakfast Meeting, January 5, 2027 8:30 am"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Lancaster women’s networking event search; the chapter’s January 2027 monthly meetings seen on Meetup (not opened) (found 2026-12-30; filed from candidates.md during December 2026 clean-up)"
@@ -61,10 +69,28 @@ sources:
     accessed: 2026-12-30
     supports: [offers]
     verified_by: assistant
+  - url: https://www.polkadotpowerhouse.com/chapters/lancaster-pa
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.polkadotpowerhouse.com/events/celebration-2027/celebration-2027-faq
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.polkadotpowerhouse.com/join-the-sisterhood
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.polkadotpowerhouse.com/join-the-sisterhood
 ---
 
 # Polka Dot Powerhouse — Lancaster chapter
@@ -120,5 +146,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): local meal costs on the official page.

@@ -22,15 +22,23 @@ event_platforms:
 offers:
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: partial
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://rencenter.org/events/month/
+    note: "Mentioned briefly on https://rencenter.org/events/month/ on 2026-12-31, without full program details or schedule."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://rencenter.org/san-francisco-soma-wbc/
+    note: "Confirmed on official page (https://rencenter.org/san-francisco-soma-wbc/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: partial
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Bay Area women's business centre search; Women Mean Business: Wrap, Reflect & Rise – A Year-End Business Reset, Thu 17 Dec 2026, 3:30–5pm, El Dorado Latin Fusion, 701 Folsom St, San Francisco, free (its events list) (found 2026-12-11; filed from candidates.md during December 2026 clean-up)"
@@ -43,7 +51,7 @@ sources:
   - url: https://rencenter.org/san-francisco-soma-wbc/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://rencenter.org/san-francisco-soma-wbc/
     kind: official-site
@@ -53,12 +61,30 @@ sources:
   - url: https://rencenter.org/san-francisco-soma-wbc/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://rencenter.org/san-francisco-soma-wbc/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://rencenter.org/events/month/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://rencenter.org/programs-services/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://rencenter.org/contact-us/
 ---
 
 # Renaissance Women's Business Center (San Francisco SoMa)
@@ -114,4 +140,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

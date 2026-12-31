@@ -4,7 +4,7 @@ type: community
 name: "Pittsburgh Professional Women (PPW)"
 url: https://www.pittsburghprofessionalwomen.com/
 regions: [US]
-cities: ["Pittsburgh"]
+cities: [Pittsburgh]
 reach: local
 format: hybrid
 cost_model: membership
@@ -52,15 +52,23 @@ socials:
 event_platforms:
   - platform: own-site
     url: https://www.pittsburghprofessionalwomen.com/upcomingevents
-  - platform: "Eventbrite"
+  - platform: Eventbrite
     url: https://www.eventbrite.com/e/now-what-a-half-day-winter-retreat-for-women-tickets-2005482983590
 offers:
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.pittsburghprofessionalwomen.com/
+    note: "Confirmed on official page (https://www.pittsburghprofessionalwomen.com/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.pittsburghprofessionalwomen.com/
+    note: "Confirmed on official page (https://www.pittsburghprofessionalwomen.com/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-29
@@ -69,12 +77,12 @@ events_12m:
     - date: 2026-04-17
       title: "Sparkle & Style Networking"
       url: https://www.pittsburghprofessionalwomen.com/event-details/sparkle-style-networking
-      city: "Pittsburgh"
+      city: Pittsburgh
 next_event:
   date: 2026-12-30
   url: https://www.pittsburghprofessionalwomen.com/event-details/the-year-end-audit-what-worked-what-didnt-whats-next
   title: "The Year-End Audit: What worked. What didn't. What's next."
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Pittsburgh professional women networking event search (Sparkle & Style Networking, 17 Apr 2026); also in the pawomenleaders.org directory (found 2026-12-29; filed from candidates.md during December 2026 clean-up)"
@@ -84,10 +92,31 @@ sources:
     accessed: 2026-12-29
     supports: [offers]
     verified_by: assistant
+  - url: https://www.pittsburghprofessionalwomen.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.pittsburghprofessionalwomen.com/upcomingevents
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.eventbrite.com/e/now-what-a-half-day-winter-retreat-for-women-tickets-2005482983590
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+who_can_join: women-focused-open-to-all
+join_url: https://www.pittsburghprofessionalwomen.com/pricing-plans/list
+contact_url: https://www.pittsburghprofessionalwomen.com/contact
 ---
 
 # Pittsburgh Professional Women (PPW)
@@ -145,4 +174,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

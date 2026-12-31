@@ -13,12 +13,16 @@ focus_areas: [data-ai, tech-leadership]
 event_platforms:
   - platform: own-site
     url: https://tablestakesmedia.com/events
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/tablestakes
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://tablestakesmedia.com/
+    note: "Confirmed on official page (https://tablestakesmedia.com/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -27,7 +31,7 @@ events_12m:
     - date: 2026-10-28
       title: "AI Table Stakes: Women's Executive Dinner"
       url: https://tablestakesmedia.com/
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: co-host of Ctrl + Art + Celebrate: Women in AI Holiday Party, Thu 17 Dec 2026, New York (Luma page and aggregator listing) (found 2026-12-17; filed from candidates.md during December 2026 clean-up)"
@@ -40,17 +44,34 @@ sources:
   - url: https://tablestakesmedia.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://tablestakesmedia.com/events
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://tablestakesmedia.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://tablestakesmedia.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/tablestakes
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # Table Stakes Media
@@ -104,5 +125,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership, cost.

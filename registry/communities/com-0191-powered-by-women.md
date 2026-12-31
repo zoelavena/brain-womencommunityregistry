@@ -4,23 +4,23 @@ type: community
 name: "Powered by Women"
 url: https://poweredbywomen.com/
 regions: [US]
-cities: ["Denver"]
+cities: [Denver]
 reach: local
 format: in-person
 cost_model: freemium
 price_tiers:
-  - name: "Starter"
+  - name: Starter
     kind: dues-tier
     amount: 0
     includes: "For the founder just getting started"
     basis: claimed
-  - name: "Growth"
+  - name: Growth
     kind: dues-tier
     amount: 39
     period: month
     includes: "Billed monthly; currency not stated"
     basis: claimed
-  - name: "Scale"
+  - name: Scale
     kind: dues-tier
     amount: 99
     period: month
@@ -36,19 +36,23 @@ event_platforms:
 offers:
   - type: peer-circles
     claim: "Power Partner Circles (virtual)"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://poweredbywomen.com/events/
+    note: "Confirmed on official page (https://poweredbywomen.com/events/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
 next_event:
   date: 2026-12-27
-  city: "Denver"
+  city: Denver
   url: https://poweredbywomen.com/events/matcha-meetup-denver-entrepreneur-speed-networking-roulette-denver-cp24ck4fj1/
   title: "Matcha + Meetup: Denver | Entrepreneur Speed Networking Roulette"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Bay Area women in tech events search; Startup Pitch & Networking Palo Alto, hosted by Startup Valley, listed on the Powered by Women events pages (search only) (found 2026-12-17; filed from candidates.md during December 2026 clean-up)"
@@ -61,27 +65,48 @@ sources:
   - url: https://poweredbywomen.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://poweredbywomen.com/events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://poweredbywomen.com/terms/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["cost_terms"]
+    supports: [cost_terms]
     verified_by: assistant
   - url: https://poweredbywomen.com/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://poweredbywomen.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://poweredbywomen.com/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://poweredbywomen.com/about/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+who_can_join: women-only
+join_url: https://dashboard.poweredbywomen.com/register
+contact_url: https://poweredbywomen.com/contact-us/
 ---
 
 # Powered by Women
@@ -139,5 +164,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): which events it runs itself in the Bay Area.

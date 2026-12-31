@@ -4,7 +4,7 @@ type: community
 name: "Society of Professional Women (SPW)"
 url: https://spwmainline.com/
 regions: [US]
-cities: ["Malvern", "Philadelphia", "Main Line / Wayne"]
+cities: [Malvern, Philadelphia, "Main Line / Wayne"]
 reach: provincial-state
 format: in-person
 cost_model: unverified
@@ -19,10 +19,18 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://spwmainline.com/
+    note: "Confirmed on official page (https://spwmainline.com/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://spwmainline.com/
+    note: "Confirmed on official page (https://spwmainline.com/) on 2026-12-31."
 events_12m:
   count: 2
   as_of: 2026-12-28
@@ -31,17 +39,17 @@ events_12m:
     - date: 2026-11-18
       title: "SPW Trademark: Leading with Impact: A Fireside Chat"
       url: https://spwmainline.com/events
-      city: "Malvern"
+      city: Malvern
     - date: 2026-12-04
       title: "Gold Leaf Celebration"
       url: https://spwmainline.com/events
-      city: "Philadelphia"
+      city: Philadelphia
 next_event:
   date: 2027-02-11
-  city: "Malvern"
+  city: Malvern
   url: https://spwmainline.com/events
   title: "Trademark: The New I in AI: Build Creativity's Business ROI in The Imagination Era"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Philadelphia chamber of commerce women's network search (found 2026-12-28; filed from candidates.md during December 2026 clean-up)"
@@ -56,10 +64,31 @@ sources:
     accessed: 2026-12-28
     supports: [offers]
     verified_by: assistant
+  - url: https://spwmainline.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://spwmainline.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://spwmainline.com/events-overview
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+who_can_join: women-focused-open-to-all
+join_url: https://spwmainline.com/join-the-main-line-chamber
+contact_url: https://spwmainline.com/contact
 ---
 
 # Society of Professional Women (SPW)
@@ -116,5 +145,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): Women Helping Women mentorship, No Limits Leadership.

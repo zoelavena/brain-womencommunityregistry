@@ -23,24 +23,36 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Monthly Meeting"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://scwbec.org/
+    note: "Confirmed on official page (https://scwbec.org/) on 2026-12-31."
   - type: networking-events
     claim: "Annual Holiday Breakfast"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://scwbec.org/
+    note: "Confirmed on official page (https://scwbec.org/) on 2026-12-31."
   - type: newsletter
     claim: "Monthly newsletter"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://scwbec.org/
+    note: "Confirmed on official page (https://scwbec.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Westchester and Long Island women's business search; SCWBEC in results beside the LIFE event (found 2026-12-17; filed from candidates.md during December 2026 clean-up)"
@@ -53,7 +65,7 @@ sources:
   - url: https://scwbec.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://scwbec.org/
     kind: official-site
@@ -63,12 +75,30 @@ sources:
   - url: https://scwbec.org/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://scwbec.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://scwbec.org/event/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://scwbec.org/event-category/presentation/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://scwbec.org/join-scwbec/
 ---
 
 # Suffolk County Women's Business Enterprise Coalition (SCWBEC)
@@ -124,5 +154,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership dues.

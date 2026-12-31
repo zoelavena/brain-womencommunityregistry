@@ -4,7 +4,7 @@ type: community
 name: "Schenectady Business & Professional Women's Club (BPW)"
 url: https://www.schenectadybpw.org/
 regions: [US]
-cities: ["Schenectady"]
+cities: [Schenectady]
 reach: local
 format: in-person
 cost_model: paid
@@ -22,9 +22,13 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Monthly business meetings"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.schenectadybpw.org/
+    note: "Confirmed on official page (https://www.schenectadybpw.org/) on 2026-12-31."
 events_12m:
   count: 3
   as_of: 2026-12-26
@@ -39,7 +43,7 @@ events_12m:
     - date: 2026-12-15
       title: "Holiday Party (December), $45.00 per person"
       url: https://www.schenectadybpw.org/upcoming-events
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: albanywomenleaders.org New York directory (opened) (found 2026-12-26; filed from candidates.md during December 2026 clean-up)"
@@ -52,12 +56,31 @@ sources:
   - url: https://www.schenectadybpw.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://www.schenectadybpw.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.schenectadybpw.org/upcoming-events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.schenectadybpw.org/membership-benefits
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.schenectadybpw.org/membership-benefits
+contact_url: https://www.schenectadybpw.org/contact-womens-club
 ---
 
 # Schenectady Business & Professional Women's Club (BPW)
@@ -112,5 +135,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): dues.

@@ -5,7 +5,7 @@ name: "Queens Women's Chamber of Commerce (QWCC)"
 url: https://qwcc.nyc/
 org_type: nonprofit
 regions: [US]
-cities: ["New York City", "Queens"]
+cities: ["New York City", Queens]
 reach: local
 format: in-person
 cost_model: unverified
@@ -20,14 +20,17 @@ event_platforms:
 offers:
   - type: conference
     claim: "Annual awards and recognition programs"
-    delivered: unchecked
+    delivered: not-found
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://qwcc.nyc/, https://qwcc.nyc/events/, https://qwcc.nyc/membership/)."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Queens Women's Chamber of Commerce 14th Annual Gala: Rise Together, Impact, Fri 11 Dec 2026, Terrace On The Park, Queens (Eventbrite, opened; organized by QWCC) (found 2026-12-10; filed from candidates.md during December 2026 clean-up)"
@@ -40,7 +43,7 @@ sources:
   - url: https://qwcc.nyc/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://qwcc.nyc/
     kind: official-site
@@ -50,12 +53,31 @@ sources:
   - url: https://qwcc.nyc/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://qwcc.nyc/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://qwcc.nyc/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://qwcc.nyc/membership/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://qwcc.nyc/membership/
+contact_url: https://qwcc.nyc/contact/
 ---
 
 # Queens Women's Chamber of Commerce (QWCC)
@@ -110,5 +132,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost, other events.
