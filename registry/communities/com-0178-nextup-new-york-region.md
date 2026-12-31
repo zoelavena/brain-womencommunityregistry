@@ -3,7 +3,7 @@ id: com-0178
 type: community
 name: "NextUp — New York region"
 url: https://www.nextupisnow.org/regions/new-york/
-regions: [US]
+regions: [US-NY]
 cities: ["New York City"]
 reach: provincial-state
 format: hybrid
@@ -12,6 +12,7 @@ who_can_join: women-focused-open-to-all
 career_stages: [executive]
 top_career_stage: executive
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.linkedin.com/company/new-new-york-metro-region/
 event_platforms:
@@ -156,3 +157,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): recent New York in-person events.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

@@ -3,13 +3,14 @@ id: com-0296
 type: community
 name: "Women's Business League (WBL) — Boston and Massachusetts chapters"
 url: https://womensbusinessleague.com/
-regions: [US]
+regions: [US-MA, US-FL, US-GA, US-ME, US-NH, US-NC, US-SC]
 cities: [Maine, "New Hampshire"]
 reach: local
 format: hybrid
 cost_model: unverified
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/womensbusinessleague
   - https://www.instagram.com/womensbusinessleague
@@ -140,3 +141,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost (the membership page URL tried returned "page can't be found").
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-MA, US-FL, US-GA, US-ME, US-NH, US-NC, US-SC]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

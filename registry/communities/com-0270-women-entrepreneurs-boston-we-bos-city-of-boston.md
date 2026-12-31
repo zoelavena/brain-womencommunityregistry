@@ -3,7 +3,7 @@ id: com-0270
 type: community
 name: "Women Entrepreneurs Boston (WE BOS), City of Boston"
 url: https://www.boston.gov/departments/womens-advancement/women-entrepreneurs-boston
-regions: [US]
+regions: [US-MA]
 cities: [Boston]
 reach: local
 format: in-person
@@ -139,3 +139,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost (likely free).
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-MA]`. Previous value: `[US]` (filed 2026-12-31).

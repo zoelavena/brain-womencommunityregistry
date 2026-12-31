@@ -3,7 +3,7 @@ id: com-0215
 type: community
 name: "Society of Women Engineers — New York (SWE New York)"
 url: https://newyork.swe.org/
-regions: [US]
+regions: [US-NY]
 reach: provincial-state
 cost_model: unverified
 sectors: [stem]
@@ -85,3 +85,9 @@ FLATTEN sources AS s
 
 - Skipped on 2026-12-31: official site returned HTTP 403 (automated access restricted/blocked).
 - From first-touch notes (unverified): membership cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).

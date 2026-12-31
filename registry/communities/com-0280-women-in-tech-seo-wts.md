@@ -3,7 +3,7 @@ id: com-0280
 type: community
 name: "Women in Tech SEO (WTS)"
 url: https://www.womenintechseo.com/
-regions: [US]
+regions: [US-PA]
 cities: [Philadelphia, "WTSFest Philadelphia"]
 reach: international
 format: in-person
@@ -127,3 +127,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).

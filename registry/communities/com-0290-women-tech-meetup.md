@@ -3,7 +3,7 @@ id: com-0290
 type: community
 name: "Women Tech Meetup"
 url: https://womentechmeetup.beehiiv.com/
-regions: [US]
+regions: [US-CA, US-NY]
 cities: ["San Francisco"]
 reach: local
 format: in-person
@@ -113,3 +113,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership, legal form, whether events are run by one person.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA, US-NY]`. Previous value: `[US]` (filed 2026-12-31).

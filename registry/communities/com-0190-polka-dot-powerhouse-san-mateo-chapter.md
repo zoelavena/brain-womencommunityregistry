@@ -4,11 +4,12 @@ type: community
 name: "Polka Dot Powerhouse — San Mateo chapter"
 url: https://www.polkadotpowerhouse.com/chapters/san-mateo-ca
 org_type: chapter
-regions: [US]
+regions: [US-CA]
 cities: ["CA: Belmont and Half Moon Bay"]
 reach: local
 format: in-person
 cost_model: unverified
+focus_areas: [general-tech]
 cost_terms:
   refund_note: "Celebration 2027 tickets: cancel using the Ticket Cancellation Form. Refunds are 100% at 240–100 days before the event, 50% at 99–50 days, and none under 50 days; a $50 cancellation fee applies."
 event_platforms:
@@ -125,3 +126,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): guest fees.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

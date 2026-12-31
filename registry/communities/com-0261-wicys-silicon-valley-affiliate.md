@@ -3,7 +3,7 @@ id: com-0261
 type: community
 name: "WiCyS Silicon Valley Affiliate"
 url: https://www.wicyssiliconvalley.org/
-regions: [US]
+regions: [US-CA]
 reach: provincial-state
 format: hybrid
 cost_model: unverified
@@ -112,3 +112,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost, membership terms.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).

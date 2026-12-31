@@ -3,7 +3,7 @@ id: com-0057
 type: community
 name: "Audacious AF (Audacious AI Friends)"
 url: https://www.audaciousaf.com/
-regions: [US]
+regions: [US-NY]
 cities: ["New York", "New York City"]
 reach: local
 format: in-person
@@ -158,3 +158,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership price after the founding cohort, legal form.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).

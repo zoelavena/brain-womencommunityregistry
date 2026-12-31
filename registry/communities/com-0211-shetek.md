@@ -3,7 +3,7 @@ id: com-0211
 type: community
 name: SheTek
 url: https://shetek.net/
-regions: [US]
+regions: [US-NJ]
 cities: [Princeton]
 reach: local
 format: hybrid
@@ -183,3 +183,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NJ]`. Previous value: `[US]` (filed 2026-12-31).

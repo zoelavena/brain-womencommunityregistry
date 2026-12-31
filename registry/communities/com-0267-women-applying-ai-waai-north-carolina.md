@@ -4,7 +4,7 @@ type: community
 name: "Women Applying AI (WAAI) — North Carolina"
 url: https://luma.com/waaiprograms
 org_type: nonprofit
-regions: [US]
+regions: [US-NC]
 cities: [Raleigh]
 reach: local
 format: in-person
@@ -127,3 +127,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): own site (not opened this run), cost of joining.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NC]`. Previous value: `[US]` (filed 2026-12-31).

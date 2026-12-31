@@ -3,7 +3,7 @@ id: com-0093
 type: community
 name: "Data + Women North Carolina (Tableau User Group)"
 url: https://usergroups.tableau.com/data-women-north-carolina/
-regions: [US]
+regions: [US-NC]
 cities: [Cary, Raleigh]
 reach: local
 format: in-person
@@ -154,3 +154,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NC]`. Previous value: `[US]` (filed 2026-12-31).

@@ -4,7 +4,7 @@ type: community
 name: "Ayana Foundation"
 url: https://ayana.org/
 org_type: registered-charity
-regions: [US]
+regions: [US-CA]
 cost_model: unverified
 sectors: [tech]
 focus_areas: [general-tech]
@@ -114,3 +114,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): how to join, cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).

@@ -3,7 +3,7 @@ id: com-0282
 type: community
 name: "Women in Technology (WIT), Atlanta"
 url: https://www.mywit.org/
-regions: [US]
+regions: [US-GA]
 cities: [Atlanta]
 reach: local
 format: in-person
@@ -154,3 +154,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): how long it has run.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-GA]`. Previous value: `[US]` (filed 2026-12-31).

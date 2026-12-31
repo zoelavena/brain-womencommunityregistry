@@ -4,13 +4,14 @@ type: community
 name: "WBG Connects (Women's Business Group Connects)"
 url: https://www.wbgconnects.org/
 org_type: nonprofit
-regions: [US]
+regions: [US-MA]
 cities: [MetroWest]
 reach: local
 format: hybrid
 cost_model: unverified
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.instagram.com/wbgconnects
   - https://www.linkedin.com/company/womensbusinessgroupconnects/
@@ -137,3 +138,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-MA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

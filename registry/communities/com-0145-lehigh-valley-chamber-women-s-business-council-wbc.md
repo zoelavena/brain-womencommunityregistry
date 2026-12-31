@@ -3,7 +3,7 @@ id: com-0145
 type: community
 name: "Lehigh Valley Chamber — Women’s Business Council (WBC)"
 url: https://www.lehighvalleychamber.org/womensbusinesscouncil.html
-regions: [US]
+regions: [US-PA]
 cities: ["Center Valley", Bethlehem]
 reach: provincial-state
 format: in-person
@@ -41,6 +41,7 @@ cost_terms:
 career_stages: [senior, founder]
 top_career_stage: senior
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/wbclv/
   - https://www.instagram.com/wbclv/
@@ -193,3 +194,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): whether joining the council requires chamber membership, cancellation terms.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

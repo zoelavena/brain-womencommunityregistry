@@ -3,7 +3,7 @@ id: com-0068
 type: community
 name: "Black Women's Network (BWN)"
 url: https://blackwomensnetwork.net/
-regions: [US]
+regions: [US-CA]
 cities: [Inglewood, "Los Angeles"]
 reach: local
 format: in-person
@@ -18,6 +18,7 @@ price_tiers:
 career_stages: [founder]
 audience_focus: [black-women]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.instagram.com/blackwomensnetwork
   - https://www.facebook.com/blackwomensnetwork
@@ -157,3 +158,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): legal form.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

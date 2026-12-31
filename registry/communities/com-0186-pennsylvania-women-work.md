@@ -3,10 +3,11 @@ id: com-0186
 type: community
 name: "Pennsylvania Women Work"
 url: https://www.pawomenwork.org/
-regions: [US]
+regions: [US-PA]
 format: hybrid
 cost_model: unverified
 career_stages: [early-career, career-changer, returner]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/PAWomenWork/
   - https://www.linkedin.com/company/pennsylvania-women-work/
@@ -139,3 +140,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

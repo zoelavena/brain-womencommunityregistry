@@ -3,10 +3,11 @@ id: com-0184
 type: community
 name: "Our Third Place (O3P)"
 url: https://www.o3p.com/
-regions: [US]
+regions: [US-CA, US-NY]
 cities: ["Los Angeles", "New York City", London]
 format: in-person
 cost_model: membership
+focus_areas: [general-tech]
 price_tiers:
   - name: "Monthly membership"
     kind: dues-tier
@@ -136,3 +137,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA, US-NY]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

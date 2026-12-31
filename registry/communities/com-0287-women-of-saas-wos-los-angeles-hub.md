@@ -3,7 +3,7 @@ id: com-0287
 type: community
 name: "Women of SaaS (WoS) — Los Angeles hub"
 url: https://www.womenofsaas.com/
-regions: [US]
+regions: [US-CA]
 cities: ["Los Angeles and Pasadena hub"]
 reach: international
 format: in-person
@@ -125,3 +125,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost, next LA event.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).

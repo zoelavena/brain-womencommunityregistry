@@ -12,6 +12,7 @@ cost_terms:
   refund_note: "Event tickets: full refund if cancelled more than 72 hours before the event; no refund within 72 hours. Cancel a reservation by emailing the organization."
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://www.nanaimowbn.com/events
@@ -134,3 +135,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership and ticket prices (not shown on the pages opened).
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

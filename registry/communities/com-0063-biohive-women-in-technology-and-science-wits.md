@@ -4,7 +4,7 @@ type: community
 name: "BioHive — Women in Technology & Science (WITS)"
 url: https://www.biohive.com/programs/
 org_type: registered-charity
-regions: [US]
+regions: [US-UT]
 cities: ["South Salt Lake", "Salt Lake City"]
 reach: local
 format: in-person
@@ -161,3 +161,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost, join path, dated 2026 events.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-UT]`. Previous value: `[US]` (filed 2026-12-31).

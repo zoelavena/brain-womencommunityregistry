@@ -3,7 +3,7 @@ id: com-0092
 type: community
 name: "Da Vinci Science Center — Women in Science & Engineering (WISE) Initiative"
 url: https://www.davincisciencecenter.org/wise-initiative-3/
-regions: [US]
+regions: [US-PA]
 cities: [Allentown]
 reach: local
 format: in-person
@@ -164,3 +164,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): WISE Forum ticket price, whether the WISE Network charges fees.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).

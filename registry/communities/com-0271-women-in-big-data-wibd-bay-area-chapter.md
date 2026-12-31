@@ -4,7 +4,7 @@ type: community
 name: "Women in Big Data (WiBD) — Bay Area chapter"
 url: https://www.womeninbigdata.org/
 org_type: chapter
-regions: [US]
+regions: [US-CA]
 reach: local
 format: in-person
 cost_model: unverified
@@ -125,3 +125,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).

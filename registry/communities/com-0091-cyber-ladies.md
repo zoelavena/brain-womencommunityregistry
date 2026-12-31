@@ -3,7 +3,7 @@ id: com-0091
 type: community
 name: "Cyber Ladies"
 url: https://www.cyberladies.org/
-regions: [US]
+regions: [US-DC, US-CA, US-NY]
 cities: ["Washington, DC", "Washington DC", "San Francisco", "New York"]
 format: in-person
 cost_model: unverified
@@ -129,3 +129,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost, legal form, which events page is current.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-DC, US-CA, US-NY]`. Previous value: `[US]` (filed 2026-12-31).

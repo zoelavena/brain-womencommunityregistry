@@ -4,11 +4,12 @@ type: community
 name: "Rockland Business Women's Network (RBWN)"
 url: https://rbwn.org/
 org_type: registered-charity
-regions: [US]
+regions: [US-NY]
 reach: provincial-state
 format: in-person
 cost_model: unverified
 sectors: [cross-industry]
+focus_areas: [general-tech]
 offers:
   - type: networking-events
     claim: "Monthly meetings"
@@ -89,3 +90,10 @@ FLATTEN sources AS s
 
 - Skipped on 2026-12-31: robots.txt HTTP 403.
 - From first-touch notes (unverified): membership cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

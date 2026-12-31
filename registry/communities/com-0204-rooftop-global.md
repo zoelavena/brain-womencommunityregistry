@@ -3,7 +3,7 @@ id: com-0204
 type: community
 name: "Rooftop Global"
 url: https://rooftop.global/
-regions: [US]
+regions: [US-WA]
 cities: [Seattle]
 reach: international
 format: in-person
@@ -116,3 +116,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-WA]`. Previous value: `[US]` (filed 2026-12-31).

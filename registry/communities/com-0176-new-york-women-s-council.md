@@ -3,7 +3,7 @@ id: com-0176
 type: community
 name: "New York Women's Council"
 url: https://nationalwomenscouncil.org/chapters/new-york-womens-council/
-regions: [US]
+regions: [US-NY]
 format: in-person
 cost_model: unverified
 sectors: [stem]
@@ -88,3 +88,9 @@ FLATTEN sources AS s
 
 - Skipped on 2026-12-31: robots.txt HTTP 403.
 - From first-touch notes (unverified): venue (none stated), cost (not stated); the page has a registration link, not opened.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).

@@ -3,7 +3,7 @@ id: com-0191
 type: community
 name: "Powered by Women"
 url: https://poweredbywomen.com/
-regions: [US]
+regions: [US-CA]
 cities: [Denver]
 reach: local
 format: in-person
@@ -30,6 +30,7 @@ cost_terms:
   refund_note: "Members may cancel their membership at any time."
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://poweredbywomen.com/events/
@@ -165,3 +166,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): which events it runs itself in the Bay Area.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

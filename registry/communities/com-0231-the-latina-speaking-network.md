@@ -4,7 +4,7 @@ type: community
 name: "The Latina Speaking Network"
 url: https://www.latinaspeakingnetwork.com/
 org_type: nonprofit
-regions: [US]
+regions: [US-IL]
 cities: [Chicago]
 reach: local
 format: in-person
@@ -21,6 +21,8 @@ socials:
 event_platforms:
   - platform: Eventbrite
     url: https://www.eventbrite.com/cc/the-latina-speaking-network-4756393/
+audience_focus: [latin-identified]
+focus_areas: [general-tech]
 offers:
   - type: peer-circles
     claim: "Group coaching cohort"
@@ -154,3 +156,11 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost, how the free community works.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-IL]`. Previous value: `[US]` (filed 2026-12-31).
+- **Audience focus:** now `[latin-identified]`. Previous value: unset.
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

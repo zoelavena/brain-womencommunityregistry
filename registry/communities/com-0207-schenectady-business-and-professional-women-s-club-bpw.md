@@ -3,7 +3,7 @@ id: com-0207
 type: community
 name: "Schenectady Business & Professional Women's Club (BPW)"
 url: https://www.schenectadybpw.org/
-regions: [US]
+regions: [US-NY]
 cities: [Schenectady]
 reach: local
 format: in-person
@@ -16,6 +16,7 @@ price_tiers:
     includes: "'$45.00 per person'; currency not stated"
     basis: claimed
 sectors: [cross-industry]
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://www.schenectadybpw.org/upcoming-events
@@ -136,3 +137,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): dues.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

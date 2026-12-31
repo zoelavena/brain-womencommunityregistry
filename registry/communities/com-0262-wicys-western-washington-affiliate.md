@@ -3,7 +3,7 @@ id: com-0262
 type: community
 name: "WiCyS Western Washington Affiliate"
 url: https://www.wicys.org/wicys-western-washington-affiliate-2/
-regions: [US]
+regions: [US-WA]
 cities: ["Western Washington", "Seattle and Bellevue"]
 reach: local
 format: in-person
@@ -144,3 +144,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership, cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-WA]`. Previous value: `[US]` (filed 2026-12-31).

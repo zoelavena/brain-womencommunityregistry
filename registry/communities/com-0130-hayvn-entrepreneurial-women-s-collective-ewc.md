@@ -3,7 +3,7 @@ id: com-0130
 type: community
 name: "HAYVN Entrepreneurial Women's Collective (EWC)"
 url: https://hayvn.com/ewc_entrepreneur_women/
-regions: [US]
+regions: [US-CT]
 cities: ["Darien / Old Greenwich"]
 reach: provincial-state
 format: in-person
@@ -28,6 +28,7 @@ price_tiers:
     includes: "'General Admission: $50'; currency not stated"
     basis: claimed
 career_stages: [founder]
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://hayvn.com/events/
@@ -164,3 +165,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CT]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

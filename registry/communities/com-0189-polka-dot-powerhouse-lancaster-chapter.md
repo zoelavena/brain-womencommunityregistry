@@ -4,7 +4,7 @@ type: community
 name: "Polka Dot Powerhouse — Lancaster chapter"
 url: https://www.polkadotpowerhouse.com/chapters/lancaster-pa
 org_type: chapter
-regions: [US]
+regions: [US-PA]
 cities: ["Mt. Joy", "PA: Lancaster and Mt. Joy"]
 reach: local
 format: in-person
@@ -30,6 +30,7 @@ cost_terms:
   free_trial: not-stated
   expensable: not-stated
 career_stages: [founder]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/LancasterPADots
 event_platforms:
@@ -147,3 +148,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): local meal costs on the official page.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

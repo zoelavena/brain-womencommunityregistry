@@ -3,7 +3,7 @@ id: com-0179
 type: community
 name: "No Code Girl"
 url: https://luma.com/t8h0130t
-regions: [US]
+regions: [US-CA]
 cities: ["Santa Monica", "Los Angeles and Santa Monica"]
 reach: local
 format: in-person
@@ -147,3 +147,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership, cost, dates of the past events.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).

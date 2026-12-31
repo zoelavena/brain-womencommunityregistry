@@ -3,7 +3,7 @@ id: com-0192
 type: community
 name: "Products by Women (Women in Product Hub)"
 url: https://productsbywomen.com/
-regions: [US]
+regions: [US-CA]
 cities: ["San Francisco"]
 reach: local
 format: hybrid
@@ -119,3 +119,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost, headquarters, legal form.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).

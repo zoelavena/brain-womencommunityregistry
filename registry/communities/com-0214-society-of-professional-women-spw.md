@@ -3,12 +3,13 @@ id: com-0214
 type: community
 name: "Society of Professional Women (SPW)"
 url: https://spwmainline.com/
-regions: [US]
+regions: [US-PA]
 cities: [Malvern, Philadelphia, "Main Line / Wayne"]
 reach: provincial-state
 format: in-person
 cost_model: unverified
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.instagram.com/spwmainline
   - https://www.facebook.com/SPWmainline/
@@ -146,3 +147,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): Women Helping Women mentorship, No Limits Leadership.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

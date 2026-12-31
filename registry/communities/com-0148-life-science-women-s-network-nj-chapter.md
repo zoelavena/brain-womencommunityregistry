@@ -4,7 +4,7 @@ type: community
 name: "Life Science Women's Network — NJ Chapter"
 url: https://lifesciwomen.org/
 org_type: chapter
-regions: [US]
+regions: [US-NJ]
 cities: [Princeton]
 reach: local
 format: in-person
@@ -142,3 +142,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): chapter page of its own, dues.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NJ]`. Previous value: `[US]` (filed 2026-12-31).

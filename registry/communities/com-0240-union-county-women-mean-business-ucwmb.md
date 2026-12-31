@@ -3,10 +3,11 @@ id: com-0240
 type: community
 name: "Union County Women Mean Business (UCWMB)"
 url: https://ucnj.org/department-of-economic-development/office-on-women/union-county-women-mean-business/
-regions: [US]
+regions: [US-NJ]
 reach: provincial-state
 format: in-person
 cost_model: unverified
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://ucnj.org/calendar/
@@ -130,3 +131,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost, activity beyond the annual summit.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NJ]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

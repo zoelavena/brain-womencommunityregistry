@@ -3,7 +3,7 @@ id: com-0099
 type: community
 name: "Dutchess County Regional Chamber of Commerce — Women's Leadership Alliance (WLA)"
 url: https://www.dcrcoc.org/womens-leadership-alliance/
-regions: [US]
+regions: [US-NY]
 cities: [Poughkeepsie]
 reach: provincial-state
 format: in-person
@@ -135,3 +135,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).

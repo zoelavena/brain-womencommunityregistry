@@ -4,7 +4,7 @@ type: community
 name: "Longmont Area Chamber — Connecting Longmont Area Women (CLAW)"
 url: https://my.longmontchamber.org/calendar/Details/women-s-group-networking-group-1674547?sourceTypeId=Website
 org_type: nonprofit
-regions: [US]
+regions: [US-CO]
 cities: [Longmont]
 reach: provincial-state
 format: in-person
@@ -27,6 +27,7 @@ cost_terms:
   free_trial: "yes"
   expensable: not-stated
 sectors: [cross-industry]
+focus_areas: [general-tech]
 offers:
   - type: networking-events
     claim: "Women's networking group (2nd and 4th Wednesdays)"
@@ -110,3 +111,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - Skipped on 2026-12-31: official site returned HTTP 403 (automated access restricted/blocked).
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CO]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

@@ -4,7 +4,7 @@ type: community
 name: "United Women in Business (UWIB, United Women in Business Foundation)"
 url: https://www.uwibfoundation.org/
 org_type: nonprofit
-regions: [US]
+regions: [US-NY]
 cities: ["New York City"]
 reach: local
 format: hybrid
@@ -12,6 +12,7 @@ cost_model: unverified
 career_stages: [student, early-career]
 top_career_stage: early-career
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.instagram.com/uwibfoundation
   - https://www.facebook.com/UWIBFoundation
@@ -143,3 +144,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): legal form details.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

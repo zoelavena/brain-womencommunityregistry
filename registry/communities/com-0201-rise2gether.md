@@ -4,7 +4,7 @@ type: community
 name: RISE2GETHER
 url: https://www.rise2gether.co/
 org_type: nonprofit
-regions: [US]
+regions: [US-WA]
 cities: [Seattle]
 reach: local
 format: in-person
@@ -374,3 +374,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership prices, dated upcoming events.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-WA]`. Previous value: `[US]` (filed 2026-12-31).

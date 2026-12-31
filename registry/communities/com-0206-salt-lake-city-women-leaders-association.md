@@ -4,7 +4,7 @@ type: community
 name: "Salt Lake City Women Leaders Association"
 url: https://slcwomenleaders.org/
 org_type: chapter
-regions: [US]
+regions: [US-UT]
 cities: ["Salt Lake City"]
 reach: local
 format: in-person
@@ -15,6 +15,7 @@ cost_terms:
   free_trial: not-stated
   expensable: not-stated
 career_stages: [founder, returner]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/groups/womenleadersassociation
 offers:
@@ -137,3 +138,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership or conference only, cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-UT]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

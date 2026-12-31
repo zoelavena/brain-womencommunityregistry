@@ -4,12 +4,13 @@ type: community
 name: "#LatinaGeeks — Los Angeles Chapter"
 url: https://latinageeks.com/chapters/los-angeles/
 org_type: registered-charity
-regions: [US]
+regions: [US-CA]
 cities: [Pomona, "Los Angeles"]
 reach: local
 format: hybrid
 cost_model: free
 career_stages: [founder]
+audience_focus: [latin-identified]
 sectors: [tech, cross-industry]
 focus_areas: [data-ai]
 event_platforms:
@@ -158,3 +159,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost (not stated), volunteer status of the chapter.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Audience focus:** now `[latin-identified]`. Previous value: unset.

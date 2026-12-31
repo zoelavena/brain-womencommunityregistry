@@ -4,11 +4,12 @@ type: community
 name: "Latinas in Tech — Denver chapter"
 url: https://luma.com/zufxausw
 org_type: chapter
-regions: [US]
+regions: [US-CO]
 cities: [Denver]
 reach: local
 format: in-person
 cost_model: unverified
+audience_focus: [latin-identified]
 sectors: [tech]
 focus_areas: [general-tech]
 socials:
@@ -136,3 +137,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): events in the last 12 months, cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CO]`. Previous value: `[US]` (filed 2026-12-31).
+- **Audience focus:** now `[latin-identified]`. Previous value: unset.

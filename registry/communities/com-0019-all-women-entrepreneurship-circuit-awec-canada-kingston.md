@@ -11,6 +11,7 @@ format: hybrid
 cost_model: free
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.instagram.com/awec.ca
   - https://www.facebook.com/allwomenentrepreneurshipcircuit
@@ -142,3 +143,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership price (a search snippet of the Spring Mixer page said CAD10 registration, free for AWEC members; that page was not opened).
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

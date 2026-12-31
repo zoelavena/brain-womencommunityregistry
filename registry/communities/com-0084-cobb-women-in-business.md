@@ -3,7 +3,7 @@ id: com-0084
 type: community
 name: "Cobb Women in Business"
 url: https://cobbwomen.com/
-regions: [US]
+regions: [US-GA]
 cities: [Marietta, Smyrna, Austell]
 reach: provincial-state
 format: in-person
@@ -30,6 +30,7 @@ price_tiers:
 cost_terms:
   refund_note: "Meeting cancellations requested 48 hours ahead receive a credit valid for 180 days; send the cancellation request to the organization. No refunds less than 2 days before the meeting."
 sectors: [cross-industry]
+focus_areas: [general-tech]
 access:
   waitlist: sometimes
 socials:
@@ -155,3 +156,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost, whether volunteer-run (tertiary if so).
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-GA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

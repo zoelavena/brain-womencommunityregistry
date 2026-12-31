@@ -3,7 +3,7 @@ id: com-0056
 type: community
 name: "Atlanta Women in AI"
 url: https://www.atlantawomeninai.com/
-regions: [US]
+regions: [US-GA]
 cities: [Atlanta]
 reach: local
 format: in-person
@@ -134,3 +134,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost, who runs it.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-GA]`. Previous value: `[US]` (filed 2026-12-31).

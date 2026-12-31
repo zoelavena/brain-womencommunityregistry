@@ -3,9 +3,10 @@ id: com-0249
 type: community
 name: "WEbiz Collective"
 url: https://www.webizcollective.com/
-regions: [US]
+regions: [US-WA]
 cost_model: unverified
 career_stages: [founder]
+focus_areas: [general-tech]
 socials:
   - https://www.instagram.com/webizcollective
   - https://www.facebook.com/groups/1843960979120132
@@ -155,3 +156,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-WA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

@@ -3,7 +3,7 @@ id: com-0122
 type: community
 name: "Girls Make Games (GMG)"
 url: https://www.girlsmakegames.com/
-regions: [US]
+regions: [US-CA, US-WA]
 format: hybrid
 cost_model: free
 price_tiers:
@@ -140,3 +140,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): exact Bay Area venue, organization form (the nav names LearnDistrict Inc.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA, US-WA]`. Previous value: `[US]` (filed 2026-12-31).

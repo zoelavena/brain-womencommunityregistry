@@ -4,12 +4,13 @@ type: community
 name: "NAWBO Greater Raleigh chapter"
 url: https://nawbo-raleigh.org/
 org_type: chapter
-regions: [US]
+regions: [US-NC]
 cities: [Raleigh]
 reach: local
 format: in-person
 cost_model: unverified
 career_stages: [founder]
+focus_areas: [general-tech]
 socials:
   - https://www.instagram.com/nawbo_gr
   - https://www.twitter.com/NAWBO_GR
@@ -151,3 +152,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost, dated events.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NC]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

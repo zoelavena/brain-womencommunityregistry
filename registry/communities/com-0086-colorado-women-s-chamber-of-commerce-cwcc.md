@@ -3,7 +3,7 @@ id: com-0086
 type: community
 name: "Colorado Women's Chamber of Commerce (CWCC)"
 url: https://cwcc.org/
-regions: [US]
+regions: [US-CO]
 cities: [Denver]
 reach: local
 format: in-person
@@ -11,6 +11,7 @@ cost_model: unverified
 career_stages: [senior, founder]
 top_career_stage: senior
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/ColoradoWomensChamber
   - https://www.twitter.com/cowomenschamber
@@ -147,3 +148,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CO]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

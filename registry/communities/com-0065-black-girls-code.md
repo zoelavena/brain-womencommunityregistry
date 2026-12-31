@@ -9,6 +9,7 @@ format: in-person
 cost_model: unverified
 top_career_stage: student
 audience_focus: [black-women]
+focus_areas: [general-tech]
 socials:
   - https://www.youtube.com/user/BlackGirlsCode
   - https://www.instagram.com/blackgirlscode
@@ -140,3 +141,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): which cities host camps, camp cost, New York activity.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

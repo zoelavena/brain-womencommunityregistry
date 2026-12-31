@@ -3,12 +3,13 @@ id: com-0054
 type: community
 name: "Asian Girls Ignite (AGI)"
 url: https://www.asiangirlsignite.org/
-regions: [US]
+regions: [US-CO]
 cities: [Denver]
 reach: local
 format: in-person
 cost_model: unverified
 who_can_join: women-and-gender-diverse
+focus_areas: [general-tech]
 top_career_stage: student
 socials:
   - https://www.facebook.com/asiangirlsignite
@@ -143,3 +144,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost, dated events.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CO]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

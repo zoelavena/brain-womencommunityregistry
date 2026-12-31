@@ -4,10 +4,11 @@ type: community
 name: "Montgomery Women"
 url: https://montgomerywomen.org/
 org_type: nonprofit
-regions: [US]
+regions: [US-MD]
 reach: provincial-state
 format: hybrid
 cost_model: unverified
+focus_areas: [general-tech]
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
@@ -125,3 +126,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): dues.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-MD]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

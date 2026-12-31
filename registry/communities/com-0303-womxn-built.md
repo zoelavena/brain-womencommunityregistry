@@ -3,7 +3,7 @@ id: com-0303
 type: community
 name: "Womxn Built"
 url: https://www.eventbrite.com/e/build-your-tech-portfolio-create-publish-your-first-project-tickets-2005605640460
-regions: [US]
+regions: [US-IL]
 cities: [Chicago]
 reach: local
 format: in-person
@@ -155,3 +155,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): own site, membership terms.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-IL]`. Previous value: `[US]` (filed 2026-12-31).

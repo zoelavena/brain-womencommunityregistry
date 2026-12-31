@@ -4,7 +4,7 @@ type: community
 name: "Women In Bio — RTP chapter (WIB-RTP)"
 url: https://engage.womeninbio.org/Web/Shared_Content/Web/Events/Event_Display.aspx?EventKey=RT121026
 org_type: chapter
-regions: [US]
+regions: [US-NC]
 cities: ["Holly Springs", "Research Triangle Park"]
 reach: local
 format: in-person
@@ -149,3 +149,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NC]`. Previous value: `[US]` (filed 2026-12-31).

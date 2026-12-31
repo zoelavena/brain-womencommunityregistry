@@ -4,7 +4,7 @@ type: community
 name: "Connecticut Society for Women Environmental Professionals (SWEP-CT)"
 url: https://www.swep-ct.org/
 org_type: chapter
-regions: [US]
+regions: [US-CT]
 cities: [Hartford, Connecticut]
 reach: local
 format: in-person
@@ -133,3 +133,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CT]`. Previous value: `[US]` (filed 2026-12-31).

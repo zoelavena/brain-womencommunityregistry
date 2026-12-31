@@ -4,12 +4,13 @@ type: community
 name: "NAWBO Los Angeles (NAWBO-LA)"
 url: https://nawbola.org/
 org_type: chapter
-regions: [US]
+regions: [US-CA]
 reach: local
 format: in-person
 cost_model: unverified
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
@@ -97,3 +98,10 @@ FLATTEN sources AS s
 
 - Left unverified on 2026-12-31: official site (https://nawbola.org/) is JS-rendered and returned no readable text without a browser.
 - From first-touch notes (unverified): dues, upcoming events.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

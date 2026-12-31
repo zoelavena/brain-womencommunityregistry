@@ -3,7 +3,7 @@ id: com-0239
 type: community
 name: "Triangle Women's Network (TWN)"
 url: https://www.trianglewomensnetwork.com/
-regions: [US]
+regions: [US-NC]
 cities: ["Raleigh and the Triangle", Clayton]
 reach: local
 format: in-person
@@ -11,6 +11,7 @@ cost_model: membership
 cost_terms:
   refund_note: "Monthly and annual memberships continue until canceled."
 career_stages: [founder]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/groups/TriangleWomensNetwork
   - https://www.youtube.com/@TriangleWomensNetwork
@@ -142,3 +143,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): upcoming events that are not canceled.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NC]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

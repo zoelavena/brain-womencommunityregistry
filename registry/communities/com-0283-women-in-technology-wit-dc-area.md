@@ -4,7 +4,7 @@ type: community
 name: "Women in Technology (WIT), DC area"
 url: https://www.womenintechnology.org/
 org_type: registered-charity
-regions: [US]
+regions: [US-DC, US-MD, US-VA]
 cities: ["Washington DC"]
 reach: local
 format: in-person
@@ -137,3 +137,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership price.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-DC, US-MD, US-VA]`. Previous value: `[US]` (filed 2026-12-31).

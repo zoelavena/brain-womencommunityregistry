@@ -3,7 +3,7 @@ id: com-0258
 type: community
 name: "WiCyS Chicago Affiliate"
 url: https://www.wicys.org/wicys-chicago-affiliate/
-regions: [US]
+regions: [US-IL]
 cities: [Chicago]
 reach: local
 format: in-person
@@ -150,3 +150,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost, cadence.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-IL]`. Previous value: `[US]` (filed 2026-12-31).

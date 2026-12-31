@@ -3,7 +3,7 @@ id: com-0259
 type: community
 name: "WiCyS Los Angeles Affiliate"
 url: https://www.wicys.org/organizer/wicys-los-angeles/
-regions: [US]
+regions: [US-CA]
 cities: ["Los Angeles"]
 reach: local
 format: in-person
@@ -154,3 +154,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost, cadence, volunteer status.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).

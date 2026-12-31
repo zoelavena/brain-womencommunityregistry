@@ -3,12 +3,13 @@ id: com-0115
 type: community
 name: "Georgetown Chamber — Women in Business Alliance (Georgetown, Texas)"
 url: https://business.georgetownchamber.org/events/details/wib-women-in-business-alliance-9672
-regions: [US]
+regions: [US-TX]
 cities: [Georgetown, Austin]
 reach: local
 format: in-person
 cost_model: unverified
 sectors: [cross-industry]
+focus_areas: [general-tech]
 offers:
   - type: networking-events
     claim: "Women in Business Alliance meeting (second Thursday of each month)"
@@ -93,3 +94,10 @@ FLATTEN sources AS s
 
 - Skipped on 2026-12-31: official site returned HTTP 403 (automated access restricted/blocked).
 - From first-touch notes (unverified): chamber membership cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-TX]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

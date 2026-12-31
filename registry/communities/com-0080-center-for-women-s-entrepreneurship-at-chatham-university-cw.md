@@ -3,7 +3,7 @@ id: com-0080
 type: community
 name: "Center for Women's Entrepreneurship at Chatham University (CWE)"
 url: https://www.cwe.chatham.edu/
-regions: [US]
+regions: [US-PA]
 format: in-person
 cost_model: membership
 price_tiers:
@@ -26,6 +26,7 @@ cost_terms:
   expensable: not-stated
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.linkedin.com/company/center-for-women-s-entrepreneurship-at-chatham-university/
   - https://www.instagram.com/cwechatham/
@@ -171,3 +172,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

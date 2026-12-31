@@ -3,13 +3,14 @@ id: com-0288
 type: community
 name: "Women R.I.S.E. (Women Rising In Success & Entrepreneurship)"
 url: https://www.womenrise.co/
-regions: [US]
+regions: [US-CO]
 cities: [Boulder]
 reach: local
 format: in-person
 cost_model: unverified
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.instagram.com/women.r.i.s.e
   - https://www.facebook.com/groups/1775947259504512
@@ -143,3 +144,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost, schedule.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CO]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

@@ -3,11 +3,12 @@ id: com-0233
 type: community
 name: "The Nova — Denver and Boulder Constellations"
 url: https://thenovaglobal.com/denver-nova-constellation/
-regions: [US]
+regions: [US-CO, US-DC, US-MD, US-VA, US-CA, US-IL, US-TX]
 cities: ["Denver and Boulder", "East Bay", "NW Chicagoland", Austin]
 format: in-person
 cost_model: unverified
 career_stages: [founder]
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://thenovaglobal.com/events/
@@ -136,3 +137,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): legal form.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CO, US-DC, US-MD, US-VA, US-CA, US-IL, US-TX]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

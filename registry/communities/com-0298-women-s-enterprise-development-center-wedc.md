@@ -4,11 +4,12 @@ type: community
 name: "Women's Enterprise Development Center (WEDC)"
 url: https://wedcbiz.org/
 org_type: registered-charity
-regions: [US]
+regions: [US-NY]
 reach: provincial-state
 cost_model: unverified
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/WEDCbiz
   - https://www.twitter.com/wedcbiz
@@ -157,3 +158,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost, whether it is an SBA women's business center.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

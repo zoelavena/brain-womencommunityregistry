@@ -3,12 +3,13 @@ id: com-0294
 type: community
 name: "Women's Business Development Center (WBDC), Chicago"
 url: https://www.wbdc.org/
-regions: [US]
+regions: [US-IL]
 cities: [Chicago]
 reach: local
 format: in-person
 cost_model: unverified
 sectors: [cross-industry]
+focus_areas: [general-tech]
 offers:
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
@@ -83,3 +84,10 @@ FLATTEN sources AS s
 
 - Left unverified on 2026-12-31: official site unreachable (HTTP 307).
 - From first-touch notes (unverified): SBA funding not stated on the homepage, cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-IL]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

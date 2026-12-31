@@ -3,7 +3,7 @@ id: com-0174
 type: community
 name: "NEW Women's Business Center (NEW-WBC)"
 url: https://www.new-wbc.org/
-regions: [US]
+regions: [US-CA]
 cities: ["Los Angeles: Van Nuys", "Huntington Park", "East LA"]
 format: hybrid
 cost_model: free
@@ -95,3 +95,9 @@ FLATTEN sources AS s
 
 - Skipped on 2026-12-31: robots.txt HTTP 403.
 - From first-touch notes (unverified): SBA funding (likely).
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).

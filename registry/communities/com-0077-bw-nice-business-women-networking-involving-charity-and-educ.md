@@ -3,7 +3,7 @@ id: com-0077
 type: community
 name: "BW NICE (Business Women Networking Involving Charity & Education)"
 url: https://bwnice.org/
-regions: [US]
+regions: [US-NJ, US-PA]
 format: in-person
 cost_model: membership
 price_tiers:
@@ -37,6 +37,7 @@ price_tiers:
     includes: "non-members 'May be a guest speaker, but will incur a $250 Speaking Fee, which includes breakfast for two and a vendor table.'"
     basis: claimed
 sectors: [cross-industry]
+focus_areas: [general-tech]
 access:
   join_route: open
   asks_for: "Membership Registration Form; non-members may attend two chapter meetings before joining"
@@ -167,3 +168,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): dated chapter meetings on the homepage calendar.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NJ, US-PA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

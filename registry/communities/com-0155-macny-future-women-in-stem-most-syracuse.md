@@ -3,7 +3,7 @@ id: com-0155
 type: community
 name: "MACNY Future Women in STEM (MOST, Syracuse)"
 url: https://www.most.org/future-women-in-stem/
-regions: [US]
+regions: [US-NY]
 cities: [Syracuse]
 reach: local
 format: in-person
@@ -139,3 +139,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): registration capacity.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).

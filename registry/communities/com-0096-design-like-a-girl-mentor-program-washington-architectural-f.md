@@ -4,7 +4,7 @@ type: community
 name: "Design Like a Girl Mentor Program (Washington Architectural Foundation / AIA DC)"
 url: https://dcarchcenter.org/program/design-girl-program
 org_type: professional-association
-regions: [US]
+regions: [US-DC]
 cities: [Washington]
 reach: local
 format: in-person
@@ -125,3 +125,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-DC]`. Previous value: `[US]` (filed 2026-12-31).

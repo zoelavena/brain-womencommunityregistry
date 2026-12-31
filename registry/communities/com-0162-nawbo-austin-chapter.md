@@ -4,12 +4,13 @@ type: community
 name: "NAWBO Austin chapter"
 url: https://nawbo.org/events/category/chapter/austin
 org_type: chapter
-regions: [US]
+regions: [US-TX]
 cities: [Austin]
 reach: local
 format: in-person
 cost_model: unverified
 career_stages: [student, founder]
+focus_areas: [general-tech]
 top_career_stage: student
 event_platforms:
   - platform: own-site
@@ -142,3 +143,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): chapter membership and cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-TX]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

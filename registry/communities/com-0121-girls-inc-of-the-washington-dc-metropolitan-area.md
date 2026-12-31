@@ -3,7 +3,7 @@ id: com-0121
 type: community
 name: "Girls Inc. of the Washington, DC Metropolitan Area"
 url: https://www.girlsincdc.org/programs/summer-programs
-regions: [US]
+regions: [US-DC]
 cities: [Washington, "DC metropolitan"]
 reach: local
 format: in-person
@@ -142,3 +142,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-DC]`. Previous value: `[US]` (filed 2026-12-31).

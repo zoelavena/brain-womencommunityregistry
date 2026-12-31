@@ -3,10 +3,11 @@ id: com-0217
 type: community
 name: "South Valley Chamber — Women in Business"
 url: https://www.southvalleychamber.com/women-in-business/
-regions: [US]
+regions: [US-UT]
 reach: provincial-state
 cost_model: unverified
 sectors: [cross-industry]
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://www.southvalleychamber.com/women-in-business/
@@ -173,3 +174,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost; who Jr.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-UT]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

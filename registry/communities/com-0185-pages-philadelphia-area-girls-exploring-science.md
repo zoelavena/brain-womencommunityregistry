@@ -3,7 +3,7 @@ id: com-0185
 type: community
 name: "PAGES (Philadelphia Area Girls Exploring Science)"
 url: https://www.pagesprogram.org/about-us
-regions: [US]
+regions: [US-PA]
 cities: [Villanova, Philadelphia]
 reach: local
 format: in-person
@@ -147,3 +147,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).

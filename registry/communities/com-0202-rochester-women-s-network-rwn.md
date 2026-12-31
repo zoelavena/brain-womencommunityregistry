@@ -3,7 +3,7 @@ id: com-0202
 type: community
 name: "Rochester Women's Network (RWN)"
 url: https://rwn.org/
-regions: [US]
+regions: [US-NY]
 cities: [Rochester, Fairport]
 reach: local
 format: in-person
@@ -49,6 +49,7 @@ cost_terms:
   refund: not-stated
   refund_note: "Installment membership 'cannot be canceled mid-year.'"
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/rochesterwomensnetwork
   - "https://www.linkedin.com/company/rochester-women's-network/"
@@ -195,3 +196,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): December 2026 Jingle Mingle (seen in search only).
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

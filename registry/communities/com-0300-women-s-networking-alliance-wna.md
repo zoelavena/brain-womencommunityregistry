@@ -3,11 +3,12 @@ id: com-0300
 type: community
 name: "Women's Networking Alliance (WNA)"
 url: https://www.womensnetworkingalliance.com/
-regions: [US]
+regions: [US-CA, US-CO]
 reach: provincial-state
 format: in-person
 cost_model: unverified
 sectors: [cross-industry]
+focus_areas: [general-tech]
 offers:
   - type: conference
     claim: "Annual conference, summit or flagship forum described on official pages"
@@ -82,3 +83,10 @@ FLATTEN sources AS s
 
 - Skipped on 2026-12-31: robots.txt Disallow: / for *.
 - From first-touch notes (unverified): membership dues, chapter list.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA, US-CO]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

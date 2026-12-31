@@ -3,13 +3,14 @@ id: com-0072
 type: community
 name: "Boston Business Women (BBW)"
 url: https://bostonbusinesswomen.com/
-regions: [US]
+regions: [US-MA]
 cities: [Boston, "New England"]
 reach: local
 format: hybrid
 cost_model: unverified
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 offers:
   - type: workshops
     claim: "Weekly Business Support Sessions for Members"
@@ -129,3 +130,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-MA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

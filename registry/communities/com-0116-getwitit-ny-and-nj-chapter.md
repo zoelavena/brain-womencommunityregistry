@@ -4,7 +4,7 @@ type: community
 name: "getWITit (NY & NJ chapter)"
 url: https://getwitit.org/
 org_type: chapter
-regions: [US]
+regions: [US-NY, US-NJ]
 reach: local
 format: in-person
 cost_model: unverified
@@ -147,3 +147,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost, the NY & NJ chapter's own page (/programs/ returned 404), headquarters (a search summary places it in Columbus, Ohio, and says it is ten years old; not verified).
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY, US-NJ]`. Previous value: `[US]` (filed 2026-12-31).

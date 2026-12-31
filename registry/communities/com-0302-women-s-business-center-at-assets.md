@@ -3,7 +3,7 @@ id: com-0302
 type: community
 name: "Women’s Business Center at ASSETS"
 url: https://assetspa.org/womens-business-center/
-regions: [US]
+regions: [US-PA]
 cities: [Lancaster]
 reach: local
 format: hybrid
@@ -29,6 +29,7 @@ cost_terms:
 who_can_join: women-focused-open-to-all
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://assetspa.org/calendar/
@@ -165,3 +166,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): next event price, cancellation terms.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

@@ -8,6 +8,7 @@ regions: [CA]
 format: in-person
 cost_model: unverified
 who_can_join: women-focused-open-to-all
+focus_areas: [general-tech]
 offers:
   - type: newsletter
     claim: "Newsletter described on official pages"
@@ -79,3 +80,9 @@ FLATTEN sources AS s
 
 - Left unverified on 2026-12-31: official site unreachable (ECONNRESET).
 - Open scope/identity question from first-touch notes: is a women-focused-but-open-to-all national program in the primary registry? Local Alberta chapters are closed — see the note below and [[canada-learning-code-alberta-chapters]].
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

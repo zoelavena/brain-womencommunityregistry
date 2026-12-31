@@ -3,7 +3,7 @@ id: com-0225
 type: community
 name: "Technology Council of Central Pennsylvania — Women In Tech"
 url: https://www.tccp.org/wit/
-regions: [US]
+regions: [US-PA]
 cities: [Enola, "Harrisburg office"]
 reach: local
 format: hybrid
@@ -258,3 +258,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): breakfast ticket price, cancellation terms.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).

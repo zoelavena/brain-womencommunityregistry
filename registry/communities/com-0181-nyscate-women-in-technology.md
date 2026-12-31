@@ -3,7 +3,7 @@ id: com-0181
 type: community
 name: "NYSCATE Women in Technology"
 url: https://www.nyscate.org/women-in-technology.html
-regions: [US]
+regions: [US-NY]
 cities: [Canton, "Clifton Park"]
 reach: provincial-state
 format: hybrid
@@ -135,3 +135,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).

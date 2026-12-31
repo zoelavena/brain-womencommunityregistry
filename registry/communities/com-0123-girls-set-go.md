@@ -4,7 +4,7 @@ type: community
 name: "Girls Set Go"
 url: https://girlssetgo.org/
 org_type: nonprofit
-regions: [US]
+regions: [US-IL]
 cities: ["Chicago and Chicagoland"]
 reach: local
 format: in-person
@@ -121,3 +121,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost, ages, cohort dates.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-IL]`. Previous value: `[US]` (filed 2026-12-31).

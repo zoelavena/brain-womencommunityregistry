@@ -4,11 +4,12 @@ type: community
 name: "Business and Professional Women of Colorado (BPW Colorado)"
 url: https://www.bpwcolorado.org/
 org_type: chapter
-regions: [US]
+regions: [US-CO]
 reach: local
 format: hybrid
 cost_model: unverified
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/BPWColorado
   - https://www.linkedin.com/company/bpwcolorado/
@@ -128,3 +129,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost, local chapter pages.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CO]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

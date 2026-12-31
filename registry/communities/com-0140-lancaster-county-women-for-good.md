@@ -3,11 +3,12 @@ id: com-0140
 type: community
 name: "Lancaster County Women for Good"
 url: https://lancowomenforgood.org/
-regions: [US]
+regions: [US-PA]
 cities: [Lancaster]
 reach: provincial-state
 format: in-person
 cost_model: membership
+focus_areas: [general-tech]
 price_tiers:
   - name: "Quarterly member donation"
     kind: dues-tier
@@ -234,3 +235,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): whether it is volunteer-run, cancellation terms.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

@@ -4,11 +4,12 @@ type: community
 name: "Latinas in Tech — Boston chapter (LiT Boston)"
 url: https://latinasintech.org/chapter/boston
 org_type: chapter
-regions: [US]
+regions: [US-MA]
 cities: [Boston, Cambridge]
 reach: local
 format: in-person
 cost_model: unverified
+audience_focus: [latin-identified]
 sectors: [tech]
 focus_areas: [tech-leadership]
 offers:
@@ -88,3 +89,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - Left unverified on 2026-12-31: official site (https://latinasintech.org/chapter/boston) is JS-rendered and returned no readable text without a browser.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-MA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Audience focus:** now `[latin-identified]`. Previous value: unset.

@@ -3,7 +3,7 @@ id: com-0263
 type: community
 name: "WiDS Cambridge"
 url: https://www.widscambridge.org/
-regions: [US]
+regions: [US-MA]
 cities: [Cambridge]
 reach: local
 format: in-person
@@ -215,6 +215,7 @@ cohorts: []
 last_verified: 2026-12-31
 last_verified_by: assistant
 who_can_join: women-focused-open-to-all
+focus_areas: [general-tech]
 ---
 
 # WiDS Cambridge
@@ -270,3 +271,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-MA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

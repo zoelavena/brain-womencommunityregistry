@@ -3,7 +3,7 @@ id: com-0089
 type: community
 name: "CT ACE Women's Network"
 url: https://www.ctacewomensnetwork.org/
-regions: [US]
+regions: [US-CT]
 cities: [Connecticut]
 reach: provincial-state
 format: in-person
@@ -96,6 +96,7 @@ cohorts: []
 last_verified: 2026-12-31
 last_verified_by: assistant
 who_can_join: women-focused-open-to-all
+focus_areas: [general-tech]
 join_url: https://www.ctacewomensnetwork.org/become-a-member
 contact_url: https://www.ctacewomensnetwork.org/contact
 ---
@@ -155,3 +156,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CT]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

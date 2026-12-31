@@ -3,7 +3,7 @@ id: com-0085
 type: community
 name: "Colorado Technology Association — Women in Technology (WIT-CO) and the WIT Conference"
 url: https://coloradotechnology.org/wit-conference/
-regions: [US]
+regions: [US-CO]
 cities: [Denver]
 reach: local
 format: hybrid
@@ -341,3 +341,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): WIT-CO membership and cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CO]`. Previous value: `[US]` (filed 2026-12-31).

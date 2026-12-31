@@ -3,7 +3,7 @@ id: com-0187
 type: community
 name: "Pittsburgh Professional Women (PPW)"
 url: https://www.pittsburghprofessionalwomen.com/
-regions: [US]
+regions: [US-PA]
 cities: [Pittsburgh]
 reach: local
 format: hybrid
@@ -47,6 +47,7 @@ cost_terms:
 career_stages: [student, early-career, founder]
 top_career_stage: early-career
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.linkedin.com/groups/1658277/
 event_platforms:
@@ -175,3 +176,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

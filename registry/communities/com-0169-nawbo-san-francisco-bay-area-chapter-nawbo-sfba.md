@@ -4,13 +4,14 @@ type: community
 name: "NAWBO San Francisco Bay Area chapter (NAWBO-SFBA)"
 url: https://nawbo.org/events/category/chapter/san-francisco-bay-area
 org_type: chapter
-regions: [US]
+regions: [US-CA]
 reach: local
 format: hybrid
 cost_model: unverified
 career_stages: [student, founder]
 top_career_stage: student
 sectors: [cross-industry]
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://nawbo.org/events
@@ -142,3 +143,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): chapter site, dues, what membership offers.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

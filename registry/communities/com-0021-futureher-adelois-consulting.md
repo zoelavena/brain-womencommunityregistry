@@ -11,6 +11,7 @@ cost_model: unverified
 career_stages: [student, early-career]
 top_career_stage: student
 sectors: [stem]
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://adelois.com/events/?ical=1
@@ -147,3 +148,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

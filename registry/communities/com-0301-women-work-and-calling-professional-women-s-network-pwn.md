@@ -3,7 +3,7 @@ id: com-0301
 type: community
 name: "Women, Work, & Calling — Professional Women's Network (PWN)"
 url: https://www.womenworkandcalling.com/in-colorado
-regions: [US]
+regions: [US-CO]
 format: in-person
 cost_model: free
 price_tiers:
@@ -13,6 +13,7 @@ price_tiers:
     includes: "Groups are free"
     basis: claimed
 sectors: [cross-industry]
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://www.womenworkandcalling.com/webinars-26
@@ -135,3 +136,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost, dated events.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CO]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

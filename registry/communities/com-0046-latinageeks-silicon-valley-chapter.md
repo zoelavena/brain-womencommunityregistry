@@ -4,12 +4,13 @@ type: community
 name: "#LatinaGeeks — Silicon Valley Chapter"
 url: https://latinageeks.com/chapters/silicon-valley/
 org_type: chapter
-regions: [US]
+regions: [US-CA]
 cities: ["San Jose to San Francisco"]
 reach: local
 format: hybrid
 cost_model: free
 career_stages: [founder]
+audience_focus: [latin-identified]
 focus_areas: [software-engineering]
 event_platforms:
   - platform: own-site
@@ -129,3 +130,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost; whether the chapter is volunteer-run.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Audience focus:** now `[latin-identified]`. Previous value: unset.

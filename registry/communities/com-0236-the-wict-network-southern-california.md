@@ -3,7 +3,7 @@ id: com-0236
 type: community
 name: "The WICT Network: Southern California"
 url: https://www.socalwict.org/
-regions: [US]
+regions: [US-CA]
 cities: ["Beverly Hills"]
 reach: local
 format: in-person
@@ -136,3 +136,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).

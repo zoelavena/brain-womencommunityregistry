@@ -3,13 +3,14 @@ id: com-0219
 type: community
 name: "Staten Island Chamber of Commerce — Leading Ladies Collective"
 url: https://www.sichamber.com/leadingladies
-regions: [US]
+regions: [US-NY]
 cities: ["New York City"]
 reach: provincial-state
 format: in-person
 cost_model: free
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 access:
   join_route: application
   selective: selective
@@ -142,3 +143,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost to participants.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

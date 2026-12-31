@@ -3,7 +3,7 @@ id: com-0251
 type: community
 name: "Wednesday Women"
 url: https://www.wednesdaywomen.org/
-regions: [US]
+regions: [US-GA, US-IN, US-TX]
 cities: ["Indianapolis and Dallas", "New York link unverified"]
 reach: local
 format: hybrid
@@ -13,6 +13,7 @@ cost_terms:
 career_stages: [executive]
 top_career_stage: executive
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.linkedin.com/company/wednesday-women/
 event_platforms:
@@ -146,3 +147,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): where it is based, New York events.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-GA, US-IN, US-TX]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

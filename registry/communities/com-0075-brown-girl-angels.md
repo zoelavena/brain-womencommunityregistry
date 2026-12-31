@@ -3,11 +3,12 @@ id: com-0075
 type: community
 name: "Brown Girl Angels"
 url: https://browngirlangels.com/
-regions: [US]
+regions: [US-NY, US-CA, US-TX]
 cities: [Toronto, "New York", Vancouver, "Austin and others"]
 reach: international
 format: in-person
 cost_model: unverified
+focus_areas: [general-tech]
 access:
   join_route: application
 socials:
@@ -112,3 +113,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY, US-CA, US-TX]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

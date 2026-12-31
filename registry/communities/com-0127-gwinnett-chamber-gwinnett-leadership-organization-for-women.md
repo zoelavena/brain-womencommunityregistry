@@ -3,7 +3,7 @@ id: com-0127
 type: community
 name: "Gwinnett Chamber — Gwinnett Leadership Organization for Women (GLOW)"
 url: https://gwinnettchamber.org/glow/
-regions: [US]
+regions: [US-GA]
 reach: provincial-state
 cost_model: unverified
 career_stages: [executive]
@@ -134,3 +134,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): attendee cost, year of the listed dates.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-GA]`. Previous value: `[US]` (filed 2026-12-31).

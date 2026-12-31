@@ -4,7 +4,7 @@ type: community
 name: "AI-Powered Women — Philadelphia chapter"
 url: https://www.aipoweredwomen.com/chapters
 org_type: chapter
-regions: [US]
+regions: [US-PA]
 cities: [Philadelphia]
 reach: local
 format: in-person
@@ -124,3 +124,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).

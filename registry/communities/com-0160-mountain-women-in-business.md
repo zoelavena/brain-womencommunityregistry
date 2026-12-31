@@ -3,12 +3,13 @@ id: com-0160
 type: community
 name: "Mountain Women in Business"
 url: https://www.mountainwomeninbusiness.com/
-regions: [US]
+regions: [US-CO]
 cities: [Conifer, Bailey, Pine]
 format: hybrid
 cost_model: unverified
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/mountainwomeninbusiness
   - https://www.instagram.com/mountainwomeninbusiness
@@ -136,3 +137,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CO]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

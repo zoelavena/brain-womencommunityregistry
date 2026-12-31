@@ -3,13 +3,14 @@ id: com-0234
 type: community
 name: "The NY Network"
 url: https://thenynetwork.com/
-regions: [US]
+regions: [US-NY]
 cities: ["New York", "New York City"]
 reach: local
 format: hybrid
 cost_model: unverified
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/theNYnetwork
 event_platforms:
@@ -137,3 +138,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): how members join (sign-up form, then contact).
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

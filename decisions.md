@@ -276,3 +276,29 @@ Zoe approved the first clean-up option and its December 2026 application, establ
   - "Status: unverified." -> every newly filed record gets `status: unverified`, omitting `last_verified` and `last_verified_by` per `schema/SCHEMA.md`.
   - "Put stale ones in a new Stale section and closed ones in the Closed or dormant section." -> new **Leads** (295) and **Stale** (304) sections added to `registry/candidates.md`; closed/paused/on-hold/dormant rows go to **Closed or dormant** (10); DemoChicks moved to **Out of scope** (76). No dead records or story pages created without Zoe's approval.
 - **Vocabulary proposals collected for Zoe:** US state region codes (`US-CA`, `US-NY`, etc. — US records currently use `US`), `latina-women` under `audience_focus`, and non-tech business/entrepreneurship focus areas under `focus_area` (e.g. `business-entrepreneurship`, `general-networking`).
+
+## [2026-12-31] US state region codes added, matching the Canadian provinces
+
+**Decision (Zoe, 2026-12-31, 5:51 PM):** "That’s good US. But how did we file it for Alberta communities? Let’s make it the same logic."
+
+**Reason:** US state region codes were first approved on 2026-12-10, pending addition to [[vocabulary]]. Alberta communities are filed under `CA-AB` only, and other local Canadian communities likewise use only their province code; `CA` alone is used for Canada-wide groups.
+
+**What it changed:** [[vocabulary]] gained all 50 US state codes and `US-DC` (ISO 3166-2, `US-XX`), placed after `US`. This edit to `schema/` is an exception made on Zoe's say-so. 246 community records now list their state code or codes instead of `US`; records keep `US` alone where the reach is national or the state is unclear. Previous values are noted on each changed record. 482 plain US region labels in the Leads and Stale sections of [[candidates]] now use the same codes.
+
+## [2026-12-31] Audience focus value for Latin-identified people
+
+**Decision (Zoe, 2026-12-31, 5:51 PM):** "I think they’re for Latin identified people"
+
+**Reason:** Zoe identified the audience of these communities.
+
+**What it changed:** [[vocabulary]] gained `audience_focus` value `latin-identified`: "Communities for Latin-identified people (Latina, Latine, Latinx, Hispanic)". Set on 6 community records whose recorded pages say they serve this audience: both #LatinaGeeks chapters, both filed Latinas in Tech chapters, The Latina Foundation — Jefas on the Move, and The Latina Speaking Network.
+
+## [2026-12-31] Default focus area for groups with no stated focus area
+
+**Decision (Zoe, 2026-12-31, 5:51 PM):** "Okay we can put them as tech and Stem"
+
+**Reason:** Zoe chose this on 2026-12-31 for groups with no stated focus area, even where a group isn't tech-specific.
+
+**What it changed:** No new vocabulary value was added. The 155 community records with `focus_areas` unset were set to `general-tech`, the vocabulary's existing general value. The vocabulary has no general STEM focus-area value; `engineering` and `science-research` are specific. `sectors` and existing focus areas were left unchanged.
+
+**Still undecided:** other proposed `focus_area` values (`general-leadership`, `finance-fintech`, `girls-youth-stem`, `philanthropy-civic`) and an `org_type` value for chamber-housed programs. None of these were added.

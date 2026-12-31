@@ -4,7 +4,7 @@ type: community
 name: "WEST (Women in the Enterprise of Science and Technology)"
 url: https://www.westorg.org/
 org_type: registered-charity
-regions: [US]
+regions: [US-MA]
 cities: ["Cambridge and Boston"]
 reach: local
 format: hybrid
@@ -153,3 +153,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): Mentoring Program, Executive Peer Circles, Event Scholarships.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-MA]`. Previous value: `[US]` (filed 2026-12-31).

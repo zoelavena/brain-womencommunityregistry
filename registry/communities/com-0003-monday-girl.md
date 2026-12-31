@@ -5,7 +5,7 @@ name: Monday Girl
 aliases: []
 url: https://joinmondaygirl.com/
 org_type: for-profit
-regions: [CA-ON, CA-BC, CA-AB, CA-QC, CA-NS, US]
+regions: [CA-ON, CA-BC, CA-AB, CA-QC, CA-NS, US-NY, US-CA, US-IL]
 cities: [Toronto, Vancouver, Calgary, "New York City", "San Francisco", Chicago, Montreal, Ottawa, Halifax]
 reach: international
 format: hybrid
@@ -257,3 +257,9 @@ FLATTEN sources AS s
 ## Career stages backfill (2026-12-29)
 
 - **Career stages backfill (2026-12-29):** Skipped (joinmondaygirl.com). No career stages added.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[CA-ON, CA-BC, CA-AB, CA-QC, CA-NS, US-NY, US-CA, US-IL]`. Previous value: `[CA-ON, CA-BC, CA-AB, CA-QC, CA-NS, US]` (filed 2026-12-06).

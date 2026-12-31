@@ -3,12 +3,13 @@ id: com-0177
 type: community
 name: "NEWofMarin (Networking Entrepreneurial Women of Marin)"
 url: https://www.newofmarin.com/
-regions: [US]
+regions: [US-CA]
 cities: [Novato]
 reach: provincial-state
 format: in-person
 cost_model: unverified
 career_stages: [founder]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/groups/NewofMarin
   - https://www.linkedin.com/company/newofmarin/
@@ -127,3 +128,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

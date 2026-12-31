@@ -4,7 +4,7 @@ type: community
 name: "NAWBO South Jersey"
 url: https://www.nawbosouthjersey.org/
 org_type: chapter
-regions: [US]
+regions: [US-NJ]
 cities: ["Mount Laurel", "South Jersey"]
 reach: local
 format: in-person
@@ -47,6 +47,7 @@ price_tiers:
     includes: "'Plus one-time application & setup fee of $100'"
     basis: claimed
 career_stages: [founder]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/NAWBOSJ
   - https://www.twitter.com/nawbosj
@@ -188,3 +189,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NJ]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

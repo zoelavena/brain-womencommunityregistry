@@ -3,13 +3,14 @@ id: com-0175
 type: community
 name: "New York Women's Chamber of Commerce (NYWCC)"
 url: https://www.nywcc.org/home
-regions: [US]
+regions: [US-NY]
 cities: ["New York City"]
 reach: local
 format: in-person
 cost_model: membership
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/NYWomensCHAMBEROFCOMMERCE
   - https://www.twitter.com/NYWomensChamber
@@ -145,3 +146,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost, founding year.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

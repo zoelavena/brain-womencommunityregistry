@@ -4,10 +4,11 @@ type: community
 name: "eWomenNetwork — Albany/Greater Capital Region Chapter"
 url: https://www.ewomennetwork.com/chapters/553
 org_type: chapter
-regions: [US]
+regions: [US-NY]
 reach: local
 format: in-person
 cost_model: unverified
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://www.ewomennetwork.com/event
@@ -123,3 +124,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): whether a managing director leads the chapter, local events, membership cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

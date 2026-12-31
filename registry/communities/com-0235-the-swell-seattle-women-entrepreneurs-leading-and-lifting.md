@@ -3,7 +3,7 @@ id: com-0235
 type: community
 name: "The SWELL (Seattle women entrepreneurs leading and lifting)"
 url: https://swellincubator.com/
-regions: [US]
+regions: [US-WA]
 cities: [Seattle, "SURF Incubator"]
 reach: local
 format: in-person
@@ -17,6 +17,7 @@ price_tiers:
     basis: claimed
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.instagram.com/swellincubator
   - https://www.linkedin.com/company/143002366/
@@ -185,3 +186,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-WA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

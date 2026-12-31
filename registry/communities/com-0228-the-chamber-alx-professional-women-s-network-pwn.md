@@ -3,7 +3,7 @@ id: com-0228
 type: community
 name: "The Chamber ALX — Professional Women's Network (PWN)"
 url: https://thechamberalx.com/program/professional-womens-network
-regions: [US]
+regions: [US-VA]
 cities: [Alexandria]
 reach: local
 format: in-person
@@ -22,6 +22,7 @@ price_tiers:
     includes: "Currency not stated"
     basis: claimed
 sectors: [cross-industry]
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://thechamberalx.com/programs-events
@@ -155,3 +156,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-VA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

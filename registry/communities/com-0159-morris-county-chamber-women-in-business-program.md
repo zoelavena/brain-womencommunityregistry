@@ -3,7 +3,7 @@ id: com-0159
 type: community
 name: "Morris County Chamber — Women in Business Program"
 url: https://www.morrischamber.org/women-in-business-program.html
-regions: [US]
+regions: [US-NJ]
 reach: provincial-state
 cost_model: paid
 price_tiers:
@@ -26,6 +26,7 @@ price_tiers:
 career_stages: [founder]
 top_career_stage: executive
 sectors: [cross-industry]
+focus_areas: [general-tech]
 access:
   join_route: application
   asks_for: "WIB Mastermind 2027 application, apply by January 18; 'Morris County Chamber Members'; applications reviewed for category exclusivity"
@@ -169,3 +170,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): speaker series dates.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NJ]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

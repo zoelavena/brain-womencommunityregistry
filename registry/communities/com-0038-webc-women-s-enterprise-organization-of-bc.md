@@ -9,6 +9,7 @@ reach: provincial-state
 cost_model: unverified
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.instagram.com/thewebc
   - https://www.linkedin.com/company/thewebc/
@@ -376,3 +377,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): the Prince George event details (seen in search only).
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

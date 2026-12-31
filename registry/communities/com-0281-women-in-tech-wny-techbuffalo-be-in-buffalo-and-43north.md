@@ -3,7 +3,7 @@ id: com-0281
 type: community
 name: "Women in Tech WNY (TechBuffalo, Be in Buffalo and 43North)"
 url: https://info.techbuffalo.org/witwny
-regions: [US]
+regions: [US-NY]
 cities: ["Buffalo / Western New York"]
 reach: local
 format: in-person
@@ -134,3 +134,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).

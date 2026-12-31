@@ -3,11 +3,12 @@ id: com-0241
 type: community
 name: "United Way of the Greater Lehigh Valley — Women United"
 url: https://www.unitedwayglv.org/women-united/
-regions: [US]
+regions: [US-PA]
 cities: [Tatamy]
 reach: provincial-state
 format: in-person
 cost_model: membership
+focus_areas: [general-tech]
 price_tiers:
   - name: "Women United membership"
     kind: dues-tier
@@ -143,3 +144,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cancellation or pledge-change terms.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

@@ -4,7 +4,7 @@ type: community
 name: "WIB-Connecticut (Women In Bio)"
 url: https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB_Connecticut.aspx
 org_type: chapter
-regions: [US]
+regions: [US-CT]
 cities: [Connecticut]
 reach: local
 format: in-person
@@ -12,6 +12,7 @@ cost_model: membership
 career_stages: [student, executive, founder]
 top_career_stage: executive
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.linkedin.com/showcase/wib-connecticut/
 offers:
@@ -143,3 +144,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): chapter dues, dated chapter events.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CT]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

@@ -4,10 +4,11 @@ type: community
 name: "Harrisburg Women Leaders Association"
 url: https://harrisburgwomenleaders.org/index.html
 org_type: chapter
-regions: [US]
+regions: [US-PA]
 reach: local
 format: hybrid
 cost_model: membership
+focus_areas: [general-tech]
 price_tiers:
   - name: "Professional Membership"
     kind: dues-tier
@@ -129,3 +130,10 @@ FLATTEN sources AS s
 
 - Left unverified on 2026-12-31: official site (https://harrisburgwomenleaders.org/index.html) is JS-rendered and returned no readable text without a browser.
 - From first-touch notes (unverified): whether the chapter as a whole is volunteer-run.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

@@ -3,7 +3,7 @@ id: com-0246
 type: community
 name: "Vibe Code Mama"
 url: https://www.vibecodemama.org/
-regions: [US]
+regions: [US-NY, US-CA]
 cities: ["Los Angeles", "New York", "Tech Week programs in NY", "LA and SF"]
 format: in-person
 cost_model: free
@@ -151,3 +151,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership beyond the free WhatsApp community.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY, US-CA]`. Previous value: `[US]` (filed 2026-12-31).

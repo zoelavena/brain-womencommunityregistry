@@ -4,7 +4,7 @@ type: community
 name: GeekGirlCon
 url: https://geekgirlcon.com/
 org_type: registered-charity
-regions: [US]
+regions: [US-WA]
 cities: [Seattle]
 reach: local
 format: in-person
@@ -136,3 +136,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): pass prices, membership (none seen).
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-WA]`. Previous value: `[US]` (filed 2026-12-31).

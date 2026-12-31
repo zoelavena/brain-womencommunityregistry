@@ -4,12 +4,13 @@ type: community
 name: "Center for Women & Enterprise (CWE)"
 url: https://cweonline.org/
 org_type: nonprofit
-regions: [US]
+regions: [US-MA, US-NH, US-RI, US-VT]
 cities: [Vermont]
 reach: provincial-state
 format: in-person
 cost_model: unverified
 career_stages: [executive, founder]
+focus_areas: [general-tech]
 top_career_stage: executive
 socials:
   - https://www.facebook.com/CenterforWomenandEnterprise
@@ -173,3 +174,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): SBA funding (not stated in the text read), cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-MA, US-NH, US-RI, US-VT]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

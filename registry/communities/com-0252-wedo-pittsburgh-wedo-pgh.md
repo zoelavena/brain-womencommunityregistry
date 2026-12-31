@@ -4,7 +4,7 @@ type: community
 name: "WEDO Pittsburgh (WEDO PGH)"
 url: https://wedopgh.com/
 org_type: chapter
-regions: [US]
+regions: [US-PA]
 cities: [Pittsburgh]
 reach: local
 format: in-person
@@ -25,6 +25,7 @@ price_tiers:
     includes: "Pay what you can; breakfast, lunch and afternoon drinks and snacks included"
     basis: claimed
 career_stages: [founder]
+focus_areas: [general-tech]
 socials:
   - https://www.instagram.com/wedopgh
   - https://www.linkedin.com/company/wedopgh/
@@ -151,3 +152,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

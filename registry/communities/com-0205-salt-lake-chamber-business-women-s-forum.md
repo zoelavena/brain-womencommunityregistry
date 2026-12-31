@@ -4,7 +4,7 @@ type: community
 name: "Salt Lake Chamber — Business Women's Forum"
 url: https://slchamber.com/signature-programs/business-womens-forum/
 org_type: nonprofit
-regions: [US]
+regions: [US-UT]
 cities: ["Salt Lake City"]
 reach: local
 format: in-person
@@ -125,3 +125,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost, event dates.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-UT]`. Previous value: `[US]` (filed 2026-12-31).

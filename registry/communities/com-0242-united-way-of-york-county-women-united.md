@@ -3,11 +3,12 @@ id: com-0242
 type: community
 name: "United Way of York County — Women United"
 url: https://www.unitedway-york.org/women-united
-regions: [US]
+regions: [US-PA]
 cities: [York]
 reach: local
 format: in-person
 cost_model: membership
+focus_areas: [general-tech]
 price_tiers:
   - name: "Women United Member"
     kind: dues-tier
@@ -139,3 +140,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cancellation terms.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

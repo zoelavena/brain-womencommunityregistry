@@ -3,7 +3,7 @@ id: com-0070
 type: community
 name: blackcomputeHER
 url: https://blackcomputeher.org/
-regions: [US]
+regions: [US-GA]
 cities: [Atlanta, "Atlanta leadership intensive"]
 reach: local
 format: hybrid
@@ -164,3 +164,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-GA]`. Previous value: `[US]` (filed 2026-12-31).

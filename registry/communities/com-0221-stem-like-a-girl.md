@@ -3,7 +3,7 @@ id: com-0221
 type: community
 name: "STEM Like a Girl"
 url: https://stemlikeagirl.org/
-regions: [US]
+regions: [US-OR, US-WA, US-NJ]
 cities: [Oregon, "Seattle workshops"]
 reach: local
 format: in-person
@@ -24,6 +24,7 @@ cost_terms:
   refund_note: "Request cancellation at least 14 days before the workshop for a full refund or transfer; no refunds within 14 days."
 top_career_stage: student
 sectors: [stem]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/stemlikeagirl
   - https://www.instagram.com/stemlikeagirl_org
@@ -152,3 +153,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost, base city.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-OR, US-WA, US-NJ]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

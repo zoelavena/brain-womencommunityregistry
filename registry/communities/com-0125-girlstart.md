@@ -3,7 +3,7 @@ id: com-0125
 type: community
 name: Girlstart
 url: https://girlstart.org/
-regions: [US]
+regions: [US-TX]
 cities: [Austin]
 reach: local
 format: in-person
@@ -123,3 +123,9 @@ FLATTEN sources AS s
 
 - Skipped on 2026-12-31: robots.txt HTTP 403.
 - From first-touch notes (unverified): the conference year on the page (a search excerpt dates it 2026); headquarters (its event calendar lists Austin events, and AWT names "the local Austin chapters of GirlStart").
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-TX]`. Previous value: `[US]` (filed 2026-12-31).

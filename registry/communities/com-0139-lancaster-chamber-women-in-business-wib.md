@@ -3,7 +3,7 @@ id: com-0139
 type: community
 name: "Lancaster Chamber — Women in Business (WIB)"
 url: https://www.lancasterchamber.com/what-we-do/women-in-business/
-regions: [US]
+regions: [US-PA]
 cities: [Lancaster]
 reach: local
 format: in-person
@@ -105,6 +105,7 @@ cost_terms:
   free_trial: not-stated
   expensable: not-stated
 sectors: [cross-industry]
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://www.lancasterchamber.com/what-we-do/women-in-business/
@@ -242,3 +243,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): price of individual WIB events.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

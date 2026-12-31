@@ -4,7 +4,7 @@ type: community
 name: "Girls Inc. of the Island City"
 url: https://www.girlsincislandcity.org/
 org_type: registered-charity
-regions: [US]
+regions: [US-CA]
 cities: [Alameda]
 reach: local
 format: hybrid
@@ -125,3 +125,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): what G.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).

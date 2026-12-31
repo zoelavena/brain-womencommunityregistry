@@ -3,7 +3,7 @@ id: com-0062
 type: community
 name: "Babes In Business Long Island"
 url: https://www.babesinbusinessli.com
-regions: [US]
+regions: [US-NY]
 cities: ["Bay Shore"]
 reach: provincial-state
 format: hybrid
@@ -24,6 +24,7 @@ price_tiers:
 cost_terms:
   refund_note: "Submit the Cancellation Request Form at least 30 days before the card processing date; cancellation can also be requested by email."
 career_stages: [student, founder]
+focus_areas: [general-tech]
 top_career_stage: student
 socials:
   - https://www.facebook.com/babesinbusinesslongisland
@@ -161,3 +162,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

@@ -3,7 +3,7 @@ id: com-0210
 type: community
 name: "SheTech Explorer (Women Tech Council)"
 url: https://www.shetechexplorer.com/
-regions: [US]
+regions: [US-UT]
 cities: [Sandy]
 reach: provincial-state
 format: in-person
@@ -138,3 +138,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-UT]`. Previous value: `[US]` (filed 2026-12-31).

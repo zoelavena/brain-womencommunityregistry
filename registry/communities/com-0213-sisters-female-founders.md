@@ -3,10 +3,11 @@ id: com-0213
 type: community
 name: "Sisters Female Founders"
 url: https://femsf.com/
-regions: [US]
+regions: [US-CA]
 reach: provincial-state
 format: hybrid
 cost_model: free
+focus_areas: [general-tech]
 price_tiers:
   - name: Workshops
     kind: event-ticket
@@ -132,3 +133,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): legal form.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

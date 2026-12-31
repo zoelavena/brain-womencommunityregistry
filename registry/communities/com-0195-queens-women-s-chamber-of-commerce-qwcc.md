@@ -4,13 +4,14 @@ type: community
 name: "Queens Women's Chamber of Commerce (QWCC)"
 url: https://qwcc.nyc/
 org_type: nonprofit
-regions: [US]
+regions: [US-NY]
 cities: ["New York City", Queens]
 reach: local
 format: in-person
 cost_model: unverified
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/qwcc.nyc
   - https://www.instagram.com/qwcc__
@@ -133,3 +134,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost, other events.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

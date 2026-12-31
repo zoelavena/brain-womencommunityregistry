@@ -5,7 +5,7 @@ name: Toast
 aliases: ["Toast Institute", "Toast Consulting Inc."]
 url: https://www.trytoast.ca/
 org_type: for-profit
-regions: [CA-AB, CA-BC, CA-ON, CA-QC, CA-SK, US]
+regions: [CA-AB, CA-BC, CA-ON, CA-QC, CA-SK, US-NY, US-CA]
 cities: [Calgary, Edmonton, Vancouver, Victoria, Toronto, Ottawa, Guelph, "Kitchener-Waterloo", "Montréal", Saskatoon, "New York City", "San Francisco", "Los Angeles"]
 reach: international
 format: hybrid
@@ -677,3 +677,9 @@ FLATTEN sources AS s
 ## People backfill (2026-12-31)
 
 - **People backfill (2026-12-31):** Toast Summit 2026 page lists "Fireside chat with Liz Plank". The summit date, 2026-10-01, is the start date already recorded for this event (evt-0001). Other summit sessions on the page name no speakers.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[CA-AB, CA-BC, CA-ON, CA-QC, CA-SK, US-NY, US-CA]`. Previous value: `[CA-AB, CA-BC, CA-ON, CA-QC, CA-SK, US]` (filed 2026-12-07).

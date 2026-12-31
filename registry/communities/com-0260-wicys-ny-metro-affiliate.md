@@ -3,7 +3,7 @@ id: com-0260
 type: community
 name: "WiCyS NY Metro Affiliate"
 url: https://www.wicys.org/event/financial-services-ai-security-forum/
-regions: [US]
+regions: [US-NY]
 cities: ["New York"]
 reach: local
 format: in-person
@@ -130,3 +130,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): the affiliate's own page, how to join and cost (global membership pages returned 403 in an earlier run).
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).

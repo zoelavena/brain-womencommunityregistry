@@ -3,7 +3,7 @@ id: com-0304
 type: community
 name: "York County Economic Alliance — Women’s Business Center Organization (WBCO)"
 url: https://www.yceapa.org/events/wbco-athena/
-regions: [US]
+regions: [US-PA]
 cities: [York]
 reach: local
 format: in-person
@@ -33,6 +33,7 @@ cost_terms:
   free_trial: not-stated
   expensable: not-stated
 sectors: [cross-industry]
+focus_areas: [general-tech]
 access:
   join_route: application
   selective: not-stated
@@ -145,3 +146,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): 2027 membership price, cancellation terms.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

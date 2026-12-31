@@ -3,7 +3,7 @@ id: com-0074
 type: community
 name: "Bright Side Opportunities Center — Sismantle{Tech}"
 url: https://www.brightsideopportunities.org/sismantle-tech
-regions: [US]
+regions: [US-PA]
 cities: [Lancaster]
 reach: local
 format: in-person
@@ -128,3 +128,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): 2027 dates, participant cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).

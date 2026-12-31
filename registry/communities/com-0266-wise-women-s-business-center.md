@@ -3,7 +3,7 @@ id: com-0266
 type: community
 name: "WISE Women's Business Center"
 url: https://wisecenter.org/
-regions: [US]
+regions: [US-NY]
 cities: ["Syracuse / Central New York"]
 reach: local
 format: hybrid
@@ -16,6 +16,7 @@ price_tiers:
     basis: claimed
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/WiseWBC
   - https://www.instagram.com/wise_wbc
@@ -196,3 +197,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): dated events (event calendar URL returned 404).
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

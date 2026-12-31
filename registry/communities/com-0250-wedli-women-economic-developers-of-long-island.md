@@ -3,7 +3,7 @@ id: com-0250
 type: community
 name: "WEDLI — Women Economic Developers of Long Island"
 url: https://wedli.org/
-regions: [US]
+regions: [US-NY]
 cities: [Plainview, "Nassau and Suffolk Counties"]
 reach: provincial-state
 format: in-person
@@ -129,3 +129,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): dues.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).

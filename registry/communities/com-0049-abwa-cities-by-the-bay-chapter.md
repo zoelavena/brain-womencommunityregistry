@@ -4,12 +4,13 @@ type: community
 name: "ABWA Cities by the Bay Chapter"
 url: https://www.abwacitiesbythebay.org
 org_type: chapter
-regions: [US]
+regions: [US-CA]
 cities: ["East Bay", Oakland]
 reach: local
 format: in-person
 cost_model: unverified
 sectors: [cross-industry]
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://www.abwacitiesbythebay.org/events
@@ -119,3 +120,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): meetings, cost, programs.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

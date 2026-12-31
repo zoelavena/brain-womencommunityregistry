@@ -987,3 +987,13 @@ Applied Zoe's 2026-12-31 December candidate clean-up decisions to `registry/cand
 - Discovered 20 previously unrecorded individual/founder membership prices (e.g., AWE $99/yr, SAWIB $250/yr, GWWIN $50/yr, WISE Sudbury $20/yr, KWIB $39/mo, VIWC $180/yr, Creative Collective $750/yr, ElevateHER $120/yr, NYWCC $299/yr, NSWC $155/yr, RPWF $400/yr, RISE2GETHER $149/yr, The CLUB $250/yr, TWN $349.99/yr, Women In Bio $120/yr across 4 chapters, Women Belong $50/mo, Women Defining AI $100/yr).
 - Audited and reverted 6 false-positive price matches (Luma platform pricing on `com-0144` and `com-0179`, WCS corporate sponsorship tiers on `com-0273`–`com-0275`, and facility gym membership on `com-0074`).
 - Flagged potential duplicate pair `com-0173` and `com-0174` (NEW Women's Business Center) and vocabulary gaps for non-tech `focus_areas` (155 records unset) and chamber/initiative `org_type`.
+
+## [2026-12-31] backfill | US state regions, latin-identified audience and default focus area
+
+- Applied three vocabulary decisions approved by Zoe on 2026-12-31 at 5:51 PM and recorded them in [[decisions]].
+- Added 50 US state codes and `US-DC`, plus `audience_focus` `latin-identified`, to `schema/vocabulary.md`. Existing vocabulary lines were kept.
+- Set state codes on 246 US community records across `com-0001` to `com-0305`; 18 US community records remain `US` (national reach or unclear state).
+- Updated 482 US region labels in `registry/candidates.md`: 241 in Leads and 241 in Stale.
+- Tagged 6 community records `latin-identified`.
+- Set `focus_areas: [general-tech]` on 155 community records that had no focus area.
+- Validated all 305 community records' YAML and the changed fields against the vocabulary.

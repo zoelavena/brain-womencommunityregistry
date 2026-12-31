@@ -3,13 +3,14 @@ id: com-0050
 type: community
 name: "ACE Women's Business Center Atlanta"
 url: https://aceloans.org/wbc-atlanta/
-regions: [US]
+regions: [US-GA]
 cities: [Atlanta]
 reach: local
 format: in-person
 cost_model: free
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 access:
   join_route: application
   capacity: 30
@@ -166,3 +167,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-GA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

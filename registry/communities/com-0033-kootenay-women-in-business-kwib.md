@@ -10,6 +10,7 @@ format: hybrid
 cost_model: membership
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/kootenaywomeninbusiness
   - https://www.instagram.com/kootenaywomeninbusiness
@@ -150,3 +151,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership, ticket prices, and who runs the 2027 summit (search only).
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

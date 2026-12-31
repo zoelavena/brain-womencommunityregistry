@@ -7,6 +7,7 @@ regions: [US]
 reach: national
 cost_model: unverified
 career_stages: [mid-career, career-changer]
+focus_areas: [general-tech]
 top_career_stage: student
 socials:
   - https://www.linkedin.com/company/girl-security/
@@ -126,3 +127,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

@@ -4,7 +4,7 @@ type: community
 name: "CT Tech Council — Women of Innovation"
 url: https://www.ct.org/womenofinnovation
 org_type: professional-association
-regions: [US]
+regions: [US-CT]
 cities: [Connecticut]
 reach: provincial-state
 format: in-person
@@ -134,3 +134,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CT]`. Previous value: `[US]` (filed 2026-12-31).

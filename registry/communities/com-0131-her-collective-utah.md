@@ -3,12 +3,13 @@ id: com-0131
 type: community
 name: "HER Collective Utah"
 url: https://www.hercollectiveut.com/
-regions: [US]
+regions: [US-UT]
 cities: [Lehi]
 reach: local
 format: in-person
 cost_model: unverified
 sectors: [cross-industry]
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://www.hercollectiveut.com/her-upcoming-events/
@@ -118,3 +119,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): the January event (LinkedIn excerpt only), legal form.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-UT]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

@@ -3,7 +3,7 @@ id: com-0173
 type: community
 name: "NEW Women's Business Center (New Economics for Women)"
 url: https://www.new-wbc.org/
-regions: [US]
+regions: [US-CA]
 reach: provincial-state
 cost_model: free
 price_tiers:
@@ -13,6 +13,7 @@ price_tiers:
     includes: "Free remote webinars and registrations for on-demand courses for members"
     basis: claimed
 sectors: [cross-industry]
+focus_areas: [general-tech]
 offers:
   - type: courses-training
     claim: "On-demand courses"
@@ -93,3 +94,10 @@ FLATTEN sources AS s
 
 - Skipped on 2026-12-31: robots.txt HTTP 403.
 - From first-touch notes (unverified): cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

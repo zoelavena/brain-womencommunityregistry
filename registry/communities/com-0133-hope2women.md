@@ -8,6 +8,7 @@ reach: national
 format: in-person
 cost_model: free
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.instagram.com/hopetowomen
   - https://www.tiktok.com/@hope2women_
@@ -122,3 +123,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership, cost of joining.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

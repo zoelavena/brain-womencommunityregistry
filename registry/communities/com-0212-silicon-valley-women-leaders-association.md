@@ -3,7 +3,7 @@ id: com-0212
 type: community
 name: "Silicon Valley Women Leaders Association"
 url: https://svwomenleaders.org/
-regions: [US]
+regions: [US-CA]
 reach: provincial-state
 format: in-person
 cost_model: unverified
@@ -13,6 +13,7 @@ cost_terms:
   free_trial: not-stated
   expensable: receipts-only
 career_stages: [returner]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/groups/womenleadersassociation
 offers:
@@ -130,3 +131,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): whether there is a membership or only a conference; a San Francisco Women Leaders Association (sfwomenleaders.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

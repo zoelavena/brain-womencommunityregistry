@@ -3,7 +3,7 @@ id: com-0113
 type: community
 name: "FoundHER & FundHER"
 url: https://luma.com/6q91k5l2
-regions: [US]
+regions: [US-CA]
 cities: ["Los Angeles"]
 reach: provincial-state
 format: in-person
@@ -17,6 +17,7 @@ price_tiers:
     basis: claimed
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 access:
   join_route: application
 socials:
@@ -152,3 +153,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): size, membership, whether volunteer-run or a company.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

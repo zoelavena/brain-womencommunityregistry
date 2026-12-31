@@ -9,6 +9,7 @@ reach: national
 format: hybrid
 cost_model: unverified
 career_stages: [founder]
+focus_areas: [general-tech]
 socials:
   - https://www.instagram.com/entreprenistas
   - https://www.facebook.com/entreprenistas
@@ -157,3 +158,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership price, headquarters city.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

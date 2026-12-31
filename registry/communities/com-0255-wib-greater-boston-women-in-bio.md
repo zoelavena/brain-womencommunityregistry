@@ -3,12 +3,13 @@ id: com-0255
 type: community
 name: "WIB-Greater Boston (Women In Bio)"
 url: https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Greater-Boston.aspx
-regions: [US]
+regions: [US-MA]
 format: in-person
 cost_model: membership
 career_stages: [student, executive, founder]
 top_career_stage: executive
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.linkedin.com/showcase/wib-greater-boston/
 offers:
@@ -202,3 +203,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-MA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

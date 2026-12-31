@@ -4,7 +4,7 @@ type: community
 name: "Long Island Center for Business & Professional Women (LI Center)"
 url: https://www.licenter.org/
 org_type: nonprofit
-regions: [US]
+regions: [US-NY]
 cities: [Melville]
 reach: provincial-state
 format: in-person
@@ -159,3 +159,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).

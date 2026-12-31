@@ -3,7 +3,7 @@ id: com-0067
 type: community
 name: "Black Women NJ (BWNJ)"
 url: https://www.blackwomennj.com/business-hub
-regions: [US]
+regions: [US-NJ]
 cities: [North, "Central and South NJ chapters"]
 reach: provincial-state
 format: hybrid
@@ -17,6 +17,7 @@ price_tiers:
 career_stages: [founder]
 audience_focus: [black-women]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.instagram.com/blackwomennj
   - https://www.linkedin.com/company/black-women-new-jersey/
@@ -141,3 +142,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): dated chapter events.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NJ]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

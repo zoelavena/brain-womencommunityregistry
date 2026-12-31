@@ -3,7 +3,7 @@ id: com-0198
 type: community
 name: "Renaissance Women's Business Center (San Francisco SoMa)"
 url: https://rencenter.org/san-francisco-soma-wbc/
-regions: [US]
+regions: [US-CA]
 cities: ["San Francisco"]
 reach: local
 format: hybrid
@@ -11,6 +11,7 @@ cost_model: unverified
 who_can_join: women-focused-open-to-all
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/RenaissanceEntrepreneurshipCenter
   - https://www.twitter.com/RenCenter_
@@ -141,3 +142,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

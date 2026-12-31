@@ -3,11 +3,12 @@ id: com-0167
 type: community
 name: "NAWBO New York City (NAWBO NYC)"
 url: https://nawbonyc.org/
-regions: [US]
+regions: [US-NY]
 cities: ["New York City"]
 reach: local
 format: in-person
 cost_model: unverified
+focus_areas: [general-tech]
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
@@ -101,3 +102,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost, 2027 events.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

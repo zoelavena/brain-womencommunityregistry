@@ -4,7 +4,7 @@ type: community
 name: "The New Haven Club of NANBPWC"
 url: https://www.thenewhavenclub.org/
 org_type: chapter
-regions: [US]
+regions: [US-CT]
 cities: ["New Haven"]
 reach: local
 format: hybrid
@@ -137,3 +137,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): dues.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CT]`. Previous value: `[US]` (filed 2026-12-31).

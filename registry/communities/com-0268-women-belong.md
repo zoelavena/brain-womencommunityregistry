@@ -3,7 +3,7 @@ id: com-0268
 type: community
 name: "Women Belong"
 url: https://womenbelong.com/circles/
-regions: [US]
+regions: [US-IL]
 cost_model: membership
 access:
   join_route: application
@@ -69,6 +69,7 @@ last_verified: 2026-12-31
 last_verified_by: assistant
 format: hybrid
 who_can_join: women-focused-open-to-all
+focus_areas: [general-tech]
 price: 50
 price_period: month
 price_notes: "Observed on 2026-12-31 (https://womenbelong.com/circles/): \"$ 50 / month\" (currency not explicitly labeled on page)."
@@ -131,3 +132,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): dues.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-IL]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

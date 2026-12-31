@@ -3,12 +3,13 @@ id: com-0081
 type: community
 name: "Chapel Hill-Carrboro Chamber — Women's Networking"
 url: https://www.carolinachamber.org/women-networking-events/
-regions: [US]
+regions: [US-NC]
 cities: ["Chapel Hill and Carrboro"]
 reach: local
 format: in-person
 cost_model: unverified
 sectors: [cross-industry]
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://business.carolinachamber.org/chamber-hosted-events-calendar
@@ -121,3 +122,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost, whether non-members can attend.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NC]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

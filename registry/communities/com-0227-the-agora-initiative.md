@@ -3,7 +3,7 @@ id: com-0227
 type: community
 name: "The Agora Initiative"
 url: https://luma.com/r32bv71i
-regions: [US]
+regions: [US-DC, US-MD, US-VA]
 cities: ["Washington, DC", "Washington DC"]
 reach: local
 format: in-person
@@ -16,6 +16,7 @@ price_tiers:
     includes: "Currency not stated"
     basis: claimed
 sectors: [cross-industry]
+focus_areas: [general-tech]
 access:
   join_route: application
 event_platforms:
@@ -146,3 +147,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership, cost beyond the showcase, who runs it.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-DC, US-MD, US-VA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

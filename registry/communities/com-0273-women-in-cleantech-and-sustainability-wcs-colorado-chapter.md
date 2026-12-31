@@ -4,12 +4,13 @@ type: community
 name: "Women in Cleantech and Sustainability (WCS) — Colorado Chapter"
 url: https://www.womenincleantechsustainability.org/colorado-chapter/
 org_type: chapter
-regions: [US]
+regions: [US-CO]
 cities: ["Denver and Boulder"]
 reach: local
 format: in-person
 cost_model: unverified
 career_stages: [student]
+focus_areas: [general-tech]
 top_career_stage: student
 event_platforms:
   - platform: own-site
@@ -146,3 +147,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): dated upcoming Colorado events.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CO]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

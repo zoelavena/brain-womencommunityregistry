@@ -3,7 +3,7 @@ id: com-0064
 type: community
 name: "BizBestie Walk"
 url: https://www.bizbestiewalk.com/
-regions: [US]
+regions: [US-NJ]
 cities: [Montclair, Morristown]
 reach: local
 format: hybrid
@@ -26,6 +26,7 @@ cost_terms:
   refund_note: "'Membership fees are non-refundable.'"
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 access:
   join_route: open
   asks_for: "'Enrollment Reopens in 2027'; 2027 waitlist"
@@ -184,3 +185,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): dated upcoming events (events list did not render).
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NJ]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

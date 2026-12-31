@@ -3,7 +3,7 @@ id: com-0256
 type: community
 name: "WIB-Los Angeles (Women In Bio)"
 url: https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Los-Angeles.aspx
-regions: [US]
+regions: [US-CA]
 format: in-person
 cost_model: membership
 career_stages: [student, executive, founder]
@@ -142,3 +142,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).

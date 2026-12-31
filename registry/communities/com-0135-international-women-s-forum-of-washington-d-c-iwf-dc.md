@@ -3,7 +3,7 @@ id: com-0135
 type: community
 name: "International Women's Forum of Washington D.C. (IWF-DC)"
 url: https://www.iwfdc.org/
-regions: [US]
+regions: [US-DC, US-VA]
 cities: [Washington, "Arlington address"]
 reach: local
 format: in-person
@@ -128,3 +128,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): how members join, cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-DC, US-VA]`. Previous value: `[US]` (filed 2026-12-31).

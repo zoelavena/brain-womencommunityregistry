@@ -3,7 +3,7 @@ id: com-0059
 type: community
 name: "Austin Women in Technology (AWT)"
 url: https://awtaustin.org/
-regions: [US]
+regions: [US-TX]
 cities: [Austin]
 reach: local
 format: in-person
@@ -148,3 +148,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-TX]`. Previous value: `[US]` (filed 2026-12-31).

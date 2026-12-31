@@ -3,7 +3,7 @@ id: com-0094
 type: community
 name: "Data + Women NYC (Tableau User Group)"
 url: https://usergroups.tableau.com/data-women-nyc/
-regions: [US]
+regions: [US-NY]
 cities: ["New York", "New York City"]
 reach: local
 format: hybrid
@@ -138,3 +138,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): cost (none shown).
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-NY]`. Previous value: `[US]` (filed 2026-12-31).

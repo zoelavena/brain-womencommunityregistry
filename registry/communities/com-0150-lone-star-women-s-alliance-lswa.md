@@ -3,7 +3,7 @@ id: com-0150
 type: community
 name: "Lone Star Women's Alliance (LSWA)"
 url: https://lonestarwoman.org/
-regions: [US]
+regions: [US-TX]
 cities: ["San Antonio"]
 reach: provincial-state
 format: in-person
@@ -17,6 +17,7 @@ price_tiers:
     basis: claimed
 career_stages: [founder]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/lonestarwomensalliance
   - https://www.instagram.com/lonestarwomensalliance
@@ -148,3 +149,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): dated Austin events, legal form.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-TX]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

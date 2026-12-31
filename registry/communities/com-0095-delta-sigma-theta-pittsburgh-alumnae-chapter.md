@@ -4,7 +4,7 @@ type: community
 name: "Delta Sigma Theta — Pittsburgh Alumnae Chapter"
 url: https://dstpghalumnae.org/
 org_type: chapter
-regions: [US]
+regions: [US-PA]
 reach: local
 format: hybrid
 cost_model: free
@@ -16,6 +16,7 @@ price_tiers:
     includes: "Free and open to the public; registration required"
     basis: claimed
 career_stages: [founder]
+focus_areas: [general-tech]
 socials:
   - https://www.facebook.com/DSTPghAlumnae
   - https://www.instagram.com/dstpghalumnae
@@ -143,3 +144,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

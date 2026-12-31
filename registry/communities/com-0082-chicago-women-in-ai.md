@@ -3,7 +3,7 @@ id: com-0082
 type: community
 name: "Chicago Women in AI"
 url: https://chicagowomeninai.com/
-regions: [US]
+regions: [US-IL]
 cities: [Chicago]
 reach: local
 format: hybrid
@@ -159,3 +159,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost, legal form.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-IL]`. Previous value: `[US]` (filed 2026-12-31).

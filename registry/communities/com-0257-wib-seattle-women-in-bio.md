@@ -3,7 +3,7 @@ id: com-0257
 type: community
 name: "WIB-Seattle (Women In Bio)"
 url: https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Seattle.aspx
-regions: [US]
+regions: [US-WA]
 cities: [Seattle, Bellevue, Bothell, King, "Pierce and Snohomish counties"]
 format: in-person
 cost_model: membership
@@ -148,3 +148,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): membership cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-WA]`. Previous value: `[US]` (filed 2026-12-31).

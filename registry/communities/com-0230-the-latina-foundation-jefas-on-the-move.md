@@ -4,7 +4,7 @@ type: community
 name: "The Latina Foundation — Jefas on the Move"
 url: https://www.thelatinafoundation.org/
 org_type: registered-charity
-regions: [US]
+regions: [US-TX]
 cities: ["Austin accelerator"]
 reach: local
 format: in-person
@@ -13,6 +13,8 @@ career_stages: [founder]
 event_platforms:
   - platform: own-site
     url: https://www.thelatinafoundation.org/events
+audience_focus: [latin-identified]
+focus_areas: [general-tech]
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
@@ -138,3 +140,11 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): home city, cost, dated upcoming events.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-TX]`. Previous value: `[US]` (filed 2026-12-31).
+- **Audience focus:** now `[latin-identified]`. Previous value: unset.
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

@@ -3,7 +3,7 @@ id: com-0172
 type: community
 name: "Network of Executive Women (NEW)"
 url: https://networkofexecutivewomen.org/
-regions: [US]
+regions: [US-CT]
 cities: [Milford]
 reach: local
 format: in-person
@@ -29,6 +29,7 @@ cost_terms:
 career_stages: [senior, executive, founder, returner]
 top_career_stage: executive
 sectors: [cross-industry]
+focus_areas: [general-tech]
 access:
   join_route: application
   selectivity: selective
@@ -166,3 +167,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CT]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

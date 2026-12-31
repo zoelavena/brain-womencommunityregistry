@@ -3,7 +3,7 @@ id: com-0292
 type: community
 name: "WOMEN x AI (WxAI)"
 url: https://www.womenxai.com/
-regions: [US]
+regions: [US-CA]
 reach: international
 format: hybrid
 cost_model: free
@@ -133,3 +133,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).

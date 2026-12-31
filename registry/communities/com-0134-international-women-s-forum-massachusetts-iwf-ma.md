@@ -4,8 +4,9 @@ type: community
 name: "International Women's Forum Massachusetts (IWF/MA)"
 url: https://www.iwfma.org/
 org_type: nonprofit
-regions: [US]
+regions: [US-MA]
 cost_model: unverified
+focus_areas: [general-tech]
 top_career_stage: executive
 offers:
   - type: networking-events
@@ -85,3 +86,10 @@ FLATTEN sources AS s
 
 - Skipped on 2026-12-31: robots.txt HTTP 403.
 - From first-touch notes (unverified): how members join, cost.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-MA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.

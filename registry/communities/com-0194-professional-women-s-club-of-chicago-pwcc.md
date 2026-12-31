@@ -3,7 +3,7 @@ id: com-0194
 type: community
 name: "Professional Women's Club of Chicago (PWCC)"
 url: https://www.pwcc.org/
-regions: [US]
+regions: [US-IL]
 cities: [Chicago]
 reach: local
 format: hybrid
@@ -132,3 +132,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - From first-touch notes (unverified): dues.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-IL]`. Previous value: `[US]` (filed 2026-12-31).

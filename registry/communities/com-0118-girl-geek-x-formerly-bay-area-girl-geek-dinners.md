@@ -3,7 +3,7 @@ id: com-0118
 type: community
 name: "Girl Geek X (formerly Bay Area Girl Geek Dinners)"
 url: https://girlgeek.io/
-regions: [US]
+regions: [US-CA]
 format: in-person
 cost_model: free
 price_tiers:
@@ -132,3 +132,9 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-CA]`. Previous value: `[US]` (filed 2026-12-31).

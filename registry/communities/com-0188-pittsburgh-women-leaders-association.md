@@ -4,7 +4,7 @@ type: community
 name: "Pittsburgh Women Leaders Association"
 url: https://pittsburghwomenleaders.org/index.html
 org_type: chapter
-regions: [US]
+regions: [US-PA]
 cities: [Pittsburgh]
 reach: local
 format: hybrid
@@ -35,6 +35,7 @@ cost_terms:
   expensable: not-stated
 career_stages: [returner]
 sectors: [cross-industry]
+focus_areas: [general-tech]
 event_platforms:
   - platform: own-site
     url: https://pittsburghwomenleaders.org/schedule.html
@@ -155,3 +156,10 @@ FLATTEN sources AS s
 ## Still checking
 
 - None as of 2026-12-31.
+
+## Vocabulary backfill (2026-12-31)
+
+Applied from Zoe's decisions of 2026-12-31. See [[decisions]].
+
+- **Regions:** now `[US-PA]`. Previous value: `[US]` (filed 2026-12-31).
+- **Focus areas:** now `[general-tech]`, the default Zoe chose for groups with no stated focus area. Previous value: unset.
