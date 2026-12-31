@@ -4,7 +4,7 @@ type: community
 name: "BizBestie Walk"
 url: https://www.bizbestiewalk.com/
 regions: [US]
-cities: ["Montclair", "Morristown"]
+cities: [Montclair, Morristown]
 reach: local
 format: hybrid
 cost_model: membership
@@ -33,26 +33,38 @@ socials:
   - https://www.instagram.com/bizbestiewalk
   - https://www.facebook.com/bizbestiewalk
 event_platforms:
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/bizbestiewalk
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/bizbestiewalk?tag=virtual
 offers:
   - type: networking-events
     claim: "BizBestie Connects virtual networking (4 per year)"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: quarterly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.bizbestiewalk.com/
+    note: "Confirmed on official page (https://www.bizbestiewalk.com/) on 2026-12-31."
   - type: networking-events
     claim: "Member Hangouts, monthly on Third Thursdays"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.bizbestiewalk.com/
+    note: "Confirmed on official page (https://www.bizbestiewalk.com/) on 2026-12-31."
   - type: networking-events
     claim: "Blind Date w/a BizBestie (6 per year)"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: irregular
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.bizbestiewalk.com/
+    note: "Confirmed on official page (https://www.bizbestiewalk.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-27
@@ -61,7 +73,7 @@ next_event:
   date: 2027-01-11
   url: https://luma.com/bizbestie-connects-virtual-jan-11
   title: "BizBestie Connects ✦ Virtual Networking"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Morristown women in business networking event search (found 2026-12-27; filed from candidates.md during December 2026 clean-up)"
@@ -74,12 +86,12 @@ sources:
   - url: https://www.bizbestiewalk.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://luma.com/bizbestiewalk
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://www.bizbestiewalk.com/
     kind: official-site
@@ -89,12 +101,31 @@ sources:
   - url: https://www.bizbestiewalk.com/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.bizbestiewalk.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/bizbestiewalk
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/bizbestiewalk?tag=virtual
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.bizbestiewalk.com/membership
+contact_url: https://www.bizbestiewalk.com/contact
 ---
 
 # BizBestie Walk
@@ -152,5 +183,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): dated upcoming events (events list did not render).

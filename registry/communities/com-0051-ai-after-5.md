@@ -21,14 +21,18 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Open drop-ins in every chapter city"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://aiafter5.com/
+    note: "Confirmed on official page (https://aiafter5.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Tech Week official calendar (Tech Week MCP); AI After 5: Pilates & AI, Sat 17 Oct 2026, LA, \"the Los Angeles launch of AI After 5\" ([Tech Week](https://www.tech-week.com/calendar/la/events/ai-after-5-pilates-and-ai-bf24cdfa-abba-48d5-8b4b-0b869f7c13dd)); named earlier on 2026-12-09 as a collaborator of the Oasis Collective pitch series (out of scope table) (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -41,17 +45,34 @@ sources:
   - url: https://aiafter5.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://aiafter5.com/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://aiafter5.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://aiafter5.com/what-we-offer
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://aiafter5.com/about
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # AI After 5
@@ -108,4 +129,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

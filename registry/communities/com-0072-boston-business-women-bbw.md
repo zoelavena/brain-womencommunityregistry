@@ -4,7 +4,7 @@ type: community
 name: "Boston Business Women (BBW)"
 url: https://bostonbusinesswomen.com/
 regions: [US]
-cities: ["Boston", "New England"]
+cities: [Boston, "New England"]
 reach: local
 format: hybrid
 cost_model: unverified
@@ -13,19 +13,27 @@ sectors: [cross-industry]
 offers:
   - type: workshops
     claim: "Weekly Business Support Sessions for Members"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: weekly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://bostonbusinesswomen.com/the-inner-circle-membership/affiliate-program/
+    note: "Confirmed on official page (https://bostonbusinesswomen.com/the-inner-circle-membership/affiliate-program/) on 2026-12-31."
   - type: networking-events
     claim: "Quarterly Marketing Strategy Calls (VIP Only)"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: quarterly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://bostonbusinesswomen.com/
+    note: "Confirmed on official page (https://bostonbusinesswomen.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Boston women founders search; Wild Wealth Summit, Mon 11 Jan 2027, 9am–5pm, Four Seasons Hotel Boston (homepage banner; Eventbrite in search) (found 2026-12-13; filed from candidates.md during December 2026 clean-up)"
@@ -38,12 +46,31 @@ sources:
   - url: https://bostonbusinesswomen.com/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://bostonbusinesswomen.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://bostonbusinesswomen.com/events-calendar/category/public-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://bostonbusinesswomen.com/the-inner-circle-membership/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://bostonbusinesswomen.com/the-inner-circle-membership/
+contact_url: https://bostonbusinesswomen.com/contact/
 ---
 
 # Boston Business Women (BBW)
@@ -101,4 +128,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

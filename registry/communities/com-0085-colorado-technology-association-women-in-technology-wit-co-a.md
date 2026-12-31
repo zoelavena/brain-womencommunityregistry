@@ -4,7 +4,7 @@ type: community
 name: "Colorado Technology Association — Women in Technology (WIT-CO) and the WIT Conference"
 url: https://coloradotechnology.org/wit-conference/
 regions: [US]
-cities: ["Denver"]
+cities: [Denver]
 reach: local
 format: hybrid
 cost_model: unverified
@@ -17,7 +17,11 @@ event_platforms:
 offers:
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://coloradotechnology.org/wit-conference/
+    note: "Confirmed on official page (https://coloradotechnology.org/wit-conference/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -26,8 +30,8 @@ events_12m:
     - date: 2026-09-09
       title: "2026 WIT Conference"
       url: https://coloradotechnology.org/wit-conference/
-      city: "Denver"
-status: unverified
+      city: Denver
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Colorado Technology Association women in technology search; WIT Conference, 8 Sep 2027, Seawell Ballroom ([programs page](https://coloradotechnology.org/programs/), opened) (found 2026-12-14; filed from candidates.md during December 2026 clean-up)"
@@ -40,12 +44,27 @@ sources:
   - url: https://coloradotechnology.org/wit-conference/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "events_12m"]
+    supports: [event_platforms, events_12m]
     verified_by: assistant
   - url: https://coloradotechnology.org/membership
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://coloradotechnology.org/wit-conference/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://coloradotechnology.org/membership
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://coloradotechnology.org/programs/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers:
   - entry_id: com-0085-spk-001
@@ -55,7 +74,7 @@ past_speakers:
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-002
@@ -66,7 +85,7 @@ past_speakers:
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-003
@@ -77,7 +96,7 @@ past_speakers:
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-004
@@ -88,7 +107,7 @@ past_speakers:
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-005
@@ -99,40 +118,40 @@ past_speakers:
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-006
     name: "Elizabeth McIlhany"
-    company: "Pax8"
+    company: Pax8
     title: "Chief Product Officer"
     event_date: 2026-09-09
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-007
     name: "Kavita Rao"
-    company: "CoBank"
+    company: CoBank
     title: "SVP, Chief Information Officer"
     event_date: 2026-09-09
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-008
     name: "Yana Ruegsegger"
-    company: "DaVita"
+    company: DaVita
     title: "VP Data Intelligence"
     event_date: 2026-09-09
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-009
@@ -143,7 +162,7 @@ past_speakers:
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-010
@@ -154,18 +173,18 @@ past_speakers:
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-011
     name: "Kortny Rolston-Duce"
-    company: "Quantinuum"
+    company: Quantinuum
     title: "Director of Ecosystem Development"
     event_date: 2026-09-09
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-012
@@ -176,7 +195,7 @@ past_speakers:
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-013
@@ -187,7 +206,7 @@ past_speakers:
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-014
@@ -197,7 +216,7 @@ past_speakers:
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-015
@@ -208,7 +227,7 @@ past_speakers:
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-016
@@ -219,7 +238,7 @@ past_speakers:
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-017
@@ -230,19 +249,19 @@ past_speakers:
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-018
     name: "Kristin Russell"
     role: moderator
-    company: "CBTS"
-    title: "CEO"
+    company: CBTS
+    title: CEO
     event_date: 2026-09-09
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0085-spk-019
@@ -254,12 +273,18 @@ past_speakers:
     event_title: "2026 WIT Conference"
     source_url: https://coloradotechnology.org/wit-conference/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+who_can_join: women-focused-open-to-all
+join_url: https://coloradotechnology.org/membership
+contact_url: https://coloradotechnology.org/contact/
 ---
 
 # Colorado Technology Association — Women in Technology (WIT-CO) and the WIT Conference
@@ -315,5 +340,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): WIT-CO membership and cost.

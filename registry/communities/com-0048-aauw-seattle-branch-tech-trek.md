@@ -4,7 +4,7 @@ type: community
 name: "AAUW Seattle Branch — Tech Trek"
 url: https://aauw-seattle.org/
 regions: [US]
-cities: ["Seattle"]
+cities: [Seattle]
 reach: local
 format: in-person
 cost_model: unverified
@@ -13,12 +13,16 @@ focus_areas: [science-research]
 event_platforms:
   - platform: own-site
     url: https://aauw-seattle.org/calendar
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/user/equity
 offers:
   - type: scholarships
     claim: "Scholarships described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://aauw-seattle.org/
+    note: "Confirmed on official page (https://aauw-seattle.org/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -27,7 +31,7 @@ events_12m:
     - date: 2026-12-19
       title: "Holiday Meeting honoring our Tech Trek campers (register for free by Dec. 11)"
       url: https://aauw-seattle.org/calendar/filter-by/event/278/2026/12/19
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Seattle AWIS search (an AAUW newsletter named the joint social); Holiday Meeting honoring Tech Trek campers, Sat 19 Dec 2026, 10am, Queen City Yacht Club, free registration by 11 Dec ([homepage](https://aauw-seattle.org/), opened) (found 2026-12-13; filed from candidates.md during December 2026 clean-up)"
@@ -40,17 +44,37 @@ sources:
   - url: https://aauw-seattle.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://luma.com/4pc1ael5
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://aauw-seattle.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://aauw-seattle.org/calendar
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/user/equity
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://aauw-seattle.org/join-us/monthly-email-signup
+contact_url: https://aauw-seattle.org/about/contact-us/
+newsletter_url: https://aauw-seattle.org/join-us/monthly-email-signup
 ---
 
 # AAUW Seattle Branch — Tech Trek
@@ -107,5 +131,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost, camp cost.

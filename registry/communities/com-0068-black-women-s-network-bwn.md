@@ -4,7 +4,7 @@ type: community
 name: "Black Women's Network (BWN)"
 url: https://blackwomensnetwork.net/
 regions: [US]
-cities: ["Inglewood", "Los Angeles"]
+cities: [Inglewood, "Los Angeles"]
 reach: local
 format: in-person
 cost_model: paid
@@ -28,14 +28,22 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Monthly meet-up (second Saturday)"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://blackwomensnetwork.net/
+    note: "Confirmed on official page (https://blackwomensnetwork.net/) on 2026-12-31."
   - type: conference
     claim: "Annual Networking Forum (4th Saturday in October)"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://blackwomensnetwork.net/
+    note: "Confirmed on official page (https://blackwomensnetwork.net/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -44,8 +52,8 @@ events_12m:
     - date: 2026-12-12
       title: "BWN's Sparkle Sis Holiday Brunch & Bazaar (monthly meetup)"
       url: https://blackwomensnetwork.net/
-      city: "Inglewood"
-status: unverified
+      city: Inglewood
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Los Angeles Black women in tech search (homepage in results) (found 2026-12-16; filed from candidates.md during December 2026 clean-up)"
@@ -58,7 +66,7 @@ sources:
   - url: https://blackwomensnetwork.net/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "events_12m"]
+    supports: [event_platforms, events_12m]
     verified_by: assistant
   - url: https://blackwomensnetwork.net/
     kind: official-site
@@ -68,12 +76,32 @@ sources:
   - url: https://blackwomensnetwork.net/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://blackwomensnetwork.net/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://blackwomensnetwork.net/calendar
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://blackwomensnetwork.net/join-bwn
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://blackwomensnetwork.net/join-bwn
+contact_url: https://blackwomensnetwork.net/contact-us
 ---
 
 # Black Women's Network (BWN)
@@ -128,5 +156,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): legal form.

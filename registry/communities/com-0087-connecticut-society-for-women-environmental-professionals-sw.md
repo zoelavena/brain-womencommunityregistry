@@ -5,7 +5,7 @@ name: "Connecticut Society for Women Environmental Professionals (SWEP-CT)"
 url: https://www.swep-ct.org/
 org_type: chapter
 regions: [US]
-cities: ["Hartford", "Connecticut"]
+cities: [Hartford, Connecticut]
 reach: local
 format: in-person
 cost_model: unverified
@@ -20,19 +20,23 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "SWEP-CT Quarterly Social"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: quarterly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.swep-ct.org/
+    note: "Confirmed on official page (https://www.swep-ct.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
 next_event:
   date: 2027-01-20
-  city: "Hartford"
+  city: Hartford
   url: https://www.swep-ct.org/event-6953527
   title: "SWEP-CT Quarterly Social"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: nywomenleaders.org New York directory (opened) (found 2026-12-27; filed from candidates.md during December 2026 clean-up)"
@@ -45,17 +49,35 @@ sources:
   - url: https://www.swep-ct.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
     verified_by: assistant
   - url: https://www.swep-ct.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.swep-ct.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.swep-ct.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.swep-ct.org/event-6953527
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.swep-ct.org/join
 ---
 
 # Connecticut Society for Women Environmental Professionals (SWEP-CT)
@@ -110,4 +132,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

@@ -4,7 +4,7 @@ type: community
 name: "Asian Girls Ignite (AGI)"
 url: https://www.asiangirlsignite.org/
 regions: [US]
-cities: ["Denver"]
+cities: [Denver]
 reach: local
 format: in-person
 cost_model: unverified
@@ -20,10 +20,18 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.asiangirlsignite.org/
+    note: "Confirmed on official page (https://www.asiangirlsignite.org/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.asiangirlsignite.org/events
+    note: "Confirmed on official page (https://www.asiangirlsignite.org/events) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -32,7 +40,7 @@ next_event:
   date: 2027-01-24
   url: https://www.asiangirlsignite.org/events/community-climb-behind-the-routes
   title: "Community Climb: Behind the Routes"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Denver Asian women professionals search; Lotus Collective page in results (found 2026-12-20; filed from candidates.md during December 2026 clean-up)"
@@ -45,22 +53,41 @@ sources:
   - url: https://www.asiangirlsignite.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.asiangirlsignite.org/events
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://www.asiangirlsignite.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.asiangirlsignite.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.asiangirlsignite.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.asiangirlsignite.org/blog/event-diaries-community-care
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+contact_url: https://www.asiangirlsignite.org/contact
 ---
 
 # Asian Girls Ignite (AGI)
@@ -115,5 +142,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost, dated events.

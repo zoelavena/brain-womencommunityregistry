@@ -4,7 +4,7 @@ type: community
 name: "Austin Women in Technology (AWT)"
 url: https://awtaustin.org/
 regions: [US]
-cities: ["Austin"]
+cities: [Austin]
 reach: local
 format: in-person
 cost_model: unverified
@@ -21,23 +21,35 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://awtaustin.org/
+    note: "Confirmed on official page (https://awtaustin.org/) on 2026-12-31."
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://awtaustin.org/
+    note: "Confirmed on official page (https://awtaustin.org/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://awtaustin.org/
+    note: "Confirmed on official page (https://awtaustin.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
 next_event:
   date: 2027-01-26
-  city: "Austin"
+  city: Austin
   url: https://awtaustin.org/event-6969395
   title: "January Tactic Tuesday"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Austin women in tech search; December Holiday Mixer, Tue 8 Dec 2026, 5:30–8pm, 219 W 4th St ([event page](https://awtaustin.org/event-6896840), opened); January event \"Who's Austin Hiring 2027\" (homepage) (found 2026-12-13; filed from candidates.md during December 2026 clean-up)"
@@ -50,17 +62,37 @@ sources:
   - url: https://awtaustin.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
     verified_by: assistant
   - url: https://awtaustin.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://awtaustin.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://awtaustin.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://awtaustin.org/community-events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://awtaustin.org/membership
+newsletter_url: https://awtaustin.org/email-subscribe
 ---
 
 # Austin Women in Technology (AWT)
@@ -115,5 +147,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost.

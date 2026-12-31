@@ -17,14 +17,18 @@ event_platforms:
 offers:
   - type: workshops
     claim: "Women's networking events (quarterly: two evening seminars and socials, two workday luncheons each year)"
-    delivered: unchecked
+    delivered: partial
     schedule:
       frequency: quarterly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.carolinachamber.org/women-networking-events/
+    note: "Mentioned briefly on https://www.carolinachamber.org/women-networking-events/ on 2026-12-31, without full program details or schedule."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Raleigh Durham chamber women's networking search (the chamber's own page, no single dated event traced) (found 2026-12-15; filed from candidates.md during December 2026 clean-up)"
@@ -37,12 +41,31 @@ sources:
   - url: https://www.carolinachamber.org/women-networking-events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://www.carolinachamber.org/women-networking-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.carolinachamber.org/conference-room-space/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.carolinachamber.org/about-the-chamber/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://business.carolinachamber.org/application
 ---
 
 # Chapel Hill-Carrboro Chamber — Women's Networking
@@ -97,5 +120,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost, whether non-members can attend.

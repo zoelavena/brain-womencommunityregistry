@@ -1,10 +1,10 @@
 ---
 id: com-0070
 type: community
-name: "blackcomputeHER"
+name: blackcomputeHER
 url: https://blackcomputeher.org/
 regions: [US]
-cities: ["Atlanta", "Atlanta leadership intensive"]
+cities: [Atlanta, "Atlanta leadership intensive"]
 reach: local
 format: hybrid
 cost_model: paid
@@ -39,9 +39,13 @@ focus_areas: [tech-leadership]
 offers:
   - type: conference
     claim: "blackcomputeHER Conference"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: irregular
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://blackcomputeher.org/bch.html
+    note: "Confirmed on official page (https://blackcomputeher.org/bch.html) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -50,12 +54,12 @@ events_12m:
     - date: 2026-11-06
       title: "(Ended) 2026 Leadership Intensive, November 6-8, Atlanta"
       url: https://blackcomputeher.org/
-      city: "Atlanta"
+      city: Atlanta
 next_event:
   date: 2027-01-30
   url: https://blackcomputeher.org/ceo.html
   title: "The CEO Series"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: web-search
 found_via_note: "GitHub directory sweep: folkswhocode/awesome-diversity (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -68,22 +72,41 @@ sources:
   - url: https://blackcomputeher.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event", "events_12m"]
+    supports: [next_event, events_12m]
     verified_by: assistant
   - url: https://blackcomputeher.org/terms/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["cost_terms"]
+    supports: [cost_terms]
     verified_by: assistant
   - url: https://blackcomputeher.org/leadership/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://blackcomputeher.org/bch.html
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://blackcomputeher.org/ai-summit/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://blackcomputeher.org/membership.html
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://blackcomputeher.org/membership.html
+newsletter_url: https://tinyurl.com/bchsignUP-now
 ---
 
 # blackcomputeHER
@@ -140,4 +163,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

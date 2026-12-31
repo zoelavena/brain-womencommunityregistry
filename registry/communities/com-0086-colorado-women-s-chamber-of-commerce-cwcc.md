@@ -4,7 +4,7 @@ type: community
 name: "Colorado Women's Chamber of Commerce (CWCC)"
 url: https://cwcc.org/
 regions: [US]
-cities: ["Denver"]
+cities: [Denver]
 reach: local
 format: in-person
 cost_model: unverified
@@ -24,14 +24,18 @@ event_platforms:
 offers:
   - type: peer-circles
     claim: "Monthly peer groups"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://cwcc.org/
+    note: "Confirmed on official page (https://cwcc.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Colorado women founders search; Women CEOs Coffee & Networking, CWCC x Mingle Denver, Mon 25 Jan 2027, 8:30–10am, Ambler, 1801 Wewatta St, \"Free to attend\", 21+ ([Eventbrite event page](https://www.eventbrite.com/e/women-ceos-coffee-networking-cwcc-x-mingle-denver-lodo-tickets-2005421563882), opened) (found 2026-12-14; filed from candidates.md during December 2026 clean-up)"
@@ -44,7 +48,7 @@ sources:
   - url: https://cwcc.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://cwcc.org/
     kind: official-site
@@ -54,17 +58,37 @@ sources:
   - url: https://cwcc.org/events-programs/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
     verified_by: assistant
   - url: https://cwcc.org/about-us/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://cwcc.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://cwcc.org/events-programs/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://cwcc.org/about-us/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+who_can_join: women-focused-open-to-all
+join_url: https://cwcc.org/join-cwcc/
 ---
 
 # Colorado Women's Chamber of Commerce (CWCC)
@@ -122,5 +146,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost.

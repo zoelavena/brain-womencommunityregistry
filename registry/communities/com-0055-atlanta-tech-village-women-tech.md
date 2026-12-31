@@ -4,7 +4,7 @@ type: community
 name: "Atlanta Tech Village — Women + Tech"
 url: https://atlantatechvillage.com/programs/women-and-tech
 regions: [US]
-cities: ["Atlanta"]
+cities: [Atlanta]
 reach: local
 format: in-person
 cost_model: unverified
@@ -17,7 +17,11 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://atlantatechvillage.com/programs/women-and-tech
+    note: "Confirmed on official page (https://atlantatechvillage.com/programs/women-and-tech) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -26,7 +30,7 @@ next_event:
   date: 2027-01-19
   url: https://atlantatechvillage.com/events/pitch-practice-atv-sylvan-20270119
   title: "Pitch Practice- ATV Sylvan"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Atlanta women in data, product and founders search; Women + Tech Meetup, Wed 11 Nov 2026, 12–1:30pm, Atlanta Tech Village (ATV event page, opened) (found 2026-12-16; filed from candidates.md during December 2026 clean-up)"
@@ -39,22 +43,43 @@ sources:
   - url: https://atlantatechvillage.com/programs/women-and-tech
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://atlantatechvillage.com/events
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://atlantatechvillage.com/programs/women-and-tech
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://atlantatechvillage.com/programs/women-and-tech
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://atlantatechvillage.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://atlantatechvillage.com/host-event
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: chapter
+who_can_join: women-focused-open-to-all
+contact_url: https://atlantatechvillage.com/contact
+newsletter_url: https://atlantatechvillage.us7.list-manage.com/subscribe?u=ce79498ce51c5fa38eca2a6e9&amp;id=5c591a2f3a
 ---
 
 # Atlanta Tech Village — Women + Tech
@@ -110,5 +135,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost.

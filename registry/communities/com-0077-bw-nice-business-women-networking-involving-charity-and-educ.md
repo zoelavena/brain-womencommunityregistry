@@ -52,15 +52,23 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://bwnice.org/bw-nice-mentor-program/
+    note: "Confirmed on official page (https://bwnice.org/bw-nice-mentor-program/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://bwnice.org/
+    note: "Confirmed on official page (https://bwnice.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: nywomenleaders.org New York directory (opened), listed under Clinton / New Jersey (found 2026-12-27; filed from candidates.md during December 2026 clean-up)"
@@ -73,17 +81,37 @@ sources:
   - url: https://bwnice.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://bwnice.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://bwnice.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://bwnice.org/red-shoe-event-hunterdon-county-red-shoe-event-2/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://bwnice.org/manage-account/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://bwnice.org/how-to-join-2-2-2/
+contact_url: https://bwnice.org/contact/
 ---
 
 # BW NICE (Business Women Networking Involving Charity & Education)
@@ -138,5 +166,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): dated chapter meetings on the homepage calendar.

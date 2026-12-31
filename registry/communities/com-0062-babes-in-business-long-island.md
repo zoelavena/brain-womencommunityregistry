@@ -31,10 +31,18 @@ socials:
 offers:
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: partial
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.babesinbusinessli.com/pricing-plans/plans-pricing
+    note: "Mentioned briefly on https://www.babesinbusinessli.com/pricing-plans/plans-pricing on 2026-12-31, without full program details or schedule."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.babesinbusinessli.com/
+    note: "Confirmed on official page (https://www.babesinbusinessli.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -44,7 +52,7 @@ next_event:
   city: "Bay Shore"
   url: https://www.babesinbusinessli.com/events/amplify-2027-align-success-on-your-own-terms
   title: "AMPLIFY 2027 | ALIGN: Success on Your Own Terms"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: nywomenleaders.org New York directory (opened), listed under Long Island (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -57,12 +65,12 @@ sources:
   - url: https://www.babesinbusinessli.com/events/amplify-2027-align-success-on-your-own-terms
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://www.babesinbusinessli.com/pricing-plans/plans-pricing
     kind: official-site
     accessed: 2026-12-27
-    supports: ["cost_terms"]
+    supports: [cost_terms]
     verified_by: assistant
   - url: https://www.babesinbusinessli.com
     kind: official-site
@@ -72,12 +80,30 @@ sources:
   - url: https://www.babesinbusinessli.com
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://www.babesinbusinessli.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.babesinbusinessli.com/events/babes-breakfast-club-spirit-soul-studio-38
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.babesinbusinessli.com/pricing-plans/plans-pricing
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+newsletter_url: https://link.interflowcrm.com/widget/form/BkGMRws93iHSGAKcdm60
 ---
 
 # Babes In Business Long Island
@@ -134,4 +160,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

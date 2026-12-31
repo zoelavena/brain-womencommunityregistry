@@ -5,7 +5,7 @@ name: "Bloom Society (PNW)"
 url: https://www.bloomsocietypnw.com/
 org_type: chapter
 regions: [US]
-cities: ["Ruston", "Tacoma", "Pacific Northwest"]
+cities: [Ruston, Tacoma, "Pacific Northwest"]
 reach: local
 format: in-person
 cost_model: unverified
@@ -19,7 +19,11 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.bloomsocietypnw.com/
+    note: "Confirmed on official page (https://www.bloomsocietypnw.com/) on 2026-12-31."
 events_12m:
   count: 3
   as_of: 2026-12-25
@@ -28,16 +32,16 @@ events_12m:
     - date: 2026-06-09
       title: "Bloom Society Sisterhood Gathering"
       url: https://www.bloomsocietypnw.com/event-details/bloom-society-sisterhood-gathering-1
-      city: "Ruston"
+      city: Ruston
     - date: 2026-11-10
       title: "November Sisterhood Gathering"
       url: https://www.bloomsocietypnw.com/event-details/november-sisterhood-gathering
-      city: "Tacoma"
+      city: Tacoma
     - date: 2026-12-08
       title: "December Sisterhood Gathering"
       url: https://www.bloomsocietypnw.com/event-details/december-sisterhood-gathering
-      city: "Tacoma"
-status: unverified
+      city: Tacoma
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Tacoma women in business search; Bloom Society Sisterhood Gathering, Tue 8 Dec 2026, 6–8pm, Cooper's Food and Drink, Tacoma (AllEvents, search only) (found 2026-12-13; filed from candidates.md during December 2026 clean-up)"
@@ -50,32 +54,52 @@ sources:
   - url: https://www.bloomsocietypnw.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.bloomsocietypnw.com/event-details/bloom-society-sisterhood-gathering-1
     kind: official-site
     accessed: 2026-12-27
-    supports: ["events_12m"]
+    supports: [events_12m]
     verified_by: assistant
   - url: https://www.bloomsocietypnw.com/event-details/november-sisterhood-gathering
     kind: official-site
     accessed: 2026-12-27
-    supports: ["events_12m"]
+    supports: [events_12m]
     verified_by: assistant
   - url: https://www.bloomsocietypnw.com/event-details/december-sisterhood-gathering
     kind: official-site
     accessed: 2026-12-27
-    supports: ["events_12m"]
+    supports: [events_12m]
     verified_by: assistant
   - url: https://www.bloomsocietypnw.com/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.bloomsocietypnw.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.bloomsocietypnw.com/events-1
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.bloomsocietypnw.com/event-details/december-sisterhood-gathering
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.bloomsocietypnw.com/membership-info
+contact_url: https://www.bloomsocietypnw.com/contact
+newsletter_url: https://www.bloomsocietypnw.com/subscribe
 ---
 
 # Bloom Society (PNW)
@@ -130,5 +154,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost, number of chapters.

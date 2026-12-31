@@ -4,7 +4,7 @@ type: community
 name: "CNY Women's Network"
 url: https://www.cnywomensnetwork.com/
 regions: [US]
-cities: ["Syracuse", "Syracuse / Central New York"]
+cities: [Syracuse, "Syracuse / Central New York"]
 reach: local
 format: hybrid
 cost_model: membership
@@ -44,21 +44,29 @@ socials:
 event_platforms:
   - platform: own-site
     url: https://www.cnywomensnetwork.com/events
-  - platform: "Luma"
+  - platform: Luma
     url: https://lu.ma/cny.womensnetwork
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/cny-9rk2
 offers:
   - type: networking-events
     claim: "Virtual events"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.cnywomensnetwork.com/
+    note: "Confirmed on official page (https://www.cnywomensnetwork.com/) on 2026-12-31."
   - type: conference
     claim: "CNY Women's Summit"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.cnywomensnetwork.com/
+    note: "Confirmed on official page (https://www.cnywomensnetwork.com/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-26
@@ -67,12 +75,12 @@ events_12m:
     - date: 2026-03-28
       title: "2026 CNY Women's Market"
       url: https://luma.com/cnywomensmarket
-      city: "Syracuse"
+      city: Syracuse
 next_event:
   date: 2027-01-07
   url: https://luma.com/cny-9rk2
   title: "Building Events with ROI in Mind, Event Strategy Office Hours"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: albanywomenleaders.org New York directory (opened); also in the Syracuse women business networking search (found 2026-12-26; filed from candidates.md during December 2026 clean-up)"
@@ -85,27 +93,27 @@ sources:
   - url: https://www.cnywomensnetwork.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.cnywomensnetwork.com/events
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://lu.ma/cny.womensnetwork
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
     verified_by: assistant
   - url: https://luma.com/cnywomensmarket
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["events_12m"]
+    supports: [events_12m]
     verified_by: assistant
   - url: https://www.cnywomensnetwork.com/membership
     kind: official-site
     accessed: 2026-12-27
-    supports: ["cost_terms"]
+    supports: [cost_terms]
     verified_by: assistant
   - url: https://www.cnywomensnetwork.com/
     kind: official-site
@@ -115,12 +123,32 @@ sources:
   - url: https://www.cnywomensnetwork.com/membership
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.cnywomensnetwork.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.cnywomensnetwork.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/cny.womensnetwork
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.cnywomensnetwork.com/membership
+contact_url: https://www.cnywomensnetwork.com/contact
+newsletter_url: https://mailchi.mp/562df520a9dd/email-list
 ---
 
 # CNY Women's Network
@@ -176,5 +204,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): summit ticket prices.

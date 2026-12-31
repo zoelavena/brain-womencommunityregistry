@@ -4,7 +4,7 @@ type: community
 name: "Boulder Chamber — Business Women's Leadership Group (BWLG)"
 url: https://business.boulderchamber.com/events-calendar/Details/bwlg-women-s-night-of-connection-1573136?sourceTypeId=Website
 regions: [US]
-cities: ["Boulder"]
+cities: [Boulder]
 reach: local
 format: in-person
 cost_model: paid
@@ -106,5 +106,5 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- Skipped on 2026-12-31: official site returned HTTP 403 (automated access restricted/blocked).
 - From first-touch notes (unverified): the group's own page, regular schedule.

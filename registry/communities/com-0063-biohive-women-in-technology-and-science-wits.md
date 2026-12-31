@@ -20,15 +20,22 @@ event_platforms:
     url: https://calendar.google.com/calendar/u/0?cid=Y181NThmOWZkNDA1OWZhMzU5MjgxNjQxMTk1YmQ3MzNiZGUxNzc5YjQwNjczNzk4ZjA1ZTQ2OTdlYzdlOWRkNzBmQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
   - platform: "Google Calendar"
     url: https://calendar.google.com/calendar/ical/c_558f9fd4059fa359281641195bd733bde1779b40673798f05e4697ec7e9dd70f%40group.calendar.google.com/public/basic.ics
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/biohive
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: not-found
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://www.biohive.com/programs/, https://www.biohive.com/events/, https://luma.com/biohive)."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.biohive.com/programs/
+    note: "Confirmed on official page (https://www.biohive.com/programs/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -38,7 +45,7 @@ next_event:
   city: "South Salt Lake"
   url: https://luma.com/biohive-puov
   title: "Founder Fellowship"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Utah women in life sciences search; BioHive's Women in Tech & Science: Speed Mentoring, Nelson Laboratories, Salt Lake City, with Silicon Slopes Latino and the Utah HealthTech Network (Luma, opened; past, date not shown) (found 2026-12-18; filed from candidates.md during December 2026 clean-up)"
@@ -51,32 +58,51 @@ sources:
   - url: https://www.biohive.com/programs/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.biohive.com/events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://luma.com/biohive
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://www.biohive.com/about-utah-life-sciences/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
     verified_by: assistant
   - url: https://www.biohive.com/programs/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.biohive.com/programs/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.biohive.com/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/biohive
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.biohive.com/programs/
+newsletter_url: https://www.biohive.com/newsletter-sign-up/
 ---
 
 # BioHive — Women in Technology & Science (WITS)
@@ -134,5 +160,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost, join path, dated 2026 events.

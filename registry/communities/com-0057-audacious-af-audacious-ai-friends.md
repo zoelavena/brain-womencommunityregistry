@@ -16,20 +16,32 @@ socials:
 event_platforms:
   - platform: own-site
     url: https://www.audaciousaf.com/events
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/audaciousaf
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/user/audaciousaf
 offers:
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.audaciousaf.com/
+    note: "Confirmed on official page (https://www.audaciousaf.com/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.audaciousaf.com/
+    note: "Confirmed on official page (https://www.audaciousaf.com/) on 2026-12-31."
   - type: online-community
     claim: "Online community or member portal described on official pages"
-    delivered: unchecked
+    delivered: members-only
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.audaciousaf.com/join
+    note: "Confirmed on official page (https://www.audaciousaf.com/join) on 2026-12-31, gated behind membership/portal."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -39,7 +51,7 @@ next_event:
   city: "New York"
   url: https://luma.com/audacious-wuz3
   title: "January New Member Kick Off"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: New York women in tech events search; Ctrl + Art + Celebrate: Women in AI Holiday Party at LUMAS Gallery, Thu 17 Dec 2026, 6:30–8:30pm, SoHo, organized by Audacious AF, co-hosted with about ten women-in-AI communities ([Luma page](https://luma.com/womeninai-holidayparty), opened); also Build with AI Meetup, Tue 12 Jan 2027 (found 2026-12-17; filed from candidates.md during December 2026 clean-up)"
@@ -52,27 +64,45 @@ sources:
   - url: https://www.audaciousaf.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://luma.com/audacious-wuz3
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://luma.com/audaciousaf
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://www.audaciousaf.com/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.audaciousaf.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.audaciousaf.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/audaciousaf
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.audaciousaf.com/join
 ---
 
 # Audacious AF (Audacious AI Friends)
@@ -127,5 +157,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership price after the founding cohort, legal form.

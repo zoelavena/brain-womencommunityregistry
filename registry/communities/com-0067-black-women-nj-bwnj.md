@@ -4,7 +4,7 @@ type: community
 name: "Black Women NJ (BWNJ)"
 url: https://www.blackwomennj.com/business-hub
 regions: [US]
-cities: ["North", "Central and South NJ chapters"]
+cities: [North, "Central and South NJ chapters"]
 reach: provincial-state
 format: hybrid
 cost_model: free
@@ -26,12 +26,16 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.blackwomennj.com/business-hub
+    note: "Confirmed on official page (https://www.blackwomennj.com/business-hub) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: partial
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: nywomenleaders.org New York directory (opened), listed as Black Women NJ Business Hub and as Central, North and South NJ chapters (found 2026-12-27; filed from candidates.md during December 2026 clean-up)"
@@ -44,7 +48,7 @@ sources:
   - url: https://www.blackwomennj.com/business-hub
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.blackwomennj.com/business-hub
     kind: official-site
@@ -54,12 +58,31 @@ sources:
   - url: https://www.blackwomennj.com/business-hub
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.blackwomennj.com/business-hub
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.blackwomennj.com/upcoming-events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.blackwomennj.com/event-ticket-transfer
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://www.blackwomennj.com/become-a-member
 ---
 
 # Black Women NJ (BWNJ)
@@ -117,5 +140,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): dated chapter events.

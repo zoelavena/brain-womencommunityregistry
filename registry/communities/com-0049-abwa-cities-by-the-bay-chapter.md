@@ -5,7 +5,7 @@ name: "ABWA Cities by the Bay Chapter"
 url: https://www.abwacitiesbythebay.org
 org_type: chapter
 regions: [US]
-cities: ["East Bay", "Oakland"]
+cities: ["East Bay", Oakland]
 reach: local
 format: in-person
 cost_model: unverified
@@ -16,14 +16,18 @@ event_platforms:
 offers:
   - type: newsletter
     claim: "Monthly newsletter"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.abwacitiesbythebay.org/
+    note: "Confirmed on official page (https://www.abwacitiesbythebay.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: cawomenleaders.org California directory (opened) (found 2026-12-21; filed from candidates.md during December 2026 clean-up)"
@@ -36,12 +40,31 @@ sources:
   - url: https://www.abwacitiesbythebay.org
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://www.abwacitiesbythebay.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.abwacitiesbythebay.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.abwacitiesbythebay.org/about
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://www.abwacitiesbythebay.org/contact
+newsletter_url: https://www.abwacitiesbythebay.org/post/december-2026-newsletter
 ---
 
 # ABWA Cities by the Bay Chapter
@@ -95,5 +118,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): meetings, cost, programs.

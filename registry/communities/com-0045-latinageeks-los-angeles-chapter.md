@@ -5,10 +5,10 @@ name: "#LatinaGeeks — Los Angeles Chapter"
 url: https://latinageeks.com/chapters/los-angeles/
 org_type: registered-charity
 regions: [US]
-cities: ["Pomona", "Los Angeles"]
+cities: [Pomona, "Los Angeles"]
 reach: local
 format: hybrid
-cost_model: unverified
+cost_model: free
 career_stages: [founder]
 sectors: [tech, cross-industry]
 focus_areas: [data-ai]
@@ -18,13 +18,25 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: partial
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://latinageeks.com/member/
+    note: "Mentioned briefly on https://latinageeks.com/member/ on 2026-12-31, without full program details or schedule."
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://latinageeks.com/chapters/los-angeles/
+    note: "Confirmed on official page (https://latinageeks.com/chapters/los-angeles/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://latinageeks.com/chapters/los-angeles/
+    note: "Confirmed on official page (https://latinageeks.com/chapters/los-angeles/) on 2026-12-31."
 events_12m:
   count: 3
   as_of: 2026-12-25
@@ -36,11 +48,11 @@ events_12m:
     - date: 2026-07-10
       title: "2026 #LatinaGeeks Day Celebration: Los Angeles"
       url: https://latinageeks.com/event/2026-latinageeks-day-celebration-los-angeles/?event_date=2026-07-10
-      city: "Pomona"
+      city: Pomona
     - date: 2026-12-16
       title: "Money Moves 2027: Own Your Worth, Build Your Wealth"
       url: https://latinageeks.com/event/money-moves-2027-financial-empowerment/?event_date=2026-12-16
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Los Angeles Latina women tech founders search (chapter page in results); Money Moves 2027: Own Your Worth, Build Your Wealth, Wed 16 Dec 2026, 12–1pm, online, and Plant Your Intentions: Succulents & Cafecito Workshop, Sat 9 Jan 2027, 9:30am–12pm (chapter page) (found 2026-12-16; filed from candidates.md during December 2026 clean-up)"
@@ -53,22 +65,41 @@ sources:
   - url: https://latinageeks.com/chapters/los-angeles/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://latinageeks.com/event/2026-latinageeks-day-celebration-los-angeles/?event_date=2026-07-10
     kind: official-site
     accessed: 2026-12-27
-    supports: ["events_12m"]
+    supports: [events_12m]
     verified_by: assistant
   - url: https://latinageeks.com/about-us/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://latinageeks.com/chapters/los-angeles/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://latinageeks.com/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://latinageeks.com/event/women-in-tech-festival-juntas-we-rise/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://latinageeks.com/member/
+contact_url: https://latinageeks.com/contact-us/
 ---
 
 # #LatinaGeeks — Los Angeles Chapter
@@ -126,5 +157,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost (not stated), volunteer status of the chapter.

@@ -4,17 +4,17 @@ type: community
 name: "Creative Collective"
 url: https://creativecollectiveatx.com/
 regions: [US]
-cities: ["Austin"]
+cities: [Austin]
 reach: local
 format: in-person
-cost_model: unverified
+cost_model: membership
 career_stages: [founder]
 sectors: [tech]
 focus_areas: [data-ai, tech-entrepreneurship]
 socials:
   - https://www.instagram.com/creativecollectiveatx
 event_platforms:
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/creativecollectiveatx
   - platform: own-site
     url: https://creativecollectiveatx.com/events
@@ -23,23 +23,35 @@ event_platforms:
 offers:
   - type: peer-circles
     claim: "Peer circles or roundtables described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://luma.com/creativecollectiveatx
+    note: "Confirmed on official page (https://luma.com/creativecollectiveatx) on 2026-12-31."
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://creativecollectiveatx.com/
+    note: "Confirmed on official page (https://creativecollectiveatx.com/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://creativecollectiveatx.com/
+    note: "Confirmed on official page (https://creativecollectiveatx.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
 next_event:
   date: 2027-01-04
-  city: "Austin"
+  city: Austin
   url: https://luma.com/m5aflk41
   title: "Community Coworking"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Austin women founders search on Luma; Female Founder Night, Wed 16 Dec 2026, 6–8:30pm, Creative Collective, 2505-A E 6th St, Austin (Luma, opened) (found 2026-12-19; filed from candidates.md during December 2026 clean-up)"
@@ -52,17 +64,17 @@ sources:
   - url: https://creativecollectiveatx.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://creativecollectiveatx.com/membership
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://luma.com/creativecollectiveatx
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://creativecollectiveatx.com/
     kind: official-site
@@ -72,12 +84,33 @@ sources:
   - url: https://creativecollectiveatx.com/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://creativecollectiveatx.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/creativecollectiveatx
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://creativecollectiveatx.com/membership
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+price: 750
+price_period: year
+price_notes: "Observed on 2026-12-31 (https://creativecollectiveatx.com/): \"$750 / year\" (currency not explicitly labeled on page)."
+join_url: https://creativecollectiveatx.com/membership
 ---
 
 # Creative Collective
@@ -133,5 +166,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): whether the discount still applies.

@@ -4,7 +4,7 @@ type: community
 name: "Atlanta Women in AI"
 url: https://www.atlantawomeninai.com/
 regions: [US]
-cities: ["Atlanta"]
+cities: [Atlanta]
 reach: local
 format: in-person
 cost_model: paid
@@ -20,14 +20,18 @@ focus_areas: [data-ai]
 socials:
   - https://www.linkedin.com/company/atlanta-women-in-ai/
 event_platforms:
-  - platform: "TicketSpice"
+  - platform: TicketSpice
     url: https://beckyberrycoach.ticketspice.com/atlanta-women-in-ai-november-12-2026-meeting
 offers:
   - type: networking-events
     claim: "Monthly meetings (Alpharetta)"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://atlantawomeninai.com/
+    note: "Confirmed on official page (https://atlantawomeninai.com/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -36,7 +40,7 @@ events_12m:
     - date: 2026-11-12
       title: "The Rise of the AI-Enabled Facilitator (next meeting)"
       url: https://www.atlantawomeninai.com/
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Atlanta women in tech search (homepage in results) (found 2026-12-15; filed from candidates.md during December 2026 clean-up)"
@@ -49,17 +53,30 @@ sources:
   - url: https://www.atlantawomeninai.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://atlantawomeninai.com/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://atlantawomeninai.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://atlantawomeninai.com/event-november-2026
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://atlantawomeninai.com/contact/
 ---
 
 # Atlanta Women in AI
@@ -116,5 +133,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost, who runs it.

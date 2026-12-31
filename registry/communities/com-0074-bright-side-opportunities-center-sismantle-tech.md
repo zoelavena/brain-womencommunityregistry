@@ -4,10 +4,10 @@ type: community
 name: "Bright Side Opportunities Center — Sismantle{Tech}"
 url: https://www.brightsideopportunities.org/sismantle-tech
 regions: [US]
-cities: ["Lancaster"]
+cities: [Lancaster]
 reach: local
 format: in-person
-cost_model: unverified
+cost_model: membership
 career_stages: [student]
 top_career_stage: student
 sectors: [tech]
@@ -18,13 +18,17 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Sismantle{Tech}"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: cohort-based
     program_structure:
       intake: "2026 program: 2026-06-22 to 2026-07-31"
       pairing: group
       meeting_frequency: weekly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.brightsideopportunities.org/rental-spaces/events
+    note: "Confirmed on official page (https://www.brightsideopportunities.org/rental-spaces/events) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-30
@@ -33,8 +37,8 @@ events_12m:
     - date: 2026-06-22
       title: "Sismantle{Tech} 2026 summer program (2026-06-22 to 2026-07-31)"
       url: https://www.brightsideopportunities.org/sismantle-tech
-      city: "Lancaster"
-status: unverified
+      city: Lancaster
+status: active
 added: 2026-12-31
 found_via: web-search
 found_via_note: "search: Lancaster women AI data cybersecurity coding event (found 2026-12-30; filed from candidates.md during December 2026 clean-up)"
@@ -44,10 +48,32 @@ sources:
     accessed: 2026-12-30
     supports: [offers]
     verified_by: assistant
+  - url: https://www.brightsideopportunities.org/sismantle-tech
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.brightsideopportunities.org/rental-spaces/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.brightsideopportunities.org/benefits/membership-cost
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+price: 275
+price_period: year
+price_notes: "Observed on 2026-12-31 (https://www.brightsideopportunities.org/sismantle-tech): \"$275 / yr\" (currency not explicitly labeled on page)."
+join_url: https://www.brightsideopportunities.org/benefits/membership-cost
 ---
 
 # Bright Side Opportunities Center — Sismantle{Tech}
@@ -103,5 +129,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): 2027 dates, participant cost.

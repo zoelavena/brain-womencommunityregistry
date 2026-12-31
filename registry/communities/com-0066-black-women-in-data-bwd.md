@@ -7,18 +7,18 @@ regions: [US]
 format: in-person
 cost_model: freemium
 price_tiers:
-  - name: "Foundation"
+  - name: Foundation
     kind: dues-tier
     amount: 0
-    includes: "Free"
+    includes: Free
     basis: claimed
-  - name: "Blueprint"
+  - name: Blueprint
     kind: dues-tier
     amount: 20
     period: month
     includes: "Currency not stated"
     basis: claimed
-  - name: "Legacy"
+  - name: Legacy
     kind: dues-tier
     amount: 60
     period: month
@@ -34,15 +34,23 @@ socials:
 offers:
   - type: conference
     claim: "Annual conference, summit or flagship forum described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.blackwomenindata.com/
+    note: "Confirmed on official page (https://www.blackwomenindata.com/) on 2026-12-31."
   - type: newsletter
     claim: "Newsletter described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.blackwomenindata.com/
+    note: "Confirmed on official page (https://www.blackwomenindata.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Atlanta women in data, product and founders search; BWD Summit, 18–20 Sep 2026, Le Meridien Atlanta Perimeter (summit page in results) (found 2026-12-16; filed from candidates.md during December 2026 clean-up)"
@@ -60,12 +68,30 @@ sources:
   - url: https://www.blackwomenindata.com/who-we-are
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://www.blackwomenindata.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.blackwomenindata.com/2027summit
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.blackwomenindata.com/bwdmembership
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.blackwomenindata.com/bwdmembership
 ---
 
 # Black Women in Data (BWD)
@@ -124,5 +150,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): where the organization is based, ticket prices, activity between summits.

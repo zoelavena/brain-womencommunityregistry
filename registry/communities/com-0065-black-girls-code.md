@@ -19,12 +19,16 @@ socials:
 event_platforms:
   - platform: own-site
     url: https://community.wearebgc.org/events
-  - platform: "Eventbrite"
+  - platform: Eventbrite
     url: https://www.eventbrite.com/o/black-girls-code-2943822513
 offers:
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.wearebgc.org/
+    note: "Confirmed on official page (https://www.wearebgc.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -33,7 +37,7 @@ next_event:
   date: 2027-01-18
   url: https://community.wearebgc.org/events/315721
   title: "Activision | Play It Forward: MLK Day of Service"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Black Girls Code New York search; news of its 2026 summer camps in 10 cities (not a source) led to its own news page (found 2026-12-10; filed from candidates.md during December 2026 clean-up)"
@@ -46,22 +50,39 @@ sources:
   - url: https://community.wearebgc.org/events
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
     verified_by: assistant
   - url: https://www.wearebgc.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.wearebgc.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.wearebgc.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.eventbrite.com/o/black-girls-code-2943822513
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://community.wearebgc.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # Black Girls Code
@@ -118,5 +139,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): which cities host camps, camp cost, New York activity.

@@ -4,7 +4,7 @@ type: community
 name: "Brown Girl Angels"
 url: https://browngirlangels.com/
 regions: [US]
-cities: ["Toronto", "New York", "Vancouver", "Austin and others"]
+cities: [Toronto, "New York", Vancouver, "Austin and others"]
 reach: international
 format: in-person
 cost_model: unverified
@@ -19,12 +19,16 @@ socials:
 offers:
   - type: grants-funding
     claim: "Grants, pitch competitions or funding access described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://browngirlangels.com/
+    note: "Confirmed on official page (https://browngirlangels.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Tech Week official calendar (Tech Week MCP); Behind the Angel Check: A Fireside Chaat, Sat 10 Oct 2026, SF, with Get the Check Podcast ([Tech Week](https://www.tech-week.com/calendar/sf/events/behind-the-angel-check-a-fireside-chaat-8feca166-f84c-4f41-b3f5-0054c319e71a)) (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -39,10 +43,18 @@ sources:
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://browngirlangels.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+newsletter_url: https://substack.com/@browngirlangels
 ---
 
 # Brown Girl Angels
@@ -99,5 +111,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost.

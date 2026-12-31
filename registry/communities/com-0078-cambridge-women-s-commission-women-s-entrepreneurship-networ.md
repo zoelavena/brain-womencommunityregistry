@@ -4,7 +4,7 @@ type: community
 name: "Cambridge Women's Commission — Women's Entrepreneurship Network (WEN)"
 url: https://www.cambridgema.gov/departments/womenscommission
 regions: [US]
-cities: ["Cambridge"]
+cities: [Cambridge]
 reach: local
 format: in-person
 cost_model: unverified
@@ -17,12 +17,16 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.cambridgema.gov/departments/womenscommission
+    note: "Confirmed on official page (https://www.cambridgema.gov/departments/womenscommission) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Cambridge women in business search; WEN Fall Meet Up, Wed 14 Oct 2026, 3–4:30pm, Vida Coffee, 222 Broadway, free ([city calendar page](https://www.cambridgema.gov/Departments/womenscommission/Calendar/view.aspx?guid=508eb3bbc460450dab504c6ed65f15d4), opened) (found 2026-12-13; filed from candidates.md during December 2026 clean-up)"
@@ -35,12 +39,31 @@ sources:
   - url: https://www.cambridgema.gov/departments/womenscommission
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://www.cambridgema.gov/departments/womenscommission
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.cambridgema.gov/citycalendar
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.cambridgema.gov/departments/womenscommission/calendar?start=20261228
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://www.cambridgema.gov/Departments/citycouncil/members
+newsletter_url: https://www.cambridgema.gov/Subscribe
 ---
 
 # Cambridge Women's Commission — Women's Entrepreneurship Network (WEN)
@@ -95,5 +118,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): how often it meets.

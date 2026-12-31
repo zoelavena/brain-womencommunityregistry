@@ -16,12 +16,16 @@ socials:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: partial
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.blackbird.house/
+    note: "Mentioned briefly on https://www.blackbird.house/ on 2026-12-31, without full program details or schedule."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Tech Week official calendar (Tech Week MCP); Walking Talking Dollars: Women Founders + Funders Morning Walk, Thu 15 Oct 2026, LA ([Tech Week](https://www.tech-week.com/calendar/la/events/walking-talking-dollars-women-founders-funders-morning-walk-9b5a42a1-55ce-4fa9-b041-bd8daf2b99f3)); also The Blackbird Lounge, Women's Wealth Room: Money, Tech & AI (16 Oct, LA) (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -36,10 +40,30 @@ sources:
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.blackbird.house/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.blackbird.house/private-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.blackbird.house/membership/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.blackbird.house/membership
+contact_url: https://www.blackbird.house/enquire
+newsletter_url: https://www.blackbird.house/newsletter
 ---
 
 # Blackbird House (Blackbird Collective)
@@ -96,5 +120,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): programming calendar.

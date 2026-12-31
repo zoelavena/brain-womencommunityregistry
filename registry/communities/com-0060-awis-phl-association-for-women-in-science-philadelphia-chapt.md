@@ -5,7 +5,7 @@ name: "AWIS-PHL (Association for Women in Science, Philadelphia chapter)"
 url: https://awisphl.org/
 org_type: chapter
 regions: [US]
-cities: ["Philadelphia"]
+cities: [Philadelphia]
 reach: local
 format: hybrid
 cost_model: unverified
@@ -23,10 +23,18 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://awisphl.org/
+    note: "Confirmed on official page (https://awisphl.org/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://awisphl.org/
+    note: "Confirmed on official page (https://awisphl.org/) on 2026-12-31."
 events_12m:
   count: 4
   as_of: 2026-12-28
@@ -48,7 +56,7 @@ next_event:
   date: 2027-01-13
   url: https://awisphl.org/what-we-do/2026-2027-events/
   title: "Career Growth in a Tough Market – Beyond the Resume: Building Your Network, Brand, and Career Opportunities"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Philadelphia girls STEM program search (AWIS-PHL outreach page) (found 2026-12-28; filed from candidates.md during December 2026 clean-up)"
@@ -66,17 +74,35 @@ sources:
   - url: https://awisphl.org/about-us/join/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
     verified_by: assistant
   - url: https://awisphl.org/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://awisphl.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://awisphl.org/what-we-do/2026-2027-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://awisphl.org/what-we-do/past-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://awisphl.org/about-us/join/
 ---
 
 # AWIS-PHL (Association for Women in Science, Philadelphia chapter)
@@ -134,4 +160,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

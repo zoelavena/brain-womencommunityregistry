@@ -5,19 +5,23 @@ name: "AI-Powered Women — Philadelphia chapter"
 url: https://www.aipoweredwomen.com/chapters
 org_type: chapter
 regions: [US]
-cities: ["Philadelphia"]
+cities: [Philadelphia]
 reach: local
 format: in-person
 cost_model: unverified
 sectors: [tech]
 focus_areas: [data-ai]
 event_platforms:
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/ai-powered-women-philadelphia
 offers:
   - type: networking-events
     claim: "Community events or programs described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://luma.com/ai-powered-women-philadelphia
+    note: "Confirmed on official page (https://luma.com/ai-powered-women-philadelphia) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-28
@@ -26,8 +30,8 @@ events_12m:
     - date: 2026-12-01
       title: "AI-Powered Women Philadelphia: LAUNCH NIGHT!"
       url: https://luma.com/sypsgpgs
-      city: "Philadelphia"
-status: unverified
+      city: Philadelphia
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Luma Philadelphia women in tech event search (AI-Powered Women Philadelphia: LAUNCH NIGHT!) (found 2026-12-28; filed from candidates.md during December 2026 clean-up)"
@@ -42,10 +46,29 @@ sources:
     accessed: 2026-12-28
     supports: [offers]
     verified_by: assistant
+  - url: https://www.aipoweredwomen.com/chapters
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/ai-powered-women-philadelphia
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.aipoweredwomen.com/2026-conference
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+who_can_join: women-focused-open-to-all
+join_url: https://www.aipoweredwomen.com/chapters
 ---
 
 # AI-Powered Women — Philadelphia chapter
@@ -100,4 +123,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

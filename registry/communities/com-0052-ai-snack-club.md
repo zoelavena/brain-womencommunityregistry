@@ -40,20 +40,28 @@ socials:
   - https://www.linkedin.com/company/aisnackclub/
   - https://aisnackclub.substack.com/
 event_platforms:
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/aisnackclub
 offers:
   - type: workshops
     claim: "Weekly Bites live sessions (45-60 min)"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: weekly
       session_length: "45-60 min"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://aisnackclub.com/
+    note: "Confirmed on official page (https://aisnackclub.com/) on 2026-12-31."
   - type: peer-circles
     claim: "Monthly Cohorts"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://aisnackclub.com/
+    note: "Confirmed on official page (https://aisnackclub.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -62,7 +70,7 @@ next_event:
   date: 2027-01-08
   url: https://luma.com/aisnack-308g
   title: "Monthly AI Ethics Round Table Discussion"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Oakland women's events search; AI Snack Club: Bay Area Food Bank Volunteer, Fri 11 Dec 2026, Oakland (aggregator, not opened); Coffee & Matcha Meetup, East Bay (Luma, search only) (found 2026-12-11; filed from candidates.md during December 2026 clean-up)"
@@ -75,22 +83,35 @@ sources:
   - url: https://aisnackclub.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "cost_terms"]
+    supports: [event_platforms, cost_terms]
     verified_by: assistant
   - url: https://luma.com/aisnackclub
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://aisnackclub.com/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://aisnackclub.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/aisnackclub
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+newsletter_url: https://aisnackbites.substack.com/
 ---
 
 # AI Snack Club
@@ -142,5 +163,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): member count, monthly price.

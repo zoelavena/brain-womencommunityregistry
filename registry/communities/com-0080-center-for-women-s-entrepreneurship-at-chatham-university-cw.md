@@ -36,17 +36,25 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Member coffee hours"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.cwe.chatham.edu/
+    note: "Confirmed on official page (https://www.cwe.chatham.edu/) on 2026-12-31."
   - type: networking-events
     claim: "Business of Child Care Start-Up"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: cohort-based
     program_structure:
       intake: "Applications 2027-01-04 to 2027-02-01; Tuesday evenings 2027-02-23 to 2027-04-20"
       meeting_frequency: weekly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.cwe.chatham.edu/
+    note: "Confirmed on official page (https://www.cwe.chatham.edu/) on 2026-12-31."
 next_event:
   date: 2027-01-12
   url: https://www.cwe.chatham.edu/events
@@ -60,7 +68,7 @@ outcomes_claimed:
     kind: skills-confidence
     as_of: 2026-12-29
     claimed_at: https://www.cwe.chatham.edu/
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Pittsburgh women's business center events search (CWE calendar, January 2027) (found 2026-12-29; filed from candidates.md during December 2026 clean-up)"
@@ -69,6 +77,21 @@ sources:
     kind: official-site
     accessed: 2026-12-29
     supports: [offers]
+    verified_by: assistant
+  - url: https://www.cwe.chatham.edu/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.cwe.chatham.edu/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.cwe.chatham.edu/events/membership-offer
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
@@ -84,9 +107,12 @@ cohorts:
     cycle_status: announced
     source_url: https://www.cwe.chatham.edu/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.cwe.chatham.edu/membership
 ---
 
 # Center for Women's Entrepreneurship at Chatham University (CWE)
@@ -144,4 +170,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.
