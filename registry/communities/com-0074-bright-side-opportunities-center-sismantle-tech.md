@@ -7,7 +7,7 @@ regions: [US]
 cities: [Lancaster]
 reach: local
 format: in-person
-cost_model: membership
+cost_model: unverified
 career_stages: [student]
 top_career_stage: student
 sectors: [tech]
@@ -70,9 +70,7 @@ cohorts: []
 last_verified: 2026-12-31
 last_verified_by: assistant
 org_type: nonprofit
-price: 275
-price_period: year
-price_notes: "Observed on 2026-12-31 (https://www.brightsideopportunities.org/sismantle-tech): \"$275 / yr\" (currency not explicitly labeled on page)."
+price_notes: "Checked 2026-12-31: Bright Side Opportunities Center lists facility/fitness membership rates ($275/yr standard), but Sismantle{Tech} program cost was not stated on opened pages."
 join_url: https://www.brightsideopportunities.org/benefits/membership-cost
 ---
 

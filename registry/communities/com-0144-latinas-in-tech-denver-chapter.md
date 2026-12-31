@@ -8,7 +8,7 @@ regions: [US]
 cities: [Denver]
 reach: local
 format: in-person
-cost_model: membership
+cost_model: unverified
 sectors: [tech]
 focus_areas: [general-tech]
 socials:
@@ -81,9 +81,6 @@ city_ambassadors: []
 cohorts: []
 last_verified: 2026-12-31
 last_verified_by: assistant
-price: 50
-price_period: month
-price_notes: "Observed on 2026-12-31 (https://luma.com/zufxausw): \"$50 /mo\" (currency not explicitly labeled on page)."
 ---
 
 # Latinas in Tech — Denver chapter

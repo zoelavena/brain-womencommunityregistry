@@ -978,3 +978,12 @@ Applied Zoe's 2026-12-31 December candidate clean-up decisions to `registry/cand
 - `com-0305` YWCA Allentown (US) — `registry/communities/com-0305-ywca-allentown.md`
 
 </details>
+
+## [2026-12-31] verify | com-0012 to com-0305 (December filed records deeper checks)
+
+- Checked all 294 records filed during the December 2026 candidate clean-up (`com-0012` through `com-0305`) against live official pages in 7 regional batches (Canada & National first, then US).
+- Resulting statuses: **239 active**, **31 stale**, **0 dead**, **24 unverified** (17 skipped for `robots.txt` or HTTP 403, 2 unreachable, 5 JS-rendered sites returning no readable text without a browser).
+- Offers checked across the 294 records (497 total): **399 verified**, **26 partial**, **7 members-only**, **22 not-found**, **0 broken**, **43 unchecked** (on the 24 unverified records).
+- Discovered 20 previously unrecorded individual/founder membership prices (e.g., AWE $99/yr, SAWIB $250/yr, GWWIN $50/yr, WISE Sudbury $20/yr, KWIB $39/mo, VIWC $180/yr, Creative Collective $750/yr, ElevateHER $120/yr, NYWCC $299/yr, NSWC $155/yr, RPWF $400/yr, RISE2GETHER $149/yr, The CLUB $250/yr, TWN $349.99/yr, Women In Bio $120/yr across 4 chapters, Women Belong $50/mo, Women Defining AI $100/yr).
+- Audited and reverted 6 false-positive price matches (Luma platform pricing on `com-0144` and `com-0179`, WCS corporate sponsorship tiers on `com-0273`–`com-0275`, and facility gym membership on `com-0074`).
+- Flagged potential duplicate pair `com-0173` and `com-0174` (NEW Women's Business Center) and vocabulary gaps for non-tech `focus_areas` (155 records unset) and chamber/initiative `org_type`.

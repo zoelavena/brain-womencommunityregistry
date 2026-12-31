@@ -7,7 +7,7 @@ regions: [US]
 cities: ["Santa Monica", "Los Angeles and Santa Monica"]
 reach: local
 format: in-person
-cost_model: membership
+cost_model: unverified
 sectors: [tech]
 focus_areas: [software-engineering, data-ai]
 access:
@@ -92,9 +92,6 @@ city_ambassadors: []
 cohorts: []
 last_verified: 2026-12-31
 last_verified_by: assistant
-price: 50
-price_period: month
-price_notes: "Observed on 2026-12-31 (https://luma.com/t8h0130t): \"$50 /mo\" (currency not explicitly labeled on page)."
 ---
 
 # No Code Girl

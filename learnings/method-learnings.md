@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-27
+updated: 2026-12-31
 ---
 
 # Method learnings
@@ -8,6 +8,18 @@ updated: 2026-12-27
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2026-12-31, evening: deeper checks on 294 December filed records
+
+### What worked
+- Checking `robots.txt` per origin before opening pages and processing in regional batches (~40–45 records per commit) kept all 294 records (`com-0012`–`com-0305`) verifiable cleanly with zero YAML or vocabulary errors. → [[log]]
+- Raising the HTML read buffer from 350 KB to 1.5 MB and stripping inline `@font-face` / Wix CSS blocks unlocked 6 Wix-hosted SSR sites in Canada alone that otherwise looked like empty shells.
+- Auditing every newly discovered price against its surrounding sentence caught false positives that automated extraction otherwise misses: Luma's own platform pricing page (`$50/mo` for weekly email sends) linked from community calendars, WCS corporate sponsorship tiers (`$8,000/yr`), and a parent community center's gym membership rate.
+
+### What didn't
+- 17 sites returned `HTTP 403` (9 on `robots.txt`, 7 on homepage) or `robots.txt Disallow: /` (1) and were skipped as `unverified`.
+- 5 sites (`com-0017`, `com-0104`, `com-0129`, `com-0143`, `com-0166`) are client-side JS shells with no readable SSR text; they stay `unverified` until a browser check is possible.
+- 155 of the 294 records have no `focus_areas` value because `schema/vocabulary.md` currently covers only tech and STEM focus areas, leaving women's business, chamber, leadership and non-tech entrepreneurship groups without a matching slug.
 
 ## 2026-12-31, later afternoon: people field follow-up
 

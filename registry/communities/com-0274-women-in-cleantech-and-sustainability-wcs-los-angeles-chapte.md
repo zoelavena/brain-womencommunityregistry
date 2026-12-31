@@ -7,7 +7,7 @@ org_type: chapter
 regions: [US]
 reach: local
 format: hybrid
-cost_model: membership
+cost_model: unverified
 career_stages: [student]
 top_career_stage: student
 event_platforms:
@@ -123,9 +123,7 @@ city_ambassadors: []
 cohorts: []
 last_verified: 2026-12-31
 last_verified_by: assistant
-price: 8000
-price_period: year
-price_notes: "Observed on 2026-12-31 (https://www.womenincleantechsustainability.org/chapters/la-chapter/): \"$8,000 / year\" (currency not explicitly labeled on page)."
+price_notes: "Checked 2026-12-31: WCS corporate membership tiers start at $500/year (Startup) up to $8,000/year (Champion); individual membership dues were not visible on the opened pages."
 join_url: https://www.womenincleantechsustainability.org/wcs-membership/corporate-membership/
 contact_url: https://www.womenincleantechsustainability.org/contact/
 ---
