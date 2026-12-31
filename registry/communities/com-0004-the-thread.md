@@ -99,6 +99,9 @@ sources:
     accessed: 2026-12-27
     supports: [event_platforms, next_event]
     verified_by: assistant
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
 ---
 
 # The Thread
@@ -167,3 +170,7 @@ FLATTEN sources AS s
 ## Career stages backfill (2026-12-29)
 
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+
+## People backfill (2026-12-31)
+
+- **People backfill (2026-12-31):** Checked the official homepage and linked pages. The member directory lists members, which are not collected. No speakers, coaches, mentors or city ambassadors are publicly listed, so the three lists are empty.

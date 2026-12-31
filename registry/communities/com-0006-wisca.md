@@ -128,6 +128,9 @@ sources:
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
 ---
 
 # WiSCA
@@ -233,3 +236,7 @@ FLATTEN sources AS s
 ## Career stages backfill (2026-12-29)
 
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+
+## People backfill (2026-12-31)
+
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None were found, so the three lists are empty.

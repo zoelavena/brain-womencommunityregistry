@@ -57,6 +57,12 @@ top_career_stage: student
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): Alberta Women's Science Network (AWSN) says "Whether you are a young aspiring scientist, a student exploring future career paths" (`student`). Source: https://www.awsn.org/
 - **Source:** https://www.awsn.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### IEEE Southern Alberta Section — Women in Engineering
 - **Section:** Alberta (CA-AB)
@@ -65,6 +71,12 @@ top_career_stage: student
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Official site could not be used (ReadTimeout). Other attempts: https://www.southern-alberta.ieeecanada.org/about/affinity-groups/ (unreachable: SSLError); http://southern-alberta.ieeecanada.org/about/affinity-groups/ (ReadTimeout); http://www.southern-alberta.ieeecanada.org/about/affinity-groups/ (unreachable: ConnectionError). No socials added.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### YYC Women Techmakers
 - **Section:** Alberta (CA-AB)
@@ -130,6 +142,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://wcecanada.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Edmonton Unlimited — Women in Tech & Innovation series and Wired for Potential
 - **Section:** Alberta (CA-AB)
@@ -179,6 +197,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: senior, founder.
 - **Note:** Career stages (2026-12-29): Edmonton Unlimited — Women in Tech & Innovation series and Wired for Potential says "Wired for Potential is designed for women tech founders and senior leaders who are actively scaling ventures with validated" (`senior`, `founder`). Source: https://edmontonunlimited.com/programs/wired-for-potential/
 - **Source:** https://edmontonunlimited.com/programs/wired-for-potential/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Lean In Calgary (Lean In Canada city network)
 - **Section:** Alberta (CA-AB)
@@ -216,6 +240,12 @@ event_platforms:
 - **Source:** https://engage.isaca.org/events/calendar (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Tech Connect Alberta
 - **Section:** Alberta (CA-AB)
@@ -231,6 +261,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### HER Tech Connect (Calgary)
 - **Section:** Alberta (CA-AB)
@@ -296,6 +332,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.sawib.ca/contact (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Alberta Women Entrepreneurs (AWE)
 - **Section:** Alberta (CA-AB)
@@ -329,6 +371,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.awebusiness.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Business Medicine Hat
 - **Section:** Alberta (CA-AB)
@@ -360,6 +408,20 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://wibmedicinehat.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers:
+  - name: "Julia Lacey"
+    event_date: 2026-11-20
+    event_title: "empowerment SERIES"
+    source_url: "https://wibmedicinehat.com/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** The homepage says the November 20, 2026 networking lunch had "guest speaker, Julia Lacey". Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### YMM STEMWomen (Fort McMurray)
 - **Section:** Alberta (CA-AB)
@@ -403,6 +465,12 @@ career_stages:
 - **Note:** Career stages (2026-12-29): aspiHer Women's Club (AspiHer) says "We are a community of leaders, entrepreneurs" (`founder`). Source: https://aspiher.ca/
 - **Note:** Career stages (2026-12-29): aspiHer Women's Club (AspiHer) also says "Our women’s business club is dedicated to supporting women leaders and entrepreneurs through networking"; this audience wording (women leaders) is recorded only as a note. Source: https://aspiher.ca/
 - **Source:** https://aspiher.ca/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Agile and Tech Calgary
 - **Section:** Alberta (CA-AB)
@@ -455,6 +523,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: career-changer.
 - **Note:** Career stages (2026-12-29): WinTECH (Women in TECH) says "Whether you're looking to transition into tech" (`career-changer`). Source: https://womenintechcommunity.org/
 - **Source:** https://womenintechcommunity.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WSTEM TO (Women in STEM Toronto)
 - **Section:** Ontario (CA-ON)
@@ -482,6 +556,12 @@ socials:
 - **Source:** https://wstemto.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 - **Note:** Career stages (2026-12-29): WSTEM TO (Women in STEM Toronto) also says "A Toronto-based initiative aimed at creating a strong & supportive community of women leaders in STEM"; this audience wording (women leaders) is recorded only as a note. Source: https://wstemto.com/
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### SWE Toronto Affiliate
 - **Section:** Ontario (CA-ON)
@@ -513,6 +593,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Product — Toronto chapter
 - **Section:** Ontario (CA-ON)
@@ -534,6 +620,12 @@ top_career_stage: mid-career
 - **Note:** Career stages (2026-12-29): Women in Product — Toronto chapter says "An 8-week leadership program for mid-career women in product" (`mid-career`). Source: https://womenpm.org/programs/
 - **Note:** Career stages (2026-12-29): Women in Product — Toronto chapter also says "and empower a global community of women product managers who build impactful products here in Toronto"; this audience wording (product managers) is recorded only as a note. Source: https://womenpm.org/join-our-community/toronto/
 - **Source:** https://womenpm.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WCT — Greater Toronto Area, National Capital Region, Waterloo Region and London chapters
 - **Section:** Ontario (CA-ON)
@@ -561,6 +653,12 @@ top_career_stage: executive
 - **Note:** Career stages (2026-12-29): WCT — Greater Toronto Area, National Capital Region, Waterloo Region and London chapters says "Tailored for mid-level managers" (`senior`). Source: https://wct-fct.com/programs/
 - **Note:** Career stages (2026-12-29): WCT — Greater Toronto Area, National Capital Region, Waterloo Region and London chapters says "The Pinnacle Project is for women in Director and VP roles aspiring to move into C-Suite roles" (`executive`). Source: https://wct-fct.com/programs/
 - **Source:** https://wct-fct.com/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Tech2Step Ottawa
 - **Section:** Ontario (CA-ON)
@@ -597,6 +695,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Woven (community for women in data and AI) says "For Founders" (`founder`). Source: https://www.joinwoven.com/
 - **Source:** https://www.joinwoven.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women Who Network (WWN)
 - **Section:** Ontario (CA-ON)
@@ -625,6 +729,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Women Who Network (WWN) says "Women Who Network — Toronto's Home for Ambitious Women Entrepreneurs" (`founder`). Source: https://www.womenwhonetwork.co/
 - **Source:** https://www.womenwhonetwork.co/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WoSEC Ottawa (Women of Security)
 - **Section:** Ontario (CA-ON)
@@ -653,6 +763,12 @@ top_career_stage: student
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: student.
 - **Note:** Career stages (2026-12-29): WoSEC Ottawa (Women of Security) says "Whether you're a student who wants to pursue a career in the sciences" (`student`). Source: https://www.womenofsecurity.com/
 - **Source:** https://www.womenofsecurity.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Leading Cyber Ladies — Toronto chapter
 - **Section:** Ontario (CA-ON)
@@ -677,6 +793,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://leadingcyberladies.github.io/leadingcyebrladies/chapters.html (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Ladies that UX — Toronto chapter
 - **Section:** Ontario (CA-ON)
@@ -695,6 +817,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear. Used alternate address https://www.ladiesthatux.com/toronto/.
 - **Source:** https://ladiesthatux.com/toronto/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Tech x Women (Communitech)
 - **Section:** Ontario (CA-ON)
@@ -721,6 +849,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Tech x Women (Communitech) says "Programs, funding and peer connections for women and non-binary founders." (`founder`). Source: https://www.communitech.ca/programs/fierce-founders/
 - **Source:** https://www.communitech.ca/programs/fierce-founders/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women on Site (WOS)
 - **Section:** Ontario (CA-ON)
@@ -754,6 +888,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.womenonsite.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### FutureHer (Adelois Consulting)
 - **Section:** Ontario (CA-ON)
@@ -781,6 +921,12 @@ career_stages:
 - **Note:** Career stages (2026-12-29): FutureHer (Adelois Consulting) says "Our mentorship services are designed for girls and young women exploring STEM, university students, recent graduates" (`early-career`). Source: https://adelois.com/big-sister-services/
 - **Note:** Career stages (2026-12-29): Existing top_career_stage (student) kept; the pages checked now also state early-career.
 - **Source:** https://adelois.com/big-sister-services/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Galhood (Toronto)
 - **Section:** Ontario (CA-ON)
@@ -819,6 +965,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Guelph-Wellington Women in Networking (GWWIN) says "is a community of women entrepreneurs" (`founder`). Source: https://www.gwwin.ca/
 - **Source:** https://www.gwwin.ca/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Glow Collective (GLOW), Guelph
 - **Section:** Ontario (CA-ON)
@@ -843,6 +995,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): The Glow Collective (GLOW), Guelph says "The Glow Collective is for women in leadership and female entrepreneurs looking to grow personally and professionally" (`founder`). Source: https://www.theglowcollectivehub.com/why-we-glow
 - **Source:** https://www.theglowcollectivehub.com/why-we-glow (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### All Women Entrepreneurship Circuit (AWEC Canada), Kingston
 - **Section:** Ontario (CA-ON)
@@ -879,6 +1037,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): All Women Entrepreneurship Circuit (AWEC Canada), Kingston says "Empowering women entrepreneurs to thrive in business and life." (`founder`). Source: https://www.awecca.com/
 - **Source:** https://www.awecca.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WISE Sudbury (Women in Science, Engineering, Trades and Technology)
 - **Section:** Ontario (CA-ON)
@@ -904,6 +1068,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://wisesudbury.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### EmpowHER Niagara (EmpowHER Niagara Business Club)
 - **Section:** Ontario (CA-ON)
@@ -941,6 +1111,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): EmpowHER Niagara (EmpowHER Niagara Business Club) says "Empowering Business Owners to Thrive" (`founder`). Source: https://www.empowherniagara.com/
 - **Source:** https://www.empowherniagara.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Future Black Female (FBF), St. Catharines
 - **Section:** Ontario (CA-ON)
@@ -971,6 +1147,12 @@ career_stages:
 - **Note:** Career stages (2026-12-29): Future Black Female (FBF), St. Catharines says "to support Black women entrepreneurs in the Niagara Region" (`founder`). Source: https://www.futureblackfemale.com/programs
 - **Note:** Career stages (2026-12-29): Future Black Female (FBF), St. Catharines also says "globe to social, political and economic opportunities for Black girls and young women (16-22 years)."; this audience wording (girls and school-age audiences) is recorded only as a note. Source: https://www.futureblackfemale.com/
 - **Source:** https://www.futureblackfemale.com/programs (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### BVZ Women Who Build (Brampton Venture Zone by TMU)
 - **Section:** Ontario (CA-ON)
@@ -990,6 +1172,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): BVZ Women Who Build (Brampton Venture Zone by TMU) says "event series supporting women tech founders" (`founder`). Source: https://www.torontomu.ca/zone-learning/venture-zone-brampton/programming/bvzwomenwhobuild/
 - **Source:** https://www.torontomu.ca/zone-learning/venture-zone-brampton/programming/bvzwomenwhobuild/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WEtech Alliance — InnovateHER event series, Windsor
 - **Section:** Ontario (CA-ON)
@@ -1037,6 +1225,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): WEtech Alliance — InnovateHER event series, Windsor says "connect with a community of growth minded women and women-identifying entrepreneurs over small bites and refreshments" (`founder`). Source: https://www.wetech-alliance.com/event/innovateher-art-ai-event/
 - **Source:** https://www.wetech-alliance.com/event/innovateher-art-ai-event/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### IEEE Hamilton Section — Women in Engineering (WIE)
 - **Section:** Ontario (CA-ON)
@@ -1234,6 +1428,12 @@ top_career_stage: student
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): iWIST (Island Women in Science and Technology) says "iWIST student members gain access to all personal benefits for a discounted price." (`student`). Source: https://www.iwist.ca/iwist-membership
 - **Source:** https://www.iwist.ca/iwist-membership (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### ZILIUDI
 - **Section:** British Columbia (CA-BC)
@@ -1281,6 +1481,12 @@ socials:
 - **Source:** https://ziliudi.io/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 - **Note:** Career stages (2026-12-29): ZILIUDI also says "technology industry, especially those navigating career transitions."; this audience wording (women in career transition) is recorded only as a note. Source: https://ziliudi.io/
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### VanWIT (Vancouver Women in Technology)
 - **Section:** British Columbia (CA-BC)
@@ -1309,6 +1515,12 @@ top_career_stage: mid-career
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: mid-career.
 - **Note:** Career stages (2026-12-29): Women in Product — Vancouver chapter says "An 8-week leadership program for mid-career women in product" (`mid-career`). Source: https://womenpm.org/programs/
 - **Source:** https://womenpm.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WCT — British Columbia chapter
 - **Section:** British Columbia (CA-BC)
@@ -1333,6 +1545,12 @@ top_career_stage: executive
 - **Note:** Career stages (2026-12-29): WCT — British Columbia chapter says "Tailored for mid-level managers" (`senior`). Source: https://wct-fct.com/programs/
 - **Note:** Career stages (2026-12-29): WCT — British Columbia chapter says "The Pinnacle Project is for women in Director and VP roles aspiring to move into C-Suite roles" (`executive`). Source: https://wct-fct.com/programs/
 - **Source:** https://wct-fct.com/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### IEEE Thompson Okanagan Section — Women in Engineering
 - **Section:** British Columbia (CA-BC)
@@ -1348,6 +1566,12 @@ event_platforms:
 - **Source:** http://www.okanagan.ieee.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### YYJ Tech Ladies
 - **Section:** British Columbia (CA-BC)
@@ -1405,6 +1629,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://wcecanada.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### DAWEG (Development and Advancement of Women in Engineering and Geosciences), Victoria
 - **Section:** British Columbia (CA-BC)
@@ -1448,6 +1678,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Failed to load (robots HTTP 500) on https://bwbntechhub.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots HTTP 500). Other attempts: https://www.bwbntechhub.com/ (robots HTTP 500); http://bwbntechhub.com/ (robots HTTP 500); http://www.bwbntechhub.com/ (robots HTTP 500). No socials added.
 - **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt HTTP 500). No career stages added.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### IEEE Victoria Section — Women in Engineering
 - **Section:** British Columbia (CA-BC)
@@ -1468,6 +1704,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://r7.ieee.org/victoria-wie/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Ladies that UX — Vancouver chapter
 - **Section:** British Columbia (CA-BC)
@@ -1490,6 +1732,12 @@ event_platforms:
 - **Source:** https://ladiesthatux.com/vancouver/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Official site could not be used (ReadTimeout). No career stages added.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Megaphone Project
 - **Section:** British Columbia (CA-BC)
@@ -1539,6 +1787,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Megaphone Project says "membership community for women entrepreneurs and women in business seeking real connection" (`founder`). Source: https://www.megaphoneproject.com/
 - **Source:** https://www.megaphoneproject.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Nanaimo Women's Business Network (NWBN)
 - **Section:** British Columbia (CA-BC)
@@ -1573,6 +1827,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Nanaimo Women's Business Network (NWBN) says "The NWBN is dedicated to supporting community members, entrepreneurs, and business professionals in achieving their highest potential." (`founder`). Source: https://www.nanaimowbn.com/
 - **Source:** https://www.nanaimowbn.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WeBC (Women's enterprise organization of BC)
 - **Section:** British Columbia (CA-BC)
@@ -1610,6 +1870,204 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): WeBC (Women's enterprise organization of BC) says "Supporting Women Entrepreneurs in BC" (`founder`). Source: https://we-bc.ca/
 - **Source:** https://we-bc.ca/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors:
+  - name: "Kristy Giles"
+    role: mentor
+    company: "G6 Fitness"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Jasmine Parmar"
+    role: mentor
+    company: "Eden Salon"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Shalene Takara"
+    role: mentor
+    company: "Safe Space Counselling"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Carolyn Gibson"
+    role: mentor
+    company: "WeBC Regional Ambassador"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Fern Sabo"
+    role: mentor
+    company: "WeBC Regional Ambassador"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Sonia Bozzi"
+    role: mentor
+    company: "Guilt & Co"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Clare Kelly"
+    role: mentor
+    company: "Cedar Creek CPA"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Bobbi Leach"
+    role: mentor
+    company: "Strategy that delivers growth"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Cassandra Hui"
+    role: mentor
+    company: "Heal Mary"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Allisha Heidt"
+    role: mentor
+    company: "Chickpeace Zero Waste Refillery"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Kris McCleary"
+    role: mentor
+    company: "Kris McCleary Consulting"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Tamara Thompson Levi"
+    role: mentor
+    company: "Shine Dance Festival"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Jenny Ambrose"
+    role: mentor
+    company: "The Makehouse"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Sara Wang"
+    role: mentor
+    company: "VIV Coaching"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Ofri Livneh"
+    role: mentor
+    company: "Ofri Livneh Coaching and Consulting"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Loredana Moretti"
+    role: mentor
+    company: "Panetti Financial Management Ltd."
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Lianne Wessner"
+    role: mentor
+    company: "Lianne Wessner Coaching and Pukalily Aromatherapy"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Tara Black"
+    role: mentor
+    company: "Origin Gluten-Free Bakery"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Connie Ekelund"
+    role: mentor
+    company: "Synergy CMC"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Jennifer Hood"
+    role: mentor
+    company: "Jump Gymnastics"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Shawna Bryant"
+    role: mentor
+    company: "EV Ergonomics Corp"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Denise Young"
+    role: mentor
+    company: "Tiger's Eye Advisory Group Ltd."
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Corina Ludwig"
+    role: mentor
+    company: "FunctionFox Systems Inc."
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Charlotte Ferreux"
+    role: mentor
+    company: "Thrive Coaching & Consulting"
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** The "Meet our Mentors" page lists mentors. The page says the network has over 100 mentors; only the mentors shown on the page are recorded. Two mentors are also labelled "WeBC Regional Ambassador"; they are recorded as mentors, not as city ambassadors. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Northern BC Women in Business Association
 - **Section:** British Columbia (CA-BC)
@@ -1633,6 +2091,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://northernbcwib.ca/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Resilient Women in Business (Nanaimo)
 - **Section:** British Columbia (CA-BC)
@@ -1695,6 +2159,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Kootenay Women in Business (KWIB) says "Empowering Kootenay Women Entrepreneurs - Kootenay Women In Business" (`founder`). Source: https://www.kootenaywomen.com/
 - **Source:** https://www.kootenaywomen.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Comox Valley Women's Business Network (CVWBN)
 - **Section:** British Columbia (CA-BC)
@@ -1731,6 +2201,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Comox Valley Women's Business Network (CVWBN) says "Supporting Women Entrepreneurs in BC through Collaboration" (`founder`). Source: https://www.cvwbn.org/
 - **Source:** https://www.cvwbn.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Vancouver Island Women Connect (VIWC)
 - **Section:** British Columbia (CA-BC)
@@ -1761,6 +2237,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Vancouver Island Women Connect (VIWC) says "Membership is designed for women entrepreneurs" (`founder`). Source: https://www.viwconnect.com/membership
 - **Source:** https://www.viwconnect.com/membership (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### BC Women's Business Network (BCWBN)
 - **Section:** British Columbia (CA-BC)
@@ -1796,6 +2278,12 @@ top_career_stage: senior
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: senior, founder.
 - **Note:** Career stages (2026-12-29): Penticton Women in Business (PWIB) says "organization that brings together businesses of all sizes, non-profits, entrepreneurs, managers" (`senior`, `founder`). Source: https://www.penticton.org/who-we-are
 - **Source:** https://www.penticton.org/who-we-are (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Langley Women's Business Network
 - **Section:** British Columbia (CA-BC)
@@ -1848,6 +2336,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Chilliwack Chamber Women's Leadership Collective says "workshops to empower business owners and entrepreneurs." (`founder`). Source: https://www.chilliwackchamber.com/
 - **Source:** https://www.chilliwackchamber.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Vernon Women in Business (VWIB)
 - **Section:** British Columbia (CA-BC)
@@ -1913,6 +2407,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): Science World — Girls and STEAM says "FSL programs for grade 10-12 students." (`student`). Source: https://www.scienceworld.ca/join-our-team/
 - **Source:** https://www.scienceworld.ca/join-our-team/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ## National and multi-province
 
@@ -1944,6 +2444,12 @@ top_career_stage: executive
 - **Note:** Career stages (2026-12-29): Women in Communications & Technology (WCT) says "Tailored for mid-level managers" (`senior`). Source: https://wct-fct.com/programs/
 - **Note:** Career stages (2026-12-29): Women in Communications & Technology (WCT) says "The Pinnacle Project is for women in Director and VP roles aspiring to move into C-Suite roles" (`executive`). Source: https://wct-fct.com/programs/
 - **Source:** https://wct-fct.com/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Canada Learning Code (Career Collective)
 - **Section:** National and multi-province
@@ -1981,6 +2487,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.wicys.org/wicys-western-canada-affiliate/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in AI (WAI) Canada
 - **Section:** National and multi-province
@@ -2006,6 +2518,12 @@ top_career_stage: early-career
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: early-career.
 - **Note:** Career stages (2026-12-29): Women in AI (WAI) Canada says "assist those women who are already in their early career or aspire to be in a career in AI" (`early-career`). Source: https://www.womeninai.co/canada
 - **Source:** https://www.womeninai.co/canada (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women CyberSecurity Society (WCS2)
 - **Section:** National and multi-province
@@ -2031,6 +2549,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://womencybersecuritysociety.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### CanWIT (Canadian Women in Technology)
 - **Section:** National and multi-province
@@ -2064,6 +2588,12 @@ top_career_stage: student
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: student.
 - **Note:** Career stages (2026-12-29): Women in Tech® Canada says "Whether you’re a seasoned professional, a student aspiring to enter the tech field" (`student`). Source: https://women-in-tech.org/ca/
 - **Source:** https://women-in-tech.org/ca/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Femme Alliance Network (FAN)
 - **Section:** National and multi-province
@@ -2092,6 +2622,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: career-changer.
 - **Note:** Career stages (2026-12-29): Femme Alliance Network (FAN) says "FAN supports women in transition - those navigating career change" (`career-changer`). Source: https://www.femmealliancenetwork.com/about-us
 - **Source:** https://www.femmealliancenetwork.com/about-us (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Payments — Canadian chapter
 - **Section:** National and multi-province
@@ -2108,6 +2644,12 @@ events_12m:
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 - **Note:** Career stages (2026-12-29): Women in Payments — Canadian chapter also says "This module is ideal for people leaders shaping the teams and talent strategies their organizations will need next."; this audience wording (people leaders) is recorded only as a note. Source: https://womeninpayments.org/leadership-collective-2027-cohort-4/
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### CryptoChicks
 - **Section:** National and multi-province
@@ -2153,6 +2695,62 @@ event_platforms:
 - **Source:** https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers:
+  - name: "Nick McKerrall"
+    company: "Databricks"
+    title: "Tech General Manager"
+    event_date: 2026-09-24
+    event_title: "Women Shaping Data + AI, Calgary Edition"
+    source_url: "https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Vanessa DAlessandro"
+    company: "CNRL"
+    title: "Director, Supply Management, Commercial Excellence and Inventory"
+    event_date: 2026-09-24
+    event_title: "Women Shaping Data + AI, Calgary Edition"
+    source_url: "https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Adrienne Robbins"
+    company: "Data Elephant"
+    title: "CEO, Co- Founder"
+    event_date: 2026-09-24
+    event_title: "Women Shaping Data + AI, Calgary Edition"
+    source_url: "https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Natalie Hewton-Waters"
+    company: "Parkland Corporation"
+    title: "Head of Data Products and AI"
+    event_date: 2026-09-24
+    event_title: "Women Shaping Data + AI, Calgary Edition"
+    source_url: "https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Sophia Munoz-Guzman"
+    company: "Cenovus Energy"
+    title: "Senior Manager Data & AI Governance"
+    event_date: 2026-09-24
+    event_title: "Women Shaping Data + AI, Calgary Edition"
+    source_url: "https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** The Calgary Edition event page (Thursday, September 24, 2026) lists one speaker and four panelists. The facilitator is not recorded. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WomenHack
 - **Section:** National and multi-province
@@ -2193,6 +2791,12 @@ top_career_stage: early-career
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: early-career.
 - **Note:** Career stages (2026-12-29): WomenHack says "The WomenHack speed interview format is particularly well-suited for early-career women transitioning from education to the workforce" (`early-career`). Source: https://womenhack.com/girls-in-tech/
 - **Source:** https://womenhack.com/girls-in-tech/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### BrainSTEM Alliance
 - **Section:** National and multi-province
@@ -2268,6 +2872,28 @@ socials:
 - **Source:** https://blackkidscode.com/programs/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 - **Note:** Career stages (2026-12-29): Black Kids Code (Girls) also says "safe and encouraged—we empower girls to see themselves as future innovators"; this audience wording (girls and school-age audiences) is recorded only as a note. Source: https://blackkidscode.com/about-us/
+```yaml
+past_speakers: []
+coaches_mentors:
+  - name: "Ayobami Ojo (Ayo)"
+    role: mentor
+    title: "Program Lead, After School & Summer Camp Black Kids Code (Girls)"
+    source_url: "https://blackkidscode.com/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Iyimide Shola-Shittu"
+    role: mentor
+    title: "Toronto Chapter Leader, Black Kids Code (Girls)"
+    source_url: "https://blackkidscode.com/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** The mentors page lists two people under "MENTOR PROFILE". Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WiSPY (Women in Software & Python)
 - **Section:** National and multi-province
@@ -2296,6 +2922,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 7 social accounts.
 - **Source:** http://www.womeninsoftware.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WomenTech Network
 - **Section:** National and multi-province
@@ -2341,6 +2973,239 @@ top_career_stage: early-career
 - **Note:** Career stages (2026-12-29): WomenTech Network says "Whether you're changing careers" (`career-changer`). Source: https://www.womentech.net/women-in-tech-mentoring-platform
 - **Source:** https://www.womentech.net/women-in-tech-mentoring-platform (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 - **Source:** https://www.womentech.net/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors:
+  - name: "Kasia Szczesniak"
+    role: mentor
+    title: "Leadership Transformation Expert & Speaker"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Ozohu Adejumo"
+    role: mentor
+    company: "Cambridge University Press & Assessment"
+    title: "Product Leader"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Gayatri Tavva"
+    role: mentor
+    company: "Amazon"
+    title: "Senior Data Engineer"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Michelle Coombs"
+    role: mentor
+    company: "Oprising · The Tech Leader Network"
+    title: "Founder & Director"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Alexandra Voinea"
+    role: mentor
+    company: "FintechOS"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Ayfar Khan"
+    role: mentor
+    company: "Ayfar.tech"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Gargi"
+    role: mentor
+    company: "CustomerInsights.AI"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Kandaka Dua"
+    role: mentor
+    company: "The Kandaka Agency"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Andra Hodea"
+    role: mentor
+    company: "Dr. Reddy’s Laboratories"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Alisa Tikhova"
+    role: mentor
+    company: "Rabobank"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Shari Nishida"
+    role: mentor
+    company: "NexGen Consulting"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Paru Nackeeran"
+    role: mentor
+    company: "Rise with I.C.E."
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Kasia Sadowska"
+    role: mentor
+    company: "Founder Institute Austria"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Shilpi Mitra"
+    role: mentor
+    company: "Microsoft"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Anemari Fiser"
+    role: mentor
+    company: "AF – Level up in tech"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Ariadna Trueba"
+    role: mentor
+    company: "Parser"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Jennifer L. Bryan"
+    role: mentor
+    company: "ABCHANGE Consultancy"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Shallu Bhagat"
+    role: mentor
+    company: "Audible"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Palak Kamdar"
+    role: mentor
+    company: "JPMorganChase"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Mariana Carvalho"
+    role: mentor
+    company: "Brazilians in Tech"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Ruxandra Dariescu"
+    role: mentor
+    company: "Rux Dariescu Coaching"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Stephanie C."
+    role: mentor
+    company: "Activision Blizzard"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Rhonda Childress"
+    role: mentor
+    company: "Kyndryl"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Monica Bajaj"
+    role: mentor
+    company: "Auth0"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Akua Opong"
+    role: mentor
+    company: "LSEG"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Kesha Williams"
+    role: mentor
+    company: "A Cloud Guru"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Muazma Zahid"
+    role: mentor
+    company: "Microsoft"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Taniya Mishra"
+    role: mentor
+    company: "SureStart"
+    source_url: "https://www.womentech.net/women-in-tech-mentoring-platform"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** The mentoring program page shows four mentors and the Mentor of the Year winners from 2020 to 2026, recorded as mentors. Global ambassadors are listed by country, not by city, so no city ambassadors are recorded. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ## United States (US)
 
@@ -2386,6 +3251,12 @@ top_career_stage: executive
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: executive, founder.
 - **Note:** Career stages (2026-12-29): NYC Fintech Women says "Our events bring together founders, investors, and executives across every corner of financial services." (`executive`, `founder`). Source: https://www.nycfintechwomen.com/
 - **Source:** https://www.nycfintechwomen.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Security and Privacy (WISP)
 - **Section:** United States (US)
@@ -2414,6 +3285,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.wisporg.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WiCyS NY Metro Affiliate
 - **Section:** United States (US)
@@ -2462,6 +3339,12 @@ top_career_stage: senior
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: senior.
 - **Note:** Career stages (2026-12-29): getWITit (NY & NJ chapter) says "is designed for all people in tech who are ready to move from manager to strategic leader." (`senior`). Source: https://getwitit.org/catalyst-leadership-program
 - **Source:** https://getwitit.org/catalyst-leadership-program (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women In Product — New York City chapter
 - **Section:** United States (US)
@@ -2483,6 +3366,12 @@ top_career_stage: mid-career
 - **Note:** Career stages (2026-12-29): Women In Product — New York City chapter says "An 8-week leadership program for mid-career women in product" (`mid-career`). Source: https://womenpm.org/programs/
 - **Note:** Career stages (2026-12-29): Women In Product — New York City chapter also says "and empower a global community of women product managers who build impactful products here in New York City."; this audience wording (product managers) is recorded only as a note. Source: https://womenpm.org/join-our-community/new-york-city/
 - **Source:** https://womenpm.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Latinas in Tech — New York City chapter
 - **Section:** United States (US)
@@ -2491,6 +3380,12 @@ top_career_stage: mid-career
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### New York Women's Chamber of Commerce (NYWCC)
 - **Section:** United States (US)
@@ -2520,6 +3415,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): New York Women's Chamber of Commerce (NYWCC) says "Promoting, Connecting and Opening Doors for Women Entrepreneurs." (`founder`). Source: https://www.nywcc.org/home
 - **Source:** https://www.nywcc.org/home (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Intrepid Museum — Girls in Science & Engineering Day
 - **Section:** United States (US)
@@ -2550,6 +3451,12 @@ event_platforms:
 - **Source:** https://intrepidmuseum.org/events/calendar (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Data + Women NYC (Tableau User Group)
 - **Section:** United States (US)
@@ -2583,6 +3490,12 @@ event_platforms:
 - **Source:** https://usergroups.tableau.com/events/details/tableau-data-women-nyc-presents-the-ai-future-of-tableau-public-roadmap-amp-community-discussion/ (official-site, verified_by: assistant; checked 2026-12-27; supports: events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WE NYC (Women Entrepreneurs NYC)
 - **Section:** United States (US)
@@ -2678,6 +3591,12 @@ career_stages:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Girls Who Code
 - **Section:** United States (US)
@@ -2718,6 +3637,12 @@ career_stages:
 - **Note:** Career stages (2026-12-29): Girls Who Code says "supporting college-aged students and early career professionals (18-25)" (`student`, `early-career`). Source: https://girlswhocode.com/programs
 - **Note:** Career stages (2026-12-29): Existing top_career_stage (student) kept; the pages checked now also state early-career.
 - **Source:** https://girlswhocode.com/programs (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Black Girls Code
 - **Section:** United States (US)
@@ -2753,6 +3678,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 6 social accounts.
 - **Source:** https://www.wearebgc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Girls Inc. of New York City
 - **Section:** United States (US)
@@ -2782,6 +3713,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): Girls Inc. of New York City says "movement to effect positive change with and for students." (`student`). Source: https://www.girlsincnyc.org/
 - **Source:** https://www.girlsincnyc.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Queens Women's Chamber of Commerce (QWCC)
 - **Section:** United States (US)
@@ -2832,6 +3769,12 @@ top_career_stage: executive
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: senior, executive.
 - **Note:** Career stages (2026-12-29): Lesbians Who Tech & Allies (LWT) says "Join 200 executives for a curated three-day experience for senior leaders navigating AI strategy, organizational transformation, and executive growth." (`senior`, `executive`). Source: https://lwtsquad.com/lwtsummit-2027/
 - **Source:** https://lwtsquad.com/lwtsummit-2027/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### AIANY Women in Architecture Committee — Girls Build!
 - **Section:** United States (US)
@@ -2855,6 +3798,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Brooklyn Women's Business Center (BWBC)
 - **Section:** United States (US)
@@ -2874,6 +3823,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Brooklyn Women's Business Center (BWBC) says "At the Brooklyn Women’s Business Center our mission is to support business owners in overcoming challenges" (`founder`). Source: https://brooklynwomen.org/about/
 - **Source:** https://brooklynwomen.org/about/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### BOC Women's Business Centers (BOC Network)
 - **Section:** United States (US)
@@ -2898,6 +3853,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): BOC Women's Business Centers (BOC Network) says "educating and empowering underserved women entrepreneurs, the WBC contributes to the economic, cultural, and social vitality of our communities." (`founder`). Source: https://www.bocwbc.org/
 - **Source:** https://www.bocwbc.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### She Means Business: Long Island
 - **Section:** United States (US)
@@ -2932,6 +3893,12 @@ event_platforms:
 - **Source:** https://productsbywomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women In Product — San Francisco chapter
 - **Section:** United States (US)
@@ -2952,6 +3919,12 @@ top_career_stage: mid-career
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: mid-career.
 - **Note:** Career stages (2026-12-29): Women In Product — San Francisco chapter says "An 8-week leadership program for mid-career women in product" (`mid-career`). Source: https://womenpm.org/programs/
 - **Source:** https://womenpm.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### NAWBO San Francisco Bay Area chapter (NAWBO-SFBA)
 - **Section:** United States (US)
@@ -2987,6 +3960,12 @@ top_career_stage: student
 - **Note:** Career stages (2026-12-29): NAWBO San Francisco Bay Area chapter (NAWBO-SFBA) says "NAWBO seeks full participation in the organization by all business owners who support our mission to empower women entrepreneurs" (`founder`). Source: https://nawbo.org/about
 - **Source:** https://nawbo.org/membership (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 - **Source:** https://nawbo.org/about (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Techbridge Girls
 - **Section:** United States (US)
@@ -3081,6 +4060,12 @@ event_platforms:
 - **Source:** https://www.wicyssiliconvalley.org/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### #LatinaGeeks — Silicon Valley Chapter
 - **Section:** United States (US)
@@ -3107,6 +4092,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): #LatinaGeeks — Silicon Valley Chapter says "networking events for Latina tech professionals and business owners." (`founder`). Source: https://latinageeks.com/about-us/
 - **Source:** https://latinageeks.com/about-us/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### AI Snack Club
 - **Section:** United States (US)
@@ -3165,6 +4156,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://aisnackclub.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WOMEN x AI (WxAI)
 - **Section:** United States (US)
@@ -3198,6 +4195,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 6 social accounts.
 - **Source:** https://www.womenxai.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Big Data (WiBD) — Bay Area chapter
 - **Section:** United States (US)
@@ -3213,6 +4216,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://www.womeninbigdata.org/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Renaissance Women's Business Center (San Francisco SoMa)
 - **Section:** United States (US)
@@ -3242,6 +4251,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Renaissance Women's Business Center (San Francisco SoMa) says "Our programs are open to all and are committed to welcoming entrepreneurs of every background, identity, and experience." (`founder`). Source: https://rencenter.org/san-francisco-soma-wbc/
 - **Source:** https://rencenter.org/san-francisco-soma-wbc/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women's Networking Alliance (WNA)
 - **Section:** United States (US)
@@ -3302,6 +4317,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.girlsincislandcity.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### ASIS International San Francisco Bay Area Chapter — Women in Security (WIS) Committee
 - **Section:** United States (US)
@@ -3382,6 +4403,12 @@ top_career_stage: executive
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student, executive, founder.
 - **Note:** Career stages (2026-12-29): Women Tech Council (WTC) says "it brings together the innovators, executives, founders, educators, students, and community leaders shaping what’s next." (`student`, `executive`, `founder`). Source: https://womentechcouncil.com/
 - **Source:** https://womentechcouncil.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### SheTech Explorer (Women Tech Council)
 - **Section:** United States (US)
@@ -3411,6 +4438,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): SheTech Explorer (Women Tech Council) says "Free for all students" (`student`). Source: https://www.shetechexplorer.com/
 - **Source:** https://www.shetechexplorer.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women's Business Center of Utah (WBCUtah)
 - **Section:** United States (US)
@@ -3435,6 +4468,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Women's Business Center of Utah (WBCUtah) says "makes it possible for women entrepreneurs to overcome barriers, gain confidence, and bring their ideas to life." (`founder`). Source: https://www.wbcutah.org/
 - **Source:** https://www.wbcutah.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Code Adventure
 - **Section:** United States (US)
@@ -3476,6 +4515,12 @@ career_stages:
 - **Note:** Career stages (2026-12-29): Code Adventure says "Camp is free for every student." (`student`). Source: https://www.codeadventure.net/
 - **Note:** Career stages (2026-12-29): Code Adventure also says "Inspiring the next generation of female coders through free, immersive coding camps for girls ages 13-18."; this audience wording (girls and school-age audiences) is recorded only as a note. Source: https://www.codeadventure.net/
 - **Source:** https://www.codeadventure.net/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Latinas in Tech — Utah chapter (LiT UT)
 - **Section:** United States (US)
@@ -3484,6 +4529,12 @@ career_stages:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WiCyS Utah Affiliate
 - **Section:** United States (US)
@@ -3507,6 +4558,12 @@ event_platforms:
 - **Source:** https://www.wicysutah.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed.
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Utah Valley Chamber — Women's Business Network (WBN)
 - **Section:** United States (US)
@@ -3532,6 +4589,12 @@ next_event:
 - **Source:** https://thechamber.org/resources/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Ogden-Weber Chamber — Women in Business Committee
 - **Section:** United States (US)
@@ -3551,6 +4614,12 @@ event_platforms:
 - **Source:** https://www.ogdenweberchamber.com/committees/wib/women-in-business-luncheons/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women Who Go Utah
 - **Section:** United States (US)
@@ -3593,6 +4662,12 @@ top_career_stage: executive
 - **Note:** Career stages (2026-12-29): Utah County Women in Business (American Fork Chamber) says "an executive or manager developing your leadership skills" (`senior`, `executive`). Source: https://www.americanforkchamber.org/women-in-business
 - **Note:** Career stages (2026-12-29): Utah County Women in Business (American Fork Chamber) says "Whether you are an entrepreneur building a new business" (`founder`). Source: https://www.americanforkchamber.org/women-in-business
 - **Source:** https://www.americanforkchamber.org/women-in-business (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Cache Valley Women's Networking Group
 - **Section:** United States (US)
@@ -3628,6 +4703,12 @@ event_platforms:
 - **Source:** https://thewwba.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Davis Chamber — Women in Business
 - **Section:** United States (US)
@@ -3643,6 +4724,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://davischamberofcommerce.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Point Chamber — North Utah County Women in Business
 - **Section:** United States (US)
@@ -3698,6 +4785,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: returner.
 - **Note:** Career stages (2026-12-29): Cache Valley Chamber — Women in Business says "for women returning to the workforce or to school following a career or academic break" (`returner`). Source: https://cachechamber.com/wib/
 - **Source:** https://cachechamber.com/wib/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Murray Area Chamber — Women in Business
 - **Section:** United States (US)
@@ -3715,6 +4808,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women Entrepreneurs LIFT
 - **Section:** United States (US)
@@ -3749,6 +4848,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.winparkcity.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Management (Provo)
 - **Section:** United States (US)
@@ -3782,6 +4887,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Duchesne County Chamber — Women in Business says "Whether you’re a business owner, professional, or simply looking to connect with other amazing women, you’re welcome here." (`founder`). Source: https://www.duchesnechamber.org/women-in-business
 - **Source:** https://www.duchesnechamber.org/women-in-business (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Salt Lake Chamber — Business Women's Forum
 - **Section:** United States (US)
@@ -3808,6 +4919,12 @@ next_event:
 - **Source:** https://slchamber.com/signature-programs/business-womens-forum/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Wine Women & Business
 - **Section:** United States (US)
@@ -3842,6 +4959,12 @@ top_career_stage: executive
 - **Note:** Career stages (2026-12-29): Women Entrepreneurs Realizing Opportunities for Capital (WeROC, Kinect Capital) says "mentoring program for women founders and CEOs to work on their capital raising pitch and strategic approach." (`executive`). Source: https://kinectcapital.org/weroc/
 - **Note:** Career stages (2026-12-29): Women Entrepreneurs Realizing Opportunities for Capital (WeROC, Kinect Capital) says "Kinect Capital prioritizes its programs on empowering women and diverse founders with education" (`founder`). Source: https://kinectcapital.org/weroc/
 - **Source:** https://kinectcapital.org/weroc/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Brazil-Utah Chamber — Women in Business (Women Entrepreneurs Board)
 - **Section:** United States (US)
@@ -3864,6 +4987,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Brazil-Utah Chamber — Women in Business (Women Entrepreneurs Board) says "Dedicated to supporting and empowering women entrepreneurs in the Brazilian business community through mentorship, networking, and specialized resources." (`founder`). Source: https://www.brazilutahchamber.org/committees/
 - **Source:** https://www.brazilutahchamber.org/committees/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### International Women's Forum Utah (IWF Utah)
 - **Section:** United States (US)
@@ -3883,6 +5012,12 @@ event_platforms:
 - **Source:** https://iwfutah.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women Who Succeed
 - **Section:** United States (US)
@@ -3942,6 +5077,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Womenpreneurs (Utah) says "help women business owners access capital, community and support." (`founder`). Source: https://www.womenpreneursutah.com/
 - **Source:** https://www.womenpreneursutah.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women's Leadership Institute (WLI Utah)
 - **Section:** United States (US)
@@ -3976,6 +5117,12 @@ top_career_stage: executive
 - **Note:** Career stages (2026-12-29): Women's Leadership Institute (WLI Utah) says "Returning to the workforce after a break" (`returner`). Source: https://www.segoleadership.org/programs/
 - **Source:** https://www.segoleadership.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 - **Source:** https://www.segoleadership.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### South Valley Chamber — Women in Business
 - **Section:** United States (US)
@@ -3996,6 +5143,50 @@ event_platforms:
 - **Source:** https://www.southvalleychamber.com/women-in-business/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers:
+  - name: "Kimberly Collins-Peynaud"
+    event_date: 2026-02-24
+    source_url: "https://www.southvalleychamber.com/women-in-business/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Kaitlin Eskelson"
+    company: "Visit Salt Lake"
+    event_date: 2026-03-24
+    source_url: "https://www.southvalleychamber.com/women-in-business/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Jenn Drummond"
+    event_date: 2026-05-19
+    source_url: "https://www.southvalleychamber.com/women-in-business/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Lucy Cardenas"
+    company: "Red Iguana"
+    event_date: 2026-08-25
+    source_url: "https://www.southvalleychamber.com/women-in-business/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Jenny Groberg"
+    company: "BookSmarts Accounting"
+    event_date: 2026-11-03
+    source_url: "https://www.southvalleychamber.com/women-in-business/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** The page lists "2026 Featured Speakers & Events" with a month and day for each. The year is taken from that heading. Entries that name an event rather than a person are not recorded. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### South Utah County Chamber — Women in Business
 - **Section:** United States (US)
@@ -4051,6 +5242,12 @@ career_stages:
 - **Note:** Career stages (2026-12-29): Tech-Moms says "Get support for career re-entry with our 2-part online course" (`returner`). Source: https://www.tech-moms.org/tech-moms
 - **Source:** https://www.tech-moms.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 - **Source:** https://www.tech-moms.org/tech-moms (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Utah Women in Tech (WIT)
 - **Section:** United States (US)
@@ -4076,6 +5273,12 @@ career_stages:
 - **Note:** Career stages (2026-12-29): Utah Women in Tech (WIT) says "A local hub for women professionals, individual contributors, entrepreneurs" (`founder`). Source: https://wit.irenes-ventures.com/
 - **Note:** Career stages (2026-12-29): Utah Women in Tech (WIT) says "returning to the workforce after a break" (`returner`). Source: https://wit.irenes-ventures.com/
 - **Source:** https://wit.irenes-ventures.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Utah Women's Forum
 - **Section:** United States (US)
@@ -4095,6 +5298,12 @@ event_platforms:
 - **Source:** https://www.utahwomensforum.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Utah Women's Networking Group (UTWNG)
 - **Section:** United States (US)
@@ -4142,6 +5351,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): ChamberWest — Women in Business says "Through personalized business advising and educational programs, they support the success and sustainability of women-owned businesses across Utah." (`founder`). Source: https://www.chamberwest.com/women-in-business-networking-and-events/
 - **Source:** https://www.chamberwest.com/women-in-business-networking-and-events/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### HER Collective Utah
 - **Section:** United States (US)
@@ -4163,6 +5378,12 @@ event_platforms:
 - **Source:** https://www.hercollectiveut.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Salt Lake City Women Leaders Association
 - **Section:** United States (US)
@@ -4193,6 +5414,12 @@ career_stages:
 - **Note:** Career stages (2026-12-29): Salt Lake City Women Leaders Association says "We provide career re-entry support" (`returner`). Source: https://slcwomenleaders.org/schedule.html
 - **Source:** https://slcwomenleaders.org/questions.html (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 - **Source:** https://slcwomenleaders.org/schedule.html (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women's Executive Alliance (WEA, Utah Pacific Islander Chamber)
 - **Section:** United States (US)
@@ -4249,6 +5476,12 @@ next_event:
 - **Source:** https://www.wicys.org/events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Latinas in Tech — Seattle chapter (LiT Seattle)
 - **Section:** United States (US)
@@ -4264,6 +5497,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Data Science Puget Sound (WiDS Puget Sound)
 - **Section:** United States (US)
@@ -4327,6 +5566,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Seattle Women's Network (SWN) says "Annual flagship experiences, from the Diwali Glow-Up Gala to Momentum, our summit for female entrepreneurs." (`founder`). Source: https://www.seattlewomensnetwork.com/
 - **Source:** https://www.seattlewomensnetwork.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The SWELL (Seattle women entrepreneurs leading and lifting)
 - **Section:** United States (US)
@@ -4383,6 +5628,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): The SWELL (Seattle women entrepreneurs leading and lifting) says "A community for women founders in Seattle" (`founder`). Source: https://swellincubator.com/
 - **Source:** https://swellincubator.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### TiE Seattle — TiE Women Entrepreneur's Network
 - **Section:** United States (US)
@@ -4404,6 +5655,12 @@ event_platforms:
 - **Source:** https://seattle.tie.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The CEO Society
 - **Section:** United States (US)
@@ -4437,6 +5694,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): The CEO Society says "Seattle Women's Networking for Founders" (`founder`). Source: https://ceosocietyseattle.com/
 - **Source:** https://ceosocietyseattle.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Cloud (WIC)
 - **Section:** United States (US)
@@ -4597,6 +5860,12 @@ top_career_stage: executive
 - **Note:** Career stages (2026-12-29): Washington Center for Women in Business (WCWB) says "Peer advisory for women presidents and CEOs" (`executive`). Source: https://www.wcwb.org/
 - **Note:** Career stages (2026-12-29): Washington Center for Women in Business (WCWB) says "to empower entrepreneurs to succeed in business" (`founder`). Source: https://www.wcwb.org/
 - **Source:** https://www.wcwb.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Ladies that UX — Seattle chapter
 - **Section:** United States (US)
@@ -4626,6 +5895,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://ladiesthatux.com/seattle/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Official site could not be used (ReadTimeout). No career stages added.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Hexagon UX — Seattle chapter
 - **Section:** United States (US)
@@ -4650,6 +5925,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.hexagonux.com/seattle (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Young Women Empowered (Y-WE) — Y-WE Tech
 - **Section:** United States (US)
@@ -4841,6 +6122,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://seattleawis.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### AAUW Seattle Branch — Tech Trek
 - **Section:** United States (US)
@@ -4867,6 +6154,12 @@ event_platforms:
 - **Source:** https://luma.com/4pc1ael5 (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Rooftop Global
 - **Section:** United States (US)
@@ -4886,6 +6179,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://rooftop.global/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Bloom Society (PNW)
 - **Section:** United States (US)
@@ -4925,6 +6224,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.bloomsocietypnw.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Eastside EntrepreneuHERs and SnoCo EntrepreneuHERs
 - **Section:** United States (US)
@@ -4953,6 +6258,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Eastside EntrepreneuHERs and SnoCo EntrepreneuHERs says "Connecting women-owned businesses and female solopreneurs on Seattle's Eastside through networking, growth opportunities, and community support." (`founder`). Source: https://www.entrepreneuhers.com/
 - **Source:** https://www.entrepreneuhers.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WEbiz Collective
 - **Section:** United States (US)
@@ -4985,6 +6296,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): WEbiz Collective says "dynamic community for women entrepreneurs offering events, networking, and support in the Puget Sound and Eastside areas." (`founder`). Source: https://www.webizcollective.com/
 - **Source:** https://www.webizcollective.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Sunbeam Seattle (Hack Club)
 - **Section:** United States (US)
@@ -5040,6 +6357,12 @@ top_career_stage: executive
 - **Note:** Career stages (2026-12-29): Center for Women & Enterprise (CWE) says "Join a supportive network of fellow rural and agricultural business owners." (`founder`). Source: https://cweonline.org/build-your-business/rural-programs
 - **Source:** https://cweonline.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 - **Source:** https://cweonline.org/build-your-business/rural-programs (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women Entrepreneurs Boston (WE BOS), City of Boston
 - **Section:** United States (US)
@@ -5063,6 +6386,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Women Entrepreneurs Boston (WE BOS), City of Boston says "Supporting Every Woman Entrepreneur's Journey At Women Entrepreneurs Boston (WE BOS), we believe in the power of inclusive entrepreneurship." (`founder`). Source: https://www.boston.gov/departments/womens-advancement/women-entrepreneurs-boston
 - **Source:** https://www.boston.gov/departments/womens-advancement/women-entrepreneurs-boston (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Greater Boston Chamber of Commerce — Women's Network
 - **Section:** United States (US)
@@ -5122,6 +6451,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Boston Business Women (BBW) says "Boston Business Women cultivates growth for female entrepreneurs through networking, events, workshops, and our membership program." (`founder`). Source: https://bostonbusinesswomen.com/
 - **Source:** https://bostonbusinesswomen.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### MassRobotics Women and Women in Robotics — Boston Chapter
 - **Section:** United States (US)
@@ -5141,6 +6476,12 @@ event_platforms:
 - **Source:** https://www.massrobotics.org/women-in-robotics/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### MassRobotics Jumpstart Fellowship
 - **Section:** United States (US)
@@ -5166,6 +6507,12 @@ event_platforms:
 - **Source:** https://www.massrobotics.org/stem/jumpstart-fellowship/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Science Club for Girls (SCFG)
 - **Section:** United States (US)
@@ -5182,6 +6529,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WIB-Greater Boston (Women In Bio)
 - **Section:** United States (US)
@@ -5215,6 +6568,60 @@ top_career_stage: executive
 - **Note:** Career stages (2026-12-29): WIB-Greater Boston (Women In Bio) says "Join our vibrant community of entrepreneurs" (`founder`). Source: https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx?hkey=24765db6-ad32-4868-8725-0008074a4141
 - **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx?hkey=24765db6-ad32-4868-8725-0008074a4141 (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 - **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Greater-Boston.aspx (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers:
+  - name: "Lana Gladstein"
+    event_date: 2026-11-17
+    event_title: "From Classroom to Boardroom"
+    source_url: "https://engage.womeninbio.org/Shared_Content/Web/News/BOS_2026/YWIB-EWIB-Greater-Boston-From-Classroom-to-Boardroom.aspx"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Iva Toudjarska"
+    event_date: 2026-11-17
+    event_title: "From Classroom to Boardroom"
+    source_url: "https://engage.womeninbio.org/Shared_Content/Web/News/BOS_2026/YWIB-EWIB-Greater-Boston-From-Classroom-to-Boardroom.aspx"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Kala Subramanian"
+    event_date: 2026-11-17
+    event_title: "From Classroom to Boardroom"
+    source_url: "https://engage.womeninbio.org/Shared_Content/Web/News/BOS_2026/YWIB-EWIB-Greater-Boston-From-Classroom-to-Boardroom.aspx"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Geeta Singh"
+    event_date: 2026-11-17
+    event_title: "From Classroom to Boardroom"
+    source_url: "https://engage.womeninbio.org/Shared_Content/Web/News/BOS_2026/YWIB-EWIB-Greater-Boston-From-Classroom-to-Boardroom.aspx"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Iris Grossman"
+    event_date: 2026-11-17
+    event_title: "From Classroom to Boardroom"
+    source_url: "https://engage.womeninbio.org/Shared_Content/Web/News/BOS_2026/YWIB-EWIB-Greater-Boston-From-Classroom-to-Boardroom.aspx"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Pearl D’Cruz"
+    event_date: 2026-11-17
+    event_title: "From Classroom to Boardroom"
+    source_url: "https://engage.womeninbio.org/Shared_Content/Web/News/BOS_2026/YWIB-EWIB-Greater-Boston-From-Classroom-to-Boardroom.aspx"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** The event recap for November 17, 2026 names six panelists. Student ambassadors are not city ambassadors and are not recorded. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### MASS AWIS (Association for Women in Science, Massachusetts chapter)
 - **Section:** United States (US)
@@ -5240,6 +6647,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.massawis.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Latinas in Tech — Boston chapter (LiT Boston)
 - **Section:** United States (US)
@@ -5255,6 +6668,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women In Product — Boston chapter
 - **Section:** United States (US)
@@ -5275,6 +6694,12 @@ top_career_stage: mid-career
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: mid-career.
 - **Note:** Career stages (2026-12-29): Women In Product — Boston chapter says "An 8-week leadership program for mid-career women in product" (`mid-career`). Source: https://womenpm.org/programs/
 - **Source:** https://womenpm.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Cambridge Women's Commission — Women's Entrepreneurship Network (WEN)
 - **Section:** United States (US)
@@ -5325,6 +6750,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Startup Boston — She Builds Boston says "resources to help founders and teams start and scale their companies." (`founder`). Source: https://www.startupbos.org/
 - **Source:** https://www.startupbos.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women X Foundation
 - **Section:** United States (US)
@@ -5425,6 +6856,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.widscambridge.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Boston Women in Machine Learning and Data Science (Boston WiMLDS)
 - **Section:** United States (US)
@@ -5495,6 +6932,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://awtaustin.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### NAWBO Austin chapter
 - **Section:** United States (US)
@@ -5530,6 +6973,12 @@ top_career_stage: student
 - **Note:** Career stages (2026-12-29): NAWBO Austin chapter says "As the leading voice for women entrepreneurs across the nation, we understand the value of community and localized support." (`founder`). Source: https://nawbo.org/about
 - **Source:** https://nawbo.org/membership (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 - **Source:** https://nawbo.org/about (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### She Means Business (Foundation for Better Business, Austin)
 - **Section:** United States (US)
@@ -5553,6 +7002,120 @@ event_platforms:
 - **Source:** https://www.austinchamber.com/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers:
+  - name: "Kendall Antonelli"
+    company: "Antonelli's Cheese Shop"
+    event_date: 2026-03-06
+    event_title: "She Means Business Conference: Building a Buzzworthy Business"
+    source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Rebekah Dopp"
+    company: "BBB, Inc."
+    event_date: 2026-03-06
+    event_title: "She Means Business Conference: Building a Buzzworthy Business"
+    source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Dr. Carrie Angell"
+    company: "BBB Heart of Texas"
+    event_date: 2026-03-06
+    event_title: "She Means Business Conference: Building a Buzzworthy Business"
+    source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Emily Claire Hughes"
+    company: "The 10K Email Club"
+    event_date: 2026-03-06
+    event_title: "She Means Business Conference: Building a Buzzworthy Business"
+    source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Brittany Morrison"
+    company: "B.Spoke Advisory"
+    event_date: 2026-03-06
+    event_title: "She Means Business Conference: Building a Buzzworthy Business"
+    source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Tara Yukawa"
+    company: "SageVault"
+    event_date: 2026-03-06
+    event_title: "She Means Business Conference: Building a Buzzworthy Business"
+    source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Jennifer Mangold"
+    company: "The Social Growth Group"
+    event_date: 2026-03-06
+    event_title: "She Means Business Conference: Building a Buzzworthy Business"
+    source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Sarah Dooley"
+    company: "AI-Empowered Mom"
+    event_date: 2026-03-06
+    event_title: "She Means Business Conference: Building a Buzzworthy Business"
+    source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Amber Bradbury"
+    company: "Google"
+    event_date: 2026-03-06
+    event_title: "She Means Business Conference: Building a Buzzworthy Business"
+    source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Dr. Seema Desai"
+    company: "Seema Desai Coaching and Consulting, LLC"
+    event_date: 2026-03-06
+    event_title: "She Means Business Conference: Building a Buzzworthy Business"
+    source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Bethany Leffingwell"
+    company: "Foundation for Better Business"
+    event_date: 2026-03-06
+    event_title: "She Means Business Conference: Building a Buzzworthy Business"
+    source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Melinda Garvey"
+    company: "Austin Woman"
+    event_date: 2026-03-06
+    event_title: "She Means Business Conference: Building a Buzzworthy Business"
+    source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** The conference page lists "Confirmed speakers, panelists, and roundtable hosts" and gives the date Fri, Mar 6, 2026. The page does not say which of the three roles each person had. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Austin Women in Tech Impactors Network (WGU)
 - **Section:** United States (US)
@@ -5584,6 +7147,12 @@ event_platforms:
 - **Source:** https://www.austinchamber.com/events/austin-women-in-tech-impactors-network-meeting-fireside-chat (official-site, verified_by: assistant; checked 2026-12-27; supports: events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Luminary
 - **Section:** United States (US)
@@ -5624,6 +7193,12 @@ top_career_stage: executive
 - **Note:** Career stages (2026-12-29): Luminary says "Luminary’s Fellowship Program empowers individuals, entrepreneurs, and businesses beyond just financial support." (`founder`). Source: https://www.weareluminary.com/luminarymemberships
 - **Source:** https://www.weareluminary.com/leading-with-impact-summit-2027 (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 - **Source:** https://www.weareluminary.com/luminarymemberships (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Austin Women in Machine Learning & Data Science (Austin WiMLDS)
 - **Section:** United States (US)
@@ -5676,6 +7251,12 @@ top_career_stage: mid-career
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: mid-career.
 - **Note:** Career stages (2026-12-29): Women In Product — Austin chapter says "An 8-week leadership program for mid-career women in product" (`mid-career`). Source: https://womenpm.org/programs/
 - **Source:** https://womenpm.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Georgetown Chamber — Women in Business Alliance (Georgetown, Texas)
 - **Section:** United States (US)
@@ -5719,6 +7300,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.txgcp.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Round Rock Womens Networking Group
 - **Section:** United States (US)
@@ -5774,6 +7361,12 @@ top_career_stage: senior
 - **Note:** Career stages (2026-12-29): Colorado Women's Chamber of Commerce (CWCC) also says "Development for emerging leaders to lead and influence and gain skills to advance."; this audience wording (emerging leaders) is recorded only as a note. Source: https://cwcc.org/events-programs/
 - **Source:** https://cwcc.org/events-programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 - **Source:** https://cwcc.org/about-us/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Colorado Business Women (CBW)
 - **Section:** United States (US)
@@ -5805,6 +7398,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Colorado Business Women (CBW) says "CBW connects Colorado's top women entrepreneurs and business leaders for real relationships, referrals, and growth." (`founder`). Source: https://www.coloradobizwomen.com/
 - **Source:** https://www.coloradobizwomen.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Mi Casa Women's Business Center (Mi Casa Resource Center)
 - **Section:** United States (US)
@@ -5836,6 +7435,12 @@ career_stages:
 - **Note:** Career stages (2026-12-29): Mi Casa Women's Business Center (Mi Casa Resource Center) says "The Mi Casa Women’s Business Center supports entrepreneurs through all stages of business development" (`founder`). Source: https://micasaresourcecenter.org/business-pathways/
 - **Note:** Career stages (2026-12-29): Mi Casa Women's Business Center (Mi Casa Resource Center) also says "Career Pathways trains, supports, and connects low-income job seekers to high-demand careers that meet their personal and professional needs."; this audience wording (job seekers) is recorded only as a note. Source: https://micasaresourcecenter.org/join-our-team/
 - **Source:** https://micasaresourcecenter.org/business-pathways/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Girls Inc. of Metro Denver — Eureka!
 - **Section:** United States (US)
@@ -5864,6 +7469,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://girlsincdenver.org/eureka (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### South Metro Denver Chamber — Women in Business Program
 - **Section:** United States (US)
@@ -5892,6 +7503,12 @@ event_platforms:
 - **Source:** https://www.bestchamber.com/women-in-business.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Boulder Chamber — Business Women's Leadership Group (BWLG)
 - **Section:** United States (US)
@@ -5960,6 +7577,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Women R.I.S.E. (Women Rising In Success & Entrepreneurship) says "It’s Community, Connection & Experiences Designed for Women Entrepreneurs." (`founder`). Source: https://www.womenrise.co/events
 - **Source:** https://www.womenrise.co/events (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women In Product — Denver chapter
 - **Section:** United States (US)
@@ -5980,6 +7603,12 @@ top_career_stage: mid-career
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: mid-career.
 - **Note:** Career stages (2026-12-29): Women In Product — Denver chapter says "An 8-week leadership program for mid-career women in product" (`mid-career`). Source: https://womenpm.org/programs/
 - **Source:** https://womenpm.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Colorado Technology Association — Women in Technology (WIT-CO) and the WIT Conference
 - **Section:** United States (US)
@@ -6008,6 +7637,150 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Colorado Technology Association — Women in Technology (WIT-CO) and the WIT Conference says "Designed for individuals, startups and solo entrepreneurs ready to learn, connect and thrive in tech." (`founder`). Source: https://coloradotechnology.org/membership
 - **Source:** https://coloradotechnology.org/membership (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers:
+  - name: "Sarah Baldeo"
+    title: "Bestselling Author, Global Keynote & TED Speaker, AI Neuroscientist & Media Contributor"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Dana Adams"
+    company: "Vantage Data Centers"
+    title: "President, North America"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Spencer Jones"
+    company: "Denver Nuggets"
+    title: "NBA Forward"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Michelle Roark"
+    company: "Phia Lab"
+    title: "Founder, CEO & Aromatic Scientist"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Howard Wright"
+    company: "NVIDIA Inception"
+    title: "Vice President of Startup Ecosystem"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Elizabeth McIlhany"
+    company: "Pax8"
+    title: "Chief Product Officer"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Kavita Rao"
+    company: "CoBank"
+    title: "SVP, Chief Information Officer"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Yana Ruegsegger"
+    company: "DaVita"
+    title: "VP Data Intelligence"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Nicola Smith"
+    company: "Southwest Airlines"
+    title: "Sr. AI Advisor"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Tanya Ramond"
+    company: "Sapienne Consulting"
+    title: "MBA, CEO and Founder"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Kortny Rolston-Duce"
+    company: "Quantinuum"
+    title: "Director of Ecosystem Development"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Kendall Read"
+    company: "Atom Computing"
+    title: "Principal Technical Program Manager – Ecosystem"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Meenakshi Singh"
+    company: "Colorado School of Mines"
+    title: "Associate Professor of Physics and Director of the Quantum Engineering Program"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Michelle Lucero"
+    title: "Keynote Speaker | Executive Coach | Attorney | Author"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** The 2026 WIT Conference page (Wednesday, September 9, 2026) lists keynote speakers, panel speakers and a mindful moment speaker. People marked only as moderators are not recorded. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### SCORE Denver & WY — Women's Networking Group
 - **Section:** United States (US)
@@ -6196,6 +7969,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Women's Business Center of North Carolina (WBCNC) says "economic self-sufficiency for all entrepreneurs in North Carolina by offering tools and support to establish businesses" (`founder`). Source: https://theinstitutenc.org/cepe/wbcnc/
 - **Source:** https://theinstitutenc.org/cepe/wbcnc/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women In Networking (WIN)
 - **Section:** United States (US)
@@ -6277,6 +8056,12 @@ top_career_stage: student
 - **Note:** Career stages (2026-12-29): Women In Bio — RTP chapter (WIB-RTP) says "scientists, students and others who work in the biotechnology and life sciences industries!" (`student`). Source: https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx
 - **Note:** Career stages (2026-12-29): Women In Bio — RTP chapter (WIB-RTP) says "Join our vibrant community of entrepreneurs" (`founder`). Source: https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx
 - **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Chapel Hill-Carrboro Chamber — Women's Networking
 - **Section:** United States (US)
@@ -6301,6 +8086,12 @@ event_platforms:
 - **Source:** https://www.carolinachamber.org/women-networking-events/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Chapel Hill-Carrboro Women CONNECT
 - **Section:** United States (US)
@@ -6411,6 +8202,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): PACE Women's Business Center (Los Angeles) says "community by empowering small business owners with the knowledge" (`founder`). Source: https://pacelabdc.org/about/
 - **Source:** https://pacelabdc.org/about/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### NEW Women's Business Center (New Economics for Women)
 - **Section:** United States (US)
@@ -6531,6 +8328,12 @@ event_platforms:
 - **Source:** https://ywcagp.org/techgyrls (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Chicagoland Chamber of Commerce — Women's Business Council
 - **Section:** United States (US)
@@ -6550,6 +8353,12 @@ event_platforms:
 - **Source:** https://www.chicagolandchamber.org/womens-business-council/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### FemCity — Chicago chapter
 - **Section:** United States (US)
@@ -6597,6 +8406,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): FemCity — Chicago chapter says "Member spotlights, chapter news, wellness and growth for women entrepreneurs." (`founder`). Source: https://femcity.com/blog
 - **Source:** https://femcity.com/blog (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Girls Set Go
 - **Section:** United States (US)
@@ -6620,6 +8435,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): Girls Set Go says "Our programs are designed for girls in grades 7–12 (ages 12–18), a formative stage when students begin exploring" (`student`). Source: https://girlssetgo.org/about-us/
 - **Source:** https://girlssetgo.org/about-us/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WiDS Chicago
 - **Section:** United States (US)
@@ -6656,6 +8477,32 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://widschicago.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers:
+  - name: "Sanghamitra Goswami"
+    company: "Capgemini"
+    title: "Senior Director, Global Head Gen AI Solutions"
+    event_date: 2026-10-27
+    event_title: "WiDS Chicago Speakers"
+    source_url: "https://widschicago.org/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Alice Huang"
+    company: "AI 2030 Chicago Women in AI"
+    title: "Co-Chair & Program Manager"
+    event_date: 2026-10-27
+    event_title: "WiDS Chicago Speakers"
+    source_url: "https://widschicago.org/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** The homepage lists "WiDS Chicago Speakers" for October 27, 2026: two panelists. The moderator is not recorded. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women Built: Innovators in Tech & AI
 - **Section:** United States (US)
@@ -6678,6 +8525,12 @@ event_platforms:
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://www.wbdc.org/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 - **Career stages backfill (2026-12-29):** Official site could not be used (HTTP 307). No career stages added.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Technology (WIT), Atlanta
 - **Section:** United States (US)
@@ -6720,6 +8573,12 @@ top_career_stage: executive
 - **Source:** https://mywit.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 - **Source:** https://mywit.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 - **Source:** https://mywit.org/about-us/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Atlanta Women in AI
 - **Section:** United States (US)
@@ -6756,6 +8615,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://atlantawomeninai.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### ACE Women's Business Center Atlanta
 - **Section:** United States (US)
@@ -6847,6 +8712,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://cobbwomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### ATL Femtech Salon
 - **Section:** United States (US)
@@ -6903,6 +8774,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Women in Technology (WIT), DC area says "Helps established and new women business owners" (`founder`). Source: https://www.womenintechnology.org/about-wit
 - **Source:** https://www.womenintechnology.org/about-wit (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### STEM for Her
 - **Section:** United States (US)
@@ -6926,6 +8803,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://www.stemforher.org/programs (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Agora Initiative
 - **Section:** United States (US)
@@ -7007,6 +8890,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): FemCity — Washington, DC chapter says "Member spotlights, chapter news, wellness and growth for women entrepreneurs." (`founder`). Source: https://femcity.com/blog
 - **Source:** https://femcity.com/blog (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women and Gender eXpansive Coders DC (WGXC DC)
 - **Section:** United States (US)
@@ -7086,6 +8975,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): #LatinaGeeks — Los Angeles Chapter says "networking events for Latina tech professionals and business owners." (`founder`). Source: https://latinageeks.com/about-us/
 - **Source:** https://latinageeks.com/about-us/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Latinas in Tech — Los Angeles chapter
 - **Section:** United States (US)
@@ -7101,6 +8996,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### No Code Girl
 - **Section:** United States (US)
@@ -7180,6 +9081,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Black Women's Network (BWN) says "Black Women's Network Connects Entrepreneurs" (`founder`). Source: https://blackwomensnetwork.net/
 - **Source:** https://blackwomensnetwork.net/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women's Society of Cyberjutsu — SoCal Chapter
 - **Section:** United States (US)
@@ -7230,6 +9137,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Chicago Women in AI
 - **Section:** United States (US)
@@ -7277,6 +9190,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://chicagowomeninai.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Womxn Built
 - **Section:** United States (US)
@@ -7338,6 +9257,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Latina Speaking Network
 - **Section:** United States (US)
@@ -7385,6 +9310,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): The Latina Speaking Network says "Are you a Latina professional, entrepreneur" (`founder`). Source: https://www.latinaspeakingnetwork.com/
 - **Source:** https://www.latinaspeakingnetwork.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Tech Women of ATL
 - **Section:** United States (US)
@@ -7439,6 +9370,12 @@ top_career_stage: executive
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: executive.
 - **Note:** Career stages (2026-12-29): Gwinnett Chamber — Gwinnett Leadership Organization for Women (GLOW) says "GLOW empowers women executives and professionals through dynamic programs that combine networking" (`executive`). Source: https://gwinnettchamber.org/glow/
 - **Source:** https://gwinnettchamber.org/glow/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Atlanta Tech Village — Women + Tech
 - **Section:** United States (US)
@@ -7467,6 +9404,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Atlanta Tech Village — Women + Tech says "Support for women entrepreneurs in Atlanta with mentorship, community, and opportunities in tech. Connecting women in tech across Atlanta." (`founder`). Source: https://atlantatechvillage.com/programs/women-and-tech
 - **Source:** https://atlantatechvillage.com/programs/women-and-tech (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### ElevateHER Network
 - **Section:** United States (US)
@@ -7500,6 +9443,12 @@ top_career_stage: mid-career
 - **Note:** Career stages (2026-12-29): ElevateHER Network also says "Women Leaders, Mid-career Professionals, Students & Women Entrepreneurs"; this audience wording (women leaders) is recorded only as a note. Source: https://elevatehernetwork.org/
 - **Source:** https://elevatehernetwork.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 - **Source:** https://elevatehernetwork.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Greater Perimeter Chamber — Women's Business Network
 - **Section:** United States (US)
@@ -7562,6 +9511,12 @@ top_career_stage: executive
 - **Note:** Career stages (2026-12-29): Black Women in Data (BWD) says "Our BWD community welcomes Black women data leaders, managers" (`senior`). Source: https://www.blackwomenindata.com/who-we-are
 - **Note:** Career stages (2026-12-29): Black Women in Data (BWD) says "managers, directors and vice presidents in many industries across corporate, public and academic sectors." (`executive`). Source: https://www.blackwomenindata.com/who-we-are
 - **Source:** https://www.blackwomenindata.com/who-we-are (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Chamber ALX — Professional Women's Network (PWN)
 - **Section:** United States (US)
@@ -7606,6 +9561,12 @@ next_event:
 - **Source:** https://thechamberalx.com/program/professional-womens-network (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Entreprenista (Entreprenista League)
 - **Section:** United States (US)
@@ -7645,6 +9606,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Entreprenista (Entreprenista League) says "Entreprenista is a supportive network for women founders offering community" (`founder`). Source: https://www.entreprenista.com/
 - **Source:** https://www.entreprenista.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Cyber Ladies
 - **Section:** United States (US)
@@ -7672,6 +9639,12 @@ event_platforms:
 - **Source:** https://www.cyberladies.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Audacious AF (Audacious AI Friends)
 - **Section:** United States (US)
@@ -7706,6 +9679,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.audaciousaf.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### 3percentclub
 - **Section:** United States (US)
@@ -7749,6 +9728,12 @@ top_career_stage: student
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student, career-changer.
 - **Note:** Career stages (2026-12-29): 3percentclub says "Good for: career changers, people in non-tech jobs, community leaders, students." (`student`, `career-changer`). Source: https://www.3percentclub.org/programs
 - **Source:** https://www.3percentclub.org/programs (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women Defining AI (WDAI)
 - **Section:** United States (US)
@@ -7779,6 +9764,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.womendefiningai.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Willa
 - **Section:** United States (US)
@@ -7817,6 +9808,12 @@ event_platforms:
 - **Source:** https://www.joinwilla.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Table Stakes Media
 - **Section:** United States (US)
@@ -7842,6 +9839,12 @@ event_platforms:
 - **Source:** https://tablestakesmedia.com/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed.
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Her Tech Community
 - **Section:** United States (US)
@@ -7882,6 +9885,12 @@ top_career_stage: early-career
 - **Note:** Career stages (2026-12-29): United Women in Business (UWIB, United Women in Business Foundation) says "inspiring and empowering women at all stages of their careers: ranging from undergraduate to graduate students" (`student`). Source: https://www.uwibfoundation.org/about-uwib
 - **Note:** Career stages (2026-12-29): United Women in Business (UWIB, United Women in Business Foundation) says "ranging from undergraduate to graduate students, to young professionals, female executives, entrepreneurs, and thought leaders." (`early-career`). Source: https://www.uwibfoundation.org/about-uwib
 - **Source:** https://www.uwibfoundation.org/about-uwib (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Society of Women Engineers — New York (SWE New York)
 - **Section:** United States (US)
@@ -7927,6 +9936,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Staten Island Chamber of Commerce — Leading Ladies Collective says "Built for the passionate and relentless small business owners who never clock out" (`founder`). Source: https://www.sichamber.com/join-the-chamber
 - **Source:** https://www.sichamber.com/join-the-chamber (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Suffolk County Women's Business Enterprise Coalition (SCWBEC)
 - **Section:** United States (US)
@@ -8032,6 +10047,12 @@ event_platforms:
 - **Source:** https://femsf.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women Tech Meetup
 - **Section:** United States (US)
@@ -8054,6 +10075,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Women Tech Meetup says "Women Tech Meetup is a community of 10000 female founders and women in tech" (`founder`). Source: https://womentechmeetup.beehiiv.com/
 - **Source:** https://womentechmeetup.beehiiv.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Powered by Women
 - **Section:** United States (US)
@@ -8107,6 +10134,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Powered by Women says "events hosted for women entrepreneurs" (`founder`). Source: https://poweredbywomen.com/
 - **Source:** https://poweredbywomen.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Girls Make Games (GMG)
 - **Section:** United States (US)
@@ -8140,6 +10173,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): Girls Make Games (GMG) says "access and support to girls and non-binary students all around the world through summer camps" (`student`). Source: https://www.girlsmakegames.com/launchpad
 - **Source:** https://www.girlsmakegames.com/launchpad (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### coderGirls
 - **Section:** United States (US)
@@ -8169,6 +10208,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): coderGirls says "coderGirls is an international nonprofit organization to educate and empower female K-12 students in computer science." (`student`). Source: https://codergirls.wixsite.com/home/about
 - **Source:** https://codergirls.wixsite.com/home/about (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### San Francisco Chamber of Commerce — Spark Conference
 - **Section:** United States (US)
@@ -8240,6 +10285,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://sheleadsai.ai/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women&TECH — Utah chapter
 - **Section:** United States (US)
@@ -8268,6 +10319,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://womenandtech.carrd.co/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Ladies that UX — Salt Lake City chapter
 - **Section:** United States (US)
@@ -8283,6 +10340,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Failed to load (ReadTimeout) on https://ladiesthatux.com/salt-lake-city/; no new fields filled.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### BioHive — Women in Technology & Science (WITS)
 - **Section:** United States (US)
@@ -8356,6 +10419,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://geekgirlcon.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WIB-Seattle (Women In Bio)
 - **Section:** United States (US)
@@ -8395,6 +10464,12 @@ career_stages:
 - **Note:** Career stages (2026-12-29): WIB-Seattle (Women In Bio) says "Join our vibrant community of entrepreneurs" (`founder`). Source: https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx?hkey=24765db6-ad32-4868-8725-0008074a4141
 - **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx?hkey=24765db6-ad32-4868-8725-0008074a4141 (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 - **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Seattle.aspx (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### RISE2GETHER
 - **Section:** United States (US)
@@ -8437,6 +10512,201 @@ top_career_stage: senior
 - **Note:** Career stages (2026-12-29): RISE2GETHER says "No matter early-career, mid-career preparing for their first people management position or people manager advancing their career" (`mid-career`). Source: https://www.rise2gether.co/leadership-program-2026
 - **Note:** Career stages (2026-12-29): RISE2GETHER says "For senior professionals who are ready to step up as principal IC or become a first-time manager" (`senior`). Source: https://www.rise2gether.co/leadership-program-2026
 - **Source:** https://www.rise2gether.co/leadership-program-2026 (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors:
+  - name: "Phoebe Wang"
+    role: mentor
+    company: "Nuvini"
+    title: "Chief AI Officer"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Ling Niu"
+    role: mentor
+    company: "ex-Snapchat"
+    title: "TPM"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Evelyn Chen"
+    role: mentor
+    company: "Rocket"
+    title: "Marketing Technology"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Tina Xu"
+    role: mentor
+    company: "Apple"
+    title: "Senior TPM"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Qiaofei Ye"
+    role: mentor
+    company: "Salesforce"
+    title: "Engineering Manager"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Qinwei Zhu"
+    role: mentor
+    company: "Meta"
+    title: "Product Manager"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Vivian Sun"
+    role: mentor
+    company: "Amazon"
+    title: "Senior Product Manager"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Anting Chen"
+    role: mentor
+    company: "Google"
+    title: "Staff UX Researcher"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Allison Pan"
+    role: mentor
+    company: "Stackline"
+    title: "Director"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Jia Liu"
+    role: mentor
+    company: "Microsoft"
+    title: "Principal Engineering Manager"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Xin Sun"
+    role: mentor
+    company: "Google"
+    title: "Engineering Manager"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Erica Yu"
+    role: mentor
+    company: "Alibaba Cloud"
+    title: "Senior Manager"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Demi Zhou"
+    role: mentor
+    company: "Amazon"
+    title: "Engineering Manager"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Jing Ning"
+    role: mentor
+    company: "Amazon AWS"
+    title: "Principal Architect"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Lucy Ni"
+    role: mentor
+    company: "Baker Tilly US"
+    title: "Managing Director"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Shimin Ni"
+    role: mentor
+    company: "Amazon"
+    title: "Senior Manager"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Yikun Zhao"
+    role: mentor
+    company: "FlyHomes"
+    title: "VP of Marketing"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Claire Fang"
+    role: mentor
+    company: "Fullstory"
+    title: "CPTO"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Hue Chiang"
+    role: mentor
+    company: "DaVita Kidney Care"
+    title: "Senior Director"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Christina Li Spence"
+    role: mentor
+    company: "Oracle"
+    title: "VP of Finance"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Sherry Zhou"
+    role: mentor
+    company: "Orrick"
+    title: "Managing Associate"
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** The leadership program page lists mentors under "Meet Our Mentors". Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### ASIS International Puget Sound Chapter — Women in Security (WIS) Committee
 - **Section:** United States (US)
@@ -8461,6 +10731,12 @@ top_career_stage: early-career
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: early-career.
 - **Note:** Career stages (2026-12-29): ASIS International Puget Sound Chapter — Women in Security (WIS) Committee says "Establish mentorship programs to connect experienced women professionals with early-career members for guidance and support." (`early-career`). Source: https://asispugetsound.com/Women_in_Security
 - **Source:** https://asispugetsound.com/Women_in_Security (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Her Workplace
 - **Section:** United States (US)
@@ -8526,6 +10802,66 @@ top_career_stage: mid-career
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: mid-career.
 - **Note:** Career stages (2026-12-29): Her Workplace says "For women 5–15 years into their careers · DEC Cohort closes DEC 11." (`mid-career`). Source: https://www.herworkplace.com/
 - **Source:** https://www.herworkplace.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors:
+  - name: "Meenakshi Lala"
+    role: mentor
+    company: "UrbanStems"
+    title: "CEO"
+    source_url: "https://www.herworkplace.com/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Hanna Bang"
+    role: mentor
+    company: "L'Oréal"
+    title: "Vice President of Consumer Data"
+    source_url: "https://www.herworkplace.com/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Sara Newton"
+    role: mentor
+    company: "Publicis Groupe"
+    title: "EVP, Growth (Social & Creator)"
+    source_url: "https://www.herworkplace.com/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Margot Shoshan"
+    role: mentor
+    company: "Moelis & Company"
+    title: "Global Head of Marketing & Communications"
+    source_url: "https://www.herworkplace.com/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Camila Luis"
+    role: mentor
+    company: "Google"
+    title: "Creative Strategy & AI Content Creation, Chief People Officer Office"
+    source_url: "https://www.herworkplace.com/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Anuradha Muralidharan"
+    role: mentor
+    company: "Expensify"
+    title: "Strategic Advisor, Breakout & Board Member"
+    source_url: "https://www.herworkplace.com/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** The mentorship page lists mentors under "Meet a few of our mentors". Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### PNW Female Founders in Tech
 - **Section:** United States (US)
@@ -8614,6 +10950,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.westorg.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women Of Color Entrepreneurs (WOCE)
 - **Section:** United States (US)
@@ -8649,6 +10991,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Women Of Color Entrepreneurs (WOCE) says "Supporting Bold Founders Growing their Businesses" (`founder`). Source: https://boldfounders.co/
 - **Source:** https://boldfounders.co/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Ladies that UX — Boston chapter
 - **Section:** United States (US)
@@ -8675,6 +11023,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://ladiesthatux.com/boston/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### MKTG WMN
 - **Section:** United States (US)
@@ -8698,6 +11052,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed. No additional published cancellation steps confirmed on the pages opened.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women's Business League (WBL) — Boston and Massachusetts chapters
 - **Section:** United States (US)
@@ -8733,6 +11093,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Women's Business League (WBL) — Boston and Massachusetts chapters says "You get a vetted network of women business owners that you can support..." (`founder`). Source: https://womensbusinessleague.com/membership-options/
 - **Source:** https://womensbusinessleague.com/membership-options/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### North Shore Women Connect (NSWC)
 - **Section:** United States (US)
@@ -8801,6 +11167,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): South Shore Women's Business Network (SSWBN) says "a dynamic community of professionals, entrepreneurs, and business leaders committed to building meaningful connections and supporting one another’s growth." (`founder`). Source: https://sswbn.org/
 - **Source:** https://sswbn.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WBG Connects (Women's Business Group Connects)
 - **Section:** United States (US)
@@ -8831,6 +11203,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): WBG Connects (Women's Business Group Connects) says "group of women business owners in Greater Boston looking to develop their soft skills" (`founder`). Source: https://www.wbgconnects.org/become-a-member
 - **Source:** https://www.wbgconnects.org/become-a-member (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### International Women's Forum Massachusetts (IWF/MA)
 - **Section:** United States (US)
@@ -8906,6 +11284,12 @@ top_career_stage: executive
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: executive, founder.
 - **Note:** Career stages (2026-12-29): Women in AI Club says "Building the future of artificial intelligence by empowering women founders, investors, executives, and leaders through education and community." (`executive`, `founder`). Source: https://womeninai.club/
 - **Source:** https://womeninai.club/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### HerSpace Community
 - **Section:** United States (US)
@@ -8933,6 +11317,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://ladiesthatux.com/austin/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Official site could not be used (ReadTimeout). No career stages added.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Creative Collective
 - **Section:** United States (US)
@@ -8970,6 +11360,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Creative Collective says "A Supportive community & home base for female founders" (`founder`). Source: https://creativecollectiveatx.com/
 - **Source:** https://creativecollectiveatx.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Latina Foundation — Jefas on the Move
 - **Section:** United States (US)
@@ -8993,6 +11389,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): The Latina Foundation — Jefas on the Move says "Pitch Day, mentorship, and micro-grant opportunities for Latina entrepreneurs." (`founder`). Source: https://www.thelatinafoundation.org/
 - **Source:** https://www.thelatinafoundation.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Ladies Who Launch
 - **Section:** United States (US)
@@ -9026,6 +11428,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Ladies Who Launch says "Resources for Women-Owned Businesses" (`founder`). Source: https://www.ladieswholaunch.org/
 - **Source:** https://www.ladieswholaunch.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women + AI
 - **Section:** United States (US)
@@ -9049,6 +11457,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://quietlyahead.substack.com/about (official-social, verified_by: none; checked 2026-12-25; supports: socials)
 - **Career stages backfill (2026-12-29):** Skipped (substack.com). No career stages added.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Austin Indian Women in Business (AIWB)
 - **Section:** United States (US)
@@ -9088,6 +11502,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Austin Indian Women in Business (AIWB) says "dedicated to empowering Indian women entrepreneurs, professionals, and mompreneurs in Austin, Texas." (`founder`). Source: https://www.aiwbcommunity.com/
 - **Source:** https://www.aiwbcommunity.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Hispanic Women's Network of Texas — Austin Chapter
 - **Section:** United States (US)
@@ -9126,6 +11546,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.texaswomeninbusiness.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### DivInc — Women in Tech Accelerator
 - **Section:** United States (US)
@@ -9157,6 +11583,12 @@ top_career_stage: student
 - **Note:** Career stages (2026-12-29): DivInc — Women in Tech Accelerator says "We are intentional about supporting the whole founder, not just the company." (`founder`). Source: https://divinc.org/active-accelerators/women-in-tech
 - **Source:** https://divinc.org/internships (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 - **Source:** https://divinc.org/active-accelerators/women-in-tech (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Her Texas
 - **Section:** United States (US)
@@ -9223,6 +11655,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Lone Star Women's Alliance (LSWA) says "Lone Star Women's Alliance empowers women entrepreneurs, strengthens small businesses, and builds meaningful community partnerships across Texas." (`founder`). Source: https://lonestarwoman.org/
 - **Source:** https://lonestarwoman.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Texas Business Women — Austin local organization (Texas Business Women of Austin)
 - **Section:** United States (US)
@@ -9257,6 +11695,12 @@ event_platforms:
 - **Source:** https://www.tbwconnect.com/austin-lo (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Austin Latinas Unidas (ALU)
 - **Section:** United States (US)
@@ -9280,6 +11724,36 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Austin Latinas Unidas (ALU) says "A supportive Austin community connecting Latina women, entrepreneurs, creators, and professionals to collaborate, grow, and thrive together." (`founder`). Source: https://www.austinlatinasunidas.com/
 - **Source:** https://www.austinlatinasunidas.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors:
+  - city: "Georgetown"
+    name: "Brittney Smith"
+    active_as_of: 2026-12-31
+    source_url: "https://www.austinlatinasunidas.com/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - city: "Austin"
+    name: "Carmin Hermosillo"
+    active_as_of: 2026-12-31
+    source_url: "https://www.austinlatinasunidas.com/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - city: "Buda"
+    name: "Josie Rebollar Arellano"
+    active_as_of: 2026-12-31
+    source_url: "https://www.austinlatinasunidas.com/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+```
+- **People backfill (2026-12-31):** The homepage lists three brand ambassadors, each for a city (Georgetown, Austin, Buda). Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Cedar Park Chamber — Women's Connection
 - **Section:** United States (US)
@@ -9295,6 +11769,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Greater Austin Asian Chamber of Commerce — GAACC Women's Club
 - **Section:** United States (US)
@@ -9329,6 +11809,12 @@ event_platforms:
 - **Source:** https://austinasianchamber.org/womens-club/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Bold Women In Business - Austin Networking
 - **Section:** United States (US)
@@ -9368,6 +11854,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.pwownetwork.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Alliance of Professional Women (APW)
 - **Section:** United States (US)
@@ -9395,6 +11887,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://apwcolorado.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Business and Professional Women of Colorado (BPW Colorado)
 - **Section:** United States (US)
@@ -9441,6 +11939,12 @@ event_platforms:
 - **Source:** https://www.ewomennetwork.com/chapters/denver-654 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### ILLUME Collective
 - **Section:** United States (US)
@@ -9472,6 +11976,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): ILLUME Collective says "Denver Community for Female Founders" (`founder`). Source: https://www.illume-collective.com/
 - **Source:** https://www.illume-collective.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Nova — Denver and Boulder Constellations
 - **Section:** United States (US)
@@ -9503,6 +12013,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): The Nova — Denver and Boulder Constellations says "An in-person community for accomplished founders, leaders, and culture-shaping creatives" (`founder`). Source: https://thenovaglobal.com/denver-nova-constellation/
 - **Source:** https://thenovaglobal.com/denver-nova-constellation/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Golden Women in Business (GWiB)
 - **Section:** United States (US)
@@ -9531,6 +12047,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Golden Women in Business (GWiB) says "The organization is open to women business owners" (`founder`). Source: https://www.goldenwomeninbusiness.com/membership
 - **Source:** https://www.goldenwomeninbusiness.com/membership (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Business Women's Connection
 - **Section:** United States (US)
@@ -9549,6 +12071,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Greater Arvada Chamber — Inspiring Women
 - **Section:** United States (US)
@@ -9575,6 +12103,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Greater Arvada Chamber — Inspiring Women says "From connecting you with fellow entrepreneurs and industry leaders to offering training programs and promotional opportunities" (`founder`). Source: https://arvadachamber.org/who-we-serve/
 - **Source:** https://arvadachamber.org/who-we-serve/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Mountain Women in Business
 - **Section:** United States (US)
@@ -9605,6 +12139,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Mountain Women in Business says "Mountain Women in Business is a community of women entrepreneurs and professionals supporting each other through networking" (`founder`). Source: https://www.mountainwomeninbusiness.com/
 - **Source:** https://www.mountainwomeninbusiness.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women, Work, & Calling — Professional Women's Network (PWN)
 - **Section:** United States (US)
@@ -9635,6 +12175,12 @@ event_platforms:
 - **Source:** https://www.womenworkandcalling.com/in-colorado (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### SHE Leads Group — Colorado region
 - **Section:** United States (US)
@@ -9653,6 +12199,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Parker Chamber — Women's Forum
 - **Section:** United States (US)
@@ -9684,6 +12236,12 @@ event_platforms:
 - **Source:** https://www.parkerchamber.com/wf/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Cleantech and Sustainability (WCS) — Colorado Chapter
 - **Section:** United States (US)
@@ -9720,6 +12278,12 @@ top_career_stage: student
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): Women in Cleantech and Sustainability (WCS) — Colorado Chapter says "To qualify for a student membership" (`student`). Source: https://www.womenincleantechsustainability.org/wcs-membership/
 - **Source:** https://www.womenincleantechsustainability.org/wcs-membership/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Women in Programmatic Network (TWIPN) — Denver
 - **Section:** United States (US)
@@ -9747,6 +12311,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://www.thewomeninprogrammaticnetwork.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### HOPE2Women
 - **Section:** United States (US)
@@ -9773,6 +12343,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://hope2women.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Diamante Latina
 - **Section:** United States (US)
@@ -9794,6 +12370,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.diamantelatina.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Asian Girls Ignite (AGI)
 - **Section:** United States (US)
@@ -9824,6 +12406,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.asiangirlsignite.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Ladies that UX — Denver chapter
 - **Section:** United States (US)
@@ -9846,6 +12434,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear. Used alternate address https://www.ladiesthatux.com/denver/.
 - **Source:** https://ladiesthatux.com/denver/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### YWCA Boulder County — STEM E3
 - **Section:** United States (US)
@@ -9866,6 +12460,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): YWCA Boulder County — STEM E3 says "mentorship for students through introductory jam sessions, visits and panel discussions with local and national women in tech leadership." (`student`). Source: https://www.ywcaboulder.org/stem
 - **Source:** https://www.ywcaboulder.org/stem (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Stronger Together Collective
 - **Section:** United States (US)
@@ -9897,6 +12497,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Stronger Together Collective says "Strategic Growth Partner for Female Entrepreneurs, in Denver, Colorado" (`founder`). Source: https://www.leslieboyce.com/
 - **Source:** https://www.leslieboyce.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WESOS Denver
 - **Section:** United States (US)
@@ -9937,6 +12543,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Triangle Women's Network (TWN) says "Whether you're a small business owner" (`founder`). Source: https://www.trianglewomensnetwork.com/join
 - **Source:** https://www.trianglewomensnetwork.com/join (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women's Entrepreneur Network (WEN)
 - **Section:** United States (US)
@@ -9977,6 +12589,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Women's Entrepreneur Network (WEN) says "Community for Women Business Owners" (`founder`). Source: https://womensentrepreneurnetwork.org/
 - **Source:** https://womensentrepreneurnetwork.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### BPW/Triangle
 - **Section:** United States (US)
@@ -10001,6 +12619,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://bpwraleigh.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women Business Owners Network of the Triangle (WBON)
 - **Section:** United States (US)
@@ -10038,6 +12662,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Women Business Owners Network of the Triangle (WBON) says "connect and empower women business owners within the Triangle" (`founder`). Source: https://wbontriangle.com/
 - **Source:** https://wbontriangle.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### NAWBO Greater Raleigh chapter
 - **Section:** United States (US)
@@ -10072,6 +12702,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): NAWBO Greater Raleigh chapter says "a professional member-based organization that empowers women business owners" (`founder`). Source: https://nawbo-raleigh.org/
 - **Source:** https://nawbo-raleigh.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Startup Women NC (SWNC)
 - **Section:** United States (US)
@@ -10113,6 +12749,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Startup Women NC (SWNC) says "Startup Women NC connects North Carolina’s female founders" (`founder`). Source: https://www.startupwomennc.com/
 - **Source:** https://www.startupwomennc.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Raleigh Professional Women's Forum (RPWF)
 - **Section:** United States (US)
@@ -10196,6 +12838,12 @@ top_career_stage: mid-career
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: mid-career.
 - **Note:** Career stages (2026-12-29): Women In Product — Raleigh-Durham chapter says "An 8-week leadership program for mid-career women in product" (`mid-career`). Source: https://womenpm.org/programs/
 - **Source:** https://womenpm.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Data + Women North Carolina (Tableau User Group)
 - **Section:** United States (US)
@@ -10237,6 +12885,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://usergroups.tableau.com/data-women-north-carolina/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Her Spark
 - **Section:** United States (US)
@@ -10260,6 +12914,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://www.herspark.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### NC TECH — Lean In Circles and Women in Tech
 - **Section:** United States (US)
@@ -10281,6 +12941,12 @@ event_platforms:
 - **Source:** https://www.nctech.org/talent/women-in-tech.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Skipped (Lean In). Site not opened.
 - **Career stages backfill (2026-12-29):** Skipped (Lean In). No career stages added.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Triangle Women Entrepreneurs
 - **Section:** United States (US)
@@ -10296,6 +12962,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://trianglewomenentrepreneurs.com/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Unruly Women Collective
 - **Section:** United States (US)
@@ -10373,6 +13045,12 @@ event_platforms:
 - **Source:** https://castlerock.org/women-of-influence/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Longmont Area Chamber — Connecting Longmont Area Women (CLAW)
 - **Section:** United States (US)
@@ -10466,6 +13144,12 @@ event_platforms:
 - **Source:** https://www.thesuccessfulbusinesswomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Triangle Women Entrepreneurs — A Lean In Circle
 - **Section:** United States (US)
@@ -10517,6 +13201,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Women's Enterprise Development Center (WEDC) says "Free programs and services for women and minority entrepreneurs in Westchester, Rockland, Putnam, Duchess, Ulster, Orange, Sullivan Counties." (`founder`). Source: https://wedcbiz.org/entrepreneur/
 - **Source:** https://wedcbiz.org/entrepreneur/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Business Council of Westchester — Women in Business Council
 - **Section:** United States (US)
@@ -10573,6 +13263,12 @@ top_career_stage: student
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): New Rochelle Club, NANBPWC says "college assistance for high school students." (`student`). Source: https://nrc-nanbpwc.org/
 - **Source:** https://nrc-nanbpwc.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### NANBPWC clubs in the Bronx and Westchester (Bronx Club, Williamsbridge Club, Westchester County Club)
 - **Section:** United States (US)
@@ -10654,6 +13350,12 @@ top_career_stage: executive
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: executive.
 - **Note:** Career stages (2026-12-29): Wednesday Women says "Wednesday Women was built by and for busy executive women to get the support and visibility they deserve." (`executive`). Source: https://www.wednesdaywomen.org/
 - **Source:** https://www.wednesdaywomen.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Thursday Women of Westchester
 - **Section:** United States (US)
@@ -10712,6 +13414,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Marin Women at Work (Marin & Sonoma Women at Work) says "About Marin Women at Work/Networking Group for Women Entrepreneurs" (`founder`). Source: https://www.marinwomenatwork.com/about-us
 - **Source:** https://www.marinwomenatwork.com/about-us (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### NEWofMarin (Networking Entrepreneurial Women of Marin)
 - **Section:** United States (US)
@@ -10736,6 +13444,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): NEWofMarin (Networking Entrepreneurial Women of Marin) says "Whether you are an established business owner or just starting up" (`founder`). Source: https://www.newofmarin.com/about
 - **Source:** https://www.newofmarin.com/about (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Peninsula Women's Business Connections (PWBC)
 - **Section:** United States (US)
@@ -10766,6 +13480,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Peninsula Women's Business Connections (PWBC) says "Are you a woman entrepreneur looking to grow your business?" (`founder`). Source: https://pwbconnections.com/
 - **Source:** https://pwbconnections.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Professional BusinessWomen of California (PBWC)
 - **Section:** United States (US)
@@ -10781,6 +13501,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women Entrepreneurs Launch (WELA)
 - **Section:** United States (US)
@@ -10836,6 +13562,12 @@ event_platforms:
 - **Source:** https://www.abwacitiesbythebay.org (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Berkeley BPW Club
 - **Section:** United States (US)
@@ -10916,6 +13648,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### New York Women in Business (NYWIB)
 - **Section:** United States (US)
@@ -10935,6 +13673,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): New York Women in Business (NYWIB) says "is a network of professional organizations that gives small business owners access to mentoring, networking, training, and business resources." (`founder`). Source: https://nywib.org/
 - **Source:** https://nywib.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The NY Network
 - **Section:** United States (US)
@@ -10988,6 +13732,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.womensforumny.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### NextUp — New York region
 - **Section:** United States (US)
@@ -11018,6 +13768,12 @@ top_career_stage: executive
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: executive.
 - **Note:** Career stages (2026-12-29): NextUp — New York region says "Forum offers a unique opportunity for senior and c-suite leaders to connect and learn among their peers" (`executive`). Source: https://www.nextupisnow.org/for-members/
 - **Source:** https://www.nextupisnow.org/for-members/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Business and Professional Women of New York (NFBPWC/NYC)
 - **Section:** United States (US)
@@ -11044,6 +13800,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.nfbpwc.org/New-York (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women's Empowerment Networking Group (WENG)
 - **Section:** United States (US)
@@ -11086,6 +13848,12 @@ event_platforms:
 - **Source:** https://queenswbc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### NYS ACE Women's Network (New York State ACE Women's Network)
 - **Section:** United States (US)
@@ -11131,6 +13899,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Brooklyn Women's Business Circle says "Whether you're an entrepreneur, business leader, or creative professional, our welcoming space fosters collaboration, learning, and opportunities to thrive." (`founder`). Source: https://www.brooklynwomensbusinesscircle.com/
 - **Source:** https://www.brooklynwomensbusinesscircle.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Ellevate — Long Island Chapter
 - **Section:** United States (US)
@@ -11157,6 +13931,12 @@ next_event:
 - **Source:** https://ellevatenetwork.com/events (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### NAWBO Silicon Valley
 - **Section:** United States (US)
@@ -11197,6 +13977,12 @@ top_career_stage: executive
 - **Note:** Career stages (2026-12-29): NAWBO Silicon Valley says "destination association for CEOs, entrepreneurs and executive officers of diverse, women-owned businesses." (`executive`). Source: https://www.nawbo-sv.org/about-overview/
 - **Note:** Career stages (2026-12-29): NAWBO Silicon Valley says "supports and empowers women business owners." (`founder`). Source: https://www.nawbo-sv.org/about-overview/
 - **Source:** https://www.nawbo-sv.org/about-overview/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Silicon Valley Chamber — Women in Business (WIB)
 - **Section:** United States (US)
@@ -11223,6 +14009,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Silicon Valley Chamber — Women in Business (WIB) says "Inspiration Gatherings Empower diverse women entrepreneurs" (`founder`). Source: https://www.svcentralchamber.com/where-do-you-fit-in/wib-2/
 - **Source:** https://www.svcentralchamber.com/where-do-you-fit-in/wib-2/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Women's CLUB of Silicon Valley (The CLUB)
 - **Section:** United States (US)
@@ -11261,6 +14053,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://theclubsv.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### ABWA Enterprising Women Networking SF Chapter
 - **Section:** United States (US)
@@ -11285,6 +14083,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): ABWA Enterprising Women Networking SF Chapter says "leading association for working women and women business owners, the American Business Women’s Association." (`founder`). Source: https://enterprisingwomennetworking.com
 - **Source:** https://enterprisingwomennetworking.com (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Revenue
 - **Section:** United States (US)
@@ -11337,6 +14141,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): AnewAmerica Women's Business Center – San Jose says "services to help women entrepreneurs start and successfully grow their businesses." (`founder`). Source: https://www.anewamerica.org/services/anewamerica-women-s-business-center-san-jose
 - **Source:** https://www.anewamerica.org/services/anewamerica-women-s-business-center-san-jose (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Scientific Adventures for Girls (SAfG)
 - **Section:** United States (US)
@@ -11366,6 +14176,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): Scientific Adventures for Girls (SAfG) says "Scientific Adventures for Girls delivers afterschool STEM programs to TK-6th grade students" (`student`). Source: https://www.scientificadventures.org/
 - **Source:** https://www.scientificadventures.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Polka Dot Powerhouse — San Mateo chapter
 - **Section:** United States (US)
@@ -11390,6 +14206,12 @@ cost_terms:
 - **Source:** https://www.polkadotpowerhouse.com/events/celebration-2027/celebration-2027-faq (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, cost_terms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### San Rafael Chamber — Women's Empowerment in Business (Women of Industry Committee)
 - **Section:** United States (US)
@@ -11409,6 +14231,12 @@ event_platforms:
 - **Source:** https://srchamber.com/events/calendar/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### East Bay Chamber of Commerce (Rhode Island) — WEBOND
 - **Section:** United States (US)
@@ -11475,6 +14303,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Network for Women in Business says "Join a community of like-minded entrepreneurs who will help you on your journey to entrepreneurial success. Membership is FREE." (`founder`). Source: https://www.networkforwomeninbusiness.org/
 - **Source:** https://www.networkforwomeninbusiness.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### New York Club, NANBPWC
 - **Section:** United States (US)
@@ -11724,6 +14558,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): NAWBO Los Angeles (NAWBO-LA) says "Empowering Women Entrepreneurs Since 1979" (`founder`). Source: https://nawbola.org/
 - **Source:** https://nawbola.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### NLBWA Los Angeles (National Latina Business Women Association, LA)
 - **Section:** United States (US)
@@ -11791,6 +14631,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.socalwict.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Long Beach Area Chamber of Commerce — Women's Business Council (WBC)
 - **Section:** United States (US)
@@ -11810,6 +14656,12 @@ event_platforms:
 - **Source:** https://www.lbchamber.com/womens-business-council/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Los Angeles Area Chamber of Commerce — Women in Leadership
 - **Section:** United States (US)
@@ -11828,6 +14680,161 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers:
+  - name: "MAYOR KAREN BASS"
+    company: "City of Los Angeles"
+    event_date: 2026-03-31
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "MARIA S. SALINAS"
+    company: "Los Angeles Area Chamber of Commerce"
+    title: "President & CEO"
+    event_date: 2026-03-31
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "CHARLENE DIMAS-PEINADO"
+    company: "Wellnest"
+    title: "President & CEO"
+    event_date: 2026-03-31
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "LUPITA SANCHEZ-CORNEJO"
+    company: "AT&T"
+    title: "Regional Assistant VP of External & Legislative Affairs"
+    event_date: 2026-03-31
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "DANA ARNETT"
+    company: "Wicked Bionic"
+    title: "CEO & Founder"
+    event_date: 2026-03-31
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "AMANDA MA"
+    company: "Innovate Marketing Group"
+    title: "CEO"
+    event_date: 2026-03-31
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "TANIA MERCADO"
+    company: "Intuit"
+    title: "Senior Manager, Public Affairs"
+    event_date: 2026-03-31
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Linnea Roberts"
+    company: "GingerBread Capital"
+    title: "Founder and CEO"
+    event_date: 2024-06-18
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Jesse Draper"
+    company: "Halogen Ventures"
+    title: "Founding Partner"
+    event_date: 2024-06-18
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Sallie Krawcheck"
+    company: "Ellevest"
+    title: "Founder and CEO"
+    event_date: 2024-06-18
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "CHARLENE DIMAS-PEINADO"
+    company: "Wellnest"
+    title: "President & CEO"
+    event_date: 2024-11-12
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "CELLESTE ALLEYNE"
+    company: "Microsoft Corporation"
+    title: "Director, Executive Engagement & External Talent Global Demand Center, Microsoft Marketing"
+    event_date: 2024-11-12
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "MARIA S. SALINAS"
+    company: "L.A. Area Chamber"
+    title: "President & CEO"
+    event_date: 2024-11-12
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "DENISE DIAZ"
+    company: "The Chicago School"
+    title: "Senior Director of Public Affairs"
+    event_date: 2024-11-12
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "SUPATRA TOVAR, PSYD, RD"
+    company: "Dr. Supatra Tovar & Associates Advanced Nutrition and Emotional Wellness"
+    title: "Clinical Psychologist & Registered Dietitian"
+    event_date: 2024-11-12
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** The Women in Leadership page lists featured speakers and panelists for March 31, 2026, June 18, 2024 and November 12, 2024. People named only as moderators are not recorded. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### eWomenNetwork — Los Angeles Chapter
 - **Section:** United States (US)
@@ -11847,6 +14854,12 @@ event_platforms:
 - **Source:** https://www.ewomennetwork.com/chapters/los-angeles-588 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women of SaaS (WoS) — Los Angeles hub
 - **Section:** United States (US)
@@ -11871,6 +14884,12 @@ event_platforms:
 - **Source:** https://luma.com/055hjpur?utm_source=website (event-listing, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### AAUW Pasadena (CA) Branch — STEM Savvy
 - **Section:** United States (US)
@@ -11916,6 +14935,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.pwcc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Chicago Network
 - **Section:** United States (US)
@@ -11945,6 +14970,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://www.thechicagonetwork.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### NAWBO Chicago
 - **Section:** United States (US)
@@ -11972,6 +15003,12 @@ top_career_stage: student
 - **Note:** Career stages (2026-12-29): NAWBO Chicago says "A Community of Women Entrepreneurs Committed to Helping Each Other Learn, Grow, and Prosper." (`founder`). Source: https://nawbo.org/chicago/
 - **Source:** https://nawbo.org/chicago/membership/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 - **Source:** https://nawbo.org/chicago/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women Advancing Equity (WAE, formerly The Poderosas)
 - **Section:** United States (US)
@@ -12003,6 +15040,12 @@ top_career_stage: mid-career
 - **Note:** Career stages (2026-12-29): Women Advancing Equity (WAE, formerly The Poderosas) says "People planning a career change into a new field or industry" (`career-changer`). Source: https://www.waequity.org/mentorship-2027
 - **Note:** Career stages (2026-12-29): Women Advancing Equity (WAE, formerly The Poderosas) also says "People in an active job search"; this audience wording (job seekers) is recorded only as a note. Source: https://www.waequity.org/mentorship-2027
 - **Source:** https://www.waequity.org/mentorship-2027 (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Let's Talk Womxn (LTW)
 - **Section:** United States (US)
@@ -12027,6 +15070,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Let's Talk Womxn (LTW) says "Started for women restaurateurs, it has grown to include all women entrepreneurs and makers of food and drink." (`founder`). Source: https://letstalkwomxn.com/
 - **Source:** https://letstalkwomxn.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Oak Park-River Forest Chamber of Commerce — Women in Business affinity group
 - **Section:** United States (US)
@@ -12057,6 +15106,12 @@ next_event:
 - **Source:** https://www.oprfchamber.org/events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Orland Park Area Chamber of Commerce — Orland Women's Network (OWN)
 - **Section:** United States (US)
@@ -12117,6 +15172,12 @@ event_platforms:
 - **Source:** https://www.elginchamber.com/wlc (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women Belong
 - **Section:** United States (US)
@@ -12144,6 +15205,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://womenbelong.com/circles/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Network of Entrepreneurial Women (NEW)
 - **Section:** United States (US)
@@ -12174,6 +15241,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://networkofentrepreneurialwomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Atlanta Black Chambers — Women's League
 - **Section:** United States (US)
@@ -12220,6 +15293,12 @@ top_career_stage: executive
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: executive, founder.
 - **Note:** Career stages (2026-12-29): Atlanta Black Chambers — Women's League says "The ABC Women's League empowers, elevates, and connects Black women entrepreneurs and executives through high-impact networking, mentorship, and resources." (`executive`, `founder`). Source: https://atlantablackchambers.org/women-league/
 - **Source:** https://atlantablackchambers.org/women-league/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Atlanta's Rising Women (ARW)
 - **Section:** United States (US)
@@ -12252,6 +15331,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.atlrisingwomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women's Entrepreneurship Initiative (WEI), Atlanta
 - **Section:** United States (US)
@@ -12320,6 +15405,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): FemCity — Atlanta chapter says "Member spotlights, chapter news, wellness and growth for women entrepreneurs." (`founder`). Source: https://femcity.com/blog
 - **Source:** https://femcity.com/blog (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Latinas Rise
 - **Section:** United States (US)
@@ -12353,6 +15444,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Latinas Rise says "here to empower Latina business owners" (`founder`). Source: https://latinasrise.org/about/
 - **Source:** https://latinasrise.org/about/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Gwinnett Women's Chamber of Commerce
 - **Section:** United States (US)
@@ -12393,6 +15490,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed. No additional published cancellation steps confirmed on the pages opened.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Georgia Black Women's Chamber of Commerce (GBWCC)
 - **Section:** United States (US)
@@ -12416,6 +15519,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Georgia Black Women's Chamber of Commerce (GBWCC) says "to empower, connect, and elevate Black women entrepreneurs, professionals, and business leaders across the state of Georgia." (`founder`). Source: https://georgiablackwomenchamber.com/about/
 - **Source:** https://georgiablackwomenchamber.com/about/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### ABWA Atlanta Area Council
 - **Section:** United States (US)
@@ -12471,6 +15580,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.womenshightech.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### NAWBO Greater DC
 - **Section:** United States (US)
@@ -12506,6 +15621,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): NAWBO Greater DC says "Empowering Women Business Owners in the Nation’s Capital Region" (`founder`). Source: https://nawbodc.com/
 - **Source:** https://nawbodc.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Arlington Chamber of Commerce — Women in Business Series
 - **Section:** United States (US)
@@ -12525,6 +15646,12 @@ event_platforms:
 - **Source:** https://www.arlingtonchamber.org/women-in-business.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Maryland Women's Business Center (MWBC)
 - **Section:** United States (US)
@@ -12567,6 +15694,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Women's Business Center of Northern Virginia (WBC NoVa) says "Yes, we help entrepreneurs realize and reach their dreams." (`founder`). Source: https://wbcofnova.org/about/
 - **Source:** https://wbcofnova.org/about/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Washington, DC Women's Business Center (DCWBC)
 - **Section:** United States (US)
@@ -12597,6 +15730,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://ncrc.org/dcwbc-2/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Montgomery Women
 - **Section:** United States (US)
@@ -12612,6 +15751,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://montgomerywomen.org/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women of Prince George's (WPG)
 - **Section:** United States (US)
@@ -12647,6 +15792,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Women of Prince George's (WPG) says "professional resource for established entrepreneurs and businesswomen in the Greater Prince George's area." (`founder`). Source: https://womenofpg.com/
 - **Source:** https://womenofpg.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### International Women's Forum of Washington D.C. (IWF-DC)
 - **Section:** United States (US)
@@ -12671,6 +15822,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.iwfdc.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women In Product — Washington, DC chapter
 - **Section:** United States (US)
@@ -12691,6 +15848,12 @@ top_career_stage: mid-career
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: mid-career.
 - **Note:** Career stages (2026-12-29): Women In Product — Washington, DC chapter says "An 8-week leadership program for mid-career women in product" (`mid-career`). Source: https://womenpm.org/programs/
 - **Source:** https://womenpm.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### AI-Powered Women — Washington, D.C. chapter
 - **Section:** United States (US)
@@ -12706,6 +15869,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### South Riding Women In Business (SRWB)
 - **Section:** United States (US)
@@ -12729,6 +15898,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): South Riding Women In Business (SRWB) says "Join South Riding Women in Business for community networking and support for women entrepreneurs. Grow your business through connections!" (`founder`). Source: https://srwb.com/about-us
 - **Source:** https://srwb.com/about-us (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Loudoun Chamber — Business Women of Loudoun Committee
 - **Section:** United States (US)
@@ -12756,6 +15931,12 @@ next_event:
 - **Source:** https://www.loudounchamber.org/events/policymaker-january-committee-meeting/ (official-site, verified_by: assistant; checked 2026-12-27; supports: next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Boolean Girl
 - **Section:** United States (US)
@@ -12790,6 +15971,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://booleangirl.org/clubhouse (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Design Like a Girl Mentor Program (Washington Architectural Foundation / AIA DC)
 - **Section:** United States (US)
@@ -12821,6 +16008,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed. No additional published cancellation steps confirmed on the pages opened.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Girls Inc. of the Washington, DC Metropolitan Area
 - **Section:** United States (US)
@@ -12851,6 +16044,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): Girls Inc. of the Washington, DC Metropolitan Area says "workshop is designed for students." (`student`). Source: https://www.girlsincdc.org/programs/summer-programs
 - **Source:** https://www.girlsincdc.org/programs/summer-programs (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Technology (WiT, LA), Los Angeles County
 - **Section:** United States (US)
@@ -13125,6 +16324,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.w2d2.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Inclusive Tech Coalition
 - **Section:** United States (US)
@@ -13144,6 +16349,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://inclusivetechcoalition.com (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### UpWiSE (Upstate Women in Software Engineering)
 - **Section:** United States (US)
@@ -13180,6 +16391,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: career-changer.
 - **Note:** Career stages (2026-12-29): UpWiSE (Upstate Women in Software Engineering) says "Whether you're exploring a career change, looking for your people, or just curious, you're welcome here." (`career-changer`). Source: https://upwisesc.org
 - **Source:** https://upwisesc.org (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women Coders Inclusive Org (WCIO), San Diego
 - **Section:** United States (US)
@@ -13204,6 +16421,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://womencoders.tech (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### REFACTR.TECH
 - **Section:** United States (US)
@@ -13248,6 +16471,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://refactr.tech/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Thrive-WiSE (formerly CodeChix)
 - **Section:** United States (US)
@@ -13300,6 +16529,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Dreamers & Doers says "Extraordinary Community for Women Entrepreneurs" (`founder`). Source: https://www.dreamersdoers.com/
 - **Source:** https://www.dreamersdoers.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Technology Slack group (WiT Chat)
 - **Section:** United States (US)
@@ -13320,6 +16555,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://witchat.github.io/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Girl Develop It (GDI)
 - **Section:** United States (US)
@@ -13351,6 +16592,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 7 social accounts.
 - **Source:** https://girldevelopit.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Girl Geek X (formerly Bay Area Girl Geek Dinners)
 - **Section:** United States (US)
@@ -13405,6 +16652,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Women 2.0 says "We offer resources for founders and professionals" (`founder`). Source: https://women2.com/about/
 - **Source:** https://women2.com/about/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### She's Geeky
 - **Section:** United States (US)
@@ -13420,6 +16673,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://shesgeeky.org/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Double Union
 - **Section:** United States (US)
@@ -13452,6 +16711,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://doubleunion.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Leading Women in Technology (LWT)
 - **Section:** United States (US)
@@ -13484,6 +16749,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: returner.
 - **Note:** Career stages (2026-12-29): Leading Women in Technology (LWT) says "subsidized seats for the WILpower Program to women returning to the workforce" (`returner`). Source: https://lwtleadership.org/wilpower-program
 - **Source:** https://lwtleadership.org/wilpower-program (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Techtonica
 - **Section:** United States (US)
@@ -13529,6 +16800,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: career-changer.
 - **Note:** Career stages (2026-12-29): Techtonica says "career transition into tech in a safe, inclusive space." (`career-changer`). Source: https://techtonica.org/software-engineering-program/
 - **Source:** https://techtonica.org/software-engineering-program/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### TechLadies (hiretechladies.com)
 - **Section:** United States (US)
@@ -13752,6 +17029,12 @@ career_stages:
 - **Note:** Career stages (2026-12-29): Rewriting the Code (RTC) says "RTC is a 501(c)(3) nonprofit organization empowering a free community of 50,000+ university and early career women in tech." (`student`). Source: https://rewritingthecode.org/
 - **Note:** Career stages (2026-12-29): Rewriting the Code (RTC) says "a free community of 50,000+ university and early career women in tech." (`early-career`). Source: https://rewritingthecode.org/
 - **Source:** https://rewritingthecode.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### TechGirlz
 - **Section:** United States (US)
@@ -13778,6 +17061,12 @@ event_platforms:
 - **Source:** https://www.techgirlz.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Step Up
 - **Section:** United States (US)
@@ -13810,6 +17099,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://www.suwn.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WiDS Worldwide (Women in Data Science)
 - **Section:** United States (US)
@@ -13843,6 +17138,12 @@ top_career_stage: student
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): WiDS Worldwide (Women in Data Science) says "Education outreach program promoting careers in data science, AI, and related fields for secondary school students." (`student`). Source: https://www.widsworldwide.org/
 - **Source:** https://www.widsworldwide.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### PyLadies
 - **Section:** United States (US)
@@ -13865,6 +17166,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://pyladies.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### R-Ladies+ (formerly R-Ladies)
 - **Section:** United States (US)
@@ -13893,6 +17200,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 7 social accounts.
 - **Source:** https://rladies.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Django Girls
 - **Section:** United States (US)
@@ -13929,6 +17242,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://djangogirls.org/en/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Rails Girls
 - **Section:** United States (US)
@@ -13955,6 +17274,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://railsgirls.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### RailsBridge
 - **Section:** United States (US)
@@ -13976,6 +17301,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Failed to load (robots HTTP 500) on http://www.railsbridge.org/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots HTTP 500). Other attempts: https://railsbridge.org/ (robots HTTP 500); http://railsbridge.org/ (robots HTTP 500). No socials added.
 - **Career stages backfill (2026-12-29):** Official site could not be used (robots.txt HTTP 500). No career stages added.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### ACM-W
 - **Section:** United States (US)
@@ -14001,6 +17332,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://women.acm.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Technovation
 - **Section:** United States (US)
@@ -14036,6 +17373,12 @@ career_stages:
 - **Note:** Career stages (2026-12-29): Technovation says "Technovation Challenge channels that learning into real-world prototypes, and Technovation Accelerator supports founders to launch." (`founder`). Source: https://www.technovation.org/programs
 - **Source:** https://www.technovation.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 - **Source:** https://www.technovation.org/programs (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### DIY Girls
 - **Section:** United States (US)
@@ -14056,6 +17399,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): DIY Girls says "Connecting students with STEM professionals, college campuses, and real-world learning opportunities." (`student`). Source: https://diygirls.org/
 - **Source:** https://diygirls.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### blackcomputeHER
 - **Section:** United States (US)
@@ -14152,6 +17501,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 7 social accounts.
 - **Source:** https://www.blackwomencompbio.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Girl Security
 - **Section:** United States (US)
@@ -14179,6 +17534,12 @@ career_stages:
 - **Note:** Career stages (2026-12-29): Girl Security says "Mid-Career: For those aged 27+ exploring career changes or seeking specific career advice." (`career-changer`). Source: https://girlsecurity.org/programs
 - **Note:** Career stages (2026-12-29): Existing top_career_stage (student) kept; the pages checked now also state mid-career.
 - **Source:** https://girlsecurity.org/programs (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Technolochicas
 - **Section:** United States (US)
@@ -14222,6 +17583,12 @@ event_platforms:
 - **Source:** https://kcwomenintech.org (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Machine Learning (WiML)
 - **Section:** United States (US)
@@ -14253,6 +17620,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://www.wiml.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Big Data (WiBD)
 - **Section:** United States (US)
@@ -14268,6 +17641,201 @@ events_12m:
 - **Event backfill (2026-12-27):** Failed to load (robots-blocked: HTTP 403) on https://www.womeninbigdata.org/; no new fields filled.
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: HTTP 403). No socials added.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors:
+  - name: "Alexander Vinikovetsky"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Anima Acharya"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Apoorva Joshi"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Elena Kochegarova"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Elena Sidorko"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Polina Reiner"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Sofia Luchkova"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Suganya Ramamoorthy"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Theresa Kushner"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Therese Maher"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Olga Rybnytska"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Max Skalatsky"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Marina Alekseeva"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Itunu Olufemi"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Tina Tang"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Marianna Simonian"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Elena Kochkina"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Oxana Verte Krymina"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Swapnali Mane"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Sony Samal"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Laureen (Clifford) Carrara"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Kate Vyshydkevich"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Alison O’Connell"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Priya Talwalkar"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Natalya Suvorova"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Marilena Niovie Stavrides"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Shelbi Cox"
+    role: mentor
+    source_url: "https://www.womeninbigdata.org/mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** The mentors page lists mentors of Women in Big Data Global. The Bay Area chapter candidate uses the same site; the mentors are recorded here only. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in HPC (WHPC)
 - **Section:** United States (US)
@@ -14311,6 +17879,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.xrwomen.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### she256
 - **Section:** United States (US)
@@ -14343,6 +17917,12 @@ top_career_stage: early-career
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: early-career.
 - **Note:** Career stages (2026-12-29): she256 says "for a professional and young student or early-career young adult" (`early-career`). Source: https://she256.org/
 - **Source:** https://she256.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### SheFi
 - **Section:** United States (US)
@@ -14377,6 +17957,12 @@ top_career_stage: executive
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: executive.
 - **Note:** Career stages (2026-12-29): SheFi says "Hands-on AI training for teams and executives." (`executive`). Source: https://www.shefi.org/
 - **Source:** https://www.shefi.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### All Raise
 - **Section:** United States (US)
@@ -14402,6 +17988,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.allraise.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women Who Test
 - **Section:** United States (US)
@@ -14427,6 +18019,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.womenwhotest.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Association for Women in Computing (AWC)
 - **Section:** United States (US)
@@ -14442,6 +18040,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### SWITCH (formerly Women 2.0)
 - **Section:** United States (US)
@@ -14468,6 +18072,28 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): SWITCH (formerly Women 2.0) says "Continual 1:1 opportunities for founders to develop into leaders." (`founder`). Source: https://switchthefuture.com/about/
 - **Source:** https://switchthefuture.com/about/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors:
+  - name: "Kate Brodock"
+    role: coach
+    title: "CEO of SWITCH, General Partner of The W Fund"
+    source_url: "https://switchthefuture.com/coaching/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Jennifer Tacheff"
+    role: coach
+    title: "CEO & Founder of Manifest Advisors"
+    source_url: "https://switchthefuture.com/coaching/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** The coaching page lists two featured coaches. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Long Beach Women in Tech
 - **Section:** United States (US)
@@ -14529,6 +18155,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Long Island Center for Business & Professional Women (LI Center) says "Resilience & the AI Muscle: A Hands-On Workshop for Women Business Owners and Professionals" (`founder`). Source: https://www.licenter.org/
 - **Source:** https://www.licenter.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Babes In Business Long Island
 - **Section:** United States (US)
@@ -14577,6 +18209,12 @@ top_career_stage: student
 - **Note:** Career stages (2026-12-29): Babes In Business Long Island says "Babes University is a day of opportunity, networking, and career exposure for female students of all ages." (`student`). Source: https://www.babesinbusinessli.com
 - **Note:** Career stages (2026-12-29): Babes In Business Long Island says "A Networking Community for female entrepreneurs on Long Island." (`founder`). Source: https://www.babesinbusinessli.com
 - **Source:** https://www.babesinbusinessli.com (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### eWomenNetwork — Long Island Chapter
 - **Section:** United States (US)
@@ -14599,6 +18237,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.ewomennetwork.com/chapters/713 (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Moxxie Mentoring Foundation
 - **Section:** United States (US)
@@ -14644,6 +18288,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): She Wins — Long Island Chapter says "24/7 access to our comprehensive library of templates, trainings, and tools designed for women entrepreneurs." (`founder`). Source: https://shewinswomensnetwork.com/join/
 - **Source:** https://shewinswomensnetwork.com/join/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Mid-Island Club, NANBPWC
 - **Section:** United States (US)
@@ -14671,6 +18321,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://midislandclub-nanbpwc.org/contact-us (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Farmingdale Chamber of Commerce — Mind Your Business (MYB) Women in Business group
 - **Section:** United States (US)
@@ -14701,6 +18357,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Farmingdale Chamber of Commerce — Mind Your Business (MYB) Women in Business group says "advising, and helping to grow local women-owned businesses located in and around Farmingdale." (`founder`). Source: https://www.farmingdalenychamber.org/groups
 - **Source:** https://www.farmingdalenychamber.org/groups (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WEDLI — Women Economic Developers of Long Island
 - **Section:** United States (US)
@@ -14730,6 +18392,12 @@ next_event:
 - **Source:** https://wedli.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Long Island Explorium — Girls do STEAM
 - **Section:** United States (US)
@@ -14754,6 +18422,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): Long Island Explorium — Girls do STEAM says "For Students, Schools & Groups" (`student`). Source: https://www.longislandexplorium.org/programs
 - **Source:** https://www.longislandexplorium.org/programs (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Girls Inc. of Long Island
 - **Section:** United States (US)
@@ -14779,6 +18453,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.girlsincli.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Hudson Valley Women in Business (HVWiB)
 - **Section:** United States (US)
@@ -14811,6 +18491,12 @@ top_career_stage: executive
 - **Note:** Career stages (2026-12-29): Hudson Valley Women in Business (HVWiB) says "a supportive community of women entrepreneurs in the Hudson Valley." (`founder`). Source: https://www.hudsonvalleywomeninbusiness.org/
 - **Source:** https://www.hudsonvalleywomeninbusiness.org/become-a-member (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 - **Source:** https://www.hudsonvalleywomeninbusiness.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Rockland Business Women's Network (RBWN)
 - **Section:** United States (US)
@@ -14855,6 +18541,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Dutchess County Regional Chamber of Commerce — Women's Leadership Alliance (WLA) says "an organization serving women’s issues, an entrepreneur in search of meaningful networking opportunities or a homemaker enjoying one" (`founder`). Source: https://www.dcrcoc.org/womens-leadership-alliance/
 - **Source:** https://www.dcrcoc.org/womens-leadership-alliance/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Middletown Business and Professional Women's Club (BPW Middletown NY)
 - **Section:** United States (US)
@@ -14915,6 +18607,12 @@ event_platforms:
 - **Source:** https://www.nyscate.org/women-in-technology.html (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, events_12m)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Societelle
 - **Section:** United States (US)
@@ -14945,6 +18643,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://www.societelle.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Long Island Women's Chamber of Commerce
 - **Section:** United States (US)
@@ -15131,6 +18835,12 @@ top_career_stage: student
 - **Note:** Career stages (2026-12-29): EchoHer says "A 501(c)(3) nonprofit supporting women and non-binary founders with education, community, and non-dilutive grants." (`founder`). Source: https://echoher.org/
 - **Source:** https://echoher.org/programs (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 - **Source:** https://echoher.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Vibe Code Mama
 - **Section:** United States (US)
@@ -15177,6 +18887,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://www.vibecodemama.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Female Founder Collective (FFC)
 - **Section:** United States (US)
@@ -15204,6 +18920,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Female Founder Collective (FFC) says "A founder-first accelerator and private membership for female founders actively building and scale businesses across Fashion" (`founder`). Source: https://femalefoundercollective.com/
 - **Source:** https://femalefoundercollective.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### AI After 5
 - **Section:** United States (US)
@@ -15232,6 +18954,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://aiafter5.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Our Third Place (O3P)
 - **Section:** United States (US)
@@ -15274,6 +19002,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.o3p.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Retail Women in Tech (RWIT, Retail Connections)
 - **Section:** United States (US)
@@ -15293,6 +19027,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://retailwomenintech.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WIB-Los Angeles (Women In Bio)
 - **Section:** United States (US)
@@ -15326,6 +19066,12 @@ top_career_stage: executive
 - **Note:** Career stages (2026-12-29): WIB-Los Angeles (Women In Bio) says "Join our vibrant community of entrepreneurs" (`founder`). Source: https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx?hkey=24765db6-ad32-4868-8725-0008074a4141
 - **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx?hkey=24765db6-ad32-4868-8725-0008074a4141 (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 - **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB-Los-Angeles.aspx (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women In Product — Los Angeles chapter
 - **Section:** United States (US)
@@ -15341,6 +19087,12 @@ top_career_stage: mid-career
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: mid-career.
 - **Note:** Career stages (2026-12-29): Women In Product — Los Angeles chapter says "An 8-week leadership program for mid-career women in product" (`mid-career`). Source: https://womenpm.org/programs/
 - **Source:** https://womenpm.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Cleantech and Sustainability (WCS) — Los Angeles Chapter
 - **Section:** United States (US)
@@ -15414,6 +19166,12 @@ top_career_stage: student
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): Women in Cleantech and Sustainability (WCS) — Los Angeles Chapter says "To qualify for a student membership" (`student`). Source: https://www.womenincleantechsustainability.org/wcs-membership/
 - **Source:** https://www.womenincleantechsustainability.org/wcs-membership/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Cleantech and Sustainability (WCS) — San Francisco Bay Area Chapter
 - **Section:** United States (US)
@@ -15463,6 +19221,12 @@ top_career_stage: student
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): Women in Cleantech and Sustainability (WCS) — San Francisco Bay Area Chapter says "To qualify for a student membership" (`student`). Source: https://www.womenincleantechsustainability.org/wcs-membership/
 - **Source:** https://www.womenincleantechsustainability.org/wcs-membership/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Blackbird House (Blackbird Collective)
 - **Section:** United States (US)
@@ -15482,6 +19246,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts.
 - **Source:** https://www.blackbird.house/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Brown Girl Angels
 - **Section:** United States (US)
@@ -15506,6 +19276,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://browngirlangels.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Ayana Foundation
 - **Section:** United States (US)
@@ -15525,6 +19301,12 @@ event_platforms:
 - **Source:** https://ayana.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Yooop
 - **Section:** United States (US)
@@ -15550,6 +19332,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Yooop says "Join a dynamic network of women entrepreneurs and unlock funding, mentorship, and opportunities to grow your business!" (`founder`). Source: https://yooop.app/
 - **Source:** https://yooop.app/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### GLITCHED — Women in Game Dev (SF Bay)
 - **Section:** United States (US)
@@ -15747,6 +19535,12 @@ career_stages:
 - **Note:** Career stages (2026-12-29): Women @ Work says "Are you a student? Facing financial challenges?" (`student`). Source: https://womenatworkny.com/
 - **Note:** Career stages (2026-12-29): Women @ Work says "Leadership events hosted for small groups of female CEOs, executives and accomplished women" (`executive`). Source: https://womenatworkny.com/
 - **Source:** https://womenatworkny.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### eWomenNetwork — Albany/Greater Capital Region Chapter
 - **Section:** United States (US)
@@ -15766,6 +19560,12 @@ event_platforms:
 - **Source:** https://www.ewomennetwork.com/chapters/553 (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Capital Region Chamber — Women's Business Council (WBC)
 - **Section:** United States (US)
@@ -15807,6 +19607,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://capitalregionchamber.com/networking/womens-business-council/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Skipped because of robots.txt crawl-delay. No career stages added.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Colonie Chamber — Women in Business Committee (WIBC)
 - **Section:** United States (US)
@@ -15829,6 +19635,12 @@ event_platforms:
 - **Source:** https://www.coloniechamber.org/women-in-business-committee (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WINC (Women Entrepreneurs Community, Buffalo)
 - **Section:** United States (US)
@@ -15877,6 +19689,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): WINC (Women Entrepreneurs Community, Buffalo) says "business community for spirit-led entrepreneurs seeking authentic connection, collaboration, and the courage to unleash their inner fire." (`founder`). Source: https://wincbuffalo.com/
 - **Source:** https://wincbuffalo.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### NAWBO Buffalo Niagara
 - **Section:** United States (US)
@@ -15920,6 +19738,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): NAWBO Buffalo Niagara says "has been helping women entrepreneurs thrive since 1994." (`founder`). Source: https://nawbowny.org/about/
 - **Source:** https://nawbowny.org/about/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Women's Business Center (Canisius University, Buffalo)
 - **Section:** United States (US)
@@ -15974,6 +19798,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): The Women's Business Center (Canisius University, Buffalo) says "Canisius University helps women entrepreneurs across Buffalo and Western New York start" (`founder`). Source: https://thewomensbusinesscenter.com/
 - **Source:** https://thewomensbusinesscenter.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Buffalo Club, NANBPWC
 - **Section:** United States (US)
@@ -16060,6 +19890,12 @@ top_career_stage: student
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; added career_stages: student.
 - **Note:** Career stages (2026-12-29): Women in Tech WNY (TechBuffalo, Be in Buffalo and 43North) says "Empowers students, professionals, and community members in tech" (`student`). Source: https://info.techbuffalo.org/witwny
 - **Source:** https://info.techbuffalo.org/witwny (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Go Getta Mix & Mingle (Go Get Her Sessh)
 - **Section:** United States (US)
@@ -16095,6 +19931,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): ROC Women's Business Center (RWBC) says "Our mission is to provide a unique array of services specifically tailored for female entrepreneurs." (`founder`). Source: https://www.rocwbc.com/
 - **Source:** https://www.rocwbc.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Rochester Women's Network (RWN)
 - **Section:** United States (US)
@@ -16184,6 +20026,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 4 social accounts.
 - **Source:** https://rwn.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women's Council (Greater Rochester Chamber affiliate)
 - **Section:** United States (US)
@@ -16261,6 +20109,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: executive, founder.
 - **Note:** Career stages (2026-12-29): Saratoga County Chamber — Women in Business Council says "Whether you're an entrepreneur, executive" (`executive`, `founder`). Source: https://www.saratoga.org/womeninbusiness/
 - **Source:** https://www.saratoga.org/womeninbusiness/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### eWomenNetwork — Saratoga Springs Chapter
 - **Section:** United States (US)
@@ -16335,6 +20189,12 @@ event_platforms:
 - **Source:** https://www.schenectadybpw.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WISE Women's Business Center
 - **Section:** United States (US)
@@ -16387,6 +20247,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): WISE Women's Business Center says "WISE Women's Business Center – Supporting CNY's Women Business Owners" (`founder`). Source: https://wisecenter.org/
 - **Source:** https://wisecenter.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### CNY Women's Network
 - **Section:** United States (US)
@@ -16463,6 +20329,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): CNY Women's Network says "a supportive network of women professionals, leaders, and business owners across upstate new york" (`founder`). Source: https://www.cnywomensnetwork.com/membership
 - **Source:** https://www.cnywomensnetwork.com/membership (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women TIES (Women Together Inspiring Entrepreneurial Success)
 - **Section:** United States (US)
@@ -16522,6 +20394,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): MACNY Future Women in STEM (MOST, Syracuse) says "This free series for girls in 6th-8th grades brings female STEM professionals to lead students in a fun" (`student`). Source: https://www.most.org/future-women-in-stem/
 - **Source:** https://www.most.org/future-women-in-stem/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### eWomenNetwork — Buffalo Chapter
 - **Section:** United States (US)
@@ -16578,6 +20456,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://girlsinccapitalregion.org/programs/eureka (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Atlantic Highlands Chamber — Women in Business Networking
 - **Section:** United States (US)
@@ -16611,6 +20495,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Atlantic Highlands Chamber — Women in Business Networking says "We'll be discussing future plans to support you, our important local women business owners!" (`founder`). Source: https://www.ahchamber.org/women-in-business
 - **Source:** https://www.ahchamber.org/women-in-business (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### PowHER Network (listed in the directory as Bergen County Moms Women in Business Network)
 - **Section:** United States (US)
@@ -16638,6 +20528,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): PowHER Network (listed in the directory as Bergen County Moms Women in Business Network) says "programs and dedicated to the advancement of women - and women business owners - in our community." (`founder`). Source: https://www.powhernetwork.com/
 - **Source:** https://www.powhernetwork.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### BW NICE (Business Women Networking Involving Charity & Education)
 - **Section:** United States (US)
@@ -16697,6 +20593,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://bwnice.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### BW NICE — Somerset County Chapter
 - **Section:** United States (US)
@@ -16734,6 +20636,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://bwnice.org/bwnice-chapter/somerset-county-chapter/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### BW NICE — Essex County Chapter
 - **Section:** United States (US)
@@ -16781,6 +20689,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): New Jersey State Women's Chamber of Commerce (NJSWC) says "Supporting and Connecting Women-Owned Businesses in theState of New Jersey" (`founder`). Source: https://njwomenschamber.org/
 - **Source:** https://njwomenschamber.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Black Women NJ (BWNJ)
 - **Section:** United States (US)
@@ -16814,6 +20728,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Black Women NJ (BWNJ) says "connect and empower Black women entrepreneurs and professionals and explore business resources tailored to support your growth and success." (`founder`). Source: https://www.blackwomennj.com/business-hub
 - **Source:** https://www.blackwomennj.com/business-hub (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### eWomenNetwork — Central New Jersey Chapter
 - **Section:** United States (US)
@@ -16836,6 +20756,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://www.ewomennetwork.com/chapters/central-new-jersey-672 (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Camden County Regional Chamber — Professional Women's Network
 - **Section:** United States (US)
@@ -16855,6 +20781,12 @@ event_platforms:
 - **Source:** https://camdencountychamber.com/professional-womens-network/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Morris County Chamber — Women in Business Program
 - **Section:** United States (US)
@@ -16908,6 +20840,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Morris County Chamber — Women in Business Program says "Peer-to-Peer discussion and support for female entrepreneurs" (`founder`). Source: https://www.morrischamber.org/women-in-business-program.html
 - **Source:** https://www.morrischamber.org/women-in-business-program.html (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Hudson County Chamber — Women of Commerce
 - **Section:** United States (US)
@@ -16930,6 +20868,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Hudson County Chamber — Women of Commerce says "The Small Business Network is open to entrepreneurs, small businesses, nonprofits and those seeking to do business with them." (`founder`). Source: https://www.hudsonchamber.org/chamber-networks/
 - **Source:** https://www.hudsonchamber.org/chamber-networks/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Hunterdon County Chamber — Women Business Leaders Forum
 - **Section:** United States (US)
@@ -16970,6 +20914,12 @@ event_platforms:
 - **Source:** https://www.monmouthregionalchamber.com/women-in-business-group/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### NAWBO South Jersey
 - **Section:** United States (US)
@@ -17047,6 +20997,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): NAWBO South Jersey says "NAWBO South Jersey prioritizes meaningful connections, fosters strong partnerships, and advocates for the rights and needs of women entrepreneurs." (`founder`). Source: https://www.nawbosouthjersey.org/
 - **Source:** https://www.nawbosouthjersey.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Burlington County Regional Chamber — Women's Business Network
 - **Section:** United States (US)
@@ -17100,6 +21056,12 @@ career_stages:
 - **Note:** Career stages (2026-12-29): Executive Women of New Jersey (EWNJ) says "As NJ’s largest scholarship provider for non-traditional female graduate students" (`student`). Source: https://www.ewnj.org/
 - **Note:** Career stages (2026-12-29): Executive Women of New Jersey (EWNJ) says "EWNJ – Supporting New Jersey’s executive women today… for tomorrow" (`executive`). Source: https://www.ewnj.org/
 - **Source:** https://www.ewnj.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### IWIRC New Jersey Network
 - **Section:** United States (US)
@@ -17154,6 +21116,12 @@ event_platforms:
 - **Source:** https://www.cianj.org/women-in-commerce-forum/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Princeton Mercer Regional Chamber — Women in Business Alliance
 - **Section:** United States (US)
@@ -17188,6 +21156,12 @@ top_career_stage: executive
 - **Note:** Career stages (2026-12-29): Somerset County Business Partnership — Women in Business says "advisory group for business owners and CEOs navigating the challenges that come with growth and leadership." (`executive`). Source: https://www.scbp.org/programs/
 - **Note:** Career stages (2026-12-29): Somerset County Business Partnership — Women in Business says "The CEO Roundtable is an exclusive, application-based peer advisory group for business owners and CEOs navigating the challenges" (`founder`). Source: https://www.scbp.org/programs/
 - **Source:** https://www.scbp.org/programs/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### South Jersey Women in Business (SJWIB)
 - **Section:** United States (US)
@@ -17247,6 +21221,12 @@ top_career_stage: executive
 - **Note:** Career stages (2026-12-29): Gateway Chamber — Women in Business says "professionals, entrepreneurs, executives" (`executive`). Source: https://gatewaychamber.com/women-in-business/
 - **Note:** Career stages (2026-12-29): Gateway Chamber — Women in Business says "Gateway Women in Business Connecting, Empowering, and Elevating Women Leaders. Gateway Women in Business brings together professionals, entrepreneurs" (`founder`). Source: https://gatewaychamber.com/women-in-business/
 - **Source:** https://gatewaychamber.com/women-in-business/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Eastern Monmouth Area Chamber — Women in Business Committee
 - **Section:** United States (US)
@@ -17296,6 +21276,12 @@ next_event:
 - **Source:** https://ucnj.org/calendar/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms, next_event)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Jersey Shore Chamber — Women in Business
 - **Section:** United States (US)
@@ -17473,6 +21459,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 5 social accounts.
 - **Source:** https://shetek.net/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Jersey Shore Women in Tech (JSWT)
 - **Section:** United States (US)
@@ -17561,6 +21553,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): BizBestie Walk says "networking community for women entrepreneurs in NJ." (`founder`). Source: https://www.bizbestiewalk.com/
 - **Source:** https://www.bizbestiewalk.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women's Center for Entrepreneurship (WCEC)
 - **Section:** United States (US)
@@ -17591,6 +21589,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Women's Center for Entrepreneurship (WCEC) says "WCEC – Empowering, Educating, Embracing Women Entrepreneurs" (`founder`). Source: https://www.wcecnj.org/
 - **Source:** https://www.wcecnj.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Life Science Women's Network — NJ Chapter
 - **Section:** United States (US)
@@ -17621,6 +21625,12 @@ top_career_stage: student
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): Life Science Women's Network — NJ Chapter says "a Founding Membership and a Student Membership." (`student`). Source: https://lifesciwomen.org/about_the_network/memberships/
 - **Source:** https://lifesciwomen.org/about_the_network/memberships/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Jersey Girls Networking and Social Club
 - **Section:** United States (US)
@@ -17656,6 +21666,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Girls Inc. of Greater Philadelphia & Southern New Jersey
 - **Section:** United States (US)
@@ -17680,6 +21696,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 2 social accounts. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Source:** https://girlsincpa-nj.org/what-we-do/our-programs/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Girls in Robotics (GiR)
 - **Section:** United States (US)
@@ -17696,6 +21718,12 @@ events_12m:
 - **Event backfill (2026-12-27):** Checked official public pages; no new event platform, upcoming dated event, event city or cancellation details confirmed.
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Bridgeport Regional Business Council — Women's Leadership Network (WLN)
 - **Section:** United States (US)
@@ -17723,6 +21751,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: early-career, senior, executive, founder.
 - **Note:** Career stages (2026-12-29): Bridgeport Regional Business Council — Women's Leadership Network (WLN) says "Early career professionals, established managers, executives, and business owners" (`early-career`, `senior`, `executive`, `founder`). Source: https://www.brbc.org/womens-leadership-network
 - **Source:** https://www.brbc.org/womens-leadership-network (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### PowHERful Connections Women's Networking Series (Central Connecticut Chambers of Commerce)
 - **Section:** United States (US)
@@ -17790,6 +21824,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://www.connecticutwomensclub.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### CT ACE Women's Network
 - **Section:** United States (US)
@@ -17842,6 +21882,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://www.ctacewomensnetwork.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WIB-Connecticut (Women In Bio)
 - **Section:** United States (US)
@@ -17875,6 +21921,12 @@ career_stages:
 - **Note:** Career stages (2026-12-29): WIB-Connecticut (Women In Bio) says "Join our vibrant community of entrepreneurs" (`founder`). Source: https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx?hkey=24765db6-ad32-4868-8725-0008074a4141
 - **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Membership/Membership-Benefits.aspx?hkey=24765db6-ad32-4868-8725-0008074a4141 (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 - **Source:** https://engage.womeninbio.org/Web/Shared_Content/Web/Find-Your-Chapter/WIB_Connecticut.aspx (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Business CT
 - **Section:** United States (US)
@@ -17935,6 +21987,12 @@ top_career_stage: early-career
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: early-career.
 - **Note:** Career stages (2026-12-29): Greater Danbury Chamber — Women's Business Council (WBC) says "A networking experience designed to connect emerging professionals, entrepreneurs, and future business leaders throughout Greater Danbury." (`early-career`). Source: https://danburychamber.com/programs-events-overview/
 - **Source:** https://danburychamber.com/programs-events-overview/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women's Business League — Fairfield County Chapter
 - **Section:** United States (US)
@@ -17995,6 +22053,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 3 social accounts.
 - **Source:** https://wngct.com/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WAVES | Women's Networking (CT River Valley Chamber)
 - **Section:** United States (US)
@@ -18054,6 +22118,12 @@ event_platforms:
 - **Source:** https://hamdenregionalchamber.com/connect/networking-groups/women-in-business/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Connecticut Bar Association — Women in the Law Section
 - **Section:** United States (US)
@@ -18076,6 +22146,12 @@ event_platforms:
 - **Source:** https://www.ctbar.org/members/sections-and-committees/sections/women-in-the-law (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Official site could not be used (robots-blocked: crawl-delay 120.0 seconds). No socials added.
 - **Career stages backfill (2026-12-29):** Skipped because of robots.txt crawl-delay. No career stages added.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Greater Manchester Chamber — Chamber Women's Network Series
 - **Section:** United States (US)
@@ -18102,6 +22178,12 @@ event_platforms:
 - **Source:** https://www.manchesterchamber.com/chamber-womens-network-series/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account links found.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Middlesex County Chamber — Women's Leadership Collaborative
 - **Section:** United States (US)
@@ -18121,6 +22203,12 @@ event_platforms:
 - **Source:** https://www.middlesexchamber.com/womens-leadership-collaborative/ (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Network of Executive Women (NEW)
 - **Section:** United States (US)
@@ -18180,6 +22268,12 @@ career_stages:
 - **Note:** Career stages (2026-12-29): Network of Executive Women (NEW) says "impact for women seeking to re-enter the workforce or advance their careers." (`returner`). Source: https://networkofexecutivewomen.org/about
 - **Source:** https://networkofexecutivewomen.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 - **Source:** https://networkofexecutivewomen.org/about (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women's AM Network (Greater New Britain Chamber / YMCA of New Britain)
 - **Section:** United States (US)
@@ -18212,6 +22306,12 @@ event_platforms:
 - **Source:** https://gnhcc.com/councils-committees (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The New Haven Club of NANBPWC
 - **Section:** United States (US)
@@ -18248,6 +22348,12 @@ top_career_stage: executive
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: executive, founder.
 - **Note:** Career stages (2026-12-29): The New Haven Club of NANBPWC says "a dynamic, multi-generational group of business owners, corporate executives, educators, and other professionally licensed women" (`executive`, `founder`). Source: https://www.thenewhavenclub.org/
 - **Source:** https://www.thenewhavenclub.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Greater Valley Chamber — Women In Networking Council (WIN)
 - **Section:** United States (US)
@@ -18296,6 +22402,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): Greater Southington Chamber — Women's Leadership Network says "group of female business owners and professionals meet bi-monthly in efforts to foster growth and success in both" (`founder`). Source: https://www.southingtonchamber.com/womens-leadership-network-arguing-without-conflict/
 - **Source:** https://www.southingtonchamber.com/womens-leadership-network-arguing-without-conflict/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women of Stamford
 - **Section:** United States (US)
@@ -18452,6 +22564,12 @@ socials:
 - **Socials backfill (2026-12-27):** Checked official public pages; added 1 social account.
 - **Source:** https://www.ewomennetwork.com/chapters/673 (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Skipped because of robots.txt. No career stages added.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### HAYVN Entrepreneurial Women's Collective (EWC)
 - **Section:** United States (US)
@@ -18546,6 +22664,12 @@ event_platforms:
 - **Source:** https://www.ct.org/copy-of-events (official-site, verified_by: assistant; checked 2026-12-27; supports: event_platforms)
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Tech Stamford (WITS)
 - **Section:** United States (US)
@@ -19421,6 +23545,12 @@ socials:
 ```
 - **Note:** Latest dated event on the events page is Coffee & Connect, April 26, 2025, outside the last 12 months. No prices shown.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### AWIS-PHL (Association for Women in Science, Philadelphia chapter)
 - **Section:** United States (US)
@@ -19481,6 +23611,12 @@ socials:
 ```
 - **Note:** Likely chapter of Latinas in Tech. No dated events or prices on the chapter page. Social links are in the chapter page data.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### AI-Powered Women — Philadelphia chapter
 - **Section:** United States (US)
@@ -19502,6 +23638,12 @@ event_platforms:
 ```
 - **Note:** Likely chapter of AI-Powered Women. Launch night Tuesday, December 1, 2026, Industrious, 901 Market St. The chapter calendar showed no upcoming events. No chapter dues shown.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Life Science Women's Network — Philadelphia chapter
 - **Section:** United States (US)
@@ -19530,6 +23672,12 @@ top_career_stage: student
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: student.
 - **Note:** Career stages (2026-12-29): Life Science Women's Network — Philadelphia chapter says "a Founding Membership and a Student Membership." (`student`). Source: https://lifesciwomen.org/about_the_network/memberships/
 - **Source:** https://lifesciwomen.org/about_the_network/memberships/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Philadelphia Women's Network Connection (PWNC)
 - **Section:** United States (US)
@@ -19580,6 +23728,12 @@ socials:
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; existing career_stages kept unchanged; additional stated stages noted below for review.
 - **Note:** Career stages (2026-12-29): Philadelphia Women's Network Connection (PWNC) says "Are you a current business owner or an aspiring woman business owner who wants to learn marketing strategies" (`founder`). Source: https://phillywnc.org/membership/
 - **Note:** Career stages (2026-12-29): Additional stated stages recorded only in notes: founder.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### NAWBO Philadelphia
 - **Section:** United States (US)
@@ -19611,6 +23765,12 @@ top_career_stage: student
 - **Note:** Career stages (2026-12-29): NAWBO Philadelphia says "Whether you're a business owner, entrepreneur, professional, or someone looking to connect with […]" (`founder`). Source: https://nawbo.org/events/category/chapter/philadelphia
 - **Source:** https://nawbo.org/membership (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
 - **Source:** https://nawbo.org/events/category/chapter/philadelphia (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Forum of Executive Women
 - **Section:** United States (US)
@@ -19658,6 +23818,12 @@ socials:
 ```
 - **Note:** Career stage stated: "senior-most positions" and "executive or c-suite leaders". Claims over 600 women and "100+ events". 50th Anniversary Celebration on March 18 at the Barnes; year not shown, so not recorded as next_event. Instagram link on the page is incomplete (http://instagram.com/) and was left out. No cancellation steps published. Automatic renewal discount $25.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### She Wins — Philadelphia chapter
 - **Section:** United States (US)
@@ -19684,6 +23850,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): She Wins — Philadelphia chapter says "Empowering entrepreneurs, especially single moms, to build successful businesses through smart automation and proven growth strategies." (`founder`). Source: https://shewinswomensnetwork.com/find-a-chapter/united-states/pennsylvania/philadelphia-chapter/
 - **Source:** https://shewinswomensnetwork.com/find-a-chapter/united-states/pennsylvania/philadelphia-chapter/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### FemCity — Philadelphia chapter
 - **Section:** United States (US)
@@ -19720,6 +23892,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): FemCity — Philadelphia chapter says "networking group for entrepreneurs, small business owners, and professionals." (`founder`). Source: https://femcity.com/philadelphia
 - **Source:** https://femcity.com/philadelphia (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Society of Professional Women (SPW)
 - **Section:** United States (US)
@@ -19754,6 +23932,12 @@ socials:
 ```
 - **Note:** Says it is for "professional women at every stage", so no single career stage. Claims a community of more than 4,000. No dues found. Gold Leaf Celebration is at Philadelphia Country Club.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Bucks County Business Women's Alliance (BCBWA)
 - **Section:** United States (US)
@@ -19770,6 +23954,12 @@ socials:
 ```
 - **Note:** Meets on the 3rd Friday of the month in Richboro. No dated events or dues shown. LinkedIn URL names an American Business Women's Association chapter; recorded because it is linked from the homepage, ownership not otherwise checked.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Montgomery County Chamber of Commerce — Women's Resource Council
 - **Section:** United States (US)
@@ -19778,6 +23968,12 @@ socials:
 - **Note:** No cost, dated events or council-specific social accounts. Social links on the page are the chamber's.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
 - **Note:** Career stages (2026-12-29): Montgomery County Chamber of Commerce — Women's Resource Council also says "Providing young professional members (ages 21 to 39) with the opportunity to network"; this audience wording (young professionals defined by age) is recorded only as a note. Source: https://www.montcochamberpa.org/councils-committees/
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Delaware County Chamber of Commerce — Women's Connections
 - **Section:** United States (US)
@@ -19803,6 +23999,12 @@ socials:
 ```
 - **Note:** Claims more than 1,100 members, 42 Local Organizations and 10 Districts. No dues shown on the homepage.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women's Business Enterprise Center East (WBEC-East)
 - **Section:** United States (US)
@@ -19825,6 +24027,12 @@ top_career_stage: executive
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: executive, founder.
 - **Note:** Career stages (2026-12-29): Women's Business Enterprise Center East (WBEC-East) says "As a community of entrepreneurs, corporate executives" (`executive`, `founder`). Source: https://wbeceast.com/
 - **Source:** https://wbeceast.com/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Thrive Philly
 - **Section:** United States (US)
@@ -19839,6 +24047,12 @@ outcomes_claimed:
 ```
 - **Note:** Outcome figures are the community's own claim, "Based on 284 program participants, 2020–2026." Programs are free for the girls and families. No social account links found on the homepage.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### PAGES (Philadelphia Area Girls Exploring Science)
 - **Section:** United States (US)
@@ -19863,6 +24077,12 @@ socials:
 ```
 - **Note:** Says mini-conferences twice a year. No vocabulary value means twice a year, so frequency is irregular. Volunteer-based organization.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women of the Dream
 - **Section:** United States (US)
@@ -19881,6 +24101,12 @@ socials:
 ```
 - **Note:** No conference date shown. Claims about 150 girls attend each year. A second Instagram link, womenofthedream2014, was left out as possibly older.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women in Tech SEO (WTS)
 - **Section:** United States (US)
@@ -19903,6 +24129,12 @@ socials:
 ```
 - **Note:** The about page says it is a free global community. Conference ticket price was not captured.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### eWomenNetwork — Philadelphia chapter
 - **Section:** United States (US)
@@ -20002,6 +24234,12 @@ socials:
 - **Note:** Career stages come from members it describes (college students and entrepreneurs) and the Young Professional tier; it also welcomes retirees and states no senior-specific stage. The January–March 2027 events on the about page show weekdays and dates without years; those weekdays match 2027.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 - **Note:** Career stages (2026-12-29): Pittsburgh Professional Women (PPW) also says "A new option for young professional women college through age 30."; this audience wording (young professionals defined by age) is recorded only as a note. Source: https://www.pittsburghprofessionalwomen.com/
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### getWITit — Pittsburgh chapter
 - **Section:** United States (US)
@@ -20034,6 +24272,12 @@ socials:
 ```
 - **Note:** Likely chapter of getWITit. Only events labelled Pittsburgh on the national events page are recorded. The Catalyst Leadership Development Program is named as an offer but its Pittsburgh schedule was not checked. A LinkedIn admin link and personal LinkedIn links were left out.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Steel City UX Ladies
 - **Section:** United States (US)
@@ -20079,6 +24323,12 @@ top_career_stage: early-career
 - **Note:** Career stages (2026-12-29): Steel City UX Ladies says "Are you a college student, looking for some career advice?" (`student`). Source: https://steelcityuxladies.com/about
 - **Note:** Career stages (2026-12-29): Steel City UX Ladies says "are you a new graduate, looking for an introduction for a job you’ve been eyeing?" (`early-career`). Source: https://steelcityuxladies.com/about
 - **Source:** https://steelcityuxladies.com/about (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages, top_career_stage)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women's Business Network, Inc. (WBN)
 - **Section:** United States (US)
@@ -20130,6 +24380,12 @@ socials:
 - **Note:** Also listed: Bunches in the Vine – All Chapter Showcase and Networking Night, 4 Feb 2027, Monte Cello's, Pittsburgh (RSVP deadline 31 Jan 2027); Lunch & Learn: Beyond the Blazer, Closet to Confidence, 3 Mar 2027. Leadership Training is held twice a year, in January and July. Visitors may attend up to three meetings before deciding; no price for visiting is stated.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; existing career_stages kept unchanged.
 - **Note:** Career stages (2026-12-29): Women's Business Network, Inc. (WBN) says "WBN is proud to support the growth of women business owners and professionals through WBN’s network of chapters" (`founder`). Source: https://wbninc.com/
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### WEDO Pittsburgh (WEDO PGH)
 - **Section:** United States (US)
@@ -20174,6 +24430,12 @@ socials:
 - **Note:** Likely chapter of the Women's Entrepreneurship Day Organization. The Luma calendar showed no upcoming events. The summit page has a Refund Policy label, but the policy text was not visible. The homepage links to the Facebook account over http; recorded with https.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; existing career_stages kept unchanged.
 - **Note:** Career stages (2026-12-29): WEDO Pittsburgh (WEDO PGH) says "The Women's Entrepreneurship Day Organization is building the world's largest grassroots force for women entrepreneurs." (`founder`). Source: https://www.wedopgh.com/
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Pittsburgh Women Leaders Association
 - **Section:** United States (US)
@@ -20226,6 +24488,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; added career_stages: returner.
 - **Note:** Career stages (2026-12-29): Pittsburgh Women Leaders Association says "Our career re-entry support, skill refresh programs and workshops teach members to frame an employment gap as a strength" (`returner`). Source: https://pittsburghwomenleaders.org/schedule.html
 - **Source:** https://pittsburghwomenleaders.org/schedule.html (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Girls Inc. of Greater Pittsburgh
 - **Section:** United States (US)
@@ -20251,6 +24519,12 @@ socials:
 ```
 - **Note:** Strong is free for girls. The events page showed no dated events; the homepage links to tickets for the 2026 Strong Awards on Greenvelope. A YouTube link points only to youtube.com and was left out.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Junior Achievement of Western PA — Empower Her Summit
 - **Section:** United States (US)
@@ -20378,6 +24652,12 @@ socials:
 - **Note:** Hosted by Chatham University but serves entrepreneurs across 11 Western Pennsylvania counties. Business counseling is free. The January 2027 calendar also lists an application window for the CWE Small Business Pitch Competition (4–29 Jan 2027) and an online Business of Child Care information session on 14 Jan 2027. The homepage publishes its Instagram and Facebook accounts as http links; recorded with https.
 - **Career stages backfill (2026-12-29):** Checked 3 official public pages; existing career_stages kept unchanged.
 - **Note:** Career stages (2026-12-29): Center for Women's Entrepreneurship at Chatham University (CWE) says "Women's Entrepreneurship, empowering women business owners in Western Pennsylvania." (`founder`). Source: https://www.cwe.chatham.edu/
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Pennsylvania Women Work
 - **Section:** United States (US)
@@ -20450,6 +24730,12 @@ career_stages:
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; added career_stages: founder.
 - **Note:** Career stages (2026-12-29): She Wins — Pittsburgh chapter says "24/7 access to our comprehensive library of templates, trainings, and tools designed for women entrepreneurs." (`founder`). Source: https://shewinswomensnetwork.com/join/
 - **Source:** https://shewinswomensnetwork.com/join/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Delta Sigma Theta — Pittsburgh Alumnae Chapter
 - **Section:** United States (US)
@@ -20497,6 +24783,12 @@ socials:
 ```
 - **Note:** Likely chapter of Delta Sigma Theta Sorority, Inc. All listed series events are online. The homepage publishes its Facebook and Instagram accounts as http links; recorded with https.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Women's Collective Pittsburgh
 - **Section:** United States (US)
@@ -20673,6 +24965,12 @@ next_event:
 - **Note:** ChatHER welcomes early career professionals, seasoned leaders and others passionate about creating change. It does not name directors, managers or executives as its audience. Mentoring mentees are undergraduates.
 - **Note:** The 2027 awards are listed for 2027-09-29 at West Shore Country Club; the page does not state the city.
 - **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Harrisburg Regional Chamber & CREDC — Chamber Business Women+ (CBW+)
 - **Section:** United States (US)
@@ -20764,6 +25062,12 @@ next_event:
 - **Note:** Career stages: the CBW+ page says the series "benefits everyone from early-career professionals to executive leadership"; mid-career and senior are read as the range between those endpoints.
 - **Note:** In-person meetings are usually at Central Penn College’s Conference Center; the page does not state the city. Another CBW+ session is listed for 2027-03-24.
 - **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Harrisburg Women Leaders Association
 - **Section:** United States (US)
@@ -20819,6 +25123,12 @@ next_event:
 - **Note:** The homepage says most employers reimburse Women Rising as a professional development expense and provides a receipt. The pages show an "Activate Trial" button but the trial terms were not read.
 - **Note:** Speakers are described as executives; the chapter pages read do not limit membership to executives or managers.
 - **Note:** The official Facebook link leads to https://facebook.com/thewomenleadersassociation/, the parent association's account, so it was not recorded for this chapter. Conferences are held on Zoom.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Whitaker Center — Girls in STEAM
 - **Section:** United States (US)
@@ -20875,6 +25185,12 @@ event_platforms:
 ```
 - **Note:** Program of Whitaker Center for Science and the Arts. The page lists eight Saturday workshops from October 17 to May 15 without a year, so no dated events or next event were recorded; Tote-ally Art is listed for Saturday, January 23. Monthly frequency is based on the eight listed Saturdays.
 - **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Lancaster Chamber — Women in Business (WIB)
 - **Section:** United States (US)
@@ -21009,6 +25325,12 @@ next_event:
 ```
 - **Note:** Program of Lancaster Chamber of Commerce. The 2026 forum announcement does not state the venue city. Upcoming 2027 WIB events also include the Professional Women’s Forum on 2027-03-19 and roundtables on 2027-05-11, 2027-08-12 and 2027-11-02.
 - **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Northern Lancaster County Chamber of Commerce — Women in Business
 - **Section:** United States (US)
@@ -21032,6 +25354,12 @@ cost_terms:
   expensable: not-stated
 ```
 - **Note:** Program of Northern Lancaster County Chamber of Commerce. Ephrata is the chamber's postal address; event locations are not stated. The page reader returned no social account links.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women’s Business Center at ASSETS
 - **Section:** United States (US)
@@ -21093,6 +25421,12 @@ next_event:
 ```
 - **Note:** Program of ASSETS Lancaster, part of the nationwide network of Women’s Business Centers. Idea Incubator: participants must have a business idea or own a start-up. The calendar also lists 2027-03-11, How to Get Certified as a Women’s Business Enterprise (WBE) online.
 - **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Polka Dot Powerhouse — Lancaster chapter
 - **Section:** United States (US)
@@ -21141,6 +25475,12 @@ socials:
 ```
 - **Note:** Polka Dot Powerhouse welcomes women who are entrepreneurs, working for another business, working from home or seeking connections. The parent membership applies to the chapter; membership goes through the parent site. Breakfast and dinner meetings are limited to 15 women. The chapter publishes its own Facebook page; parent accounts were left out.
 - **Note:** The 5 Jan 2027 meeting link on the chapter page has a URL slug containing january-25, so next_event links to the chapter page instead.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Lancaster Science Factory — Girls Code Club
 - **Section:** United States (US)
@@ -21184,6 +25524,12 @@ next_event:
 - **Note:** Program of The Lancaster Science Factory. The Science Factory is at 454 New Holland Avenue, Lancaster; the program page itself does not name the city next to the cohorts.
 - **Note:** Most lessons are two weeks apart; the gap between 14 March and 4 April 2027 is three weeks.
 - **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Lancaster Science Factory — Girl Scout Programs
 - **Section:** United States (US)
@@ -21246,6 +25592,12 @@ next_event:
 ```
 - **Note:** Program of The Lancaster Science Factory and a partnership with Girl Scouts; not filed as a Girl Scouts council.
 - **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Bright Side Opportunities Center — Sismantle{Tech}
 - **Section:** United States (US)
@@ -21278,6 +25630,12 @@ event_platforms:
 ```
 - **Note:** Program of Bright Side Opportunities Center. The $1,500 stipend is paid to participants who complete the program; it is not a fee.
 - **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Lancaster County Women for Good
 - **Section:** United States (US)
@@ -21410,6 +25768,12 @@ socials:
 ```
 - **Note:** Describes itself as a grassroots, community-led philanthropy group; the pages read do not say it is volunteer-run. Joins and donates through Grapevine, a platform, which is not treated as a parent organization. The events listing names venues without cities, so cities were left out of past events.
 - **Note:** The homepage addresses women leaders; it also says everyone from a stay-at-home mom to a CEO is valued, so no executive-only audience was recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Women of Lancaster
 - **Section:** United States (US)
@@ -21481,6 +25845,12 @@ socials:
   - http://tiktok.com/womenoflancaster
 ```
 - **Note:** The homepage advertises a first-three-months-free membership, while its banner says new memberships are closed until May 2027. Some evening events are paid and described as no networking. A Discord invite is also published; it is a community chat link and was not recorded as a social account.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The W.O.M.B. (Women Operating and Managing Businesses)
 - **Section:** United States (US)
@@ -21591,6 +25961,12 @@ socials:
 ```
 - **Note:** Career stages: the event page addresses female undergraduate and graduate students; the homepage supports women transitioning from academia to industry. No senior or manager-specific audience is stated.
 - **Note:** The homepage footer shows © 2021, but the event page documents activity in October 2026.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Lehigh Valley Chamber — Women’s Business Council (WBC)
 - **Section:** United States (US)
@@ -21678,6 +26054,12 @@ socials:
 - **Note:** The 2027 summit heading and text give Thursday, June 3 without repeating the year on that line; it is not recorded as a dated event. The 2026 summit date comes from the summit page's calendar links, which place it on 2026-06-04.
 - **Note:** The council page links to two different Instagram accounts, wbclv and wbclehighvalley; both are recorded.
 - **Note:** Parent chamber 2026 membership levels, billing period not stated: Business from $440, Executive $1,750, Premium $3,500, Elite $6,000, Presidential $12,000, Visionary from $15,000.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### BW NICE — Lehigh Valley Chapter
 - **Section:** United States (US)
@@ -21774,6 +26156,12 @@ socials:
 ```
 - **Note:** Other programs and their details were seen only as summaries on the homepage, except WE360.
 - **Note:** Access describes WE360, which accepts applicants.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Da Vinci Science Center — Women in Science & Engineering (WISE) Initiative
 - **Section:** United States (US)
@@ -21870,6 +26258,12 @@ socials:
   - https://www.instagram.com/lvgirlsrock
 ```
 - **Note:** Costs are not published on the pages read; the camp is not recorded as free.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### United Way of the Greater Lehigh Valley — Women United
 - **Section:** United States (US)
@@ -21972,6 +26366,12 @@ socials:
 ```
 - **Note:** Career stages: the about page describes fellow female entrepreneurs.
 - **Note:** Its LinkedIn account uses a /in/ address but carries the organization's name and is linked from its homepage as the organization's LinkedIn.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### York County Economic Alliance — Women’s Business Center Organization (WBCO)
 - **Section:** United States (US)
@@ -22021,6 +26421,12 @@ event_platforms:
 - **Note:** The first mentoring cohort, with 10 participants, launched in an unspecified year.
 - **Note:** No dated upcoming WBCO events were found on the YCEA pages that loaded; the business.ycea-pa.org event pages returned a browser challenge.
 - **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### YWCA Hanover — Women of Hanover Network
 - **Section:** United States (US)
@@ -22034,6 +26440,12 @@ offer_schedules:
 ```
 - **Note:** The four listed dates fall on Wednesdays in 2027 and refer to 2027 sponsorships on the same page, but the page does not explicitly state the year, so no dated events were recorded.
 - **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### York County Community Foundation — Women’s Giving Circle
 - **Section:** United States (US)
@@ -22083,6 +26495,12 @@ outcomes_claimed:
 - **Note:** Senior and Junior are contribution levels, not stated career stages.
 - **Note:** The foundation's Annual Meeting on 7 May 2026, where its prize was conferred, is a foundation event and was not recorded as an event of the circle.
 - **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### The Woman’s Club of York
 - **Section:** United States (US)
@@ -22227,6 +26645,12 @@ event_platforms:
 ```
 - **Note:** Social accounts on the pages belong to the host organization as a whole and were not recorded as accounts of this program.
 - **Note:** Joining is described as completing a form and making an annual gift.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+```
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
 ### Lehigh Valley Women Do Business
 - **Section:** United States (US)

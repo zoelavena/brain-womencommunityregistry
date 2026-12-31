@@ -345,3 +345,24 @@ review_topic:
   accessibility: "Physical, financial or schedule accessibility"
   organization-health: "How the organization is run, as a whole (never about one named person)"
 ```
+
+## People a community publicly names
+
+Added 2026-12-31 for `past_speakers`, `coaches_mentors` and `city_ambassadors` (see [[decisions]]).
+
+```yaml
+people_basis:
+  community_page: "Published by the community itself on an allowed page"
+  unverified: "Any other source. Stays internal."
+
+listing_status:
+  listed: "The community still lists it"
+  no_longer_listed: "A successful check of the same complete list no longer shows it"
+  withdrawn_confirmed: "The community explicitly says the role or listing ended"
+  suppressed: "Hidden because of a removal request; the personal details are deleted"
+
+coach_mentor_role:
+  coach: "Listed as a coach"
+  mentor: "Listed as a mentor"
+  coach_and_mentor: "Listed as both a coach and a mentor"
+```

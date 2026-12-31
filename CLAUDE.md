@@ -120,6 +120,7 @@ Rules for the spill:
 ## Privacy and terms: public doesn't mean permitted
 
 - **No people in the registry.** No names, handles, photos, employers or personal details of members, reviewers, founders or organizers. The schema has no field for them, on purpose.
+- **Exception (Zoe, 2026-12-31):** a community's own public lists of its past speakers, coaches, mentors and city ambassadors may be recorded, only in `past_speakers`, `coaches_mentors` and `city_ambassadors`. Members, reviewers, founders and organizers are still not recorded, and no other field holds a person's name. See [[decisions]].
 - **Reviews capture what was said about the community, not who said it.** Paraphrase in `summary`. A `quote` is optional, 30 words at most, and only if nothing in it points to the writer. Always keep `source_url`.
 - **Respect terms of service.** Only use a platform once its terms have been checked for linking and short quoting (`terms_ok`). Never collect from behind a login, from members-only spaces, or from private groups, even if Zoe is a member. Don't scrape in bulk; read pages the way a person would. Respect robots.txt.
 - **Canadian privacy law (PIPEDA) as the baseline:** collect no personal information about identifiable people. When in doubt, leave it out and flag it for Zoe.

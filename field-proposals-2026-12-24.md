@@ -40,6 +40,7 @@ The goal is to help anyone compare communities: what it costs in full, how much 
 - **Source and date.** Each new field is named in the `supports` list of the `sources` row it came from. That row already carries the URL, the date checked (`accessed`) and who checked it (`verified_by`). No separate source fields are needed.
 - **Claim vs evidence.** A fact the community states about itself is a claim, the same way the claimed count is. Where a field can also be checked from outside, it gets a companion `_basis` value: `claimed` (stated by the community, not checked), `observed` (counted or seen on a public page, listing or recap), or `unverified` (couldn't be seen). Offer-level fields inherit the offer's own `delivered` value, so they don't need one.
 - **No people.** Roles only, never names, handles or employers of speakers, mentors, coaches or organizers.
+- **Update (Zoe, 2026-12-31):** names of speakers, mentors and coaches a community itself publicly lists may now be recorded in `past_speakers` and `coaches_mentors`, and city ambassadors in `city_ambassadors`. Organizers are still recorded by role only.
 
 ## Proposals
 

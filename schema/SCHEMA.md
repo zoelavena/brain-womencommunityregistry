@@ -17,6 +17,7 @@ Categorical values come from [[vocabulary]]. Add a value there before using it i
 - **Never delete a record.** A community that folds becomes `status: dead`. A duplicate gets `merged_into` the record that keeps going. Both stay, so links and history don't break.
 - **Events and reviews link back two ways that must agree:** `community_id` (the database key) and `community` (the Obsidian link, so backlinks work). Check they point at the same record.
 - **No people.** There is no field for a person's name, handle, email or photo, on purpose. Communities are recorded, individuals aren't.
+- **Exception (Zoe, 2026-12-31):** `past_speakers`, `coaches_mentors` and `city_ambassadors` may hold the names of people a community itself publicly lists in those roles. No other field holds a person's name. See [[decisions]].
 - **Plain YAML only:** one value per line, `YYYY-MM-DD` dates, quotes around anything containing `: ` or a wikilink, no multi-line strings. Empty optional fields can be left blank or removed.
 
 ### Types
@@ -117,6 +118,11 @@ community:
   events_12m: {type: object, object: events_12m, desc: "Count of dated events found in the last 12 months, with each dated event and its link"}
   next_event: {type: object, object: next_event, desc: "The earliest upcoming dated event published when the record was checked"}
   outcomes_claimed: {type: list<object>, object: outcome_claim, desc: "Results the community publishes about itself. Always a claim, never testimonials. Child table community_outcomes."}
+
+  # Who's in the community: people the community itself publicly names (narrow exception to "No people", Zoe, 2026-12-31)
+  past_speakers: {type: list<object>, object: past_speaker, desc: "Speakers the community lists for its past events. Empty list when none are published."}
+  coaches_mentors: {type: list<object>, object: coach_mentor, desc: "Coaches and mentors the community lists publicly. Empty list when none are published."}
+  city_ambassadors: {type: list<object>, object: city_ambassador, desc: "City ambassadors the community lists publicly. Empty list when none are published."}
 
   # Freshness
   status: {type: enum, vocab: status, required: true}
@@ -336,3 +342,50 @@ outcome_claim:
   as_of: {type: date, required: true, desc: "When the claim was published or read"}
   claimed_at: {type: url, required: true}
 ```
+
+### past_speaker, coach_mentor, city_ambassador
+
+People a community itself publicly names as speakers, coaches, mentors or city ambassadors. Added 2026-12-31 as a narrow exception to "No people" (see [[decisions]]). Only these three lists may hold a person's name. Never list members. Do not use LinkedIn or Instagram, and do not fill in a missing company, title or date from anywhere else. No email addresses, phone numbers or photos. Copy names, companies and titles as the community lists them. When a list is empty, the community has not published it.
+
+Candidates have no registry ID yet, so their entries leave out `entry_id` until the candidate is filed and gets an ID.
+
+```yaml
+past_speaker:
+  entry_id: {type: string, required: true, desc: "<community id>-spk-<number>, counting from 001. Never reused."}
+  name: {type: string, required: true, desc: "Name as listed"}
+  company: {type: string, desc: "Company as listed"}
+  title: {type: string, desc: "Job title as listed"}
+  event_date: {type: date, required: true, desc: "Date of the past event"}
+  event_title: {type: string, desc: "Event title as published"}
+  source_url: {type: url, required: true, desc: "The page published by the community itself where the entry was found. No LinkedIn or Instagram addresses."}
+  checked_date: {type: date, required: true, desc: "The latest date that page was successfully checked"}
+  basis: {type: enum, vocab: people_basis, required: true}
+  listing_status: {type: enum, vocab: listing_status, required: true}
+  collected_by: {type: string, required: true, desc: "Always gigi"}
+
+coach_mentor:
+  entry_id: {type: string, required: true, desc: "<community id>-cm-<number>, counting from 001. Never reused."}
+  name: {type: string, required: true, desc: "Name as listed"}
+  role: {type: enum, vocab: coach_mentor_role, required: true}
+  company: {type: string, desc: "Company as listed"}
+  title: {type: string, desc: "Job title as listed"}
+  focus: {type: string, desc: "Only what the community lists about that person's coaching or mentoring"}
+  source_url: {type: url, required: true, desc: "The page published by the community itself where the entry was found. No LinkedIn or Instagram addresses."}
+  checked_date: {type: date, required: true, desc: "The latest date that page was successfully checked"}
+  basis: {type: enum, vocab: people_basis, required: true}
+  listing_status: {type: enum, vocab: listing_status, required: true}
+  collected_by: {type: string, required: true, desc: "Always gigi"}
+
+city_ambassador:
+  entry_id: {type: string, required: true, desc: "<community id>-amb-<number>, counting from 001. Never reused."}
+  city: {type: string, required: true, desc: "City as listed"}
+  name: {type: string, required: true, desc: "Name exactly as listed"}
+  active_as_of: {type: date, required: true, desc: "The latest date the community's own page confirmed this person is an ambassador for that city"}
+  source_url: {type: url, required: true, desc: "The page published by the community itself where the entry was found. No LinkedIn or Instagram addresses."}
+  checked_date: {type: date, required: true, desc: "The latest date that page was successfully checked"}
+  basis: {type: enum, vocab: people_basis, required: true}
+  listing_status: {type: enum, vocab: listing_status, required: true}
+  collected_by: {type: string, required: true, desc: "Always gigi"}
+```
+
+One entry per speaker per past event, one entry per coach or mentor on the public list, and one entry per ambassador per city. `basis: unverified` entries stay internal. If a page cannot be reached, keep the previous entries with their last `checked_date`. If a person is no longer listed after a successful check of the same complete list, set `listing_status: no_longer_listed`. If the community or the person asks for a name to be removed, set `listing_status: suppressed` and delete the personal details.

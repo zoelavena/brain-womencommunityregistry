@@ -73,6 +73,9 @@ sources:
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
 ---
 
 # WinSETT Centre
@@ -136,3 +139,7 @@ FLATTEN sources AS s
 ## Career stages backfill (2026-12-29)
 
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
+
+## People backfill (2026-12-31)
+
+- **People backfill (2026-12-31):** Checked the official homepage and linked pages. The delivery team is listed as facilitators, not as speakers, coaches, mentors or city ambassadors, so they were not recorded. The three lists are empty.

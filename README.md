@@ -53,6 +53,7 @@ Curated by **Zoe Lavena**.
 - **Honest write-ups.** No community gets a better write-up for any reason other than what's true about it. Any tie the curator has to a community is disclosed on its record.
 - **Public doesn't mean permitted.** Platform terms of service are respected, and Canadian privacy law (PIPEDA) is the baseline.
 - **Members are protected.** Reviews capture what was said about the community, never who said it. No names, handles or personal details.
+- **Exception (Zoe, 2026-12-31):** the registry may record people a community itself publicly names as past speakers, coaches, mentors or city ambassadors. Members and reviewers are still not named.
 
 ## Contribute or correct
 

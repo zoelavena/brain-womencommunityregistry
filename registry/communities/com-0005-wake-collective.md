@@ -88,6 +88,9 @@ sources:
     accessed: 2026-12-27
     supports: [next_event]
     verified_by: assistant
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
 ---
 
 # WAKE Collective
@@ -156,3 +159,7 @@ FLATTEN sources AS s
 
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; existing career_stages kept unchanged.
 - **Note:** Career stages (2026-12-29): WAKE Collective says "Meet Vancouver’s community of BIPOC women founders" (`founder`). Source: https://wakecollective.ca/
+
+## People backfill (2026-12-31)
+
+- **People backfill (2026-12-31):** Checked the official homepage and linked pages. Named speakers appear only for events without a full published date on the pages read, so no past speaker was recorded. The three lists are empty.

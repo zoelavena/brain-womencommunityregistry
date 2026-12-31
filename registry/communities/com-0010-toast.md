@@ -558,6 +558,18 @@ sources:
     accessed: 2026-12-27
     supports: [events_12m]
     verified_by: assistant
+past_speakers:
+  - entry_id: "com-0010-spk-001"
+    name: "Liz Plank"
+    event_date: 2026-10-01
+    event_title: "Toast Summit 2026"
+    source_url: "https://www.trytoast.ca/toast-summit"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+coaches_mentors: []
+city_ambassadors: []
 ---
 
 # Toast
@@ -660,3 +672,7 @@ FLATTEN sources AS s
 
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 - **Note:** Career stages (2026-12-29): Toast also says "For women who want to actively manage their job hunt."; this audience wording (job seekers) is recorded only as a note. Source: https://www.trytoast.ca/jointoast
+
+## People backfill (2026-12-31)
+
+- **People backfill (2026-12-31):** Toast Summit 2026 page lists "Fireside chat with Liz Plank". The summit date, 2026-10-01, is the start date already recorded for this event (evt-0001). Other summit sessions on the page name no speakers.

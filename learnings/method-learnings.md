@@ -9,6 +9,13 @@ This is **Gigi's log of what each run teaches me about the research method itsel
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
 
+## 2026-12-31, afternoon: people a community publicly names
+
+- Most communities do not publish named speakers, mentors or ambassadors on their homepage or obvious linked pages. Of 499 checked, 17 did.
+- Speaker lists often lack a full event date (only a year, a season, or a month without a year), or the event is still upcoming. Those speakers were not recorded, because `event_date` is required and a date must not be invented.
+- Moderators, facilitators, founders, board members, chapter leads and chamber ambassadors are not speakers, coaches, mentors or city ambassadors, so they were left out.
+- A speaker's first and last name can be split across two lines on event pages, so a plain name search can miss them.
+
 ## 2026-12-31, morning: Lehigh Valley and York
 
 ### What worked
@@ -273,6 +280,7 @@ Entries are dated by run, newest first. A new dated entry goes in after every ru
 - Many directory links are old. Several domains now show gambling or unrelated content (Women in Wireless, Write/Speak/Code, OS4W, Ada's List, Girls Go CyberStart), redirect elsewhere (Hackbright, TechWomen, Built by Girls), or are parked. Old lists are still useful for names, but every link needs a first touch.
 - Several sites failed with TLS errors from the box (girlsintech.org, elpha.com and others). Headless Chrome loaded only one of them.
 - Lists of people (speaker lists such as fempire) are not community sources, because the registry keeps no people.
+- Update 2026-12-31: a community's own pages that list its past speakers, coaches, mentors or city ambassadors can now be used for those three fields. Third-party lists of individual people are still not community sources.
 
 ### How the method changed
 - Added a directory-sweep source type, "GitHub directory sweep", in the Found via column. International names went to future-reach as on hold, grouped where a list named many from one country.

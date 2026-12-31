@@ -643,3 +643,12 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - `learnings/what-shes-learning.md`: diary entry, because the landscape changed.
 - `learnings/digests/digests.md`: index row for this digest.
 - Files changed: `registry/candidates.md`, `registry/candidate-details.md`, `registry/logos/README.md`, `registry/logos/wisdom-women-in-science-demonstrating-outstanding-merits.svg`, `registry/logos/wisdom-women-in-science-demonstrating-outstanding-merits-icon.svg`, `registry/logos/lehigh-valley-girls-rock.png`, `learnings/digests/2026-12-31-morning.md`, `learnings/digests/digests.md`, `learnings/method-learnings.md`, `learnings/what-shes-learning.md`, `log.md`.
+
+## [2026-12-31] people | Speakers, coaches, mentors and city ambassadors
+- `schema/SCHEMA.md`, `schema/vocabulary.md`: added `past_speakers`, `coaches_mentors` and `city_ambassadors`, with their vocabulary values, after Zoe's approval.
+- `CLAUDE.md`, `README.md`, `field-proposals-2026-12-24.md`, `learnings/method-learnings.md`: added a dated note stating the narrow exception to the "No people" rule.
+- `decisions.md`: recorded the approval.
+- One-time backfill: 499 communities checked (6 filed records and 493 candidates). 17 list at least one person: 61 past-speaker entries, 108 mentors, 2 coaches and 3 city ambassadors.
+- Not checked: 68 skipped for a block, bot check or robots.txt, 29 unreachable or returning an error, 11 with no official URL, 4 on excluded platforms, 2 closed filed records and 1 chapter on hold.
+- `registry/communities/`: lists added to com-0004, com-0005, com-0006, com-0007, com-0009 and com-0010.
+- `registry/candidate-details.md`: lists added to 493 checked candidates. Candidate entries have no `entry_id`, because candidates have no registry ID.

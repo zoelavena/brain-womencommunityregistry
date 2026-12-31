@@ -229,3 +229,11 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **Decision (Zoe, 2026-12-30):** Approved a one-time backfill of logos for every community in the registry, and approved collecting a logo for every new community added later.
 
 **What it changed:** Logos are saved in `registry/logos/`, named after the community as described in `registry/logos/README.md`. The image files there (SVG and PNG) are the one allowed exception to the repository being Markdown only. Logos come only from the community's own official website, and sites whose terms or robots.txt restrict automated access are skipped. No schema fields or vocabulary values were added.
+
+## [2026-12-31] People a community publicly names: speakers, coaches, mentors and city ambassadors
+
+**Decision (Zoe, 2026-12-31):** Zoe said "Hello Gigi, I give the okay to get the people for what strategy asked of you". This approves a narrow exception to the "No people" rule, only for people a community itself publicly names as speakers, coaches, mentors or city ambassadors.
+
+**What it changed:** `schema/SCHEMA.md` gained three list fields, `past_speakers`, `coaches_mentors` and `city_ambassadors`, in the format specified for them. `schema/vocabulary.md` gained `people_basis` (`community_page`, `unverified`), `listing_status` (`listed`, `no_longer_listed`, `withdrawn_confirmed`, `suppressed`) and `coach_mentor_role` (`coach`, `mentor`, `coach_and_mentor`). A dated exception note was added under each statement of the "No people" rule, without changing the original wording. A one-time backfill recorded these lists for the filed records and the checked candidates.
+
+**Limits:** Only names and roles the community itself publishes on its own pages, with the source URL and checked date. No members, no contact details, no photos, no LinkedIn or Instagram. Other proposed fields were not added.
