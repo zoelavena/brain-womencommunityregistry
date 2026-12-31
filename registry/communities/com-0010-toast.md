@@ -570,6 +570,7 @@ past_speakers:
     collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ---
 
 # Toast

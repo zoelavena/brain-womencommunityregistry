@@ -237,3 +237,29 @@ Newest entries at the bottom. Format: `## [YYYY-MM-DD] <short title>`, then Deci
 **What it changed:** `schema/SCHEMA.md` gained three list fields, `past_speakers`, `coaches_mentors` and `city_ambassadors`, in the format specified for them. `schema/vocabulary.md` gained `people_basis` (`community_page`, `unverified`), `listing_status` (`listed`, `no_longer_listed`, `withdrawn_confirmed`, `suppressed`) and `coach_mentor_role` (`coach`, `mentor`, `coach_and_mentor`). A dated exception note was added under each statement of the "No people" rule, without changing the original wording. A one-time backfill recorded these lists for the filed records and the checked candidates.
 
 **Limits:** Only names and roles the community itself publishes on its own pages, with the source URL and checked date. No members, no contact details, no photos, no LinkedIn or Instagram. Other proposed fields were not added.
+
+## [2026-12-31] People field follow-up: moderators, She Means Business, ambassadors of any scope, cohorts and partial dates
+
+Later the same day, Zoe answered the open questions from the people backfill.
+
+**Moderators. Decision (Zoe, 2026-12-31):** Zoe said "Count the moderators in, as moderators."
+
+**What it changed:** `past_speaker` gained an optional `role` (`past_speaker_role`: `speaker`, `moderator`). Entries recorded earlier without `role` are speakers. Moderators are recorded in `past_speakers` with `role: moderator`, one entry per moderator per past event, under the same date rule as speakers.
+
+**She Means Business. Decision (Zoe, 2026-12-31):** Zoe said "Yes, that's okay, but note it as it's vague or something. It's not confirmed."
+
+**What it changed:** The 12 She Means Business entries are kept. They are marked `basis: unverified`, with a note that the page lists "Confirmed speakers, panelists, and roundtable hosts" without saying who had which role, so the exact role is not confirmed. In the schema, `basis` describes the source of an entry; here `unverified` is used to flag that the role is unconfirmed.
+
+**Ambassadors. Decision (Zoe, 2026-12-31):** Zoe said "Count the ambassadors regardless of scope: city or country as long as there is one."
+
+**What it changed:** The field keeps the name `city_ambassadors`. On `city_ambassador`, `city` is no longer required, and optional `region` and `country` were added. At least one of `city`, `region` or `country` is required, copied as listed. An ambassador listed with no place at all is not recorded.
+
+**Cohorts. Decision (Zoe, 2026-12-31):** Zoe said "Yes add cohort."
+
+**What it changed:** `schema/SCHEMA.md` gained the `cohorts` list, exactly as PRD v1.1 section v1.1.6 specifies: `name`, `kind` (`cohort_kind`: `cohort`, `program`), optional `city`, `opens_date`, `closes_date`, `starts_date` and `dates_note` (at least one of the three dates or `dates_note`), and `cycle_status` (`announced`, `open`, `closed`, `started`, `cancelled`, `unknown`), plus the shared source, check, basis, listing status and collected-by fields. If only part of a date is published, the wording goes in `dates_note` and the exact date is left empty. A one-time backfill recorded cohorts from what the registry already held and pages already opened.
+
+**Partial dates. Decision (Zoe, 2026-12-31):** Zoe said "I see, they're vague dates, okay, that's okay, year is okay."
+
+**What it changed:** On `past_speaker`, an optional text field `event_date_as_published` was added next to `event_date`, and `event_date` is now required unless `event_date_as_published` is present. A partial date that includes a year, such as "2025", "Spring 2026" or "2026-05", is copied exactly as published into `event_date_as_published`, and `event_date` is left out. Seasons cannot be written as YYYY or YYYY-MM, so the text field was chosen instead of widening `event_date`. An entry with no year at all is still not recorded.
+
+**Not decided:** whether candidate entries get an `entry_id`. Candidate entries still have none.

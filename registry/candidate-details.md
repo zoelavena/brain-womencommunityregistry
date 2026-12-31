@@ -61,6 +61,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -75,6 +76,7 @@ city_ambassadors: []
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -146,6 +148,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -201,8 +204,21 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts:
+  - name: "Wired for Potential"
+    kind: cohort
+    opens_date: 2026-03-05
+    closes_date: 2026-03-25
+    starts_date: 2026-05-07
+    dates_note: "May 2026–April 2027"
+    cycle_status: started
+    source_url: "https://edmontonunlimited.com/programs/wired-for-potential/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Cohorts backfill (Zoe, 2026-12-31): "Wired for Potential" recorded from the details already noted for this candidate and the community's own pages.
 
 ### Lean In Calgary (Lean In Canada city network)
 - **Section:** Alberta (CA-AB)
@@ -244,6 +260,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -265,6 +282,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -336,6 +354,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -375,6 +394,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -420,6 +440,7 @@ past_speakers:
     collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** The homepage says the November 20, 2026 networking lunch had "guest speaker, Julia Lacey". Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -469,6 +490,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -527,6 +549,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -560,6 +583,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -597,6 +621,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -624,6 +649,7 @@ top_career_stage: mid-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -657,6 +683,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -699,6 +726,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -733,6 +761,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -767,6 +796,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -797,6 +827,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -821,6 +852,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -853,6 +885,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -892,6 +925,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -925,6 +959,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -969,6 +1004,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -996,11 +1032,39 @@ career_stages:
 - **Note:** Career stages (2026-12-29): The Glow Collective (GLOW), Guelph says "The Glow Collective is for women in leadership and female entrepreneurs looking to grow personally and professionally" (`founder`). Source: https://www.theglowcollectivehub.com/why-we-glow
 - **Source:** https://www.theglowcollectivehub.com/why-we-glow (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 ```yaml
-past_speakers: []
+past_speakers:
+  - name: "Julie Cole"
+    role: speaker
+    event_date_as_published: "2026"
+    event_title: "The 2026 GLOW Summit"
+    source_url: "https://www.theglowcollectivehub.com/2026speakers"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Christina Crowley Arklie"
+    role: speaker
+    event_date_as_published: "2026"
+    event_title: "The 2026 GLOW Summit"
+    source_url: "https://www.theglowcollectivehub.com/2026speakers"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Natasha Skolny"
+    role: speaker
+    event_date_as_published: "2026"
+    event_title: "The 2026 GLOW Summit"
+    source_url: "https://www.theglowcollectivehub.com/2026speakers"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Partial dates (Zoe, 2026-12-31): the 2026 speakers page names two keynote speakers and one speaker for "The 2026 GLOW Summit", with no full date, recorded with event_date_as_published "2026". Workshop facilitators and hosts on the page are not recorded.
 
 ### All Women Entrepreneurship Circuit (AWEC Canada), Kingston
 - **Section:** Ontario (CA-ON)
@@ -1041,6 +1105,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -1072,6 +1137,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -1115,6 +1181,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -1151,6 +1218,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -1176,6 +1244,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -1229,6 +1298,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -1432,6 +1502,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -1485,6 +1556,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -1519,6 +1591,7 @@ top_career_stage: mid-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -1549,6 +1622,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -1570,6 +1644,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -1633,6 +1708,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -1682,6 +1758,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -1708,6 +1785,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -1736,6 +1814,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -1791,6 +1870,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -1831,6 +1911,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -2065,9 +2146,26 @@ coaches_mentors:
     basis: community_page
     listing_status: listed
     collected_by: gigi
-city_ambassadors: []
+city_ambassadors:
+  - city: "Revelstoke"
+    name: "Carolyn Gibson"
+    active_as_of: 2026-12-31
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - city: "Nelson"
+    name: "Fern Sabo"
+    active_as_of: 2026-12-31
+    source_url: "https://we-bc.ca/programs-services/mentoring/meet-our-mentors/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+cohorts: []
 ```
-- **People backfill (2026-12-31):** The "Meet our Mentors" page lists mentors. The page says the network has over 100 mentors; only the mentors shown on the page are recorded. Two mentors are also labelled "WeBC Regional Ambassador"; they are recorded as mentors, not as city ambassadors. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** The "Meet our Mentors" page lists mentors. The page says the network has over 100 mentors; only the mentors shown on the page are recorded. Two mentors are also labelled "WeBC Regional Ambassador"; they are recorded as mentors, not as city ambassadors. Candidates have no registry ID yet, so these entries have no `entry_id`. Ambassadors added (Zoe, 2026-12-31): the mentors page labels Carolyn Gibson "WeBC Regional Ambassador, Revelstoke" and Fern Sabo "WeBC Regional Ambassador, Nelson". They stay in coaches_mentors as well.
 
 ### Northern BC Women in Business Association
 - **Section:** British Columbia (CA-BC)
@@ -2095,6 +2193,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -2163,6 +2262,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -2202,11 +2302,120 @@ career_stages:
 - **Note:** Career stages (2026-12-29): Comox Valley Women's Business Network (CVWBN) says "Supporting Women Entrepreneurs in BC through Collaboration" (`founder`). Source: https://www.cvwbn.org/
 - **Source:** https://www.cvwbn.org/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 ```yaml
-past_speakers: []
+past_speakers:
+  - name: "Allison Seller"
+    role: speaker
+    title: "Keynote Speaker & Business Strategist"
+    event_date_as_published: "2026"
+    event_title: "She Speaks 2026"
+    source_url: "https://www.cvwbn.org/she-speaks-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Tanja Yardley"
+    role: speaker
+    title: "Broken Squirrel Wellness"
+    event_date_as_published: "2026"
+    event_title: "She Speaks 2026"
+    source_url: "https://www.cvwbn.org/she-speaks-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Tasha Page"
+    role: speaker
+    title: "Glacier Counselling Services"
+    event_date_as_published: "2026"
+    event_title: "She Speaks 2026"
+    source_url: "https://www.cvwbn.org/she-speaks-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Dr. Elisabeth Crisci, MD"
+    role: speaker
+    title: "Pacifica MD - Medical Aesthetics and Wellness"
+    event_date_as_published: "2026"
+    event_title: "She Speaks 2026"
+    source_url: "https://www.cvwbn.org/she-speaks-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Shannon Donohoe-Simpson"
+    role: speaker
+    event_date_as_published: "2026"
+    event_title: "She Speaks 2026"
+    source_url: "https://www.cvwbn.org/she-speaks-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Dawn Elgin"
+    role: speaker
+    title: "Practical Spiritualism"
+    event_date_as_published: "2026"
+    event_title: "She Speaks 2026"
+    source_url: "https://www.cvwbn.org/she-speaks-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Ame-Lia Tamburrini"
+    role: speaker
+    title: "HUM Consulting"
+    event_date_as_published: "2026"
+    event_title: "She Speaks 2026"
+    source_url: "https://www.cvwbn.org/she-speaks-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Tracy Holbrook"
+    role: speaker
+    title: "FCU Community Financial, a division of Vancity"
+    event_date_as_published: "2026"
+    event_title: "She Speaks 2026"
+    source_url: "https://www.cvwbn.org/she-speaks-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Amy Englemark"
+    role: speaker
+    title: "Keynote Speaker, Author, Business Coach"
+    event_date_as_published: "2026"
+    event_title: "She Speaks 2026"
+    source_url: "https://www.cvwbn.org/she-speaks-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Pauline Stevenson"
+    role: moderator
+    title: "WeBC Regional Ambassador, She Speaks Moderator"
+    event_date_as_published: "2026"
+    event_title: "She Speaks 2026"
+    source_url: "https://www.cvwbn.org/she-speaks-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
+cohorts:
+  - name: "Winter 2027 Peer Mentorship"
+    kind: program
+    dates_note: "Winter 2027 Peer Mentorship starts mid-January. Apply by December 31"
+    cycle_status: unknown
+    source_url: "https://www.cvwbn.org/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Partial dates (Zoe, 2026-12-31): the She Speaks 2026 page names nine speakers and Pauline Stevenson as "She Speaks Moderator", with no full date, recorded with event_date_as_published "2026". Cohorts backfill (Zoe, 2026-12-31): "Winter 2027 Peer Mentorship" recorded from the details already noted for this candidate and the community's own pages.
 
 ### Vancouver Island Women Connect (VIWC)
 - **Section:** British Columbia (CA-BC)
@@ -2241,6 +2450,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -2282,6 +2492,7 @@ top_career_stage: senior
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -2340,6 +2551,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -2408,11 +2620,21 @@ career_stages:
 - **Note:** Career stages (2026-12-29): Science World — Girls and STEAM says "FSL programs for grade 10-12 students." (`student`). Source: https://www.scienceworld.ca/join-our-team/
 - **Source:** https://www.scienceworld.ca/join-our-team/ (official-site, verified_by: assistant; checked 2026-12-29; supports: career_stages)
 ```yaml
-past_speakers: []
+past_speakers:
+  - name: "Dr. Farah Alibay"
+    role: speaker
+    event_date_as_published: "2025"
+    event_title: "2025 Keynote: The Sky Isn't the Limit"
+    source_url: "https://www.scienceworld.ca/girls-and-steam/girls-and-steam-summit/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Partial dates (Zoe, 2026-12-31): the summit page names the "2025 Keynote" speaker, recorded with event_date_as_published "2025". Past keynote speakers listed without a year are not recorded.
 
 ## National and multi-province
 
@@ -2448,6 +2670,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -2491,6 +2714,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -2521,9 +2745,18 @@ top_career_stage: early-career
 ```yaml
 past_speakers: []
 coaches_mentors: []
-city_ambassadors: []
+city_ambassadors:
+  - country: "Canada"
+    name: "Frincy Clement"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womeninai.co/canada"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+cohorts: []
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Ambassador added (Zoe, 2026-12-31): the Canada page lists Frincy Clement as "Lead Ambassador Canada".
 
 ### Women CyberSecurity Society (WCS2)
 - **Section:** National and multi-province
@@ -2553,6 +2786,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -2592,6 +2826,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -2626,6 +2861,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -2648,6 +2884,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -2749,6 +2986,7 @@ past_speakers:
     collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** The Calgary Edition event page (Thursday, September 24, 2026) lists one speaker and four panelists. The facilitator is not recorded. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -2795,6 +3033,7 @@ top_career_stage: early-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -2892,6 +3131,7 @@ coaches_mentors:
     listing_status: listed
     collected_by: gigi
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** The mentors page lists two people under "MENTOR PROFILE". Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -2926,6 +3166,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3203,9 +3444,458 @@ coaches_mentors:
     basis: community_page
     listing_status: listed
     collected_by: gigi
-city_ambassadors: []
+city_ambassadors:
+  - country: "Saudi Arabia"
+    name: "Raneem Rashid"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Morocco"
+    name: "OUMAIMA FISAOUI"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Harsha Gupta"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Nigeria"
+    name: "Vivian Maduekwe"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Romania"
+    name: "MIHAELA EUGENIA DRAGOMIRESCU"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Nigeria"
+    name: "Fatima Adam Sabo"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Bangladesh"
+    name: "Sara Karim"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Morocco"
+    name: "Zaineb Boukkdour"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Elon Anne Benny"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "United Arab Emirates"
+    name: "Khadijah Amusat"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Raksha Jain"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Morocco"
+    name: "Abir BELKHAIR"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Arushi Jain"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Kanchan Vinayak Bhale"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Bulgaria"
+    name: "Sofia Lyateva"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Philippines"
+    name: "Alenna-Dawn Magpantay"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Lakshmi Indu Kosuri"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Philippines"
+    name: "Chona Camille VinceCruz-Abeledo"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Anu Jose"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Morocco"
+    name: "FATIMA TILDI"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Harshita Bambure"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "United States"
+    name: "Pooja Shah"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Mauritius"
+    name: "Sheena Rea Mamta Durjan"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Albania"
+    name: "Najada Kambo"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Nigeria"
+    name: "Dotun Babande"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Algeria"
+    name: "Djihane Syrine CHIKHI"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "United States"
+    name: "Siddhi Degaonkar"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Morocco"
+    name: "Fatima Ezzahra Saik"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Brazil"
+    name: "Lorena Goes Montes"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Tanisha Varshney"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Bolivia"
+    name: "Andrea Araceli Ariñez Alvarez"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Morocco"
+    name: "Dounia HALILOUA"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Gowri Rajesh"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "United Kingdom"
+    name: "Selma Rahmoune"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Egypt"
+    name: "Fady Nabil"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Taiwan"
+    name: "Hsin-Hsieh (Charlotte) Juan"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Belarus"
+    name: "Veranika Lindarenka"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Maneesha Vanaparthi"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Thaikonda Gouripriya"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Nigeria"
+    name: "Gigi Kenneth"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Morocco"
+    name: "Soukaina Abelhad"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Shivadarshana P"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "United States"
+    name: "Minu Khosla"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Sri Lanka"
+    name: "Yamuna Dulanjani"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Algeria"
+    name: "Hajar Mohamed-Seghir"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Sowjanya R"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Navpreet Kaur"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Sai Revanth Mettela"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Albania"
+    name: "Ledja Memlika"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Kenya"
+    name: "Lydia Makau"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Afghanistan"
+    name: "Freshta Sadat"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Sri Lanka"
+    name: "Samanthika Rajapaksa"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Srushti Warhade"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "India"
+    name: "Srishti Jain"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Pakistan"
+    name: "Shafiqa Iqbal"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - country: "Morocco"
+    name: "asmae el-ghezzaz"
+    active_as_of: 2026-12-31
+    source_url: "https://www.womentech.net/women-tech-conference/global-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+cohorts: []
 ```
-- **People backfill (2026-12-31):** The mentoring program page shows four mentors and the Mentor of the Year winners from 2020 to 2026, recorded as mentors. Global ambassadors are listed by country, not by city, so no city ambassadors are recorded. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** The mentoring program page shows four mentors and the Mentor of the Year winners from 2020 to 2026, recorded as mentors. Global ambassadors are listed by country, not by city, so no city ambassadors are recorded. Candidates have no registry ID yet, so these entries have no `entry_id`. Ambassadors added (Zoe, 2026-12-31): the Global Ambassadors page lists 56 people as ambassadors with a country, in its "Recognized AMBASSADORS" list and among influencers whose profile says "Global Ambassador". The 56 people listed as "Country Leader" are not labelled ambassadors and are not recorded. One influencer whose profile says "Gobal Ambassador at UST" is not recorded, because that reads as an employer role.
 
 ## United States (US)
 
@@ -3255,6 +3945,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3289,6 +3980,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3343,6 +4035,7 @@ top_career_stage: senior
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3370,6 +4063,7 @@ top_career_stage: mid-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3384,6 +4078,7 @@ city_ambassadors: []
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3419,6 +4114,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3455,6 +4151,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3494,6 +4191,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3595,6 +4293,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3641,6 +4340,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3682,6 +4382,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3717,6 +4418,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3773,6 +4475,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3802,6 +4505,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3827,6 +4531,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3857,6 +4562,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3897,6 +4603,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3923,6 +4630,7 @@ top_career_stage: mid-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -3964,6 +4672,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4064,6 +4773,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4096,6 +4806,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4160,6 +4871,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4199,6 +4911,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4220,6 +4933,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4255,6 +4969,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4321,6 +5036,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4407,6 +5123,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4442,6 +5159,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4472,6 +5190,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4519,6 +5238,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4533,6 +5253,7 @@ city_ambassadors: []
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4562,6 +5283,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4593,6 +5315,7 @@ next_event:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4618,6 +5341,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4666,6 +5390,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4707,6 +5432,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4728,6 +5454,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4789,6 +5516,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4812,6 +5540,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4852,6 +5581,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4891,6 +5621,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4923,6 +5654,7 @@ next_event:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4963,6 +5695,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -4991,6 +5724,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5016,6 +5750,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5081,6 +5816,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5121,6 +5857,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5185,6 +5922,7 @@ past_speakers:
     collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** The page lists "2026 Featured Speakers & Events" with a month and day for each. The year is taken from that heading. Entries that name an event rather than a person are not recorded. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5246,6 +5984,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5277,6 +6016,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5302,6 +6042,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5355,6 +6096,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5382,6 +6124,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5418,6 +6161,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5480,6 +6224,7 @@ next_event:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5501,6 +6246,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5570,6 +6316,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5632,8 +6379,19 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts:
+  - name: "Rhythm Accelerator"
+    kind: program
+    closes_date: 2026-12-29
+    starts_date: 2027-01-11
+    cycle_status: closed
+    source_url: "https://swellincubator.com/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Cohorts backfill (Zoe, 2026-12-31): "Rhythm Accelerator" recorded from the details already noted for this candidate and the community's own pages.
 
 ### TiE Seattle — TiE Women Entrepreneur's Network
 - **Section:** United States (US)
@@ -5659,6 +6417,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5698,6 +6457,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5864,6 +6624,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5899,6 +6660,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -5929,6 +6691,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6126,6 +6889,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6158,6 +6922,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6183,6 +6948,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6228,6 +6994,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6262,6 +7029,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6300,6 +7068,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6361,6 +7130,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6390,6 +7160,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6455,6 +7226,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6480,6 +7252,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6511,6 +7284,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6533,6 +7307,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6620,6 +7395,7 @@ past_speakers:
     collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** The event recap for November 17, 2026 names six panelists. Student ambassadors are not city ambassadors and are not recorded. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6651,6 +7427,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6672,6 +7449,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6698,6 +7476,7 @@ top_career_stage: mid-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6754,6 +7533,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6857,11 +7637,143 @@ socials:
 - **Source:** https://www.widscambridge.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 2 official public pages; no explicit career stage recorded.
 ```yaml
-past_speakers: []
+past_speakers:
+  - name: "Priyanka Kulkarni"
+    role: speaker
+    company: "Casium"
+    title: "Founder and CEO"
+    event_date_as_published: "2026"
+    event_title: "Featured Speakers 2026"
+    source_url: "https://www.widscambridge.org/featured-speakers-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Christine Ortiz"
+    role: moderator
+    company: "MIT"
+    title: "Morris Cohen Professor of Materials Science and Engineering and the Director of the Technology and Policy Program (TPP) within IDSS"
+    event_date_as_published: "2026"
+    event_title: "Featured Speakers 2026"
+    source_url: "https://www.widscambridge.org/featured-speakers-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Lindsey Batteast"
+    role: speaker
+    company: "Google"
+    title: "Senior Strategist in Responsible AI"
+    event_date_as_published: "2026"
+    event_title: "Featured Speakers 2026"
+    source_url: "https://www.widscambridge.org/featured-speakers-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Mona Birjandi"
+    role: speaker
+    company: "Outten & Golden"
+    title: "Principal Economist and Director of Data Analytics"
+    event_date_as_published: "2026"
+    event_title: "Featured Speakers 2026"
+    source_url: "https://www.widscambridge.org/featured-speakers-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Bailey Flanigan"
+    role: speaker
+    company: "MIT"
+    title: "Assistant Professor of Political Science and Computer Science"
+    event_date_as_published: "2026"
+    event_title: "Featured Speakers 2026"
+    source_url: "https://www.widscambridge.org/featured-speakers-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Abigail Bowering"
+    role: moderator
+    company: "MIT"
+    title: "Doctoral Student, Social and Engineering Systems at the Institute for Data, Systems, and Society; and the Center for Sustainability Science and Strategy"
+    event_date_as_published: "2026"
+    event_title: "Featured Speakers 2026"
+    source_url: "https://www.widscambridge.org/featured-speakers-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Arlene Fiore"
+    role: speaker
+    company: "MIT"
+    title: "Professor, Department of Earth, Atmospheric + Planetary Sciences"
+    event_date_as_published: "2026"
+    event_title: "Featured Speakers 2026"
+    source_url: "https://www.widscambridge.org/featured-speakers-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Sucharita Gopal"
+    role: speaker
+    company: "Boston University"
+    title: "Professor, Department of Earth and Environment & Center for Remote Sensing Pardee Center for the Study of the Longer-Range Future"
+    event_date_as_published: "2026"
+    event_title: "Featured Speakers 2026"
+    source_url: "https://www.widscambridge.org/featured-speakers-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Desirée Plata"
+    role: speaker
+    company: "MIT"
+    title: "School of Engineering Distinguished Professor of Climate and Energy"
+    event_date_as_published: "2026"
+    event_title: "Featured Speakers 2026"
+    source_url: "https://www.widscambridge.org/featured-speakers-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 coaches_mentors: []
-city_ambassadors: []
+city_ambassadors:
+  - region: "Boston Area"
+    name: "Angela Cao"
+    active_as_of: 2026-12-31
+    source_url: "https://www.widscambridge.org/volunteers-and-boston-area-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - region: "Boston Area"
+    name: "Claire Tinker"
+    active_as_of: 2026-12-31
+    source_url: "https://www.widscambridge.org/volunteers-and-boston-area-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - region: "Boston Area"
+    name: "Lily Larsen"
+    active_as_of: 2026-12-31
+    source_url: "https://www.widscambridge.org/volunteers-and-boston-area-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - region: "Boston Area"
+    name: "Stephy Romichan"
+    active_as_of: 2026-12-31
+    source_url: "https://www.widscambridge.org/volunteers-and-boston-area-ambassadors"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+cohorts: []
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Partial dates (Zoe, 2026-12-31): the Featured Speakers 2026 page names seven speakers and two panel moderators, with no full date, recorded with event_date_as_published "2026". Ambassadors added (Zoe, 2026-12-31): the "Volunteers & Boston Area Ambassadors" page labels four people "WiDS Ambassador" or "WiDS Cambridge Co-Ambassador". The place is recorded as the region "Boston Area", from the page title.
 
 ### Boston Women in Machine Learning and Data Science (Boston WiMLDS)
 - **Section:** United States (US)
@@ -6936,6 +7848,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -6977,6 +7890,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -7010,7 +7924,7 @@ past_speakers:
     event_title: "She Means Business Conference: Building a Buzzworthy Business"
     source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
     checked_date: 2026-12-31
-    basis: community_page
+    basis: unverified
     listing_status: listed
     collected_by: gigi
   - name: "Rebekah Dopp"
@@ -7019,7 +7933,7 @@ past_speakers:
     event_title: "She Means Business Conference: Building a Buzzworthy Business"
     source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
     checked_date: 2026-12-31
-    basis: community_page
+    basis: unverified
     listing_status: listed
     collected_by: gigi
   - name: "Dr. Carrie Angell"
@@ -7028,7 +7942,7 @@ past_speakers:
     event_title: "She Means Business Conference: Building a Buzzworthy Business"
     source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
     checked_date: 2026-12-31
-    basis: community_page
+    basis: unverified
     listing_status: listed
     collected_by: gigi
   - name: "Emily Claire Hughes"
@@ -7037,7 +7951,7 @@ past_speakers:
     event_title: "She Means Business Conference: Building a Buzzworthy Business"
     source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
     checked_date: 2026-12-31
-    basis: community_page
+    basis: unverified
     listing_status: listed
     collected_by: gigi
   - name: "Brittany Morrison"
@@ -7046,7 +7960,7 @@ past_speakers:
     event_title: "She Means Business Conference: Building a Buzzworthy Business"
     source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
     checked_date: 2026-12-31
-    basis: community_page
+    basis: unverified
     listing_status: listed
     collected_by: gigi
   - name: "Tara Yukawa"
@@ -7055,7 +7969,7 @@ past_speakers:
     event_title: "She Means Business Conference: Building a Buzzworthy Business"
     source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
     checked_date: 2026-12-31
-    basis: community_page
+    basis: unverified
     listing_status: listed
     collected_by: gigi
   - name: "Jennifer Mangold"
@@ -7064,7 +7978,7 @@ past_speakers:
     event_title: "She Means Business Conference: Building a Buzzworthy Business"
     source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
     checked_date: 2026-12-31
-    basis: community_page
+    basis: unverified
     listing_status: listed
     collected_by: gigi
   - name: "Sarah Dooley"
@@ -7073,7 +7987,7 @@ past_speakers:
     event_title: "She Means Business Conference: Building a Buzzworthy Business"
     source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
     checked_date: 2026-12-31
-    basis: community_page
+    basis: unverified
     listing_status: listed
     collected_by: gigi
   - name: "Amber Bradbury"
@@ -7082,7 +7996,7 @@ past_speakers:
     event_title: "She Means Business Conference: Building a Buzzworthy Business"
     source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
     checked_date: 2026-12-31
-    basis: community_page
+    basis: unverified
     listing_status: listed
     collected_by: gigi
   - name: "Dr. Seema Desai"
@@ -7091,7 +8005,7 @@ past_speakers:
     event_title: "She Means Business Conference: Building a Buzzworthy Business"
     source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
     checked_date: 2026-12-31
-    basis: community_page
+    basis: unverified
     listing_status: listed
     collected_by: gigi
   - name: "Bethany Leffingwell"
@@ -7100,7 +8014,7 @@ past_speakers:
     event_title: "She Means Business Conference: Building a Buzzworthy Business"
     source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
     checked_date: 2026-12-31
-    basis: community_page
+    basis: unverified
     listing_status: listed
     collected_by: gigi
   - name: "Melinda Garvey"
@@ -7109,13 +8023,14 @@ past_speakers:
     event_title: "She Means Business Conference: Building a Buzzworthy Business"
     source_url: "https://www.austinchamber.com/events/she-means-business-conference-building-a-buzzworthy-business"
     checked_date: 2026-12-31
-    basis: community_page
+    basis: unverified
     listing_status: listed
     collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
-- **People backfill (2026-12-31):** The conference page lists "Confirmed speakers, panelists, and roundtable hosts" and gives the date Fri, Mar 6, 2026. The page does not say which of the three roles each person had. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** The conference page lists "Confirmed speakers, panelists, and roundtable hosts" and gives the date Fri, Mar 6, 2026. The page does not say which of the three roles each person had. Candidates have no registry ID yet, so these entries have no `entry_id`. Update (Zoe, 2026-12-31): Zoe said "Yes, that's okay, but note it as it's vague or something. It's not confirmed." The 12 entries are kept, with basis: unverified, because the page lists "Confirmed speakers, panelists, and roundtable hosts" without saying who had which role.
 
 ### Austin Women in Tech Impactors Network (WGU)
 - **Section:** United States (US)
@@ -7148,11 +8063,33 @@ event_platforms:
 - **Socials backfill (2026-12-27):** Checked official public pages; no social account clearly belonging to this community was confirmed. Other published links were left out because they belong to a parent, host or other account, or ownership was unclear.
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 ```yaml
-past_speakers: []
+past_speakers:
+  - name: "Thom Singer"
+    role: speaker
+    company: "Austin Tech Council"
+    title: "CEO"
+    event_date: 2026-04-09
+    event_title: "Austin Women in Tech Impactors Network meeting fireside chat"
+    source_url: "https://www.austinchamber.com/events/austin-women-in-tech-impactors-network-meeting-fireside-chat"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Mark Garcia"
+    role: moderator
+    title: "Co-Lead of the Austin Women in Tech Impactors Network"
+    event_date: 2026-04-09
+    event_title: "Austin Women in Tech Impactors Network meeting fireside chat"
+    source_url: "https://www.austinchamber.com/events/austin-women-in-tech-impactors-network-meeting-fireside-chat"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Added (Zoe, 2026-12-31): the event page for Thursday, April 9, 2026 lists "a fireside chat with Thom Singer, CEO of the Austin Tech Council, moderated by Mark Garcia".
 
 ### Luminary
 - **Section:** United States (US)
@@ -7197,6 +8134,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -7255,6 +8193,7 @@ top_career_stage: mid-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -7304,6 +8243,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -7365,6 +8305,7 @@ top_career_stage: senior
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -7402,6 +8343,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -7439,6 +8381,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -7473,6 +8416,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -7507,6 +8451,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -7581,6 +8526,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -7607,6 +8553,7 @@ top_career_stage: mid-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -7777,10 +8724,63 @@ past_speakers:
     basis: community_page
     listing_status: listed
     collected_by: gigi
+  - name: "Barbara Brooks"
+    role: moderator
+    title: "Generational Strategy & Women in Business Keynote Speaker | Founder, SecondActWomen"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Frannie Matthews"
+    role: moderator
+    title: "Executive Producer, The Business of Colorado, PBS12"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Jenny Cavnar"
+    role: moderator
+    title: "Major League Baseball Play-by-Play Announcer | CSU Presidential Executive in Residence | Emmy Award-Winning Sportscaster"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Kristin Russell"
+    role: moderator
+    company: "CBTS"
+    title: "CEO"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Lucy Sanders"
+    role: moderator
+    company: "University of Colorado"
+    title: "Executive in Residence and NCWIT Co-Founder in the Center for Technology Workforce Innovation"
+    event_date: 2026-09-09
+    event_title: "2026 WIT Conference"
+    source_url: "https://coloradotechnology.org/wit-conference/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
-- **People backfill (2026-12-31):** The 2026 WIT Conference page (Wednesday, September 9, 2026) lists keynote speakers, panel speakers and a mindful moment speaker. People marked only as moderators are not recorded. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** The 2026 WIT Conference page (Wednesday, September 9, 2026) lists keynote speakers, panel speakers and a mindful moment speaker. People marked only as moderators were not recorded at first. Candidates have no registry ID yet, so these entries have no `entry_id`. Moderators added (Zoe, 2026-12-31): five people the 2026 WIT Conference page marks as moderators, recorded with role: moderator.
 
 ### SCORE Denver & WY — Women's Networking Group
 - **Section:** United States (US)
@@ -7973,6 +8973,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -8060,6 +9061,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -8090,6 +9092,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -8206,6 +9209,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -8332,6 +9336,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -8357,6 +9362,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -8410,6 +9416,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -8439,6 +9446,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -8499,10 +9507,20 @@ past_speakers:
     basis: community_page
     listing_status: listed
     collected_by: gigi
+  - name: "Maggie Wolff"
+    role: moderator
+    event_date: 2026-10-27
+    event_title: "WiDS Chicago Speakers"
+    source_url: "https://widschicago.org/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
-- **People backfill (2026-12-31):** The homepage lists "WiDS Chicago Speakers" for October 27, 2026: two panelists. The moderator is not recorded. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** The homepage lists "WiDS Chicago Speakers" for October 27, 2026: two panelists. The moderator was not recorded at first. Candidates have no registry ID yet, so these entries have no `entry_id`. Moderator added (Zoe, 2026-12-31): the homepage lists Maggie Wolff as moderator of the October 27, 2026 panel, recorded with role: moderator.
 
 ### Women Built: Innovators in Tech & AI
 - **Section:** United States (US)
@@ -8529,6 +9547,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -8577,6 +9596,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -8619,6 +9639,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -8716,6 +9737,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -8778,6 +9800,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -8807,6 +9830,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -8894,6 +9918,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -8979,6 +10004,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9000,6 +10026,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9085,6 +10112,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9141,6 +10169,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9194,6 +10223,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9261,6 +10291,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9314,8 +10345,18 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts:
+  - name: "group coaching cohort"
+    kind: cohort
+    dates_note: "Our next group coaching cohort begins in September 2026!"
+    cycle_status: started
+    source_url: "https://www.latinaspeakingnetwork.com/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Cohorts backfill (Zoe, 2026-12-31): "group coaching cohort" recorded from the details already noted for this candidate and the community's own pages.
 
 ### Tech Women of ATL
 - **Section:** United States (US)
@@ -9374,6 +10415,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9408,6 +10450,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9447,6 +10490,7 @@ top_career_stage: mid-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9515,6 +10559,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9565,6 +10610,7 @@ next_event:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9610,6 +10656,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9643,6 +10690,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9683,6 +10731,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9732,6 +10781,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9768,6 +10818,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9812,6 +10863,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9843,6 +10895,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9889,6 +10942,7 @@ top_career_stage: early-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -9940,6 +10994,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -10051,6 +11106,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -10079,6 +11135,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -10138,6 +11195,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -10177,6 +11235,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -10212,6 +11271,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -10289,6 +11349,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -10323,6 +11384,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -10344,6 +11406,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -10423,6 +11486,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -10468,6 +11532,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -10705,8 +11770,20 @@ coaches_mentors:
     listing_status: listed
     collected_by: gigi
 city_ambassadors: []
+cohorts:
+  - name: "Leadership Program"
+    kind: program
+    closes_date: 2026-07-31
+    starts_date: 2026-09-19
+    dates_note: "The 2026–2027 in-person and online programs are fully booked. Applications are now closed."
+    cycle_status: started
+    source_url: "https://www.rise2gether.co/leadership-program-2026"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 ```
-- **People backfill (2026-12-31):** The leadership program page lists mentors under "Meet Our Mentors". Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** The leadership program page lists mentors under "Meet Our Mentors". Candidates have no registry ID yet, so these entries have no `entry_id`. Cohorts backfill (Zoe, 2026-12-31): "Leadership Program" recorded from the details already noted for this candidate and the community's own pages.
 
 ### ASIS International Puget Sound Chapter — Women in Security (WIS) Committee
 - **Section:** United States (US)
@@ -10735,6 +11812,7 @@ top_career_stage: early-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -10860,8 +11938,18 @@ coaches_mentors:
     listing_status: listed
     collected_by: gigi
 city_ambassadors: []
+cohorts:
+  - name: "DEC Cohort"
+    kind: cohort
+    dates_note: "The DEC Cohort is open · Applications close DEC 11"
+    cycle_status: open
+    source_url: "https://www.herworkplace.com/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 ```
-- **People backfill (2026-12-31):** The mentorship page lists mentors under "Meet a few of our mentors". Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** The mentorship page lists mentors under "Meet a few of our mentors". Candidates have no registry ID yet, so these entries have no `entry_id`. Cohorts backfill (Zoe, 2026-12-31): "DEC Cohort" recorded from the details already noted for this candidate and the community's own pages.
 
 ### PNW Female Founders in Tech
 - **Section:** United States (US)
@@ -10954,6 +12042,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -10995,6 +12084,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11027,6 +12117,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11056,6 +12147,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11097,6 +12189,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11171,6 +12264,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11207,6 +12301,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11288,6 +12383,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11321,6 +12417,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11364,6 +12461,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11393,6 +12491,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11432,6 +12531,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11461,6 +12561,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11506,6 +12607,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11550,6 +12652,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11587,8 +12690,20 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts:
+  - name: "Women in Tech Accelerator"
+    kind: program
+    city: "Austin"
+    closes_date: 2026-09-04
+    starts_date: 2026-09-21
+    cycle_status: started
+    source_url: "https://divinc.org/active-accelerators/women-in-tech"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Cohorts backfill (Zoe, 2026-12-31): "Women in Tech Accelerator" recorded from the details already noted for this candidate and the community's own pages.
 
 ### Her Texas
 - **Section:** United States (US)
@@ -11659,6 +12774,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11699,6 +12815,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11752,6 +12869,7 @@ city_ambassadors:
     basis: community_page
     listing_status: listed
     collected_by: gigi
+cohorts: []
 ```
 - **People backfill (2026-12-31):** The homepage lists three brand ambassadors, each for a city (Georgetown, Austin, Buda). Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11773,6 +12891,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11813,6 +12932,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11858,6 +12978,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11891,6 +13012,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11943,6 +13065,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -11980,6 +13103,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12017,6 +13141,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12051,6 +13176,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12075,6 +13201,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12107,6 +13234,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12143,6 +13271,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12179,8 +13308,18 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts:
+  - name: "Small groups (5-6 weeks)"
+    kind: program
+    dates_note: "Spring 2027, week of February 15th through late March"
+    cycle_status: unknown
+    source_url: "https://www.womenworkandcalling.com/in-colorado"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Cohorts backfill (Zoe, 2026-12-31): "Small groups (5-6 weeks)" recorded from the details already noted for this candidate and the community's own pages.
 
 ### SHE Leads Group — Colorado region
 - **Section:** United States (US)
@@ -12203,6 +13342,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12240,6 +13380,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12282,6 +13423,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12315,6 +13457,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12347,6 +13490,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12374,6 +13518,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12410,6 +13555,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12438,6 +13584,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12464,6 +13611,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12501,6 +13649,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12547,6 +13696,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12593,6 +13743,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12623,6 +13774,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12666,6 +13818,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12706,6 +13859,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12753,6 +13907,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12842,6 +13997,7 @@ top_career_stage: mid-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12889,6 +14045,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12918,6 +14075,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12945,6 +14103,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -12966,6 +14125,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13049,6 +14209,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13148,6 +14309,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13205,6 +14367,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13267,6 +14430,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13354,6 +14518,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13418,6 +14583,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13448,6 +14614,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13484,6 +14651,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13505,6 +14673,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13566,6 +14735,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13652,6 +14822,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13677,6 +14848,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13733,11 +14905,302 @@ socials:
 - **Source:** https://www.womensforumny.org/ (official-site, verified_by: assistant; checked 2026-12-27; supports: socials)
 - **Career stages backfill (2026-12-29):** Checked 4 official public pages; no explicit career stage recorded.
 ```yaml
-past_speakers: []
+past_speakers:
+  - name: "Priscilla Brown"
+    role: speaker
+    title: "President & CEO, Amalgamated Bank"
+    event_date_as_published: "2023"
+    event_title: "2023 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Pamela J. Craig"
+    role: speaker
+    title: "President, Women's Forum of New York; Director: Corning, Merck and Progressive"
+    event_date_as_published: "2023"
+    event_title: "2023 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Sara Eisen"
+    role: speaker
+    title: "Co-Anchor of CNBC’s Squawk on the Street"
+    event_date_as_published: "2023"
+    event_title: "2023 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Kenneth C. Frazier"
+    role: speaker
+    title: "Retired Chairman & CEO, Merck and Co., Inc."
+    event_date_as_published: "2023"
+    event_title: "2023 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Tricia Griffith"
+    role: speaker
+    title: "President & CEO, The Progressive Corporation"
+    event_date_as_published: "2023"
+    event_title: "2023 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Karen S. Lynch"
+    role: speaker
+    title: "President & CEO, CVS Health"
+    event_date_as_published: "2023"
+    event_title: "2023 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Judy Marks"
+    role: speaker
+    title: "Chair, President & CEO, Otis Elevator Corporation"
+    event_date_as_published: "2023"
+    event_title: "2023 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Brian Moynihan"
+    role: speaker
+    title: "Chair of the Board and CEO, Bank of America"
+    event_date_as_published: "2023"
+    event_title: "2023 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Sandra Quince"
+    role: speaker
+    title: "CEO, Paradigm for Parity"
+    event_date_as_published: "2023"
+    event_title: "2023 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Julie Sweet"
+    role: speaker
+    title: "2023 Muriel F. Siebert Award Recipient Chair & CEO, Accenture"
+    event_date_as_published: "2023"
+    event_title: "2023 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Maggie Wilderotter"
+    role: speaker
+    title: "Chairman and CEO, Wilderotter Vineyard"
+    event_date_as_published: "2023"
+    event_title: "2023 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Mary Barra"
+    role: speaker
+    title: "Chair and CEO, General Motors"
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Priscilla Brown"
+    role: speaker
+    title: "CEO, Amalgamated Bank"
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Pamela J. Craig"
+    role: speaker
+    title: "Director, 3M, Corning, Merck and Progressive"
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Kenneth C. Frazier"
+    role: speaker
+    title: "Executive Chairman of the Board, Merck and Co., Inc."
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Wilfred Frost"
+    role: speaker
+    title: "Anchor, \"Closing Bell\" CNBC"
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Peter T. Grauer"
+    role: speaker
+    title: "Chairman, Bloomberg LP and Founder U.S. 30 Percent Club"
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Carla Harris"
+    role: speaker
+    title: "Vice Chairman of Wealth Management, Managing Director and Senior Client Advisor, Morgan Stanley"
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Valerie Jarrett"
+    role: speaker
+    title: "President, The Barack Obama Foundation"
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Brian Moynihan"
+    role: speaker
+    title: "Chairman of the Board and CEO, Bank of America"
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Kristin Peck"
+    role: speaker
+    title: "CEO, Zoetis"
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Linda Rendle"
+    role: speaker
+    title: "CEO, The Clorox Company"
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Pat Russo"
+    role: speaker
+    title: "Chairman, Hewlett Packard Enterprise"
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Dan Springer"
+    role: speaker
+    title: "CEO, DocuSign"
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Inhi Cho Suh"
+    role: speaker
+    title: "General Manager Strategic Partnerships, IBM"
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Stephan B. Tanda"
+    role: speaker
+    title: "President and CEO, AptarGroup"
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Kathy Warden"
+    role: speaker
+    title: "Chairman, CEO and President, Northrop Grumman"
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Maggie Wilderotter"
+    role: speaker
+    title: "Chairman and CEO, Grand Reserve Inn"
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Michael K. Wirth"
+    role: speaker
+    title: "Chairman and CEO, Chevron Corporation"
+    event_date_as_published: "2021"
+    event_title: "2021 Breakfast of Corporate Champions"
+    source_url: "https://www.womensforumny.org/corporate-board-initiative/bocc/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Partial dates (Zoe, 2026-12-31): the Breakfast of Corporate Champions page lists "PANELISTS/SPEAKERS" for 2023 and 2021, with no full date, recorded with event_date_as_published.
 
 ### NextUp — New York region
 - **Section:** United States (US)
@@ -13772,6 +15235,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13804,6 +15268,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13852,6 +15317,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13903,6 +15369,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13935,6 +15402,7 @@ next_event:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -13981,6 +15449,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -14013,6 +15482,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -14057,6 +15527,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -14087,6 +15558,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -14145,6 +15617,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -14180,6 +15653,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -14210,6 +15684,7 @@ cost_terms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -14235,6 +15710,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -14307,6 +15783,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -14562,6 +16039,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -14635,6 +16113,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -14660,6 +16139,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -14831,10 +16311,81 @@ past_speakers:
     basis: community_page
     listing_status: listed
     collected_by: gigi
+  - name: "Debbie Marshall"
+    role: moderator
+    company: "PNC Bank"
+    event_date: 2026-03-31
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Debbie Marshall"
+    role: moderator
+    company: "PNC Bank"
+    event_date: 2025-10-01
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Monique Earl"
+    role: speaker
+    company: "Accenture"
+    event_date: 2025-10-01
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Joy Langford"
+    role: speaker
+    company: "ARCHES H2"
+    event_date: 2025-10-01
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Maria S. Salinas"
+    role: speaker
+    event_date: 2025-10-01
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Katherine Rice"
+    role: moderator
+    company: "GingerBread Capital"
+    title: "Partner"
+    event_date: 2024-06-18
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Celeste Alleyne"
+    role: moderator
+    company: "Microsoft"
+    event_date: 2024-11-12
+    event_title: "Women in Leadership"
+    source_url: "https://lachamber.com/events/women-in-leadership/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
-- **People backfill (2026-12-31):** The Women in Leadership page lists featured speakers and panelists for March 31, 2026, June 18, 2024 and November 12, 2024. People named only as moderators are not recorded. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** The Women in Leadership page lists featured speakers and panelists for March 31, 2026, June 18, 2024 and November 12, 2024. People named only as moderators were not recorded at first. Candidates have no registry ID yet, so these entries have no `entry_id`. Moderators added (Zoe, 2026-12-31): Debbie Marshall (March 31, 2026 and October 1, 2025), Katherine Rice (June 18, 2024) and Celeste Alleyne (November 12, 2024), recorded with role: moderator. The October 1, 2025 conversation participants Monique Earl, Joy Langford and Maria S. Salinas are recorded as speakers. Celeste Alleyne is also listed under featured speakers for November 12, 2024, spelled "CELLESTE ALLEYNE" there.
 
 ### eWomenNetwork — Los Angeles Chapter
 - **Section:** United States (US)
@@ -14858,6 +16409,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -14888,6 +16440,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -14939,6 +16492,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -14974,6 +16528,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15007,6 +16562,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15044,6 +16600,7 @@ top_career_stage: mid-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15074,6 +16631,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15110,6 +16668,7 @@ next_event:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15176,6 +16735,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15209,6 +16769,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15245,6 +16806,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15297,6 +16859,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15335,6 +16898,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15409,6 +16973,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15448,6 +17013,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15494,6 +17060,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15523,6 +17090,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15584,6 +17152,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15625,6 +17194,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15650,6 +17220,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15698,6 +17269,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15734,6 +17306,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15755,6 +17328,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15796,6 +17370,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15826,6 +17401,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15852,6 +17428,7 @@ top_career_stage: mid-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15873,6 +17450,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15902,6 +17480,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15935,6 +17514,7 @@ next_event:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -15975,6 +17555,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -16012,6 +17593,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -16048,6 +17630,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -16328,6 +17911,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -16353,6 +17937,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -16395,6 +17980,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -16425,6 +18011,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -16475,6 +18062,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -16533,6 +18121,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -16559,6 +18148,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -16596,6 +18186,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -16656,6 +18247,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -16677,6 +18269,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -16715,6 +18308,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -16753,6 +18347,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -16804,6 +18399,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17033,6 +18629,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17065,6 +18662,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17103,6 +18701,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17142,6 +18741,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17170,6 +18770,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17204,6 +18805,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17246,6 +18848,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17278,6 +18881,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17305,6 +18909,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17336,6 +18941,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17377,6 +18983,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17403,6 +19010,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17505,6 +19113,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17538,6 +19147,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17587,6 +19197,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17624,6 +19235,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17834,6 +19446,7 @@ coaches_mentors:
     listing_status: listed
     collected_by: gigi
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** The mentors page lists mentors of Women in Big Data Global. The Bay Area chapter candidate uses the same site; the mentors are recorded here only. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17883,6 +19496,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17921,6 +19535,7 @@ top_career_stage: early-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17961,6 +19576,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -17992,6 +19608,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18023,6 +19640,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18044,6 +19662,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18092,6 +19711,7 @@ coaches_mentors:
     listing_status: listed
     collected_by: gigi
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** The coaching page lists two featured coaches. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18159,6 +19779,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18213,6 +19834,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18241,6 +19863,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18292,6 +19915,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18325,6 +19949,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18361,6 +19986,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18396,6 +20022,7 @@ next_event:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18426,6 +20053,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18457,6 +20085,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18495,6 +20124,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18545,6 +20175,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18611,6 +20242,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18647,6 +20279,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18839,6 +20472,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18891,6 +20525,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18924,6 +20559,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -18958,6 +20594,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19006,6 +20643,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19031,6 +20669,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19070,6 +20709,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19091,6 +20731,7 @@ top_career_stage: mid-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19170,6 +20811,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19225,6 +20867,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19250,6 +20893,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19280,6 +20924,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19305,6 +20950,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19336,6 +20982,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19539,6 +21186,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19564,6 +21212,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19611,6 +21260,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19639,6 +21289,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19693,6 +21344,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19742,6 +21394,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19802,6 +21455,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19894,6 +21548,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -19935,6 +21590,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -20030,6 +21686,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -20113,6 +21770,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -20193,6 +21851,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -20251,8 +21910,27 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts:
+  - name: "Accelerate: Business Plan Intensive"
+    kind: program
+    dates_note: "Fall 2026 classes start September 24; application for Spring '27 cohort opens in February 2027"
+    cycle_status: unknown
+    source_url: "https://wisecenter.org/programs/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Accelerate: Financial Management Series"
+    kind: program
+    dates_note: "Spring 2027 cohort starts in March"
+    cycle_status: unknown
+    source_url: "https://wisecenter.org/programs/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Cohorts backfill (Zoe, 2026-12-31): "Accelerate: Business Plan Intensive"; "Accelerate: Financial Management Series" recorded from the details already noted for this candidate and the community's own pages.
 
 ### CNY Women's Network
 - **Section:** United States (US)
@@ -20333,6 +22011,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -20398,6 +22077,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -20460,6 +22140,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -20499,6 +22180,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -20532,6 +22214,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -20597,6 +22280,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -20640,6 +22324,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -20693,6 +22378,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -20732,6 +22418,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -20760,6 +22447,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -20785,6 +22473,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -20844,8 +22533,18 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts:
+  - name: "WIB Mastermind 2027"
+    kind: program
+    dates_note: "five virtual sessions, Jan 26 to May 25; apply by January 18"
+    cycle_status: unknown
+    source_url: "https://www.morrischamber.org/wibmastermind.html"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Cohorts backfill (Zoe, 2026-12-31): "WIB Mastermind 2027" recorded from the details already noted for this candidate and the community's own pages.
 
 ### Hudson County Chamber — Women of Commerce
 - **Section:** United States (US)
@@ -20872,6 +22571,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -20918,6 +22618,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21001,6 +22702,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21060,6 +22762,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21120,6 +22823,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21160,6 +22864,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21225,6 +22930,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21280,6 +22986,7 @@ next_event:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21463,6 +23170,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21557,6 +23265,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21593,6 +23302,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21629,6 +23339,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21670,6 +23381,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21700,6 +23412,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21722,6 +23435,7 @@ events_12m:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21755,6 +23469,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21828,6 +23543,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21886,6 +23602,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21925,6 +23642,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -21991,6 +23709,7 @@ top_career_stage: early-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -22057,6 +23776,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -22122,6 +23842,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -22150,6 +23871,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -22182,6 +23904,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -22207,6 +23930,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -22272,6 +23996,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -22310,6 +24035,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -22352,6 +24078,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -22406,6 +24133,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -22568,6 +24296,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -22668,6 +24397,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -23549,6 +25279,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -23615,6 +25346,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -23642,6 +25374,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -23676,6 +25409,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -23732,6 +25466,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -23769,6 +25504,7 @@ top_career_stage: student
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -23822,6 +25558,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -23854,6 +25591,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -23896,6 +25634,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -23936,6 +25675,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -23958,6 +25698,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -23972,6 +25713,7 @@ city_ambassadors: []
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -24003,6 +25745,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -24031,6 +25774,7 @@ top_career_stage: executive
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -24051,6 +25795,7 @@ outcomes_claimed:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -24078,11 +25823,36 @@ socials:
 - **Note:** Says mini-conferences twice a year. No vocabulary value means twice a year, so frequency is irregular. Volunteer-based organization.
 - **Career stages backfill (2026-12-29):** Checked 1 official public page; no explicit career stage recorded.
 ```yaml
-past_speakers: []
+past_speakers:
+  - name: "Dr. Kelly Zaccheo"
+    role: speaker
+    event_date_as_published: "Fall 2026"
+    source_url: "https://www.pagesprogram.org/keynote-speakers"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Cori Dorfmeier"
+    role: speaker
+    event_date_as_published: "Fall 2025"
+    source_url: "https://www.pagesprogram.org/keynote-speakers"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: "Dr. Aimee Eggler"
+    role: speaker
+    event_date_as_published: "Spring 2023"
+    source_url: "https://www.pagesprogram.org/keynote-speakers"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Partial dates (Zoe, 2026-12-31): the keynote speakers page lists three keynote speakers by season and year, recorded as published in event_date_as_published.
 
 ### Women of the Dream
 - **Section:** United States (US)
@@ -24105,6 +25875,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -24133,6 +25904,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -24238,6 +26010,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -24276,6 +26049,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -24327,6 +26101,7 @@ top_career_stage: early-career
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -24384,6 +26159,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -24434,6 +26210,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -24492,6 +26269,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -24523,6 +26301,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -24656,8 +26435,21 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts:
+  - name: "Business of Child Care Start-Up Training Program"
+    kind: program
+    opens_date: 2027-01-04
+    closes_date: 2027-02-01
+    starts_date: 2027-02-23
+    dates_note: "Tuesday evenings 2027-02-23 to 2027-04-20"
+    cycle_status: announced
+    source_url: "https://www.cwe.chatham.edu/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Cohorts backfill (Zoe, 2026-12-31): "Business of Child Care Start-Up Training Program" recorded from the details already noted for this candidate and the community's own pages.
 
 ### Pennsylvania Women Work
 - **Section:** United States (US)
@@ -24734,6 +26526,7 @@ career_stages:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -24787,6 +26580,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -24969,6 +26763,7 @@ next_event:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -25066,6 +26861,7 @@ next_event:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -25127,6 +26923,7 @@ next_event:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -25189,6 +26986,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -25329,6 +27127,7 @@ next_event:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -25358,6 +27157,7 @@ cost_terms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -25425,6 +27225,7 @@ next_event:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -25479,6 +27280,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -25528,8 +27330,19 @@ next_event:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts:
+  - name: "Winter/Spring 2027 cohorts"
+    kind: cohort
+    starts_date: 2027-01-31
+    dates_note: "Winter/Spring 2027: Sundays, 2027-01-31 to 2027-05-16; registration open"
+    cycle_status: open
+    source_url: "https://lancastersciencefactory.org/stemeducation/girlscodeclub/"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Cohorts backfill (Zoe, 2026-12-31): "Winter/Spring 2027 cohorts" recorded from the details already noted for this candidate and the community's own pages.
 
 ### Lancaster Science Factory — Girl Scout Programs
 - **Section:** United States (US)
@@ -25596,6 +27409,7 @@ next_event:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -25634,6 +27448,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -25772,6 +27587,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -25849,6 +27665,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -25965,6 +27782,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -26058,8 +27876,19 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts:
+  - name: "Women2Women Leadership Development Course"
+    kind: program
+    closes_date: 2026-10-31
+    dates_note: "2027 cohort applications due 2026-10-31"
+    cycle_status: closed
+    source_url: "https://www.lehighvalleychamber.org/womentowomenmentoring.html"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Cohorts backfill (Zoe, 2026-12-31): "Women2Women Leadership Development Course" recorded from the details already noted for this candidate and the community's own pages.
 
 ### BW NICE — Lehigh Valley Chapter
 - **Section:** United States (US)
@@ -26160,8 +27989,19 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts:
+  - name: "WE360"
+    kind: program
+    starts_date: 2027-01-12
+    dates_note: "Winter 2027 class 2027-01-12 to 2027-03-19; applications until December 15"
+    cycle_status: unknown
+    source_url: "https://www.ywcaallentown.org/we360"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 ```
-- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+- **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`. Cohorts backfill (Zoe, 2026-12-31): "WE360" recorded from the details already noted for this candidate and the community's own pages.
 
 ### Da Vinci Science Center — Women in Science & Engineering (WISE) Initiative
 - **Section:** United States (US)
@@ -26262,6 +28102,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -26370,6 +28211,7 @@ socials:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -26425,6 +28267,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -26444,6 +28287,7 @@ offer_schedules:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -26499,6 +28343,7 @@ outcomes_claimed:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 
@@ -26649,6 +28494,7 @@ event_platforms:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ```
 - **People backfill (2026-12-31):** Checked the official homepage and up to two linked pages for people the community publicly lists as speakers, coaches, mentors or city ambassadors. None that qualify were found, so the three lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
 

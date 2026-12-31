@@ -131,6 +131,7 @@ sources:
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ---
 
 # WiSCA

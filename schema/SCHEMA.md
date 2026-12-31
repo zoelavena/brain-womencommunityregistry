@@ -120,9 +120,10 @@ community:
   outcomes_claimed: {type: list<object>, object: outcome_claim, desc: "Results the community publishes about itself. Always a claim, never testimonials. Child table community_outcomes."}
 
   # Who's in the community: people the community itself publicly names (narrow exception to "No people", Zoe, 2026-12-31)
-  past_speakers: {type: list<object>, object: past_speaker, desc: "Speakers the community lists for its past events. Empty list when none are published."}
+  past_speakers: {type: list<object>, object: past_speaker, desc: "Speakers and moderators the community lists for its past events. Empty list when none are published."}
   coaches_mentors: {type: list<object>, object: coach_mentor, desc: "Coaches and mentors the community lists publicly. Empty list when none are published."}
-  city_ambassadors: {type: list<object>, object: city_ambassador, desc: "City ambassadors the community lists publicly. Empty list when none are published."}
+  city_ambassadors: {type: list<object>, object: city_ambassador, desc: "Ambassadors the community lists publicly, for a city, region or country. Empty list when none are published."}
+  cohorts: {type: list<object>, object: cohort, desc: "Cohorts and program intakes the community publishes, with their dates. Empty list when none are published."}
 
   # Freshness
   status: {type: enum, vocab: status, required: true}
@@ -343,9 +344,9 @@ outcome_claim:
   claimed_at: {type: url, required: true}
 ```
 
-### past_speaker, coach_mentor, city_ambassador
+### past_speaker, coach_mentor, city_ambassador, cohort
 
-People a community itself publicly names as speakers, coaches, mentors or city ambassadors. Added 2026-12-31 as a narrow exception to "No people" (see [[decisions]]). Only these three lists may hold a person's name. Never list members. Do not use LinkedIn or Instagram, and do not fill in a missing company, title or date from anywhere else. No email addresses, phone numbers or photos. Copy names, companies and titles as the community lists them. When a list is empty, the community has not published it.
+People a community itself publicly names as speakers, moderators, coaches, mentors or ambassadors, and the cohorts and program intakes it publishes. Added 2026-12-31 as a narrow exception to "No people" (see [[decisions]]). Only past_speakers, coaches_mentors and city_ambassadors may hold a person's name. Never list members. Do not use LinkedIn or Instagram, and do not fill in a missing company, title or date from anywhere else. No email addresses, phone numbers or photos. Copy names, companies and titles as the community lists them. When a list is empty, the community has not published it.
 
 Candidates have no registry ID yet, so their entries leave out `entry_id` until the candidate is filed and gets an ID.
 
@@ -355,7 +356,9 @@ past_speaker:
   name: {type: string, required: true, desc: "Name as listed"}
   company: {type: string, desc: "Company as listed"}
   title: {type: string, desc: "Job title as listed"}
-  event_date: {type: date, required: true, desc: "Date of the past event"}
+  role: {type: enum, vocab: past_speaker_role, desc: "speaker or moderator, as the community lists the person. Added 2026-12-31 (Zoe). Left out on entries recorded before then, which are speakers."}
+  event_date: {type: date, required_unless: "event_date_as_published is present", desc: "Full date of the past event"}
+  event_date_as_published: {type: string, desc: "Partial date copied exactly as published, when it includes a year but is not a full date, e.g. 2025 or Fall 2026. Added 2026-12-31 (Zoe). Leave out when event_date is present. An entry with no year at all is not recorded."}
   event_title: {type: string, desc: "Event title as published"}
   source_url: {type: url, required: true, desc: "The page published by the community itself where the entry was found. No LinkedIn or Instagram addresses."}
   checked_date: {type: date, required: true, desc: "The latest date that page was successfully checked"}
@@ -378,9 +381,11 @@ coach_mentor:
 
 city_ambassador:
   entry_id: {type: string, required: true, desc: "<community id>-amb-<number>, counting from 001. Never reused."}
-  city: {type: string, required: true, desc: "City as listed"}
+  city: {type: string, desc: "City as listed. Since 2026-12-31 (Zoe), at least one of city, region or country is required."}
+  region: {type: string, desc: "Region as listed, when the ambassador is listed for a region. Added 2026-12-31 (Zoe)."}
+  country: {type: string, desc: "Country as listed, when the ambassador is listed for a country. Added 2026-12-31 (Zoe)."}
   name: {type: string, required: true, desc: "Name exactly as listed"}
-  active_as_of: {type: date, required: true, desc: "The latest date the community's own page confirmed this person is an ambassador for that city"}
+  active_as_of: {type: date, required: true, desc: "The latest date the community's own page confirmed this person is an ambassador for that place"}
   source_url: {type: url, required: true, desc: "The page published by the community itself where the entry was found. No LinkedIn or Instagram addresses."}
   checked_date: {type: date, required: true, desc: "The latest date that page was successfully checked"}
   basis: {type: enum, vocab: people_basis, required: true}
@@ -388,4 +393,26 @@ city_ambassador:
   collected_by: {type: string, required: true, desc: "Always gigi"}
 ```
 
-One entry per speaker per past event, one entry per coach or mentor on the public list, and one entry per ambassador per city. `basis: unverified` entries stay internal. If a page cannot be reached, keep the previous entries with their last `checked_date`. If a person is no longer listed after a successful check of the same complete list, set `listing_status: no_longer_listed`. If the community or the person asks for a name to be removed, set `listing_status: suppressed` and delete the personal details.
+One entry per speaker or moderator per past event, one entry per coach or mentor on the public list, and one entry per ambassador per place. `basis: unverified` entries stay internal. If a page cannot be reached, keep the previous entries with their last `checked_date`. If a person is no longer listed after a successful check of the same complete list, set `listing_status: no_longer_listed`. If the community or the person asks for a name to be removed, set `listing_status: suppressed` and delete the personal details.
+
+cohort:
+
+```yaml
+cohort:
+  entry_id: {type: string, required: true, desc: "<community id>-coh-<number>, counting from 001. Never reused."}
+  name: {type: string, required: true, desc: "Name as published"}
+  kind: {type: enum, vocab: cohort_kind, required: true}
+  city: {type: string, desc: "City, if the community limits it to one"}
+  opens_date: {type: date, desc: "When applications or registration open"}
+  closes_date: {type: date, desc: "When they close"}
+  starts_date: {type: date, desc: "When the cohort or program starts"}
+  dates_note: {type: string, desc: "Dates or timing as published when exact dates are unavailable. At least one of opens_date, closes_date, starts_date or dates_note must be present."}
+  cycle_status: {type: enum, vocab: cycle_status, required: true}
+  source_url: {type: url, required: true, desc: "The page published by the community itself where the entry was found. No LinkedIn or Instagram addresses."}
+  checked_date: {type: date, required: true, desc: "The latest date that page was successfully checked"}
+  basis: {type: enum, vocab: people_basis, required: true}
+  listing_status: {type: enum, vocab: listing_status, required: true}
+  collected_by: {type: string, required: true, desc: "Always gigi"}
+```
+
+One entry per cohort or program intake. If only part of a date is published, such as "Spring 2027", save the wording in dates_note and leave the exact date empty. Do not invent a date or infer an opening day.

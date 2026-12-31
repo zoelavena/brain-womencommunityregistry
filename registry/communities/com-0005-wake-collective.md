@@ -88,9 +88,50 @@ sources:
     accessed: 2026-12-27
     supports: [next_event]
     verified_by: assistant
-past_speakers: []
+past_speakers:
+  - entry_id: "com-0005-spk-001"
+    name: "Rochelle Grayson"
+    role: speaker
+    event_date_as_published: "2026"
+    event_title: "The Founder Game Show LIVE"
+    source_url: "https://wakecollective.ca/web-summit"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - entry_id: "com-0005-spk-002"
+    name: "Raissa Espiritu"
+    role: speaker
+    event_date_as_published: "2026"
+    event_title: "The Founder Game Show LIVE"
+    source_url: "https://wakecollective.ca/web-summit"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - entry_id: "com-0005-spk-003"
+    name: "Amy Gopal"
+    role: speaker
+    event_date_as_published: "2026"
+    event_title: "The Founder Game Show LIVE"
+    source_url: "https://wakecollective.ca/web-summit"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - entry_id: "com-0005-spk-004"
+    name: "Christopher Priebe"
+    role: speaker
+    event_date_as_published: "2026"
+    event_title: "The Founder Game Show LIVE"
+    source_url: "https://wakecollective.ca/web-summit"
+    checked_date: 2026-12-31
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
+cohorts: []
 ---
 
 # WAKE Collective
@@ -163,3 +204,4 @@ FLATTEN sources AS s
 ## People backfill (2026-12-31)
 
 - **People backfill (2026-12-31):** Checked the official homepage and linked pages. Named speakers appear only for events without a full published date on the pages read, so no past speaker was recorded. The three lists are empty.
+- **Update (Zoe, 2026-12-31):** Partial dates are now allowed when a year is published. The Web Summit page (https://wakecollective.ca/web-summit) lists four panelists under "The panel" for The Founder Game Show LIVE at "Web Summit Vancouver 2026", recorded with `event_date_as_published: "2026"`. "Lunch, Learn & Launch" names two speakers "On November 27" with no year, so they are not recorded.

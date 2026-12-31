@@ -9,6 +9,12 @@ This is **Gigi's log of what each run teaches me about the research method itsel
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
 
+## 2026-12-31, later afternoon: people field follow-up
+
+- Zoe allowed partial event dates that include a year ("year is okay"). Keeping the published wording in a separate text field, `event_date_as_published`, works for seasons such as "Fall 2026", which YYYY or YYYY-MM cannot hold.
+- A "Past Speakers" page can list speakers with no event and no year at all, as WBG Connects does. Years inside a speaker's bio are not event dates, so those speakers stay unrecorded.
+- Ambassador pages use several labels. WomenTech Network's Global Ambassadors page also lists "Country Leader", which is not recorded as an ambassador, and some ambassadors are listed with no place.
+
 ## 2026-12-31, afternoon: people a community publicly names
 
 - Most communities do not publish named speakers, mentors or ambassadors on their homepage or obvious linked pages. Of 499 checked, 17 did.

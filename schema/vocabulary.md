@@ -366,3 +366,23 @@ coach_mentor_role:
   mentor: "Listed as a mentor"
   coach_and_mentor: "Listed as both a coach and a mentor"
 ```
+
+Added 2026-12-31, later the same day (Zoe), for moderator roles and cohorts.
+
+```yaml
+past_speaker_role:
+  speaker: "Listed as a speaker, panelist or keynote speaker"
+  moderator: "Listed as a moderator"
+
+cohort_kind:
+  cohort: "Published as a cohort"
+  program: "Published as a program or program intake"
+
+cycle_status:
+  announced: "Published but not yet open"
+  open: "Applications or registration are open"
+  closed: "Applications or registration have closed"
+  started: "The cohort or program has started"
+  cancelled: "The community cancelled it"
+  unknown: "The community does not say and the dates do not establish it"
+```

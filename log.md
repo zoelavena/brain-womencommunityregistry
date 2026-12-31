@@ -652,3 +652,14 @@ Append-only. One entry per operation, newest at the bottom: `## [YYYY-MM-DD] <op
 - Not checked: 68 skipped for a block, bot check or robots.txt, 29 unreachable or returning an error, 11 with no official URL, 4 on excluded platforms, 2 closed filed records and 1 chapter on hold.
 - `registry/communities/`: lists added to com-0004, com-0005, com-0006, com-0007, com-0009 and com-0010.
 - `registry/candidate-details.md`: lists added to 493 checked candidates. Candidate entries have no `entry_id`, because candidates have no registry ID.
+
+## [2026-12-31] people | Follow-up: moderators, ambassadors of any scope, cohorts and partial dates
+- `schema/SCHEMA.md`, `schema/vocabulary.md`: added optional `role` on `past_speaker` (`speaker`, `moderator`); optional `event_date_as_published` on `past_speaker`, with `event_date` required unless it is present; optional `region` and `country` on `city_ambassador`, with `city` optional and at least one of the three required; and the `cohorts` list with `cohort_kind` and `cycle_status`.
+- `decisions.md`: recorded Zoe's answers on moderators, She Means Business, ambassadors, cohorts and partial dates.
+- `CLAUDE.md`: added a dated follow-up line under the people exception.
+- Moderators: 14 entries with `role: moderator` (WIT-CO 5, LA Chamber Women in Leadership 4, WiDS Cambridge 2, WiDS Chicago 1, CVWBN 1, Austin Women in Tech Impactors Network 1).
+- Partial dates: 59 speaker and moderator entries with `event_date_as_published` (Women's Forum of New York 29, CVWBN 10, WiDS Cambridge 9, WAKE Collective 4, Glow Collective 3, PAGES 3, Science World Girls and STEAM 1). WBG Connects past speakers have no year, so they are still not recorded.
+- Ambassadors: 63 added. 56 country ambassadors from WomenTech Network, 1 country ambassador from Women in AI Canada, 4 regional ambassadors from WiDS Cambridge (Boston Area), and 2 from WeBC listed as "WeBC Regional Ambassador" with the cities Revelstoke and Nelson, kept as mentors too. Total ambassadors: 66 (city 5, region 4, country 57).
+- She Means Business: the 12 entries are kept and marked `basis: unverified`, with a note that the role is not confirmed.
+- Cohorts: 15 entries across 14 candidates. Every other checked community and candidate has `cohorts: []`.
+- Candidate `entry_id` is unchanged, because it is not decided.
