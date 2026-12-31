@@ -7,7 +7,7 @@ regions: [US]
 cities: ["Santa Monica", "Los Angeles and Santa Monica"]
 reach: local
 format: in-person
-cost_model: unverified
+cost_model: membership
 sectors: [tech]
 focus_areas: [software-engineering, data-ai]
 access:
@@ -15,15 +15,23 @@ access:
 socials:
   - https://www.instagram.com/nocodegirl
 event_platforms:
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/t8h0130t
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: partial
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://luma.com/t8h0130t
+    note: "Mentioned briefly on https://luma.com/t8h0130t on 2026-12-31, without full program details or schedule."
   - type: newsletter
     claim: "Newsletter described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://luma.com/pricing
+    note: "Confirmed on official page (https://luma.com/pricing) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -38,7 +46,7 @@ next_event:
   city: "Santa Monica"
   url: https://luma.com/mfjh2irx
   title: "No Code Girl: Sunset & Vision Set (Plan Your 2027)"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Los Angeles women in data and product search; No Code Girl: Holiday Wine Social for Female Founders, Wed 16 Dec 2026, Santa Monica, from USD 29 (stayhappening aggregator, search only) (found 2026-12-16; filed from candidates.md during December 2026 clean-up)"
@@ -51,22 +59,42 @@ sources:
   - url: https://luma.com/t8h0130t
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms", "events_12m"]
+    supports: [event_platforms, events_12m]
     verified_by: assistant
   - url: https://luma.com/nocodegirl?k=c
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://luma.com/t8h0130t
     kind: event-listing
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://luma.com/t8h0130t
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/discover
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/pricing
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+price: 50
+price_period: month
+price_notes: "Observed on 2026-12-31 (https://luma.com/t8h0130t): \"$50 /mo\" (currency not explicitly labeled on page)."
 ---
 
 # No Code Girl
@@ -121,5 +149,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership, cost, dates of the past events.

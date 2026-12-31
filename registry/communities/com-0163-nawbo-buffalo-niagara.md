@@ -5,7 +5,7 @@ name: "NAWBO Buffalo Niagara"
 url: https://nawbowny.org/
 org_type: chapter
 regions: [US]
-cities: ["Buffalo", "Buffalo-Niagara"]
+cities: [Buffalo, Buffalo-Niagara]
 reach: local
 format: in-person
 cost_model: unverified
@@ -22,29 +22,41 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking: Coffee & Conversation"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://nawbowny.org/
+    note: "Confirmed on official page (https://nawbowny.org/) on 2026-12-31."
   - type: networking-events
     claim: "Dinner Meeting"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://nawbowny.org/
+    note: "Confirmed on official page (https://nawbowny.org/) on 2026-12-31."
   - type: volunteering
     claim: "Advocacy Committee Meeting"
-    delivered: unchecked
+    delivered: partial
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://nawbowny.org/
+    note: "Mentioned briefly on https://nawbowny.org/ on 2026-12-31, without full program details or schedule."
 events_12m:
   count: 0
   as_of: 2026-12-26
   coverage: not-visible
 next_event:
   date: 2027-01-07
-  city: "Buffalo"
+  city: Buffalo
   url: https://nawbowny.org/event/networking-coffee-conversation-january/
   title: "Networking: Coffee & Conversation – January"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: albanywomenleaders.org New York directory (opened); also in the Buffalo women entrepreneurs event search (found 2026-12-26; filed from candidates.md during December 2026 clean-up)"
@@ -57,12 +69,12 @@ sources:
   - url: https://nawbowny.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://nawbowny.org/events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://nawbowny.org/
     kind: official-site
@@ -72,12 +84,31 @@ sources:
   - url: https://nawbowny.org/about/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://nawbowny.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://nawbowny.org/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://nawbowny.org/event/networking-coffee-conversation-january/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://nawbowny.org/contact/
+newsletter_url: https://nawbowny.org/newsletter/
 ---
 
 # NAWBO Buffalo Niagara
@@ -133,5 +164,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost.

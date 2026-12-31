@@ -1,7 +1,7 @@
 ---
 id: com-0154
 type: community
-name: "Luminary"
+name: Luminary
 url: https://www.weareluminary.com/
 regions: [US]
 cities: ["New York City"]
@@ -21,17 +21,21 @@ socials:
 event_platforms:
   - platform: own-site
     url: https://www.weareluminary.com/events
-  - platform: "Tickettailor"
+  - platform: Tickettailor
     url: https://www.tickettailor.com/events/luminary
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.weareluminary.com/home
+    note: "Confirmed on official page (https://www.weareluminary.com/home) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Austin women founders search; Women Future Forward SXSW '27, Mon 15 Mar 2027, The Cathedral, 2403 E 16th St, Austin ([event page](https://www.weareluminary.com/women-future-forward-2027), opened) (found 2026-12-13; filed from candidates.md during December 2026 clean-up)"
@@ -44,12 +48,12 @@ sources:
   - url: https://www.weareluminary.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.weareluminary.com/faq
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.weareluminary.com/home
     kind: official-site
@@ -59,17 +63,36 @@ sources:
   - url: https://www.weareluminary.com/leading-with-impact-summit-2027
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
     verified_by: assistant
   - url: https://www.weareluminary.com/luminarymemberships
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.weareluminary.com/home
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.weareluminary.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.weareluminary.com/leading-with-impact-summit-2027
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+who_can_join: women-focused-open-to-all
+contact_url: https://www.weareluminary.com/contact
 ---
 
 # Luminary
@@ -128,5 +151,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership prices.

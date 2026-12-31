@@ -5,7 +5,7 @@ name: "NAWBO Philadelphia"
 url: https://nawbo.org/events/category/chapter/philadelphia
 org_type: chapter
 regions: [US]
-cities: ["Jenkintown", "Philadelphia and suburbs"]
+cities: [Jenkintown, "Philadelphia and suburbs"]
 reach: local
 format: in-person
 cost_model: unverified
@@ -23,13 +23,17 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://nawbo.org/events/category/chapter/philadelphia
+    note: "Confirmed on official page (https://nawbo.org/events/category/chapter/philadelphia) on 2026-12-31."
 next_event:
   date: 2027-01-05
-  city: "Jenkintown"
+  city: Jenkintown
   url: https://nawbo.org/events/category/chapter/philadelphia
   title: "Dry January networking"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: pawomenleaders.org Pennsylvania directory (opened) (found 2026-12-28; filed from candidates.md during December 2026 clean-up)"
@@ -42,17 +46,36 @@ sources:
   - url: https://nawbo.org/membership
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
     verified_by: assistant
   - url: https://nawbo.org/events/category/chapter/philadelphia
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://nawbo.org/events/category/chapter/philadelphia
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://nawbo.org/advocacy/news-events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://nawbo.org/membership
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://nawbo.org/membership
+contact_url: https://nawbo.org/contact-us
 ---
 
 # NAWBO Philadelphia
@@ -109,5 +132,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): dues.

@@ -5,7 +5,7 @@ name: "Longmont Area Chamber — Connecting Longmont Area Women (CLAW)"
 url: https://my.longmontchamber.org/calendar/Details/women-s-group-networking-group-1674547?sourceTypeId=Website
 org_type: nonprofit
 regions: [US]
-cities: ["Longmont"]
+cities: [Longmont]
 reach: provincial-state
 format: in-person
 cost_model: membership
@@ -109,4 +109,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- Skipped on 2026-12-31: official site returned HTTP 403 (automated access restricted/blocked).

@@ -5,7 +5,7 @@ name: "Long Island Center for Business & Professional Women (LI Center)"
 url: https://www.licenter.org/
 org_type: nonprofit
 regions: [US]
-cities: ["Melville"]
+cities: [Melville]
 reach: provincial-state
 format: in-person
 cost_model: unverified
@@ -21,13 +21,24 @@ event_platforms:
 offers:
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.licenter.org/
+    note: "Confirmed on official page (https://www.licenter.org/) on 2026-12-31."
   - type: conference
     claim: "Annual conference, summit or flagship forum described on official pages"
-    delivered: unchecked
+    delivered: not-found
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://www.licenter.org/, https://www.licenter.org/events, https://www.licenter.org/events/growing-with-intention-leading-your-business-with-confidence-in-the-new-year)."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.licenter.org/
+    note: "Confirmed on official page (https://www.licenter.org/) on 2026-12-31."
 events_12m:
   count: 3
   as_of: 2026-12-25
@@ -42,7 +53,7 @@ events_12m:
     - date: 2026-09-16
       title: "What Sales Winners Do Differently Featuring Barbara Fonti"
       url: https://www.licenter.org/
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: nywomenleaders.org New York directory (opened), listed under Long Island; reached while tracing Long Island women's business searches (found 2026-12-24; filed from candidates.md during December 2026 clean-up)"
@@ -55,7 +66,7 @@ sources:
   - url: https://www.licenter.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.licenter.org/
     kind: official-site
@@ -65,12 +76,31 @@ sources:
   - url: https://www.licenter.org/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.licenter.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.licenter.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.licenter.org/events/growing-with-intention-leading-your-business-with-confidence-in-the-new-year
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.licenter.org/membership
+contact_url: https://www.licenter.org/contact
 ---
 
 # Long Island Center for Business & Professional Women (LI Center)
@@ -128,4 +158,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

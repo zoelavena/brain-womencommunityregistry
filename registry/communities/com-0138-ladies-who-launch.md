@@ -19,19 +19,27 @@ event_platforms:
 offers:
   - type: newsletter
     claim: "Monthly newsletter"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.ladieswholaunch.org/
+    note: "Confirmed on official page (https://www.ladieswholaunch.org/) on 2026-12-31."
   - type: grants-funding
     claim: "Annual grant program"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.ladieswholaunch.org/
+    note: "Confirmed on official page (https://www.ladieswholaunch.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Austin Latina entrepreneurs search; FUNDED & FEARLESS: Austin 2026, Thu 10 Sep 2026, 6–9pm (event page, opened) (found 2026-12-19; filed from candidates.md during December 2026 clean-up)"
@@ -44,7 +52,7 @@ sources:
   - url: https://www.ladieswholaunch.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.ladieswholaunch.org/
     kind: official-site
@@ -54,12 +62,33 @@ sources:
   - url: https://www.ladieswholaunch.org/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.ladieswholaunch.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.ladieswholaunch.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.ladieswholaunch.org/calendar
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+format: hybrid
+who_can_join: women-and-gender-diverse
+newsletter_url: https://www.ladieswholaunch.org/monthly-newsletter
 ---
 
 # Ladies Who Launch
@@ -117,5 +146,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): home city, membership (none seen).

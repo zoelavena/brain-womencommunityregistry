@@ -23,7 +23,11 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Community events or programs described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.nawbo-sv.org/
+    note: "Confirmed on official page (https://www.nawbo-sv.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -32,7 +36,7 @@ next_event:
   date: 2027-01-12
   url: https://www.nawbo-sv.org/event/network-it-2/
   title: "NetWORK It!"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: cawomenleaders.org California directory (opened) (found 2026-12-22; filed from candidates.md during December 2026 clean-up)"
@@ -45,12 +49,12 @@ sources:
   - url: https://www.nawbo-sv.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.nawbo-sv.org/events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://www.nawbo-sv.org/
     kind: official-site
@@ -60,12 +64,33 @@ sources:
   - url: https://www.nawbo-sv.org/about-overview/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://www.nawbo-sv.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.nawbo-sv.org/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.nawbo-sv.org/event-expectations/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: chapter
+join_url: https://www.nawbo-sv.org/membership-information/
+contact_url: https://www.nawbo-sv.org/contact/
+newsletter_url: https://www.loom.com/share/e03bafde817f4c8aaca90933c94239df?sid=0a8bc956-2ec8-4735-a21e-9260b462a159
 ---
 
 # NAWBO Silicon Valley
@@ -124,5 +149,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): chapter dues.

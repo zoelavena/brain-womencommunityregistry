@@ -4,7 +4,7 @@ type: community
 name: "Lancaster Chamber — Women in Business (WIB)"
 url: https://www.lancasterchamber.com/what-we-do/women-in-business/
 regions: [US]
-cities: ["Lancaster"]
+cities: [Lancaster]
 reach: local
 format: in-person
 cost_model: membership
@@ -113,21 +113,33 @@ event_platforms:
 offers:
   - type: conference
     claim: "Professional Women’s Forum"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
       session_length: "full day"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.lancasterchamber.com/what-we-do/women-in-business/
+    note: "Confirmed on official page (https://www.lancasterchamber.com/what-we-do/women-in-business/) on 2026-12-31."
   - type: peer-circles
     claim: "WIB Roundtable"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: quarterly
       session_length: "2 hours"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.lancasterchamber.com/what-we-do/women-in-business/
+    note: "Confirmed on official page (https://www.lancasterchamber.com/what-we-do/women-in-business/) on 2026-12-31."
   - type: networking-events
     claim: "WIB CONNECT"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: irregular
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.lancasterchamber.com/what-we-do/women-in-business/
+    note: "Confirmed on official page (https://www.lancasterchamber.com/what-we-do/women-in-business/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-30
@@ -140,7 +152,7 @@ next_event:
   date: 2027-02-10
   url: http://lancasterchamber.growthzoneapp.com/chambereventcalendar
   title: "WIB: The Stories We Share– Your Story, Your Next Move"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Lancaster women entrepreneurs event search; also in the pawomenleaders.org directory (found 2026-12-30; filed from candidates.md during December 2026 clean-up)"
@@ -150,10 +162,30 @@ sources:
     accessed: 2026-12-30
     supports: [offers]
     verified_by: assistant
+  - url: https://www.lancasterchamber.com/what-we-do/women-in-business/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.lancasterchamber.com/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.lancasterchamber.com/membership/join-now/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://www.lancasterchamber.com/membership/join-now/
+contact_url: https://www.lancasterchamber.com/contact/
 ---
 
 # Lancaster Chamber — Women in Business (WIB)
@@ -209,5 +241,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): price of individual WIB events.

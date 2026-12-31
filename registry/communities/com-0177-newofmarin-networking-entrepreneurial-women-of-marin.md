@@ -4,7 +4,7 @@ type: community
 name: "NEWofMarin (Networking Entrepreneurial Women of Marin)"
 url: https://www.newofmarin.com/
 regions: [US]
-cities: ["Novato"]
+cities: [Novato]
 reach: provincial-state
 format: in-person
 cost_model: unverified
@@ -16,12 +16,16 @@ socials:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.newofmarin.com/
+    note: "Confirmed on official page (https://www.newofmarin.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Marin women entrepreneurs networking group search (found 2026-12-21; filed from candidates.md during December 2026 clean-up)"
@@ -39,12 +43,32 @@ sources:
   - url: https://www.newofmarin.com/about
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.newofmarin.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.newofmarin.com/join
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.newofmarin.com/about
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://www.newofmarin.com/join
+newsletter_url: https://mailchi.mp/newofmarin/newsletter-opt-in
 ---
 
 # NEWofMarin (Networking Entrepreneurial Women of Marin)
@@ -102,4 +126,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

@@ -14,9 +14,13 @@ event_platforms:
 offers:
   - type: volunteering
     claim: "Committee meetings (1st Friday of each month)"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.loudounchamber.org/business-women-of-loudoun/
+    note: "Confirmed on official page (https://www.loudounchamber.org/business-women-of-loudoun/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -25,7 +29,7 @@ next_event:
   date: 2027-02-05
   url: https://www.loudounchamber.org/community-leadership-awards/
   title: "Annual Meeting & Community Leadership Awards"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: washingtonwomenleaders.org DC directory and vawomenleaders.org Virginia directory (opened) (found 2026-12-23; filed from candidates.md during December 2026 clean-up)"
@@ -38,17 +42,37 @@ sources:
   - url: https://www.loudounchamber.org/business-women-of-loudoun/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.loudounchamber.org/events/policymaker-january-committee-meeting/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
+    verified_by: assistant
+  - url: https://www.loudounchamber.org/business-women-of-loudoun/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.loudounchamber.org/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.loudounchamber.org/events/january-business-breakfast/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://www.loudounchamber.org/membership-options/
+contact_url: https://www.loudounchamber.org/contact-us/
 ---
 
 # Loudoun Chamber — Business Women of Loudoun Committee
@@ -103,5 +127,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost.

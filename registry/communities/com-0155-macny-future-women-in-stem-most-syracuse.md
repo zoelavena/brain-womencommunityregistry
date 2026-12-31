@@ -4,7 +4,7 @@ type: community
 name: "MACNY Future Women in STEM (MOST, Syracuse)"
 url: https://www.most.org/future-women-in-stem/
 regions: [US]
-cities: ["Syracuse"]
+cities: [Syracuse]
 reach: local
 format: in-person
 cost_model: free
@@ -22,10 +22,14 @@ focus_areas: [science-research]
 offers:
   - type: networking-events
     claim: "MACNY Future Women in STEM"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
       session_length: "10:00–11:00am"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.most.org/activities/
+    note: "Confirmed on official page (https://www.most.org/activities/) on 2026-12-31."
 events_12m:
   count: 3
   as_of: 2026-12-26
@@ -40,7 +44,7 @@ events_12m:
     - date: 2026-12-12
       title: "SHE BUILDS: Girls Take on the Trades!"
       url: https://www.most.org/future-women-in-stem/
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Syracuse women in tech event search; girls' STEM search (found 2026-12-26; filed from candidates.md during December 2026 clean-up)"
@@ -53,12 +57,32 @@ sources:
   - url: https://www.most.org/future-women-in-stem/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.most.org/future-women-in-stem/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.most.org/activities/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.most.org/members/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://www.most.org/members/
+contact_url: https://www.most.org/contact/
 ---
 
 # MACNY Future Women in STEM (MOST, Syracuse)
@@ -114,5 +138,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): registration capacity.

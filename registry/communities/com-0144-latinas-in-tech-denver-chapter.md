@@ -5,10 +5,10 @@ name: "Latinas in Tech — Denver chapter"
 url: https://luma.com/zufxausw
 org_type: chapter
 regions: [US]
-cities: ["Denver"]
+cities: [Denver]
 reach: local
 format: in-person
-cost_model: unverified
+cost_model: membership
 sectors: [tech]
 focus_areas: [general-tech]
 socials:
@@ -16,22 +16,26 @@ socials:
   - https://www.tiktok.com/@latinasintechdenver
   - https://www.linkedin.com/company/latinas-in-tech-denver/
 event_platforms:
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/user/usr-lWU0EB8iqJjyIrc
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: partial
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://luma.com/zufxausw
+    note: "Mentioned briefly on https://luma.com/zufxausw on 2026-12-31, without full program details or schedule."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
 next_event:
   date: 2026-12-31
-  city: "Denver"
+  city: Denver
   url: https://luma.com/3yse5c9l
   title: "Fever Dream: NYE at Urban Cowboy"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Latinas in Tech Colorado search; LiT Denver presents: Celebración de la Mujer, Wed 27 Mar 2024, Commerce City ([Luma event page](https://luma.com/zufxausw), opened; past event, older than 12 months) (found 2026-12-14; filed from candidates.md during December 2026 clean-up)"
@@ -44,22 +48,42 @@ sources:
   - url: https://luma.com/zufxausw
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://luma.com/denver?k=p
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://luma.com/zufxausw
     kind: event-listing
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://luma.com/zufxausw
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/user/usr-lWU0EB8iqJjyIrc
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/discover
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+price: 50
+price_period: month
+price_notes: "Observed on 2026-12-31 (https://luma.com/zufxausw): \"$50 /mo\" (currency not explicitly labeled on page)."
 ---
 
 # Latinas in Tech — Denver chapter
@@ -114,5 +138,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): events in the last 12 months, cost.

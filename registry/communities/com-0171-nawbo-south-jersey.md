@@ -34,7 +34,7 @@ price_tiers:
     period: year
     includes: "'$500.00 per year'; currency not stated"
     basis: claimed
-  - name: "NextGen"
+  - name: NextGen
     kind: dues-tier
     amount: 120
     period: year
@@ -55,14 +55,18 @@ socials:
 event_platforms:
   - platform: own-site
     url: https://www.nawbosouthjersey.org/program-events/
-  - platform: "Eventbrite"
+  - platform: Eventbrite
     url: https://www.eventbrite.com/o/3532281089
 offers:
   - type: networking-events
     claim: "Monthly events"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.nawbosouthjersey.org/
+    note: "Confirmed on official page (https://www.nawbosouthjersey.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-27
@@ -72,7 +76,7 @@ next_event:
   city: "Mount Laurel"
   url: https://www.eventbrite.com/e/2027-beyond-the-glass-ceiling-awards-gala-tickets-2005469607582
   title: "2027 Beyond the Glass Ceiling Awards Gala"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: nywomenleaders.org New York directory (opened) (found 2026-12-27; filed from candidates.md during December 2026 clean-up)"
@@ -85,12 +89,12 @@ sources:
   - url: https://www.nawbosouthjersey.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.eventbrite.com/e/2027-beyond-the-glass-ceiling-awards-gala-tickets-2005469607582?aff=oddtdtcreator
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
     verified_by: assistant
   - url: https://www.nawbosouthjersey.org/
     kind: official-site
@@ -100,12 +104,32 @@ sources:
   - url: https://www.nawbosouthjersey.org/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.nawbosouthjersey.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.nawbosouthjersey.org/program-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.eventbrite.com/o/3532281089
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.nawbosouthjersey.org/membership/
+contact_url: https://www.nawbosouthjersey.org/contact-us/
+newsletter_url: https://www.nawbosouthjersey.org/newsletter/
 ---
 
 # NAWBO South Jersey
@@ -163,4 +187,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

@@ -4,7 +4,7 @@ type: community
 name: "Lancaster Science Factory — Girl Scout Programs"
 url: https://lancastersciencefactory.org/stemeducation/girlscouts/
 regions: [US]
-cities: ["Lancaster"]
+cities: [Lancaster]
 reach: local
 format: in-person
 cost_model: paid
@@ -36,12 +36,16 @@ event_platforms:
 offers:
   - type: workshops
     claim: "Girl Scout badge workshops"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: irregular
       session_length: "1 hour"
     program_structure:
       pairing: group
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://lancastersciencefactory.org/stemeducation/girlscouts/
+    note: "Confirmed on official page (https://lancastersciencefactory.org/stemeducation/girlscouts/) on 2026-12-31."
 events_12m:
   count: 3
   as_of: 2026-12-30
@@ -50,21 +54,21 @@ events_12m:
     - date: 2026-10-17
       title: "Girl Scout Badge Workshops (Robotics)"
       url: https://lancastersciencefactory.org/event/girl-scout-badge-workshops-robotics/2026-12-12/
-      city: "Lancaster"
+      city: Lancaster
     - date: 2026-11-14
       title: "Girl Scout Badge Workshops- Mechanical Engineering"
       url: https://lancastersciencefactory.org/event/girl-scout-badge-workshops-mechanical-engineering/2027-01-16/
-      city: "Lancaster"
+      city: Lancaster
     - date: 2026-12-12
       title: "Girl Scout Badge Workshops (Robotics)"
       url: https://lancastersciencefactory.org/event/girl-scout-badge-workshops-robotics/2026-12-12/
-      city: "Lancaster"
+      city: Lancaster
 next_event:
   date: 2027-01-16
-  city: "Lancaster"
+  city: Lancaster
   url: https://lancastersciencefactory.org/event/girl-scout-badge-workshops-mechanical-engineering/2027-01-16/
   title: "Girl Scout Badge Workshops- Mechanical Engineering"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Lancaster girls STEM coding event search; Girl Scout robotics workshop (found 2026-12-30; filed from candidates.md during December 2026 clean-up)"
@@ -74,10 +78,30 @@ sources:
     accessed: 2026-12-30
     supports: [offers]
     verified_by: assistant
+  - url: https://lancastersciencefactory.org/stemeducation/girlscouts/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://lancastersciencefactory.org/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://lancastersciencefactory.org/private-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://lancastersciencefactory.org/membership/
+contact_url: https://lancastersciencefactory.org/contact/
+newsletter_url: https://lancastersciencefactory.org/contact/newsletter/
 ---
 
 # Lancaster Science Factory — Girl Scout Programs
@@ -133,5 +157,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): the price of the January 2027 badge workshops.

@@ -4,7 +4,7 @@ type: community
 name: "MassRobotics Jumpstart Fellowship"
 url: https://www.massrobotics.org/stem/jumpstart-fellowship/
 regions: [US]
-cities: ["Boston"]
+cities: [Boston]
 reach: local
 format: in-person
 cost_model: unverified
@@ -17,16 +17,20 @@ event_platforms:
 offers:
   - type: courses-training
     claim: "Jumpstart Fellowship"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
     program_structure:
       duration: "January to May, weekly on Saturdays at the MassRobotics facility in Boston"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.massrobotics.org/stem/jumpstart-fellowship/
+    note: "Confirmed on official page (https://www.massrobotics.org/stem/jumpstart-fellowship/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: BostonTechMom's Nov–Dec 2026 STEM list (opened); Cohort 7 (2027) interest forms open (found 2026-12-13; filed from candidates.md during December 2026 clean-up)"
@@ -39,12 +43,32 @@ sources:
   - url: https://www.massrobotics.org/stem/jumpstart-fellowship/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
+    verified_by: assistant
+  - url: https://www.massrobotics.org/stem/jumpstart-fellowship/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.massrobotics.org/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.massrobotics.org/eventscalendar/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.massrobotics.org/join-massrobotics/
+contact_url: https://www.massrobotics.org/contact-us/
+newsletter_url: https://massrobotics.us14.list-manage.com/subscribe?u=e49ee727b51b3f8daf7fdee0b&amp;id=24ee87169f
 ---
 
 # MassRobotics Jumpstart Fellowship
@@ -99,5 +123,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost (none stated).

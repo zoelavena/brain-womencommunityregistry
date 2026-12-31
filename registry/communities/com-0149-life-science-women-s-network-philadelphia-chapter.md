@@ -5,7 +5,7 @@ name: "Life Science Women's Network — Philadelphia chapter"
 url: https://lifesciwomen.org/
 org_type: chapter
 regions: [US]
-cities: ["Philadelphia"]
+cities: [Philadelphia]
 reach: local
 format: in-person
 cost_model: unverified
@@ -15,14 +15,18 @@ top_career_stage: student
 sectors: [stem]
 focus_areas: [science-research]
 event_platforms:
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/huy2iha4
   - platform: own-site
     url: https://lifesciwomen.org/events/
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://lifesciwomen.org/events/
+    note: "Confirmed on official page (https://lifesciwomen.org/events/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-28
@@ -31,8 +35,8 @@ events_12m:
     - date: 2026-10-20
       title: "Life Science Women's Network - Philadelphia Chapter Inaugural Event"
       url: https://luma.com/huy2iha4
-      city: "Philadelphia"
-status: unverified
+      city: Philadelphia
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Luma Philadelphia women in tech event search (Life Science Women's Network - Philadelphia Chapter Inaugural Event) (found 2026-12-28; filed from candidates.md during December 2026 clean-up)"
@@ -50,12 +54,29 @@ sources:
   - url: https://lifesciwomen.org/about_the_network/memberships/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://lifesciwomen.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/huy2iha4
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://lifesciwomen.org/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # Life Science Women's Network — Philadelphia chapter
@@ -111,4 +132,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

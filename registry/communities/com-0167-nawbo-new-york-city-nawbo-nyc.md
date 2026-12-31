@@ -11,15 +11,21 @@ cost_model: unverified
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: not-found
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://nawbonyc.org/)."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: not-found
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://nawbonyc.org/)."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: nywomenleaders.org New York directory (opened); remaining NYC name from 2026-12-21; event-first: Evening Event: NAWBO NYC Holiday Party!, Wed 16 Dec 2026, 6:30–9pm (Eventbrite, organized by NAWBO NYC) (found 2026-12-22; filed from candidates.md during December 2026 clean-up)"
@@ -29,10 +35,17 @@ sources:
     accessed: 2026-12-25
     supports: [offers]
     verified_by: assistant
+  - url: https://nawbonyc.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # NAWBO New York City (NAWBO NYC)
@@ -87,5 +100,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost, 2027 events.

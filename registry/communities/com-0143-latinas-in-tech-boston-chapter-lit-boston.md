@@ -5,7 +5,7 @@ name: "Latinas in Tech — Boston chapter (LiT Boston)"
 url: https://latinasintech.org/chapter/boston
 org_type: chapter
 regions: [US]
-cities: ["Boston", "Cambridge"]
+cities: [Boston, Cambridge]
 reach: local
 format: in-person
 cost_model: unverified
@@ -87,4 +87,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- Left unverified on 2026-12-31: official site (https://latinasintech.org/chapter/boston) is JS-rendered and returned no readable text without a browser.

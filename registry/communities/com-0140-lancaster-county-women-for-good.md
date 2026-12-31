@@ -4,7 +4,7 @@ type: community
 name: "Lancaster County Women for Good"
 url: https://lancowomenforgood.org/
 regions: [US]
-cities: ["Lancaster"]
+cities: [Lancaster]
 reach: provincial-state
 format: in-person
 cost_model: membership
@@ -35,16 +35,24 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Coffee, Charity, & Connections"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
       session_length: "2 hours"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://lancowomenforgood.org/
+    note: "Confirmed on official page (https://lancowomenforgood.org/) on 2026-12-31."
   - type: grants-funding
     claim: "Gather & Grant and grant cycle"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: quarterly
       session_length: "2 hours"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://lancowomenforgood.org/
+    note: "Confirmed on official page (https://lancowomenforgood.org/) on 2026-12-31."
 events_12m:
   count: 25
   as_of: 2026-12-30
@@ -127,7 +135,7 @@ events_12m:
       url: https://lancowomenforgood.org/events/holiday-dec17
 next_event:
   date: 2027-01-11
-  city: "Lancaster"
+  city: Lancaster
   url: https://lancowomenforgood.org/events/ccc-jan11
   title: "January Coffee, Charity, & Connections"
 outcomes_claimed:
@@ -135,7 +143,7 @@ outcomes_claimed:
     kind: funding
     as_of: 2026-12-30
     claimed_at: https://lancowomenforgood.org/
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Lancaster women in tech event search; led to the December Mix & Mingle listing (found 2026-12-30; filed from candidates.md during December 2026 clean-up)"
@@ -145,10 +153,29 @@ sources:
     accessed: 2026-12-30
     supports: [offers]
     verified_by: assistant
+  - url: https://lancowomenforgood.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://lancowomenforgood.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://lancowomenforgood.org/events/ccc-jan11
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+contact_url: https://lancowomenforgood.org/contact
 ---
 
 # Lancaster County Women for Good
@@ -206,5 +233,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): whether it is volunteer-run, cancellation terms.

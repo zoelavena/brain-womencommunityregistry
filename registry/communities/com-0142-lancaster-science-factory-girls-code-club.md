@@ -4,7 +4,7 @@ type: community
 name: "Lancaster Science Factory — Girls Code Club"
 url: https://lancastersciencefactory.org/stemeducation/girlscodeclub/
 regions: [US]
-cities: ["Lancaster"]
+cities: [Lancaster]
 reach: local
 format: in-person
 cost_model: paid
@@ -27,12 +27,12 @@ focus_areas: [software-engineering, science-research]
 event_platforms:
   - platform: own-site
     url: https://lancastersciencefactory.org/stemeducation/girlscodeclub/
-  - platform: "Blackbaud"
+  - platform: Blackbaud
     url: https://117990a.blackbaudhosting.com/117990a/packagetickets?tab=3
 offers:
   - type: courses-training
     claim: "Girls Code Club"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: cohort-based
       session_length: "90 minutes"
@@ -40,11 +40,15 @@ offers:
       intake: "Winter/Spring 2027: Sundays, 2027-01-31 to 2027-05-16; registration open"
       pairing: group
       meeting_frequency: biweekly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://lancastersciencefactory.org/stemeducation/girlscodeclub/
+    note: "Confirmed on official page (https://lancastersciencefactory.org/stemeducation/girlscodeclub/) on 2026-12-31."
 next_event:
   date: 2027-01-31
   url: https://lancastersciencefactory.org/stemeducation/girlscodeclub/
   title: "Girls Code Club — Winter/Spring 2027"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Lancaster girls STEM coding event search (found 2026-12-30; filed from candidates.md during December 2026 clean-up)"
@@ -53,6 +57,21 @@ sources:
     kind: official-site
     accessed: 2026-12-30
     supports: [offers]
+    verified_by: assistant
+  - url: https://lancastersciencefactory.org/stemeducation/girlscodeclub/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://lancastersciencefactory.org/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://lancastersciencefactory.org/plan-your-visit/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
@@ -66,9 +85,14 @@ cohorts:
     cycle_status: open
     source_url: https://lancastersciencefactory.org/stemeducation/girlscodeclub/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://lancastersciencefactory.org/membership/
+contact_url: https://lancastersciencefactory.org/contact/
+newsletter_url: https://lancastersciencefactory.org/contact/newsletter/
 ---
 
 # Lancaster Science Factory — Girls Code Club
@@ -125,5 +149,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cancellation terms for this program.

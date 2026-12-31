@@ -4,7 +4,7 @@ type: community
 name: "Lehigh Valley Chamber — Women’s Business Council (WBC)"
 url: https://www.lehighvalleychamber.org/womensbusinesscouncil.html
 regions: [US]
-cities: ["Center Valley", "Bethlehem"]
+cities: ["Center Valley", Bethlehem]
 reach: provincial-state
 format: in-person
 cost_model: paid
@@ -53,12 +53,16 @@ event_platforms:
 offers:
   - type: conference
     claim: "Lehigh Valley Women’s Summit"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.lehighvalleychamber.org/womensbusinesscouncil.html
+    note: "Confirmed on official page (https://www.lehighvalleychamber.org/womensbusinesscouncil.html) on 2026-12-31."
   - type: leadership-program
     claim: "Women2Women Leadership Development Course"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
       session_length: "2.5 hours"
@@ -66,6 +70,10 @@ offers:
       intake: "2027 cohort applications due 2026-10-31"
       pairing: group
       meeting_frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.lehighvalleychamber.org/womensbusinesscouncil.html
+    note: "Confirmed on official page (https://www.lehighvalleychamber.org/womensbusinesscouncil.html) on 2026-12-31."
 events_12m:
   count: 3
   as_of: 2026-12-31
@@ -81,13 +89,13 @@ events_12m:
     - date: 2027-01-28
       title: "Winter Social presented by the Women's Business Council"
       url: https://web.lehighvalleychamber.org/atlas/events/winter-social-presented-by-the-womens-business-council-841621/details
-      city: "Bethlehem"
+      city: Bethlehem
 next_event:
   date: 2027-01-12
   city: "Center Valley"
   url: https://web.lehighvalleychamber.org/atlas/events/coffee-community-presented-by-the-womens-business-council-841622/details
   title: "Coffee & Community presented by the Women's Business Council"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Lehigh Valley women executives and business event searches; Lehigh Valley Women’s Summit ([summit site](https://lehighvalleywomen.com/)); also in the pawomenleaders.org directory (found 2026-12-31; filed from candidates.md during December 2026 clean-up)"
@@ -96,6 +104,16 @@ sources:
     kind: official-site
     accessed: 2026-12-31
     supports: [offers]
+    verified_by: assistant
+  - url: https://www.lehighvalleychamber.org/lvwomen.html
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.lehighvalleychamber.org/affinityprograms.html
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
@@ -109,9 +127,14 @@ cohorts:
     cycle_status: closed
     source_url: https://www.lehighvalleychamber.org/womentowomenmentoring.html
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://web.lehighvalleychamber.org/atlas/forms/1
+newsletter_url: https://lp.constantcontactpages.com/sl/j9L5pHD
 ---
 
 # Lehigh Valley Chamber — Women’s Business Council (WBC)
@@ -169,5 +192,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): whether joining the council requires chamber membership, cancellation terms.

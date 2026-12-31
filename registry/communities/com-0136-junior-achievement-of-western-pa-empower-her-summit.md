@@ -4,7 +4,7 @@ type: community
 name: "Junior Achievement of Western PA — Empower Her Summit"
 url: https://www.jawesternpa.org/events/jas-empower-her-summit/
 regions: [US]
-cities: ["Pittsburgh"]
+cities: [Pittsburgh]
 reach: local
 format: in-person
 cost_model: free
@@ -14,17 +14,21 @@ event_platforms:
 offers:
   - type: conference
     claim: "Empower Her Summit"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
     program_structure:
       intake: "Annual summit; next on 2027-03-05"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.jawesternpa.org/events/jas-empower-her-summit/
+    note: "Confirmed on official page (https://www.jawesternpa.org/events/jas-empower-her-summit/) on 2026-12-31."
 next_event:
   date: 2027-03-05
-  city: "Pittsburgh"
+  city: Pittsburgh
   url: https://www.jawesternpa.org/events/jas-empower-her-summit/
   title: "JA Empower Her Summit presented by PPG"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Pittsburgh girls' STEM events search (JA's Empower Her Summit, 5 Mar 2027) (found 2026-12-29; filed from candidates.md during December 2026 clean-up)"
@@ -34,10 +38,28 @@ sources:
     accessed: 2026-12-29
     supports: [offers]
     verified_by: assistant
+  - url: https://www.jawesternpa.org/events/jas-empower-her-summit/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.jawesternpa.org/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.jawesternpa.org/programs/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://www.jawesternpa.org/contact/
 ---
 
 # Junior Achievement of Western PA — Empower Her Summit
@@ -92,4 +114,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

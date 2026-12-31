@@ -4,7 +4,7 @@ type: community
 name: "International Women's Forum of Washington D.C. (IWF-DC)"
 url: https://www.iwfdc.org/
 regions: [US]
-cities: ["Washington", "Arlington address"]
+cities: [Washington, "Arlington address"]
 reach: local
 format: in-person
 cost_model: unverified
@@ -20,12 +20,16 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Community events or programs described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.iwfdc.org/
+    note: "Confirmed on official page (https://www.iwfdc.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: washingtonwomenleaders.org DC directory (opened) (found 2026-12-23; filed from candidates.md during December 2026 clean-up)"
@@ -38,17 +42,37 @@ sources:
   - url: https://www.iwfdc.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.iwfdc.org/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.iwfdc.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.iwfdc.org/members/?referrer=/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.iwfdc.org/photo-gallery/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://www.iwfdc.org/membership/
+contact_url: https://www.iwfdc.org/contact-us/
 ---
 
 # International Women's Forum of Washington D.C. (IWF-DC)
@@ -103,5 +127,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): how members join, cost.

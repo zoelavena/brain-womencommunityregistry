@@ -5,7 +5,7 @@ name: "Life Science Women's Network — NJ Chapter"
 url: https://lifesciwomen.org/
 org_type: chapter
 regions: [US]
-cities: ["Princeton"]
+cities: [Princeton]
 reach: local
 format: in-person
 cost_model: unverified
@@ -19,10 +19,18 @@ event_platforms:
 offers:
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: members-only
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://lifesciwomen.org/
+    note: "Confirmed on official page (https://lifesciwomen.org/) on 2026-12-31, gated behind membership/portal."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://lifesciwomen.org/about_the_network/webinars/
+    note: "Confirmed on official page (https://lifesciwomen.org/about_the_network/webinars/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-27
@@ -31,8 +39,8 @@ events_12m:
     - date: 2026-12-03
       title: "Life Science Women's Network New Jersey Chapter Hosted by Princeton Innovation Center BioLabs"
       url: https://luma.com/7bu2m49a
-      city: "Princeton"
-status: unverified
+      city: Princeton
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Luma women founders New Jersey event search (Life Science Women's Network - NJ Chapter Inaugural Event) (found 2026-12-27; filed from candidates.md during December 2026 clean-up)"
@@ -45,22 +53,39 @@ sources:
   - url: https://lifesciwomen.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://luma.com/7bu2m49a
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["events_12m"]
+    supports: [events_12m]
     verified_by: assistant
   - url: https://lifesciwomen.org/about_the_network/memberships/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://lifesciwomen.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://lifesciwomen.org/about_the_network/webinars/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://lifesciwomen.org/lswn-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # Life Science Women's Network — NJ Chapter
@@ -116,5 +141,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): chapter page of its own, dues.

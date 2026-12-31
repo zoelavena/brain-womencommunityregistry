@@ -5,7 +5,7 @@ name: "Lehigh Valley Girls Rock"
 url: https://www.lvgirlsrock.org/
 org_type: registered-charity
 regions: [US]
-cities: ["Bethlehem"]
+cities: [Bethlehem]
 reach: provincial-state
 format: in-person
 cost_model: unverified
@@ -19,10 +19,14 @@ event_platforms:
 offers:
   - type: courses-training
     claim: "Get LOUD Camp"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
       session_length: "1 week"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.lvgirlsrock.org/who-we-are
+    note: "Confirmed on official page (https://www.lvgirlsrock.org/who-we-are) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-31
@@ -31,8 +35,8 @@ events_12m:
     - date: 2026-07-13
       title: "Get LOUD Camp 2026 (July 13–18, 2026)"
       url: https://www.lvgirlsrock.org/getloudcamp
-      city: "Bethlehem"
-status: unverified
+      city: Bethlehem
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Lehigh Valley girls programs search; Band Factory Showcase ([ArtsQuest listing](https://www.artsquest.org/event/lehigh-valley-girls-rock-presents-band-factory-showcase/)) (found 2026-12-31; filed from candidates.md during December 2026 clean-up)"
@@ -42,10 +46,23 @@ sources:
     accessed: 2026-12-31
     supports: [offers]
     verified_by: assistant
+  - url: https://www.lvgirlsrock.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.lvgirlsrock.org/workshops
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://www.lvgirlsrock.org/contact
 ---
 
 # Lehigh Valley Girls Rock
@@ -102,5 +119,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): camp costs, cancellation terms, 2027 dates.

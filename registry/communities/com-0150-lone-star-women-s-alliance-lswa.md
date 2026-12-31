@@ -27,9 +27,13 @@ event_platforms:
 offers:
   - type: conference
     claim: "Annual Gala & Awards Ceremony"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://lonestarwoman.org/
+    note: "Confirmed on official page (https://lonestarwoman.org/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -39,7 +43,7 @@ events_12m:
       title: "Lotería Night — Win Plants!"
       url: https://lonestarwoman.org/
       city: "San Antonio"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: austinwomenleaders.org Texas women's business networking directory (opened); not first-touched on 2026-12-19 (found 2026-12-20; filed from candidates.md during December 2026 clean-up)"
@@ -52,7 +56,7 @@ sources:
   - url: https://lonestarwoman.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "events_12m"]
+    supports: [event_platforms, events_12m]
     verified_by: assistant
   - url: https://lonestarwoman.org/
     kind: official-site
@@ -62,12 +66,31 @@ sources:
   - url: https://lonestarwoman.org/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://lonestarwoman.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://lonestarwoman.org/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://lonestarwoman.org/membership
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://lonestarwoman.org/membership
+contact_url: https://lonestarwoman.org/contact
 ---
 
 # Lone Star Women's Alliance (LSWA)
@@ -124,5 +147,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): dated Austin events, legal form.

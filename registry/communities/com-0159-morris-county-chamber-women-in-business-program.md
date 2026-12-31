@@ -36,22 +36,30 @@ event_platforms:
 offers:
   - type: conference
     claim: "Women in Business Forum"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.morrischamber.org/women-in-business-program.html
+    note: "Confirmed on official page (https://www.morrischamber.org/women-in-business-program.html) on 2026-12-31."
   - type: peer-circles
     claim: "WIB Mastermind 2027"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: cohort-based
     program_structure:
       cohort_size: 14
       intake: "five virtual sessions, Jan 26 to May 25; apply by January 18"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.morrischamber.org/women-in-business-program.html
+    note: "Confirmed on official page (https://www.morrischamber.org/women-in-business-program.html) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-27
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: nywomenleaders.org New York directory (opened), listed as six rows: Morris Chamber Women in Business Program, Executive Round Table, Women in Business Mastermind, two Women in Business Speaker Series rows and Women in Golf (found 2026-12-27; filed from candidates.md during December 2026 clean-up)"
@@ -64,12 +72,27 @@ sources:
   - url: https://www.morrischamber.org/public-policy-series.html
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.morrischamber.org/women-in-business-program.html
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.morrischamber.org/women-in-business-program.html
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.morrischamber.org/wibeventcommittee.html
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.morrischamber.org/signature-events--programs.html
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
@@ -82,9 +105,14 @@ cohorts:
     cycle_status: unknown
     source_url: https://www.morrischamber.org/wibmastermind.html
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+format: hybrid
+join_url: https://www.morrischamber.org/premiermembers.html
 ---
 
 # Morris County Chamber — Women in Business Program
@@ -140,5 +168,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): speaker series dates.

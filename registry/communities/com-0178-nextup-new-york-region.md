@@ -22,21 +22,36 @@ event_platforms:
 offers:
   - type: leadership-program
     claim: "Leadership program described on official pages"
-    delivered: unchecked
+    delivered: partial
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.nextupisnow.org/events/2027-01-12-cherry-on-top/
+    note: "Mentioned briefly on https://www.nextupisnow.org/events/2027-01-12-cherry-on-top/ on 2026-12-31, without full program details or schedule."
   - type: conference
     claim: "Annual conference, summit or flagship forum described on official pages"
-    delivered: unchecked
+    delivered: not-found
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://www.nextupisnow.org/regions/new-york/, https://www.nextupisnow.org/events/, https://www.nextupisnow.org/events/)."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.nextupisnow.org/regions/new-york/
+    note: "Confirmed on official page (https://www.nextupisnow.org/regions/new-york/) on 2026-12-31."
   - type: job-board
     claim: "Job board described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.nextupisnow.org/regions/new-york/
+    note: "Confirmed on official page (https://www.nextupisnow.org/regions/new-york/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: directory-or-list
 found_via_note: "directory: nywomenleaders.org New York directory (opened); remaining NYC name from 2026-12-21 (found 2026-12-22; filed from candidates.md during December 2026 clean-up)"
@@ -49,12 +64,12 @@ sources:
   - url: https://www.nextupisnow.org/regions/new-york/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.nextupisnow.org/for-members/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.nextupisnow.org/regions/new-york/
     kind: official-site
@@ -64,12 +79,27 @@ sources:
   - url: https://www.nextupisnow.org/for-members/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://www.nextupisnow.org/regions/new-york/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.nextupisnow.org/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.nextupisnow.org/for-members/
+contact_url: https://www.nextupisnow.org/submit-a-ticket/
+newsletter_url: https://www.nextupisnow.org/subscribe/
 ---
 
 # NextUp — New York region
@@ -125,5 +155,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): recent New York in-person events.

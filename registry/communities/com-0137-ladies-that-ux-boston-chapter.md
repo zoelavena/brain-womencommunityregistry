@@ -5,7 +5,7 @@ name: "Ladies that UX — Boston chapter"
 url: https://ladiesthatux.com/boston/
 org_type: chapter
 regions: [US]
-cities: ["Boston", "Cambridge"]
+cities: [Boston, Cambridge]
 reach: local
 format: in-person
 cost_model: unverified
@@ -16,19 +16,23 @@ socials:
   - https://join.slack.com/t/ladiesthatuxboston/shared_invite/zt-4jch5494j-S73eY3SPfs9a2c_yDcENzg
   - https://www.linkedin.com/company/ladies-that-ux-boston/
 event_platforms:
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/user/usr-WvT0MjA6Hc73MBw
-  - platform: "Eventbrite"
+  - platform: Eventbrite
     url: https://www.eventbrite.com/o/17450046215
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: partial
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://ladiesthatux.com/boston/
+    note: "Mentioned briefly on https://ladiesthatux.com/boston/ on 2026-12-31, without full program details or schedule."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Boston women UX design search; UX in the Age of AI, Thu 19 Nov 2026, EF Education First, Cambridge, hosted by Ladies that UX Boston with UXPA Boston (Luma, search only) (found 2026-12-19; filed from candidates.md during December 2026 clean-up)"
@@ -41,17 +45,35 @@ sources:
   - url: https://ladiesthatux.com/boston/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://ladiesthatux.com/boston/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://ladiesthatux.com/boston/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/user/usr-WvT0MjA6Hc73MBw
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.eventbrite.com/o/17450046215
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://ladiesthatux.com/contact/
 ---
 
 # Ladies that UX — Boston chapter
@@ -106,5 +128,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): dated upcoming events, cost.

@@ -34,7 +34,7 @@ sources:
   - url: https://nawbola.org/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
@@ -95,5 +95,5 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- Left unverified on 2026-12-31: official site (https://nawbola.org/) is JS-rendered and returned no readable text without a browser.
 - From first-touch notes (unverified): dues, upcoming events.
