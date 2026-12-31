@@ -4,7 +4,7 @@ type: community
 name: "Women Shaping Data + AI, Canada (Databricks User Groups)"
 url: https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/
 regions: [CA]
-cities: ["Calgary", "Calgary edition"]
+cities: [Calgary, "Calgary edition"]
 reach: local
 format: in-person
 cost_model: free
@@ -23,10 +23,18 @@ event_platforms:
 offers:
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/
+    note: "Confirmed on official page (https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/
+    note: "Confirmed on official page (https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -35,8 +43,8 @@ events_12m:
     - date: 2026-09-24
       title: "Women Shaping Data + AI Calgary Edition"
       url: https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/
-      city: "Calgary"
-status: unverified
+      city: Calgary
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Women Shaping Data + AI, Calgary Edition (found 2026-12-07; filed from candidates.md during December 2026 clean-up)"
@@ -49,29 +57,39 @@ sources:
   - url: https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "events_12m"]
+    supports: [event_platforms, events_12m]
+    verified_by: assistant
+  - url: https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://usergroups.databricks.com/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers:
   - entry_id: com-0042-spk-001
     name: "Nick McKerrall"
-    company: "Databricks"
+    company: Databricks
     title: "Tech General Manager"
     event_date: 2026-09-24
     event_title: "Women Shaping Data + AI, Calgary Edition"
     source_url: https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0042-spk-002
     name: "Vanessa DAlessandro"
-    company: "CNRL"
+    company: CNRL
     title: "Director, Supply Management, Commercial Excellence and Inventory"
     event_date: 2026-09-24
     event_title: "Women Shaping Data + AI, Calgary Edition"
     source_url: https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0042-spk-003
@@ -82,7 +100,7 @@ past_speakers:
     event_title: "Women Shaping Data + AI, Calgary Edition"
     source_url: https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0042-spk-004
@@ -93,7 +111,7 @@ past_speakers:
     event_title: "Women Shaping Data + AI, Calgary Edition"
     source_url: https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0042-spk-005
@@ -104,12 +122,14 @@ past_speakers:
     event_title: "Women Shaping Data + AI, Calgary Edition"
     source_url: https://usergroups.databricks.com/events/details/databricks-user-groups-women-shaping-data-ai-canada-presents-women-shaping-data-ai-calgary-edition/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
 ---
 
 # Women Shaping Data + AI, Canada (Databricks User Groups)
@@ -161,5 +181,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): cost, other cities, how to join.

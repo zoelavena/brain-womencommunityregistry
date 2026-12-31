@@ -4,7 +4,7 @@ type: community
 name: "Alberta Women's Science Network (AWSN)"
 url: https://www.awsn.org/
 regions: [CA-AB]
-cities: ["Calgary"]
+cities: [Calgary]
 reach: local
 format: in-person
 cost_model: pay-what-you-can
@@ -18,14 +18,18 @@ socials:
   - https://www.twitter.com/AWSNSocial
   - "https://www.linkedin.com/company/alberta-women's-science-network/"
 event_platforms:
-  - platform: "Eventbrite"
+  - platform: Eventbrite
     url: https://www.eventbrite.ca/e/1988710931932
 offers:
   - type: networking-events
     claim: "WinSTEM Week"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.awsn.org/
+    note: "Confirmed on official page (https://www.awsn.org/) on 2026-12-31."
 events_12m:
   count: 2
   as_of: 2026-12-25
@@ -37,8 +41,8 @@ events_12m:
     - date: 2026-10-17
       title: "WinSTEM Week Expo 2026 (ticket by donation)"
       url: https://www.awsn.org/
-      city: "Calgary"
-status: unverified
+      city: Calgary
+status: active
 added: 2026-12-31
 found_via: web-search
 found_via_note: "Found on 2026-12-06; filed from candidates.md during December 2026 clean-up."
@@ -51,7 +55,7 @@ sources:
   - url: https://www.awsn.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "events_12m"]
+    supports: [event_platforms, events_12m]
     verified_by: assistant
   - url: https://www.awsn.org/
     kind: official-site
@@ -61,12 +65,31 @@ sources:
   - url: https://www.awsn.org/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://www.awsn.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.eventbrite.ca/e/winstem-expo-tickets-1988710931932
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.eventbrite.ca/e/winstem-expo-tickets-1988710931932?aff=oddtdtcreator
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+who_can_join: women-and-gender-diverse
+newsletter_url: https://www.awsn.org/newsletter-sign-up
 ---
 
 # Alberta Women's Science Network (AWSN)
@@ -121,5 +144,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): how an individual joins, and whether there is a membership fee (no working join/pricing page found; contact is info@awsn.

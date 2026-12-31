@@ -4,7 +4,7 @@ type: community
 name: "Nanaimo Women's Business Network (NWBN)"
 url: https://www.nanaimowbn.com/
 regions: [CA-BC]
-cities: ["Nanaimo"]
+cities: [Nanaimo]
 reach: local
 format: in-person
 cost_model: unverified
@@ -18,9 +18,13 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Monthly themed events"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.nanaimowbn.com/
+    note: "Confirmed on official page (https://www.nanaimowbn.com/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -29,8 +33,8 @@ events_12m:
     - date: 2026-12-16
       title: "Member Displays - Dec 2026"
       url: https://www.nanaimowbn.com/event-details-registration/member-displays-dec-2026
-      city: "Nanaimo"
-status: unverified
+      city: Nanaimo
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Twists & Turns, Wed 16 Dec 2026 (NWBN events page) (found 2026-12-08; filed from candidates.md during December 2026 clean-up)"
@@ -38,22 +42,40 @@ sources:
   - url: https://www.nanaimowbn.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "events_12m"]
+    supports: [event_platforms, events_12m]
     verified_by: assistant
   - url: https://www.nanaimowbn.com/general-5
     kind: official-site
     accessed: 2026-12-27
-    supports: ["cost_terms"]
+    supports: [cost_terms]
     verified_by: assistant
   - url: https://www.nanaimowbn.com/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.nanaimowbn.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.nanaimowbn.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.nanaimowbn.com/event-details-registration/member-displays-dec-2026
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.nanaimowbn.com/membershipbenefits
 ---
 
 # Nanaimo Women's Business Network (NWBN)
@@ -111,5 +133,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership and ticket prices (not shown on the pages opened).

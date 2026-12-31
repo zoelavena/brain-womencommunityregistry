@@ -1,10 +1,10 @@
 ---
 id: com-0043
 type: community
-name: "WomenHack"
+name: WomenHack
 url: https://womenhack.com/
 regions: [CA]
-cities: ["Calgary has hosted", "Toronto", "Ottawa", "Montreal", "Vancouver listed"]
+cities: ["Calgary has hosted", Toronto, Ottawa, Montreal, "Vancouver listed"]
 format: hybrid
 cost_model: free
 price_tiers:
@@ -32,12 +32,16 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://womenhack.com/
+    note: "Confirmed on official page (https://womenhack.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: partial
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: WomenHack Calgary listing seen in search results (found 2026-12-07; filed from candidates.md during December 2026 clean-up)"
@@ -50,7 +54,7 @@ sources:
   - url: https://womenhack.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://womenhack.com/
     kind: official-site
@@ -60,12 +64,32 @@ sources:
   - url: https://womenhack.com/girls-in-tech/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://womenhack.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://womenhack.com/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://womenhack.com/private-hiring-events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+who_can_join: women-and-gender-diverse
+join_url: https://womenhack.com/my-events/?hx_join=2004492840044
+contact_url: https://womenhack.com/contact/
 ---
 
 # WomenHack
@@ -123,5 +147,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): how to join the community, any cost for members.

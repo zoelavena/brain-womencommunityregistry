@@ -4,7 +4,7 @@ type: community
 name: "FutureHer (Adelois Consulting)"
 url: https://adelois.com/futureher/
 regions: [CA-ON]
-cities: ["Toronto"]
+cities: [Toronto]
 reach: local
 format: hybrid
 cost_model: unverified
@@ -17,21 +17,37 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://adelois.com/futureher/
+    note: "Confirmed on official page (https://adelois.com/futureher/) on 2026-12-31."
   - type: courses-training
     claim: "Structured training, courses or camps described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://adelois.com/futureher/
+    note: "Confirmed on official page (https://adelois.com/futureher/) on 2026-12-31."
   - type: conference
     claim: "Annual conference, summit or flagship forum described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://adelois.com/futureher/
+    note: "Confirmed on official page (https://adelois.com/futureher/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://adelois.com/futureher/
+    note: "Confirmed on official page (https://adelois.com/futureher/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: FutureHer Summit End of Year Networking Mixer (Luma) (found 2026-12-08; filed from candidates.md during December 2026 clean-up)"
@@ -44,17 +60,35 @@ sources:
   - url: https://adelois.com/futureher/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://adelois.com/big-sister-services/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://adelois.com/futureher/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://adelois.com/futureher-summit-2026/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://adelois.com/futureher-mentorship/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://adelois.com/contact-us/
 ---
 
 # FutureHer (Adelois Consulting)
@@ -112,4 +146,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

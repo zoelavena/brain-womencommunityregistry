@@ -4,7 +4,7 @@ type: community
 name: "WISE Sudbury (Women in Science, Engineering, Trades and Technology)"
 url: https://wisesudbury.com/
 regions: [CA-ON]
-cost_model: unverified
+cost_model: membership
 sectors: [tech, stem]
 focus_areas: [tech-leadership, engineering, science-research]
 socials:
@@ -18,12 +18,16 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://wisesudbury.com/
+    note: "Confirmed on official page (https://wisesudbury.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: stale
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Sudbury women-in-STEM search (SETT Olympics, Career Café, Go ENG Girl) (found 2026-12-08; filed from candidates.md during December 2026 clean-up)"
@@ -36,17 +40,39 @@ sources:
   - url: https://wisesudbury.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://wisesudbury.com/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://wisesudbury.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://wisesudbury.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://wisesudbury.com/membership-1
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+price: 20
+price_period: year
+price_notes: "Observed on 2026-12-31 (https://wisesudbury.com/): \"Annual membership fees are $20.00\" (currency not explicitly labeled on page)."
+join_url: https://wisesudbury.com/membership-1
+contact_url: https://wisesudbury.com/contact-us
 ---
 
 # WISE Sudbury (Women in Science, Engineering, Trades and Technology)
@@ -103,4 +129,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

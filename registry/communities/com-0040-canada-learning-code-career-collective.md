@@ -77,5 +77,5 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- Left unverified on 2026-12-31: official site unreachable (ECONNRESET).
 - Open scope/identity question from first-touch notes: is a women-focused-but-open-to-all national program in the primary registry? Local Alberta chapters are closed — see the note below and [[canada-learning-code-alberta-chapters]].

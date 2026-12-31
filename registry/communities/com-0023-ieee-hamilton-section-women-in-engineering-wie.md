@@ -4,7 +4,7 @@ type: community
 name: "IEEE Hamilton Section — Women in Engineering (WIE)"
 url: https://events.vtools.ieee.org/m/595031
 regions: [CA-ON]
-cities: ["Hamilton"]
+cities: [Hamilton]
 reach: local
 format: hybrid
 cost_model: unverified
@@ -17,9 +17,13 @@ access:
 offers:
   - type: networking-events
     claim: "Online monthly meeting (last Thursday of each month)"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://events.vtools.ieee.org/m/595031
+    note: "Confirmed on official page (https://events.vtools.ieee.org/m/595031) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -28,7 +32,7 @@ events_12m:
     - date: 2026-11-26
       title: "IEEE Women in Engineering (WIE) Hamilton Section Monthly Meeting"
       url: https://events.vtools.ieee.org/m/595031
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: IEEE WIE Hamilton Section Monthly Meeting, 26 Nov 2026 (IEEE vTools page) (found 2026-12-08; filed from candidates.md during December 2026 clean-up)"
@@ -38,10 +42,30 @@ sources:
     accessed: 2026-12-25
     supports: [offers]
     verified_by: assistant
+  - url: https://events.vtools.ieee.org/m/595031
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://events.vtools.ieee.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://events.vtools.ieee.org/about
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: chapter
+who_can_join: women-focused-open-to-all
+contact_url: https://events.vtools.ieee.org/contact
 ---
 
 # IEEE Hamilton Section — Women in Engineering (WIE)
@@ -93,5 +117,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - Open scope/identity question from first-touch notes: ** same IEEE affinity-group question as IEEE Southern Alberta WIE and IEEE Victoria WIE.

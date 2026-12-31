@@ -6,7 +6,7 @@ url: https://www.viwconnect.com/home
 regions: [CA-BC]
 reach: provincial-state
 format: hybrid
-cost_model: unverified
+cost_model: membership
 career_stages: [founder]
 sectors: [cross-industry]
 socials:
@@ -18,14 +18,18 @@ event_platforms:
 offers:
   - type: conference
     claim: "Annual conference"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.viwconnect.com/home
+    note: "Confirmed on official page (https://www.viwconnect.com/home) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: partial
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Comox Valley women-in-business search; its homepage lists The CV Holiday Social, Thu 10 Dec, The Worthy Room Gallery, and VIWC Speaker Showcase, Fri 29 Jan, virtual (found 2026-12-09; filed from candidates.md during December 2026 clean-up)"
@@ -38,7 +42,7 @@ sources:
   - url: https://www.viwconnect.com/home
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.viwconnect.com/home
     kind: official-site
@@ -48,12 +52,34 @@ sources:
   - url: https://www.viwconnect.com/membership
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.viwconnect.com/home
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.viwconnect.com/event-list
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.viwconnect.com/event-details/comox-valley-women-in-biz-coffee-meet-up
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+who_can_join: women-only
+price: 180
+price_period: year
+price_notes: "Observed on 2026-12-31 (https://www.viwconnect.com/home): \"$180/YEAR\" (currency not explicitly labeled on page)."
+join_url: https://www.viwconnect.com/membership
 ---
 
 # Vancouver Island Women Connect (VIWC)
@@ -111,5 +137,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership price (not shown).

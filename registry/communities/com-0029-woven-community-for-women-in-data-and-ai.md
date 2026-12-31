@@ -19,12 +19,16 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: partial
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.joinwoven.com/
+    note: "Mentioned briefly on https://www.joinwoven.com/ on 2026-12-31, without full program details or schedule."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: web-search
 found_via_note: "Found on 2026-12-07; filed from candidates.md during December 2026 clean-up."
@@ -37,7 +41,7 @@ sources:
   - url: https://www.joinwoven.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.joinwoven.com/
     kind: official-site
@@ -47,12 +51,30 @@ sources:
   - url: https://www.joinwoven.com/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.joinwoven.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.joinwoven.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.joinwoven.com/conference2027
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+newsletter_url: https://woven-3.kit.com/793eebcdb7
 ---
 
 # Woven (community for women in data and AI)
@@ -110,5 +132,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership cost (the membership page rendered no text), legal form, whether it reaches beyond Toronto.

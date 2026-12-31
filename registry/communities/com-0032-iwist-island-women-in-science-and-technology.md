@@ -4,7 +4,7 @@ type: community
 name: "iWIST (Island Women in Science and Technology)"
 url: https://www.iwist.ca/
 regions: [CA-BC]
-cities: ["Victoria"]
+cities: [Victoria]
 reach: local
 format: in-person
 cost_model: membership
@@ -40,13 +40,25 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.iwist.ca/
+    note: "Confirmed on official page (https://www.iwist.ca/) on 2026-12-31."
   - type: scholarships
     claim: "Scholarships described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.iwist.ca/
+    note: "Confirmed on official page (https://www.iwist.ca/) on 2026-12-31."
   - type: newsletter
     claim: "Newsletter described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.iwist.ca/
+    note: "Confirmed on official page (https://www.iwist.ca/) on 2026-12-31."
 events_12m:
   count: 11
   as_of: 2026-12-25
@@ -55,19 +67,19 @@ events_12m:
     - date: 2026-12-11
       title: "iWIST Annual General Meeting & Holiday Party"
       url: https://www.iwist.ca/events/2026-iwist-annual-general-meeting
-      city: "Victoria"
+      city: Victoria
     - date: 2026-10-14
       title: "Future Innovators: Empowering Women in STEM"
       url: https://www.iwist.ca/events/futureinnovators2026
-      city: "Victoria"
+      city: Victoria
     - date: 2026-08-11
       title: "iWIST presents Geeky Girls Patio Party 2026!"
       url: https://www.iwist.ca/events/geekygirlparty2026
-      city: "Victoria"
+      city: Victoria
     - date: 2026-06-25
       title: "iWIST Members Only Solstice Celebration"
       url: https://www.iwist.ca/events/membersonlyeventjune2026
-      city: "Victoria"
+      city: Victoria
     - date: 2026-05-29
       title: "Launching Your Canadian STEM Career"
       url: https://www.iwist.ca/events/
@@ -89,7 +101,7 @@ events_12m:
     - date: 2026-01-22
       title: "Lunch & Learn: When the Media Calls - Own your Story"
       url: https://www.iwist.ca/events/lunchlearnjan2026
-status: unverified
+status: active
 added: 2026-12-31
 found_via: web-search
 found_via_note: "Found on 2026-12-06; filed from candidates.md during December 2026 clean-up."
@@ -97,27 +109,27 @@ sources:
   - url: https://www.iwist.ca/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.iwist.ca/events/2026-iwist-annual-general-meeting
     kind: official-site
     accessed: 2026-12-27
-    supports: ["events_12m"]
+    supports: [events_12m]
     verified_by: assistant
   - url: https://www.iwist.ca/events/futureinnovators2026
     kind: official-site
     accessed: 2026-12-27
-    supports: ["events_12m"]
+    supports: [events_12m]
     verified_by: assistant
   - url: https://www.iwist.ca/events/geekygirlparty2026
     kind: official-site
     accessed: 2026-12-27
-    supports: ["events_12m"]
+    supports: [events_12m]
     verified_by: assistant
   - url: https://www.iwist.ca/events
     kind: official-site
     accessed: 2026-12-27
-    supports: ["events_12m"]
+    supports: [events_12m]
     verified_by: assistant
   - url: https://www.iwist.ca/
     kind: official-site
@@ -127,12 +139,31 @@ sources:
   - url: https://www.iwist.ca/iwist-membership
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
+    verified_by: assistant
+  - url: https://www.iwist.ca/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.iwist.ca/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.iwist.ca/event-gallery
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.iwist.ca/iwist-membership
+contact_url: https://www.iwist.ca/contact-us
 ---
 
 # iWIST (Island Women in Science and Technology)
@@ -190,5 +221,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership fee (the membership page URL tried returned 404).

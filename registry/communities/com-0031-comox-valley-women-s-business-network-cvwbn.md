@@ -23,21 +23,29 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Monthly program (2nd Wednesday of each month)"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.cvwbn.org/
+    note: "Confirmed on official page (https://www.cvwbn.org/) on 2026-12-31."
   - type: mentorship
     claim: "Winter 2027 Peer Mentorship"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: cohort-based
     program_structure:
       intake: "Starts mid-January; apply by December 31"
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.cvwbn.org/
+    note: "Confirmed on official page (https://www.cvwbn.org/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: CVWBN35 annual Christmas Party, \"Then and Now\", 9 Dec 2026, 5:30–8:30pm (Instagram posts, seen in search only) (found 2026-12-09; filed from candidates.md during December 2026 clean-up)"
@@ -50,7 +58,7 @@ sources:
   - url: https://www.cvwbn.org/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.cvwbn.org/
     kind: official-site
@@ -60,7 +68,17 @@ sources:
   - url: https://www.cvwbn.org/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.cvwbn.org/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.cvwbn.org/store/dinner-meet-up
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers:
   - entry_id: com-0031-spk-001
@@ -71,7 +89,7 @@ past_speakers:
     event_title: "She Speaks 2026"
     source_url: https://www.cvwbn.org/she-speaks-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0031-spk-002
@@ -82,7 +100,7 @@ past_speakers:
     event_title: "She Speaks 2026"
     source_url: https://www.cvwbn.org/she-speaks-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0031-spk-003
@@ -93,7 +111,7 @@ past_speakers:
     event_title: "She Speaks 2026"
     source_url: https://www.cvwbn.org/she-speaks-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0031-spk-004
@@ -104,7 +122,7 @@ past_speakers:
     event_title: "She Speaks 2026"
     source_url: https://www.cvwbn.org/she-speaks-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0031-spk-005
@@ -114,7 +132,7 @@ past_speakers:
     event_title: "She Speaks 2026"
     source_url: https://www.cvwbn.org/she-speaks-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0031-spk-006
@@ -125,7 +143,7 @@ past_speakers:
     event_title: "She Speaks 2026"
     source_url: https://www.cvwbn.org/she-speaks-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0031-spk-007
@@ -136,7 +154,7 @@ past_speakers:
     event_title: "She Speaks 2026"
     source_url: https://www.cvwbn.org/she-speaks-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0031-spk-008
@@ -147,7 +165,7 @@ past_speakers:
     event_title: "She Speaks 2026"
     source_url: https://www.cvwbn.org/she-speaks-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0031-spk-009
@@ -158,7 +176,7 @@ past_speakers:
     event_title: "She Speaks 2026"
     source_url: https://www.cvwbn.org/she-speaks-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0031-spk-010
@@ -169,7 +187,7 @@ past_speakers:
     event_title: "She Speaks 2026"
     source_url: https://www.cvwbn.org/she-speaks-2026
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
 coaches_mentors: []
@@ -182,9 +200,14 @@ cohorts:
     cycle_status: unknown
     source_url: https://www.cvwbn.org/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.cvwbn.org/membership
+contact_url: https://www.cvwbn.org/contact
+newsletter_url: https://www.cvwbn.org/newsletter-sign-up
 ---
 
 # Comox Valley Women's Business Network (CVWBN)
@@ -241,5 +264,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership and ticket prices (not shown), the Christmas party details (search only).

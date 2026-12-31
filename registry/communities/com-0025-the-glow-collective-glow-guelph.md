@@ -15,14 +15,18 @@ socials:
 offers:
   - type: conference
     claim: "The GLOW Summit"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.theglowcollectivehub.com/
+    note: "Confirmed on official page (https://www.theglowcollectivehub.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Guelph women-in-business events search (GuelphToday spotlight on the Holiday Sip & Shop, then GLOW's own pages) (found 2026-12-08; filed from candidates.md during December 2026 clean-up)"
@@ -40,7 +44,22 @@ sources:
   - url: https://www.theglowcollectivehub.com/why-we-glow
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.theglowcollectivehub.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.theglowcollectivehub.com/2026-summit
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.theglowcollectivehub.com/2027waitlist
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers:
   - entry_id: com-0025-spk-001
@@ -50,7 +69,7 @@ past_speakers:
     event_title: "The 2026 GLOW Summit"
     source_url: https://www.theglowcollectivehub.com/2026speakers
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0025-spk-002
@@ -60,7 +79,7 @@ past_speakers:
     event_title: "The 2026 GLOW Summit"
     source_url: https://www.theglowcollectivehub.com/2026speakers
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0025-spk-003
@@ -70,12 +89,17 @@ past_speakers:
     event_title: "The 2026 GLOW Summit"
     source_url: https://www.theglowcollectivehub.com/2026speakers
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+join_url: https://www.theglowcollectivehub.com/2027waitlist
+contact_url: https://www.theglowcollectivehub.com/contact
 ---
 
 # The Glow Collective (GLOW), Guelph
@@ -132,4 +156,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

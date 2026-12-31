@@ -4,10 +4,10 @@ type: community
 name: "Kootenay Women in Business (KWIB)"
 url: https://www.kootenaywomen.com/
 regions: [CA-BC]
-cities: ["Kootenays"]
+cities: [Kootenays]
 reach: local
 format: hybrid
-cost_model: unverified
+cost_model: membership
 career_stages: [founder]
 sectors: [cross-industry]
 socials:
@@ -19,14 +19,22 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Kootenay Connections (online)"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: biweekly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.kootenaywomen.com/
+    note: "Confirmed on official page (https://www.kootenaywomen.com/) on 2026-12-31."
   - type: conference
     claim: "Kootenay Women Summit"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: annual
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.kootenaywomen.com/
+    note: "Confirmed on official page (https://www.kootenaywomen.com/) on 2026-12-31."
 events_12m:
   count: 2
   as_of: 2026-12-25
@@ -38,7 +46,7 @@ events_12m:
     - date: 2026-10-22
       title: "Know Your Worth retreat (October 22-23, 2026)"
       url: https://www.kootenaywomen.com/events
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Kootenay Women Summit, 22–23 Oct 2026, Prestige Mountain Resort, Rossland (KWIB events page); the 2027 summit early-bird notice in the Rossland Telegraph, posted by the Trail & District Chamber of Commerce, was seen in search only (found 2026-12-09; filed from candidates.md during December 2026 clean-up)"
@@ -46,7 +54,7 @@ sources:
   - url: https://www.kootenaywomen.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.kootenaywomen.com/
     kind: official-site
@@ -56,12 +64,36 @@ sources:
   - url: https://www.kootenaywomen.com/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.kootenaywomen.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.kootenaywomen.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.kootenaywomen.com/summit-2027-early-bird
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+price: 39
+price_period: month
+price_notes: "Observed on 2026-12-31 (https://www.kootenaywomen.com/): \"$39/month\" (currency not explicitly labeled on page)."
+join_url: https://www.kootenaywomen.com/kootenay-connections-community-membership
+contact_url: https://www.kootenaywomen.com/contact
+newsletter_url: https://courses.empoweredlives.ca/kwib-subscribe
 ---
 
 # Kootenay Women in Business (KWIB)
@@ -117,5 +149,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership, ticket prices, and who runs the 2027 summit (search only).

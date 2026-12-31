@@ -79,5 +79,5 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- Skipped on 2026-12-31: robots.txt HTTP 403.
 - From first-touch notes (unverified): membership cost, join path, later events (a book club from 26 Nov 2026 is in search summaries only), the parent's HQ.

@@ -20,9 +20,13 @@ event_platforms:
 offers:
   - type: resource-library
     claim: "Free SMART On-Demand Programs"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: on-demand
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://we-bc.ca/
+    note: "Confirmed on official page (https://we-bc.ca/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -31,7 +35,7 @@ next_event:
   date: 2027-01-27
   url: https://events.we-bc.ca/event/building-business-value-grow-a-business-thats-worth-more-and-relies-less-on-you/
   title: "Building Business Value: Grow a Business That’s Worth More and Relies Less on You"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Build, Buy, Belong: Where Local Business Grows, Prince George, Tue 17 Nov 2026 (Eventbrite and WeBC news release, seen in search) (found 2026-12-08; filed from candidates.md during December 2026 clean-up)"
@@ -44,12 +48,12 @@ sources:
   - url: https://we-bc.ca/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://we-bc.ca/events
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://we-bc.ca/
     kind: official-site
@@ -59,7 +63,17 @@ sources:
   - url: https://we-bc.ca/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://we-bc.ca/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://events.we-bc.ca/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors:
@@ -69,7 +83,7 @@ coaches_mentors:
     company: "G6 Fitness"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-002
@@ -78,7 +92,7 @@ coaches_mentors:
     company: "Eden Salon"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-003
@@ -87,7 +101,7 @@ coaches_mentors:
     company: "Safe Space Counselling"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-004
@@ -96,7 +110,7 @@ coaches_mentors:
     company: "WeBC Regional Ambassador"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-005
@@ -105,7 +119,7 @@ coaches_mentors:
     company: "WeBC Regional Ambassador"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-006
@@ -114,7 +128,7 @@ coaches_mentors:
     company: "Guilt & Co"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-007
@@ -123,7 +137,7 @@ coaches_mentors:
     company: "Cedar Creek CPA"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-008
@@ -132,7 +146,7 @@ coaches_mentors:
     company: "Strategy that delivers growth"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-009
@@ -141,7 +155,7 @@ coaches_mentors:
     company: "Heal Mary"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-010
@@ -150,7 +164,7 @@ coaches_mentors:
     company: "Chickpeace Zero Waste Refillery"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-011
@@ -159,7 +173,7 @@ coaches_mentors:
     company: "Kris McCleary Consulting"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-012
@@ -168,7 +182,7 @@ coaches_mentors:
     company: "Shine Dance Festival"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-013
@@ -177,7 +191,7 @@ coaches_mentors:
     company: "The Makehouse"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-014
@@ -186,7 +200,7 @@ coaches_mentors:
     company: "VIV Coaching"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-015
@@ -195,7 +209,7 @@ coaches_mentors:
     company: "Ofri Livneh Coaching and Consulting"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-016
@@ -204,7 +218,7 @@ coaches_mentors:
     company: "Panetti Financial Management Ltd."
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-017
@@ -213,7 +227,7 @@ coaches_mentors:
     company: "Lianne Wessner Coaching and Pukalily Aromatherapy"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-018
@@ -222,7 +236,7 @@ coaches_mentors:
     company: "Origin Gluten-Free Bakery"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-019
@@ -231,7 +245,7 @@ coaches_mentors:
     company: "Synergy CMC"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-020
@@ -240,7 +254,7 @@ coaches_mentors:
     company: "Jump Gymnastics"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-021
@@ -249,7 +263,7 @@ coaches_mentors:
     company: "EV Ergonomics Corp"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-022
@@ -258,7 +272,7 @@ coaches_mentors:
     company: "Tiger's Eye Advisory Group Ltd."
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-023
@@ -267,7 +281,7 @@ coaches_mentors:
     company: "FunctionFox Systems Inc."
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-cm-024
@@ -276,29 +290,36 @@ coaches_mentors:
     company: "Thrive Coaching & Consulting"
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
 city_ambassadors:
   - entry_id: com-0038-amb-001
-    city: "Revelstoke"
+    city: Revelstoke
     name: "Carolyn Gibson"
     active_as_of: 2026-12-31
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0038-amb-002
-    city: "Nelson"
+    city: Nelson
     name: "Fern Sabo"
     active_as_of: 2026-12-31
     source_url: https://we-bc.ca/programs-services/mentoring/meet-our-mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+format: online
+who_can_join: women-and-gender-diverse
+join_url: https://we-bc.ca/work-with-us/
+contact_url: https://we-bc.ca/contact-us/
+newsletter_url: https://we-bc.ca/stay-in-the-loop/
 ---
 
 # WeBC (Women's enterprise organization of BC)
@@ -354,5 +375,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): the Prince George event details (seen in search only).

@@ -50,7 +50,7 @@ sources:
   - url: https://www.womentech.net/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
     verified_by: assistant
   - url: https://www.womentech.net/
     kind: official-site
@@ -60,12 +60,12 @@ sources:
   - url: https://www.womentech.net/women-in-tech-mentoring-platform
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages", "top_career_stage"]
+    supports: [career_stages, top_career_stage]
     verified_by: assistant
   - url: https://www.womentech.net/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
     verified_by: assistant
 past_speakers: []
 coaches_mentors:
@@ -75,7 +75,7 @@ coaches_mentors:
     title: "Leadership Transformation Expert & Speaker"
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-002
@@ -85,17 +85,17 @@ coaches_mentors:
     title: "Product Leader"
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-003
     name: "Gayatri Tavva"
     role: mentor
-    company: "Amazon"
+    company: Amazon
     title: "Senior Data Engineer"
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-004
@@ -105,34 +105,34 @@ coaches_mentors:
     title: "Founder & Director"
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-005
     name: "Alexandra Voinea"
     role: mentor
-    company: "FintechOS"
+    company: FintechOS
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-006
     name: "Ayfar Khan"
     role: mentor
-    company: "Ayfar.tech"
+    company: Ayfar.tech
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-007
-    name: "Gargi"
+    name: Gargi
     role: mentor
-    company: "CustomerInsights.AI"
+    company: CustomerInsights.AI
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-008
@@ -141,7 +141,7 @@ coaches_mentors:
     company: "The Kandaka Agency"
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-009
@@ -150,16 +150,16 @@ coaches_mentors:
     company: "Dr. Reddy’s Laboratories"
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-010
     name: "Alisa Tikhova"
     role: mentor
-    company: "Rabobank"
+    company: Rabobank
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-011
@@ -168,7 +168,7 @@ coaches_mentors:
     company: "NexGen Consulting"
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-012
@@ -177,7 +177,7 @@ coaches_mentors:
     company: "Rise with I.C.E."
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-013
@@ -186,16 +186,16 @@ coaches_mentors:
     company: "Founder Institute Austria"
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-014
     name: "Shilpi Mitra"
     role: mentor
-    company: "Microsoft"
+    company: Microsoft
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-015
@@ -204,16 +204,16 @@ coaches_mentors:
     company: "AF – Level up in tech"
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-016
     name: "Ariadna Trueba"
     role: mentor
-    company: "Parser"
+    company: Parser
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-017
@@ -222,25 +222,25 @@ coaches_mentors:
     company: "ABCHANGE Consultancy"
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-018
     name: "Shallu Bhagat"
     role: mentor
-    company: "Audible"
+    company: Audible
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-019
     name: "Palak Kamdar"
     role: mentor
-    company: "JPMorganChase"
+    company: JPMorganChase
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-020
@@ -249,7 +249,7 @@ coaches_mentors:
     company: "Brazilians in Tech"
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-021
@@ -258,7 +258,7 @@ coaches_mentors:
     company: "Rux Dariescu Coaching"
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-022
@@ -267,34 +267,34 @@ coaches_mentors:
     company: "Activision Blizzard"
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-023
     name: "Rhonda Childress"
     role: mentor
-    company: "Kyndryl"
+    company: Kyndryl
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-024
     name: "Monica Bajaj"
     role: mentor
-    company: "Auth0"
+    company: Auth0
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-025
     name: "Akua Opong"
     role: mentor
-    company: "LSEG"
+    company: LSEG
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-026
@@ -303,25 +303,25 @@ coaches_mentors:
     company: "A Cloud Guru"
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-027
     name: "Muazma Zahid"
     role: mentor
-    company: "Microsoft"
+    company: Microsoft
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-cm-028
     name: "Taniya Mishra"
     role: mentor
-    company: "SureStart"
+    company: SureStart
     source_url: https://www.womentech.net/women-in-tech-mentoring-platform
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
 city_ambassadors:
@@ -331,79 +331,79 @@ city_ambassadors:
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-002
-    country: "Morocco"
+    country: Morocco
     name: "OUMAIMA FISAOUI"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-003
-    country: "India"
+    country: India
     name: "Harsha Gupta"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-004
-    country: "Nigeria"
+    country: Nigeria
     name: "Vivian Maduekwe"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-005
-    country: "Romania"
+    country: Romania
     name: "MIHAELA EUGENIA DRAGOMIRESCU"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-006
-    country: "Nigeria"
+    country: Nigeria
     name: "Fatima Adam Sabo"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-007
-    country: "Bangladesh"
+    country: Bangladesh
     name: "Sara Karim"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-008
-    country: "Morocco"
+    country: Morocco
     name: "Zaineb Boukkdour"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-009
-    country: "India"
+    country: India
     name: "Elon Anne Benny"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-010
@@ -412,106 +412,106 @@ city_ambassadors:
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-011
-    country: "India"
+    country: India
     name: "Raksha Jain"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-012
-    country: "Morocco"
+    country: Morocco
     name: "Abir BELKHAIR"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-013
-    country: "India"
+    country: India
     name: "Arushi Jain"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-014
-    country: "India"
+    country: India
     name: "Kanchan Vinayak Bhale"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-015
-    country: "Bulgaria"
+    country: Bulgaria
     name: "Sofia Lyateva"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-016
-    country: "Philippines"
+    country: Philippines
     name: "Alenna-Dawn Magpantay"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-017
-    country: "India"
+    country: India
     name: "Lakshmi Indu Kosuri"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-018
-    country: "Philippines"
+    country: Philippines
     name: "Chona Camille VinceCruz-Abeledo"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-019
-    country: "India"
+    country: India
     name: "Anu Jose"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-020
-    country: "Morocco"
+    country: Morocco
     name: "FATIMA TILDI"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-021
-    country: "India"
+    country: India
     name: "Harshita Bambure"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-022
@@ -520,43 +520,43 @@ city_ambassadors:
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-023
-    country: "Mauritius"
+    country: Mauritius
     name: "Sheena Rea Mamta Durjan"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-024
-    country: "Albania"
+    country: Albania
     name: "Najada Kambo"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-025
-    country: "Nigeria"
+    country: Nigeria
     name: "Dotun Babande"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-026
-    country: "Algeria"
+    country: Algeria
     name: "Djihane Syrine CHIKHI"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-027
@@ -565,61 +565,61 @@ city_ambassadors:
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-028
-    country: "Morocco"
+    country: Morocco
     name: "Fatima Ezzahra Saik"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-029
-    country: "Brazil"
+    country: Brazil
     name: "Lorena Goes Montes"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-030
-    country: "India"
+    country: India
     name: "Tanisha Varshney"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-031
-    country: "Bolivia"
+    country: Bolivia
     name: "Andrea Araceli Ariñez Alvarez"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-032
-    country: "Morocco"
+    country: Morocco
     name: "Dounia HALILOUA"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-033
-    country: "India"
+    country: India
     name: "Gowri Rajesh"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-034
@@ -628,79 +628,79 @@ city_ambassadors:
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-035
-    country: "Egypt"
+    country: Egypt
     name: "Fady Nabil"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-036
-    country: "Taiwan"
+    country: Taiwan
     name: "Hsin-Hsieh (Charlotte) Juan"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-037
-    country: "Belarus"
+    country: Belarus
     name: "Veranika Lindarenka"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-038
-    country: "India"
+    country: India
     name: "Maneesha Vanaparthi"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-039
-    country: "India"
+    country: India
     name: "Thaikonda Gouripriya"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-040
-    country: "Nigeria"
+    country: Nigeria
     name: "Gigi Kenneth"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-041
-    country: "Morocco"
+    country: Morocco
     name: "Soukaina Abelhad"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-042
-    country: "India"
+    country: India
     name: "Shivadarshana P"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-043
@@ -709,7 +709,7 @@ city_ambassadors:
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-044
@@ -718,70 +718,70 @@ city_ambassadors:
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-045
-    country: "Algeria"
+    country: Algeria
     name: "Hajar Mohamed-Seghir"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-046
-    country: "India"
+    country: India
     name: "Sowjanya R"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-047
-    country: "India"
+    country: India
     name: "Navpreet Kaur"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-048
-    country: "India"
+    country: India
     name: "Sai Revanth Mettela"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-049
-    country: "Albania"
+    country: Albania
     name: "Ledja Memlika"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-050
-    country: "Kenya"
+    country: Kenya
     name: "Lydia Makau"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-051
-    country: "Afghanistan"
+    country: Afghanistan
     name: "Freshta Sadat"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-052
@@ -790,43 +790,43 @@ city_ambassadors:
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-053
-    country: "India"
+    country: India
     name: "Srushti Warhade"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-054
-    country: "India"
+    country: India
     name: "Srishti Jain"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-055
-    country: "Pakistan"
+    country: Pakistan
     name: "Shafiqa Iqbal"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0044-amb-056
-    country: "Morocco"
+    country: Morocco
     name: "asmae el-ghezzaz"
     active_as_of: 2026-12-31
     source_url: https://www.womentech.net/women-tech-conference/global-ambassadors
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
 cohorts: []
@@ -889,5 +889,5 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- Skipped on 2026-12-31: official site returned HTTP 403 (automated access restricted/blocked).
 - From first-touch notes (unverified): membership prices.

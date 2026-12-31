@@ -7,7 +7,7 @@ regions: [CA-AB]
 cities: ["Edmonton address"]
 reach: provincial-state
 format: in-person
-cost_model: unverified
+cost_model: membership
 sectors: [cross-industry]
 socials:
   - https://www.facebook.com/awebusiness
@@ -23,16 +23,31 @@ event_platforms:
 offers:
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.awebusiness.com/events
+    note: "Confirmed on official page (https://www.awebusiness.com/events) on 2026-12-31."
   - type: conference
     claim: "Annual conference, summit or flagship forum described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.awebusiness.com/
+    note: "Confirmed on official page (https://www.awebusiness.com/) on 2026-12-31."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.awebusiness.com/events
+    note: "Confirmed on official page (https://www.awebusiness.com/events) on 2026-12-31."
   - type: newsletter
     claim: "Newsletter described on official pages"
-    delivered: unchecked
+    delivered: not-found
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://www.awebusiness.com/, https://www.awebusiness.com/events, https://www.awebusiness.com/calendar)."
 events_12m:
   count: 0
   as_of: 2026-12-25
@@ -41,7 +56,7 @@ next_event:
   date: 2027-01-06
   url: https://www.awebusiness.com/calendar
   title: "Unlocking Opportunity: How AWE Supports Alberta Women Entrepreneurs"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: AWE Connect Event & Celebration, Red Deer (found 2026-12-08; filed from candidates.md during December 2026 clean-up)"
@@ -54,22 +69,45 @@ sources:
   - url: https://www.awebusiness.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.awebusiness.com/calendar
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://www.awebusiness.com/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.awebusiness.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.awebusiness.com/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.awebusiness.com/calendar
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+price: 99
+price_period: year
+price_notes: "Observed on 2026-12-31 (https://www.awebusiness.com/): \"$99/year\" (currency not explicitly labeled on page)."
+join_url: https://www.awebusiness.com/community-membership
+contact_url: https://www.awebusiness.com/contact-us
+newsletter_url: https://www.awebusiness.com/awe-mailing-list
 ---
 
 # Alberta Women Entrepreneurs (AWE)
@@ -126,4 +164,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

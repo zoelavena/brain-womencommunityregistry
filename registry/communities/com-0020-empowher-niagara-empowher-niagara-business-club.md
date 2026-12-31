@@ -11,7 +11,7 @@ price_tiers:
   - name: "Networking event ticket"
     kind: event-ticket
     amount: 55
-    currency: "CAD"
+    currency: CAD
     period: per-event
     basis: claimed
 career_stages: [founder]
@@ -25,7 +25,11 @@ event_platforms:
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.empowherniagara.com/
+    note: "Confirmed on official page (https://www.empowherniagara.com/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -34,7 +38,7 @@ events_12m:
     - date: 2026-09-29
       title: "EmpowHER Niagara Networking Event"
       url: https://www.empowherniagara.com/
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Niagara women-in-business search (Network night) (found 2026-12-08; filed from candidates.md during December 2026 clean-up)"
@@ -47,7 +51,7 @@ sources:
   - url: https://www.empowherniagara.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.empowherniagara.com/
     kind: official-site
@@ -57,12 +61,32 @@ sources:
   - url: https://www.empowherniagara.com/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.empowherniagara.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.empowherniagara.com/event
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.empowherniagara.com/event-payment
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+who_can_join: women-focused-open-to-all
+join_url: https://www.empowherniagara.com/application
+contact_url: https://www.empowherniagara.com/contact-us
 ---
 
 # EmpowHER Niagara (EmpowHER Niagara Business Club)
@@ -117,5 +141,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): membership terms of the "Business Club" (not on the page opened).

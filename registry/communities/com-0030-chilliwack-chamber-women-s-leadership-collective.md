@@ -4,7 +4,7 @@ type: community
 name: "Chilliwack Chamber Women's Leadership Collective"
 url: https://www.chilliwackchamber.com/
 regions: [CA-BC]
-cities: ["Chilliwack"]
+cities: [Chilliwack]
 reach: local
 format: in-person
 cost_model: unverified
@@ -17,15 +17,22 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: not-found
+    checked: 2026-12-31
+    verified_by: assistant
+    note: "Not found on the official pages checked on 2026-12-31 (https://www.chilliwackchamber.com/, https://www.chilliwackchamber.com/events/, https://business.chilliwackchamber.com/MIC/Login)."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.chilliwackchamber.com/
+    note: "Confirmed on official page (https://www.chilliwackchamber.com/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Women in Touch: A Celebration of Connection, Wed 9 Dec 2026, 5:30–8:30pm, Coast Chilliwack Hotel (chamber homepage) (found 2026-12-09; filed from candidates.md during December 2026 clean-up)"
@@ -38,17 +45,36 @@ sources:
   - url: https://www.chilliwackchamber.com/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.chilliwackchamber.com/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.chilliwackchamber.com/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.chilliwackchamber.com/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://business.chilliwackchamber.com/MIC/Login
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.chilliwackchamber.com/chamber-membership/
+contact_url: https://www.chilliwackchamber.com/contact-us/
 ---
 
 # Chilliwack Chamber Women's Leadership Collective
@@ -104,5 +130,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): per a Chilliwack Progress column (search only), the Collective was founded by the chamber and CultureCo on four pillars (elevate, educate, network, mentor) and tickets are sold at chilliwackchamber.

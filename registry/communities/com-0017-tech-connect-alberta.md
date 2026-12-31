@@ -5,7 +5,7 @@ name: "Tech Connect Alberta"
 url: https://techconnect.amgfoundation.ca/
 org_type: nonprofit
 regions: [CA-AB]
-cities: ["Calgary"]
+cities: [Calgary]
 reach: local
 format: in-person
 cost_model: unverified
@@ -90,5 +90,5 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- Left unverified on 2026-12-31: official site (https://techconnect.amgfoundation.ca/) is JS-rendered and returned no readable text without a browser.
 - From first-touch notes (unverified): how to join, cost, legal form beyond the foundation umbrella.

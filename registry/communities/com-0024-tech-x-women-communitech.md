@@ -4,7 +4,7 @@ type: community
 name: "Tech x Women (Communitech)"
 url: https://www.communitech.ca/programs/fierce-founders/
 regions: [CA-ON]
-cities: ["Kitchener"]
+cities: [Kitchener]
 reach: local
 format: in-person
 cost_model: unverified
@@ -15,17 +15,21 @@ focus_areas: [tech-entrepreneurship]
 event_platforms:
   - platform: own-site
     url: https://www.communitech.ca/community/events/
-  - platform: "Luma"
+  - platform: Luma
     url: https://luma.com/user/Communitech
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.communitech.ca/programs/fierce-founders/
+    note: "Confirmed on official page (https://www.communitech.ca/programs/fierce-founders/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Tech x Women privacy keynote (Luma) (found 2026-12-08; filed from candidates.md during December 2026 clean-up)"
@@ -38,22 +42,40 @@ sources:
   - url: https://www.communitech.ca/programs/fierce-founders/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://luma.com/iwd2027?utm_campaign=iwd2027&utm_medium=website&utm_source=event_calendar
     kind: event-listing
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.communitech.ca/programs/fierce-founders/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.communitech.ca/programs/fierce-founders/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.communitech.ca/community/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://luma.com/user/Communitech
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://www.communitech.ca/membership/
 ---
 
 # Tech x Women (Communitech)
@@ -109,4 +131,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

@@ -4,7 +4,7 @@ type: community
 name: "WEtech Alliance — InnovateHER event series, Windsor"
 url: https://www.wetech-alliance.com/event/innovateher-art-ai-event/
 regions: [CA-ON]
-cities: ["Windsor", "Windsor-Essex"]
+cities: [Windsor, Windsor-Essex]
 reach: local
 format: in-person
 cost_model: paid
@@ -12,7 +12,7 @@ price_tiers:
   - name: "InnovateHER: Art & AI Event ticket"
     kind: event-ticket
     amount: 31.59
-    currency: "CAD"
+    currency: CAD
     period: per-event
     basis: observed
 career_stages: [founder]
@@ -26,12 +26,16 @@ socials:
 event_platforms:
   - platform: own-site
     url: https://www.wetech-alliance.com/events/
-  - platform: "Eventbrite"
+  - platform: Eventbrite
     url: https://www.eventbrite.ca/o/wetech-alliance-8544424203
 offers:
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.wetech-alliance.com/event/innovateher-art-ai-event/
+    note: "Confirmed on official page (https://www.wetech-alliance.com/event/innovateher-art-ai-event/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -40,12 +44,12 @@ events_12m:
     - date: 2026-10-01
       title: "InnovateHER: Art & AI Event (October 2026; exact day not stated on page)"
       url: https://www.wetech-alliance.com/event/innovateher-art-ai-event/
-      city: "Windsor"
+      city: Windsor
 next_event:
   date: 2027-01-07
   url: https://www.wetech-alliance.com/event/we-spark-after-dark-networking-4/
   title: "WE-SPARK After Dark Networking"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: InnovateHER: Art & AI Event (WEtech Alliance event page) (found 2026-12-08; filed from candidates.md during December 2026 clean-up)"
@@ -58,12 +62,12 @@ sources:
   - url: https://www.wetech-alliance.com/event/innovateher-art-ai-event/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "events_12m"]
+    supports: [event_platforms, events_12m]
     verified_by: assistant
   - url: https://www.wetech-alliance.com/events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://www.wetech-alliance.com/event/innovateher-art-ai-event/
     kind: official-site
@@ -73,12 +77,32 @@ sources:
   - url: https://www.wetech-alliance.com/event/innovateher-art-ai-event/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://www.wetech-alliance.com/event/innovateher-art-ai-event/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.wetech-alliance.com/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.eventbrite.ca/o/wetech-alliance-8544424203
+    kind: event-listing
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+org_type: nonprofit
+contact_url: https://www.wetech-alliance.com/contact/
+newsletter_url: https://www.wetech-alliance.com/techitout/
 ---
 
 # WEtech Alliance — InnovateHER event series, Windsor
@@ -133,5 +157,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): whether InnovateHER is an ongoing program or one event; no InnovateHER program page opened.

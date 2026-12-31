@@ -4,10 +4,10 @@ type: community
 name: "Southern Alberta Women in Business (SAWIB)"
 url: https://www.sawib.ca/
 regions: [CA-AB]
-cities: ["Lethbridge"]
+cities: [Lethbridge]
 reach: local
 format: in-person
-cost_model: unverified
+cost_model: membership
 sectors: [cross-industry]
 socials:
   - https://www.facebook.com/lethwib
@@ -18,18 +18,30 @@ event_platforms:
 offers:
   - type: mentorship
     claim: "Mentorship described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.sawib.ca/
+    note: "Confirmed on official page (https://www.sawib.ca/) on 2026-12-31."
   - type: workshops
     claim: "Workshops, webinars or speaker sessions described on official pages"
-    delivered: unchecked
+    delivered: partial
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.sawib.ca/
+    note: "Mentioned briefly on https://www.sawib.ca/ on 2026-12-31, without full program details or schedule."
   - type: networking-events
     claim: "Networking events or meetups described on official pages"
-    delivered: unchecked
+    delivered: verified
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://www.sawib.ca/
+    note: "Confirmed on official page (https://www.sawib.ca/) on 2026-12-31."
 events_12m:
   count: 0
   as_of: 2026-12-25
   coverage: not-visible
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: October Mix & Mingle and 2nd Annual Winter Ball (SAWIB event pages) (found 2026-12-08; filed from candidates.md during December 2026 clean-up)"
@@ -42,17 +54,39 @@ sources:
   - url: https://www.sawib.ca/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://www.sawib.ca/contact
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
     verified_by: assistant
+  - url: https://www.sawib.ca/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.sawib.ca/events
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://www.sawib.ca/join-sawib
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
 past_speakers: []
 coaches_mentors: []
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+price: 250
+price_period: year
+price_notes: "Observed on 2026-12-31 (https://www.sawib.ca/): \"Annual Membership - 2027 Regular Price $250.00\" (currency not explicitly labeled on page)."
+join_url: https://www.sawib.ca/join-sawib
+contact_url: https://www.sawib.ca/contact
 ---
 
 # Southern Alberta Women in Business (SAWIB)
@@ -107,4 +141,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

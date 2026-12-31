@@ -4,7 +4,7 @@ type: community
 name: "Edmonton Unlimited — Women in Tech & Innovation series and Wired for Potential"
 url: https://edmontonunlimited.com/programs/wired-for-potential/
 regions: [CA-AB]
-cities: ["Edmonton"]
+cities: [Edmonton]
 reach: local
 format: in-person
 cost_model: free
@@ -20,12 +20,12 @@ access:
 event_platforms:
   - platform: own-site
     url: https://edmontonunlimited.com/events/
-  - platform: "Meetup"
+  - platform: Meetup
     url: https://www.meetup.com/edmontonunlimited/
 offers:
   - type: networking-events
     claim: "Wired for Potential"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
     program_structure:
@@ -33,6 +33,10 @@ offers:
       cohort_size: 14
       pairing: application-based
       meeting_frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://edmontonunlimited.com/programs/wired-for-potential/
+    note: "Confirmed on official page (https://edmontonunlimited.com/programs/wired-for-potential/) on 2026-12-31."
 events_12m:
   count: 1
   as_of: 2026-12-25
@@ -45,7 +49,7 @@ next_event:
   date: 2027-01-06
   url: https://edmontonunlimited.com/events/community-coffee-jan-6/
   title: "Community Coffee"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Women in Tech & Innovation Christmas Luncheon (Luma) (found 2026-12-07; filed from candidates.md during December 2026 clean-up)"
@@ -58,17 +62,32 @@ sources:
   - url: https://edmontonunlimited.com/programs/wired-for-potential/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms"]
+    supports: [event_platforms]
     verified_by: assistant
   - url: https://edmontonunlimited.com/events/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["next_event"]
+    supports: [next_event]
     verified_by: assistant
   - url: https://edmontonunlimited.com/programs/wired-for-potential/
     kind: official-site
     accessed: 2026-12-29
-    supports: ["career_stages"]
+    supports: [career_stages]
+    verified_by: assistant
+  - url: https://edmontonunlimited.com/programs/wired-for-potential/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://edmontonunlimited.com/events/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://edmontonunlimited.com/programs/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors: []
@@ -84,9 +103,12 @@ cohorts:
     cycle_status: started
     source_url: https://edmontonunlimited.com/programs/wired-for-potential/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
+last_verified: 2026-12-31
+last_verified_by: assistant
+contact_url: https://edmontonunlimited.com/contact-us/
 ---
 
 # Edmonton Unlimited — Women in Tech & Innovation series and Wired for Potential
@@ -142,5 +164,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
 - From first-touch notes (unverified): ticket cost of the events, whether the series has members or is just an events series, legal form.

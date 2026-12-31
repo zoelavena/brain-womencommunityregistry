@@ -4,7 +4,7 @@ type: community
 name: "Black Kids Code (Girls)"
 url: https://blackkidscode.com/programs/
 regions: [CA]
-cities: ["Toronto", "Vancouver", "Edmonton", "Calgary", "Windsor per the programs page"]
+cities: [Toronto, Vancouver, Edmonton, Calgary, "Windsor per the programs page"]
 reach: national
 format: in-person
 cost_model: free
@@ -29,9 +29,13 @@ event_platforms:
 offers:
   - type: workshops
     claim: "Monthly in-person workshops"
-    delivered: unchecked
+    delivered: verified
     schedule:
       frequency: monthly
+    checked: 2026-12-31
+    verified_by: assistant
+    evidence: https://blackkidscode.com/programs/
+    note: "Confirmed on official page (https://blackkidscode.com/programs/) on 2026-12-31."
 events_12m:
   count: 3
   as_of: 2026-12-25
@@ -50,7 +54,7 @@ next_event:
   date: 2027-01-30
   url: https://blackkidscode.com/programs/artificial-intelligence-unleashed/
   title: "Artificial Intelligence Unleashed"
-status: unverified
+status: active
 added: 2026-12-31
 found_via: event
 found_via_note: "event-first: Creative Coding Lab, Sat 12 Dec 2026, Vancouver (an aggregator listing seen in search; the date is confirmed on the programs page) (found 2026-12-09; filed from candidates.md during December 2026 clean-up)"
@@ -63,12 +67,27 @@ sources:
   - url: https://blackkidscode.com/programs/
     kind: official-site
     accessed: 2026-12-27
-    supports: ["event_platforms", "next_event"]
+    supports: [event_platforms, next_event]
     verified_by: assistant
   - url: https://blackkidscode.com/programs/
     kind: official-site
     accessed: 2026-12-27
     supports: [socials]
+    verified_by: assistant
+  - url: https://blackkidscode.com/programs/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://blackkidscode.com/workshops/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
+    verified_by: assistant
+  - url: https://blackkidscode.com/programs/build-the-web/
+    kind: official-site
+    accessed: 2026-12-31
+    supports: [status, offers]
     verified_by: assistant
 past_speakers: []
 coaches_mentors:
@@ -78,7 +97,7 @@ coaches_mentors:
     title: "Program Lead, After School & Summer Camp Black Kids Code (Girls)"
     source_url: https://blackkidscode.com/mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
   - entry_id: com-0039-cm-002
@@ -87,11 +106,16 @@ coaches_mentors:
     title: "Toronto Chapter Leader, Black Kids Code (Girls)"
     source_url: https://blackkidscode.com/mentors/
     checked_date: 2026-12-31
-    basis: "community_page"
+    basis: community_page
     listing_status: listed
     collected_by: gigi
 city_ambassadors: []
 cohorts: []
+last_verified: 2026-12-31
+last_verified_by: assistant
+join_url: https://blackkidscode.com/programs/build-the-web/
+contact_url: https://blackkidscode.com/contact-us/
+newsletter_url: https://blackkidscode.com/subscribe/
 ---
 
 # Black Kids Code (Girls)
@@ -148,4 +172,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- None as of 2026-12-31.

@@ -4,7 +4,7 @@ type: community
 name: "Langley Women's Business Network"
 url: https://business.langleychamber.com/events/details/langley-women-s-business-network-holiday-open-house-7528
 regions: [CA-BC]
-cities: ["Langley"]
+cities: [Langley]
 reach: local
 format: in-person
 cost_model: paid
@@ -100,4 +100,4 @@ FLATTEN sources AS s
 
 ## Still checking
 
-- Filed with `status: unverified` during the December 2026 candidate clean-up (Zoe's decision, 2026-12-31). Needs a `/verify` pass to confirm any unset vocabulary fields and check delivered offers.
+- Skipped on 2026-12-31: official site returned HTTP 403 (automated access restricted/blocked).
