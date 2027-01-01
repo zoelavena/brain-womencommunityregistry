@@ -47,6 +47,10 @@ Tertiary research has two parts. Student clubs and university programs for women
 - Women in Computer Science, Lakehead University — Thunder Bay. Lead only, seen on LinkedIn in search results; not opened.
 - UBCO Girls in Tech — Kelowna. Lead only, seen on LinkedIn in search results (Hack Attack hackathon); not opened.
 
+### Added in the 2027-01-01 morning learn run (Scranton)
+
+- University of Scranton — Women’s Entrepreneurship Center (WEC), Scranton, Pennsylvania. Listed in Campus (tertiary) on [[candidates]].
+
 ## Volunteer-run groups (tertiary)
 
 Filed as records, not campus candidates, after Zoe's 2026-12-06 decision. See [[decisions]].

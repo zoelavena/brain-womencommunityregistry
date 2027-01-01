@@ -34,6 +34,7 @@ Logo files for communities in this registry, collected from each community's own
 | aspiHer Women's Club (AspiHer) | aspiher-womens-club-aspiher.png | https://aspiher.ca/wp-content/uploads/2025/09/tmphfxr727x-1.webp | 2026-12-30 |
 | Atlanta Women in AI | atlanta-women-in-ai.png | https://atlantawomeninai.com/logo.png | 2026-12-30 |
 | Austin Latinas Unidas (ALU) | austin-latinas-unidas-alu.png | https://static.wixstatic.com/media/bc9059_ef50b654f8f94426b6718fc65e8ddccf~mv2.png | 2026-12-30 |
+| Berks County Community Foundation — Power of the Purse in Berks County | berks-county-community-foundation-power-of-the-purse-in-berks-county.png (JPEG converted to PNG without changing pixels) | https://bccf.org/wp-content/uploads/2023/03/Power-of-the-Purse-logo-00115973xD40EA-1024x773.jpg | 2027-01-01 |
 | BizBestie Walk | bizbestie-walk.png | https://images.squarespace-cdn.com/content/v1/689f5d92c2abdb759a86dfa8/ea0094b9-abbc-46e2-849f-97942e39dc20/BizBestie-walk-primary-logo.png?format=1500w | 2026-12-30 |
 | Black Girls Code | black-girls-code.svg | https://www.wearebgc.org/bcg_logo_stack_orange.svg | 2026-12-30 |
 | Black Kids Code (Girls) | black-kids-code-girls.svg | https://blackkidscode.com/programs/ (inline SVG) | 2026-12-30 |
@@ -79,7 +80,10 @@ Logo files for communities in this registry, collected from each community's own
 | GeekGirlCon | geekgirlcon.png | https://geekgirlcon.com/wp-content/themes/geekgirlcon-base/images/branding/title-text.png | 2026-12-30 |
 | Girl Develop It (GDI) | girl-develop-it-gdi.svg | https://res.cloudinary.com/startup-grind/image/upload/fl_sanitize/c_limit,w_640/f_svg/q_auto/v1/gcs/platform-data-girldevelopit/contentbuilder/header-logo_WhUnhcy.svg?_a=BAVMn6Gg0 | 2026-12-30 |
 | Girl Security | girl-security.svg | https://cdn.prod.website-files.com/689662923f19ee9b093f7eff/68d196d7435d5d5a1e4e19b8_logo-girlsecurity.svg | 2026-12-30 |
+| Girls on the Run Berks County | girls-on-the-run-berks-county.svg | https://d13ocxgzab8gux.cloudfront.net/common/Council-Icons/v2/Web-Logo-PA-2-355.svg | 2027-01-01 |
+| Girls on the Run Lehigh Valley & Pocono | girls-on-the-run-lehigh-valley-and-pocono.svg | https://gotrwebsite.s3.amazonaws.com/common/Council-Icons/v2/Web-Logo-PA-2-198.svg | 2027-01-01 |
 | Golden Women in Business (GWiB) | golden-women-in-business-gwib.png | https://images.squarespace-cdn.com/content/v1/5f185fb37991f7203c0f9d3a/1595648544340-CU613G8ON94F5SMZZKU0/GWiB2020_Wide-LogoNOSlogan.png?format=1500w | 2026-12-30 |
+| Greater Reading Chamber Alliance — Women2Women (W2W) | greater-reading-chamber-alliance-women2women-w2w.png, greater-reading-chamber-alliance-women2women-w2w-icon.png | https://greaterreading.org/wp-content/uploads/2024/10/women2women_main_white.png and https://greaterreading.org/wp-content/uploads/2024/10/W2W-stamp.png (from https://greaterreading.org/media-kit/) | 2027-01-01 |
 | Hear Me Code (Washington, DC) | hear-me-code-washington-dc.png | https://hearmecode.com/images/hearmecode_logo.png | 2026-12-30 |
 | HER Collective Utah | her-collective-utah.png | https://www.hercollectiveut.com/wp-content/uploads/2026/07/Secondary-logo-1-2-1.png | 2026-12-30 |
 | Her Spark | her-spark.png | https://static.wixstatic.com/media/3ad984_b1b56ec963534d86a32c6be5bb6da6f1~mv2.png | 2026-12-30 |
@@ -123,12 +127,14 @@ Logo files for communities in this registry, collected from each community's own
 | PyLadies | pyladies.png | https://pyladies.com/assets/images/pyladies_logo.png | 2026-12-30 |
 | R-Ladies+ (formerly R-Ladies) | r-ladies-formerly-r-ladies.svg, r-ladies-formerly-r-ladies-icon.png | https://rladies.org/images/logo-wide.svg; icon: https://rladies.org/news/2026/rebrand-launch/RLadiesplus_logo_hu_9575f3c68e2ba7d0.webp | 2026-12-30 |
 | RailsBridge | railsbridge.png | http://www.railsbridge.org/assets/railsbridge-logos/railsbridge_horizontal_orange-14c4b402b480a5b9a721014629e5add7ba5b69493acf29379d955bb450c8f534.png | 2026-12-30 |
+| Reading Science Center — Sisters in STEM | reading-science-center-sisters-in-stem.png | https://www.readingsciencecenter.org/wp-content/uploads/2024/11/SIS-logo-white.png | 2027-01-01 |
 | REFACTR.TECH | refactrtech.png | https://refactr.tech/assets/logo-optimized-CFjHLrNX.png | 2026-12-30 |
 | Rewriting the Code (RTC) | rewriting-the-code-rtc.svg | https://rewritingthecode.org/ (inline SVG) | 2026-12-30 |
 | RISE2GETHER | rise2gether.png | https://images.squarespace-cdn.com/content/v1/666d197ee05243407c9b8b57/9c4c3638-8f10-4b15-801e-21cabd289512/Color-Full+Logo.png?format=1500w | 2026-12-30 |
 | ROC Women's Business Center (RWBC) | roc-womens-business-center-rwbc.png | https://images.squarespace-cdn.com/content/v1/67a4f9308ae88d1966a97a49/d2ed9ee1-4a23-4c8b-85a3-a9f54928c7ac/RWBC_logo.png?format=1500w | 2026-12-30 |
 | Rooftop Global | rooftop-global.png | https://rooftop.global/img/wordmark.png | 2026-12-30 |
 | Scientific Adventures for Girls (SAfG) | scientific-adventures-for-girls-safg.png | https://images.squarespace-cdn.com/content/v1/5c4fad08b27e398c65828518/e2bcb8e0-80db-4d85-90e4-0d1acdd083af/SAfG+Logo.png | 2026-12-30 |
+| Scranton Area Community Foundation — Women in Philanthropy | scranton-area-community-foundation-women-in-philanthropy.png | https://safdn.org/wp-content/uploads/2023/07/WIP-Horizontal-Reverse.png | 2027-01-01 |
 | SCWIST (Society for Canadian Women in Science and Technology) | scwist-society-for-canadian-women-in-science-and-technology.svg | https://scwist.ca/wp-content/themes/scwist/img/logo/logo-sm.svg | 2026-12-30 |
 | She Leads AI | she-leads-ai.svg, she-leads-ai-icon.png | https://sheleadsai.ai/ (inline SVG); icon: https://sheleadsai.ai/wp-content/uploads/2026/06/slai-favicon-2026.webp | 2026-12-30 |
 | SHE Leads Group — Colorado region | she-leads-group-colorado-region.png | https://www.sheleadsgroup.com/media/gwedmcdw/website_logo_centered.png | 2026-12-30 |

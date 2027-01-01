@@ -997,3 +997,12 @@ Applied Zoe's 2026-12-31 December candidate clean-up decisions to `registry/cand
 - Tagged 6 community records `latin-identified`.
 - Set `focus_areas: [general-tech]` on 155 community records that had no focus area.
 - Validated all 305 community records' YAML and the changed fields against the vocabulary.
+
+## [2027-01-01] scout | Reading, Scranton and Wilkes-Barre (morning learn run)
+
+- Added 11 candidates and 12 leads to the US section of registry/candidates.md, 1 university program to Campus (tertiary), 1 Out of scope row and 1 Terms flags row → [[2027-01-01-morning]].
+- Added first-touch details, including people and cohorts, for 12 communities and 1 lead to registry/candidate-details.md → [[candidate-details]].
+- Saved 7 logo files for 6 communities in registry/logos/ and updated registry/logos/README.md.
+- Filed learnings/digests/2027-01-01-morning.md; updated learnings/digests/digests.md, learnings/what-shes-learning.md and learnings/method-learnings.md.
+- Checked the new entries by hand against schema/SCHEMA.md and schema/vocabulary.md. No listed records changed.
+- Added the University of Scranton centre to learnings/campus/campus.md.

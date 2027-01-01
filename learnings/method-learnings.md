@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # Method learnings
@@ -8,6 +8,42 @@ updated: 2026-12-31
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2027-01-01, morning: Reading, Scranton and Wilkes-Barre
+
+### What worked
+- Event searches found chamber women's networks, a science centre's girls' program and girls' running programs. → [[2027-01-01-morning]]
+- Following links from organizations already opened found more: the Scranton Area Community Foundation's Women in Philanthropy page led to its new leadership cohort and to the University of Scranton Women’s Entrepreneurship Center, and the Greater Reading Chamber's Women2Women page listed its Lean In Circle.
+- The Greater Reading Chamber's media kit had downloadable Women2Women logos, including a transparent full logo and a stamp icon. No other site opened this run linked a media kit.
+- The Pennsylvania directory added BPW/PA local organizations for Reading, Scranton and Carbondale, but only as leads, because it links only to the statewide membership page.
+
+### What didn't
+- Women-in-tech and women-in-AI searches returned mostly Philadelphia, national or unrelated results. Some Reading searches returned Reading, United Kingdom.
+- Repeating searches across the three cities produced diminishing results; Wilkes-Barre in particular returned general networking groups and university programs.
+- Event search snippets can be out of date: a search snippet for the Scranton EMPOWER Women’s Network Luncheon showed a November 2026 luncheon, while the page opened this run showed only January 2027. Only the opened page was recorded.
+- None of the paid communities' pages read this run published cancellation steps or notice windows.
+
+### Known communities resurfacing
+- BPW/PA, already in Stale, resurfaced as local directory entries for Reading, Scranton and Carbondale.
+- Lean In resurfaced as a circle run by the Greater Reading Chamber Alliance.
+- AAUW resurfaced as a Reading branch returning HTTP 403. BW NICE, United Way Women United and YWCA did not produce new entries in these cities.
+
+### Blocked sources
+- Both Dress for Success sites disallowed all general agents in robots.txt and were not opened.
+- Pittston Chamber, Greater Reading Chamber and Wyoming Valley Chamber event sites and AAUW Reading returned HTTP 403. These became leads or left ticket prices unknown.
+- Meetup, LinkedIn, Facebook, Instagram and X were not opened.
+
+### Recurring scope questions
+- Women's philanthropy groups, girls' programs outside STEM, annual conferences, and Lean In offshoots.
+
+### Changed for next time
+- Open the media kit or brand page when a site links one, before taking the header or footer logo.
+- For smaller cities, follow resource and partner links from the first verified organizations early, rather than repeating similar city searches.
+- Next, unless Zoe decides otherwise: Erie, then State College, Pennsylvania.
+
+### Timing and effort
+- Alberta time (UTC-6). Reading the repo and conventions began at 8:03am. Research searches began at 8:04am. Filing began at 8:13am.
+- 91 web searches and 117 page requests: 73 page opens, 36 robots.txt requests and 8 logo asset requests, including failures and repeats. No browser used for research, no Sankey, no Figma.
 
 ## 2026-12-31, evening: deeper checks on 294 December filed records
 

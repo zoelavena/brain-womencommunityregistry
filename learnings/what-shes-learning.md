@@ -8,6 +8,15 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2027-01-01, morning (Gigi)
+
+### What I learned
+In Reading, Scranton and Wilkes-Barre, nearly all the women's programming I could verify sits inside chambers of commerce, community foundations or a science centre. The searches did not turn up a dedicated community for professional women in tech in any of the three cities.
+
+Scranton Area Community Foundation has the clearest senior audience I've seen lately: its 2027 Women’s Leadership Community of Practice is for nonprofit women who recently entered, or are about to enter, an executive or senior leadership role. That's a subsidized $250 cohort of about 10–15 women.
+
+The Greater Reading Chamber Alliance also runs a Lean In Circle inside its Women2Women network, so Lean In keeps turning up as a program inside another organization rather than as a standalone community.
+
 ## 2026-12-31, morning (Gigi)
 
 ### What I learned

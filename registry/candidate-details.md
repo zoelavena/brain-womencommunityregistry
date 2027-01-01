@@ -28509,3 +28509,744 @@ event_platforms:
     url: https://www.eventbrite.com/o/lehigh-valley-women-do-business-78249991343
 ```
 - **Note:** Information comes from the organizer's Eventbrite page; no official website was found. The Eventbrite organizer page shows 2 January without a year.
+
+### Reading Science Center — Sisters in STEM
+- **Section:** United States (US)
+- **Checked:** 2027-01-01
+- **Source:** https://www.readingsciencecenter.org/girls-in-stem/ and https://www.readingsciencecenter.org/ and https://www.readingsciencecenter.org/terms-of-use (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: Sisters in STEM
+    kind: program-fee
+    amount: 0
+    period: per-event
+    includes: weekly after-school program; currency not stated
+    basis: claimed
+career_stages:
+  - student
+top_career_stage: student
+access:
+  join_route: application
+  selective: not-stated
+offer_schedules:
+  - offer: Sisters in STEM
+    schedule:
+      frequency: weekly
+      session_length: 90 minutes
+    program_structure:
+      pairing: application-based
+      meeting_frequency: weekly
+events_12m:
+  count: 0
+  as_of: 2027-01-01
+  coverage: not-visible
+```
+- **Note:** No individually dated event for the program was published on the pages read.
+- **Note:** The page lists past guest speakers without dates or years, so none were recorded.
+- **Note:** Social accounts on the page belong to the Reading Science Center as a whole and were not recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-01):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Greater Reading Chamber Alliance — Women2Women (W2W)
+- **Section:** United States (US)
+- **Checked:** 2027-01-01
+- **Source:** https://greaterreading.org/women2women/ and https://greaterreading.org/w2w-conference-expo/ and https://greaterreading.org/women2women/signature-events/ and https://greaterreading.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: W2W monthly events
+    schedule:
+      frequency: monthly
+  - offer: De Mujer a Mujer
+    schedule:
+      frequency: not-stated
+  - offer: Investing in Future Generations
+    schedule:
+      frequency: not-stated
+  - offer: Conference & Expo
+    schedule:
+      frequency: annual
+      session_length: 7.5 hours
+  - offer: Evening of Empowerment
+    schedule:
+      frequency: annual
+events_12m:
+  count: 1
+  as_of: 2027-01-01
+  coverage: partial
+  events:
+    - date: 2027-03-03
+      title: Women2Women Conference & Expo 2027
+      url: https://greaterreading.org/w2w-conference-expo/
+next_event:
+  date: 2027-03-03
+  url: https://greaterreading.org/w2w-conference-expo/
+  title: Women2Women Conference & Expo 2027
+event_platforms:
+  - platform: own-site
+    url: https://business.greaterreading.org/events/catgid/22
+```
+- **Note:** Investing in Future Generations runs twice a year. De Mujer a Mujer is an initiative of W2W, not a separate candidate. W2W also lists a Lean In Circle, filed separately.
+- **Note:** The program serves women broadly and also offers networking events for high school and college students; no specific career-stage audience is recorded.
+- **Note:** The 2027 conference registration deadline is Sunday, Feb. 21. Its published speakers are for an upcoming event and were not recorded.
+- **Note:** Social accounts on the pages belong to the Greater Reading Chamber Alliance as a whole and were not recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-01):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Greater Reading Chamber Alliance — Lean In Circle
+- **Section:** United States (US)
+- **Checked:** 2027-01-01
+- **Source:** https://greaterreading.org/women2women/ and https://greaterreading.org/ (official-site, verified_by: assistant)
+```yaml
+access:
+  join_route: application
+  selective: selective
+offer_schedules:
+  - offer: Lean In Circle meetings
+    schedule:
+      frequency: monthly
+    program_structure:
+      pairing: group
+      meeting_frequency: monthly
+events_12m:
+  count: 0
+  as_of: 2027-01-01
+  coverage: not-visible
+```
+- **Note:** The circle has 12–14 women; no single exact cohort size is published.
+- **Note:** The link labelled 2027 Lean In Circle Application points to a PDF whose file name refers to 2026; the PDF was not opened.
+- **Note:** Membership and curriculum come through the chamber's Women2Women page and Lean In respectively; social accounts are the chamber's.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts:
+  - name: 2027 Lean In Circle Application
+    kind: program
+    dates_note: "2027"
+    cycle_status: unknown
+    source_url: https://greaterreading.org/women2women/
+    checked_date: 2027-01-01
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+```
+- **People and cohorts (2027-01-01):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Girls on the Run Berks County
+- **Section:** United States (US)
+- **Checked:** 2027-01-01
+- **Source:** https://www.gotrberks.org/ and https://www.gotrberks.org/programs and https://www.gotrberks.org/3rd-5th-grade-program-details and https://www.gotrberks.org/5k (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: Full-Price Registration
+    kind: program-fee
+    amount: 190
+    period: per-event
+    includes: materials, T-shirt and 5K registration; currency not stated
+    basis: claimed
+  - name: Financial Assistance — lowest sliding-scale fee
+    kind: program-fee
+    amount: 30
+    period: per-event
+    includes: sliding fee scale varies $30–$190; currency not stated
+    basis: claimed
+  - name: Financial Assistance — highest sliding-scale fee
+    kind: program-fee
+    amount: 190
+    period: per-event
+    includes: sliding fee scale varies $30–$190; currency not stated
+    basis: claimed
+  - name: Spring 5K Celebration — Early-Bird
+    kind: event-ticket
+    amount: 30
+    period: per-event
+    includes: community runners; 19 Mar–8 Apr 2027; currency not stated
+    basis: claimed
+  - name: Spring 5K Celebration — Standard
+    kind: event-ticket
+    amount: 35
+    period: per-event
+    includes: community runners; 9–29 Apr 2027; currency not stated
+    basis: claimed
+  - name: Spring 5K Celebration — Last Chance
+    kind: event-ticket
+    amount: 45
+    period: per-event
+    includes: community runners; currency not stated
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: No published cancellation steps or notice window found on the pages read.
+  free_trial: not-stated
+  expensable: not-stated
+career_stages:
+  - student
+top_career_stage: student
+access:
+  join_route: open
+offer_schedules:
+  - offer: Girls on the Run (3rd–5th grades)
+    schedule:
+      frequency: cohort-based
+      session_length: 75–90 minutes
+    program_structure:
+      intake: Fall 2026 season will begin the week of September 7, 2026
+      pairing: group
+  - offer: Heart & Sole (6th–8th grades)
+    schedule:
+      frequency: cohort-based
+  - offer: Spring 5K Celebration
+    schedule:
+      frequency: not-stated
+events_12m:
+  count: 2
+  as_of: 2027-01-01
+  coverage: partial
+  events:
+    - date: 2026-11-07
+      title: Fall 5K Celebration 2026
+      url: https://www.gotrberks.org/3rd-5th-grade-program-details
+    - date: 2027-05-15
+      title: Spring 5K Celebration
+      url: https://www.gotrberks.org/5k
+      city: Reading
+next_event:
+  date: 2027-05-15
+  city: Reading
+  url: https://www.gotrberks.org/5k
+  title: Spring 5K Celebration
+event_platforms:
+  - platform: own-site
+    url: https://www.gotrberks.org/5k
+  - platform: Pinwheel
+    url: https://www.pinwheel.us/r/NkIi3Cd
+outcomes_claimed:
+  - claim: "Community claims: Since 2013, over 7000 girls in over 80 schools and
+      community sites across Berks and Schuylkill counties have participated."
+    kind: other
+    as_of: 2027-01-01
+    claimed_at: https://www.gotrberks.org/
+socials:
+  - https://www.instagram.com/gotrberks/
+  - https://www.linkedin.com/company/girls-on-the-run-berks-county
+  - https://twitter.com/GOTRBerks
+  - https://www.facebook.com/gotrberks/
+```
+- **Note:** Two or three payment options are offered. Program participants do not register separately for the 5K.
+- **Note:** The program details page currently says registration will open soon. No named coaches are published on the pages checked.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts:
+  - name: Fall 2026
+    kind: program
+    dates_note: Fall 2026; begin the week of September 7, 2026
+    cycle_status: started
+    source_url: https://www.gotrberks.org/3rd-5th-grade-program-details
+    checked_date: 2027-01-01
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+```
+- **People and cohorts (2027-01-01):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Berks County Community Foundation — Power of the Purse in Berks County
+- **Section:** United States (US)
+- **Checked:** 2027-01-01
+- **Source:** https://bccf.org/funds/power-of-the-purse-in-berks-county-fund/ and https://bccf.org/pop-grantmaking/ and https://bccf.org/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: Power of the Purse meetings
+    schedule:
+      frequency: quarterly
+events_12m:
+  count: 0
+  as_of: 2027-01-01
+  coverage: not-visible
+outcomes_claimed:
+  - claim: "Community claims: In May 2026, Power of the Purse in Berks County
+      approved $73,000 in grants to eight nonprofits and organizations."
+    kind: funding
+    as_of: 2027-01-01
+    claimed_at: https://bccf.org/pop-grantmaking/
+```
+- **Note:** The fund supports programs for women and girls entering or returning to work; that describes grant beneficiaries, and no career stages are recorded.
+- **Note:** No gift amount is published. The grants are outcomes, not a membership price.
+- **Note:** Social accounts on the pages belong to Berks County Community Foundation as a whole and were not recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-01):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Greater Scranton Chamber — EMPOWER Women’s Network
+- **Section:** United States (US)
+- **Checked:** 2027-01-01
+- **Source:** https://www.scrantonchamber.com/events/empower-womens-network-luncheon-2/ and https://www.scrantonchamber.com/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: EMPOWER Women’s Network Luncheon Series
+    schedule:
+      frequency: not-stated
+      session_length: 60 minutes
+events_12m:
+  count: 1
+  as_of: 2027-01-01
+  coverage: partial
+  events:
+    - date: 2027-01-20
+      title: EMPOWER Women’s Network Luncheon
+      url: https://www.scrantonchamber.com/events/empower-womens-network-luncheon-2/
+      city: Moosic
+next_event:
+  date: 2027-01-20
+  city: Moosic
+  url: https://www.scrantonchamber.com/events/empower-womens-network-luncheon-2/
+  title: EMPOWER Women’s Network Luncheon
+event_platforms:
+  - platform: own-site
+    url: https://www.scrantonchamber.com/events/
+```
+- **Note:** The January 2027 presenter is for an upcoming luncheon and was not recorded.
+- **Note:** Social accounts on the pages belong to The Greater Scranton Chamber as a whole and were not recorded.
+- **Note:** The chamber separately runs the annual EMPOWER, The Leadership Experience conference.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-01):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Greater Scranton Chamber — EMPOWER, The Leadership Experience
+- **Section:** United States (US)
+- **Checked:** 2027-01-01
+- **Source:** https://www.scrantonchamber.com/empower/ and https://www.scrantonchamber.com/empower-2026-draws-more-than-900-attendees-as-jodi-kantor-headlines-transformational-day-of-leadership/ and https://www.scrantonchamber.com/keynote-speakers-announced-for-empower-the-leadership-experience/ and https://www.scrantonchamber.com/ (official-site, verified_by: assistant)
+```yaml
+offer_schedules:
+  - offer: EMPOWER, The Leadership Experience
+    schedule:
+      frequency: annual
+      session_length: 1 day
+  - offer: EMPOWER TEEN
+    schedule:
+      frequency: annual
+events_12m:
+  count: 2
+  as_of: 2027-01-01
+  coverage: partial
+  events:
+    - date: 2026-04-30
+      title: EMPOWER, The Leadership Experience 2026
+      url: https://www.scrantonchamber.com/empower-2026-draws-more-than-900-attendees-as-jodi-kantor-headlines-transformational-day-of-leadership/
+    - date: 2027-04-22
+      title: EMPOWER, The Leadership Experience 2027
+      url: https://www.scrantonchamber.com/empower-2026-draws-more-than-900-attendees-as-jodi-kantor-headlines-transformational-day-of-leadership/
+next_event:
+  date: 2027-04-22
+  url: https://www.scrantonchamber.com/empower-2026-draws-more-than-900-attendees-as-jodi-kantor-headlines-transformational-day-of-leadership/
+  title: EMPOWER, The Leadership Experience 2027
+event_platforms:
+  - platform: own-site
+    url: https://www.scrantonchamber.com/events/
+```
+- **Note:** The 2026 recap says more than 900 professionals gathered and more than 80 high school students took part in EMPOWER TEEN.
+- **Note:** Speaker identities, titles and companies come from the chamber's 13 Mar 2026 announcement; the recap confirms both spoke on 30 Apr 2026. Dr. Desiderio is described as an executive coach in her biography, not as a coach offered by this community.
+- **Note:** No cities are recorded for these events because the pages read do not state the city of the venue.
+- **Note:** Social accounts on the pages belong to The Greater Scranton Chamber as a whole and were not recorded.
+```yaml
+past_speakers:
+  - name: Dr. Katie P. Desiderio
+    company: Moravian University
+    title: assistant vice president and professor
+    role: speaker
+    event_date: 2026-04-30
+    event_title: EMPOWER, The Leadership Experience
+    source_url: https://www.scrantonchamber.com/keynote-speakers-announced-for-empower-the-leadership-experience/
+    checked_date: 2027-01-01
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: Jodi Kantor
+    company: The New York Times
+    title: Pulitzer Prize-winning investigative journalist
+    role: speaker
+    event_date: 2026-04-30
+    event_title: EMPOWER, The Leadership Experience
+    source_url: https://www.scrantonchamber.com/keynote-speakers-announced-for-empower-the-leadership-experience/
+    checked_date: 2027-01-01
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-01):** First-touch check of the community's own pages. 2 qualifying speaker entries recorded. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Scranton Area Community Foundation — Women in Philanthropy
+- **Section:** United States (US)
+- **Checked:** 2027-01-01
+- **Source:** https://safdn.org/community-impact/women-in-philanthropy/ and https://safdn.org/news/wip2026/ and https://safdn.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: Women in Philanthropy Annual Celebration — WIP supporters
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: supporter and up to two guests; dinner and refreshments; currency not
+      stated
+    basis: claimed
+  - name: Women in Philanthropy Annual Celebration — general public
+    kind: event-ticket
+    amount: 25
+    period: per-event
+    includes: dinner and refreshments; currency not stated
+    basis: claimed
+events_12m:
+  count: 1
+  as_of: 2027-01-01
+  coverage: partial
+  events:
+    - date: 2026-11-05
+      title: Women in Philanthropy Annual Celebration
+      url: https://safdn.org/news/wip2026/
+      city: Scranton
+outcomes_claimed:
+  - claim: "Community claims: Over $100,000 provided to local nonprofit
+      organizations helping women, girls and their families."
+    kind: funding
+    as_of: 2027-01-01
+    claimed_at: https://safdn.org/community-impact/women-in-philanthropy/
+  - claim: "Community claims: Loan capital and training support helped launch nearly
+      15 local women-owned businesses in NEPA."
+    kind: business-growth
+    as_of: 2027-01-01
+    claimed_at: https://safdn.org/community-impact/women-in-philanthropy/
+  - claim: "Community claims: Certification in Financial Education for 124 local
+      women."
+    kind: skills-confidence
+    as_of: 2027-01-01
+    claimed_at: https://safdn.org/community-impact/women-in-philanthropy/
+```
+- **Note:** The celebration page names award recipients, not speakers, so no people were recorded.
+- **Note:** Social accounts on the pages belong to the Scranton Area Community Foundation as a whole and were not recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-01):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Scranton Area Community Foundation — Women’s Leadership Community of Practice
+- **Section:** United States (US)
+- **Checked:** 2027-01-01
+- **Source:** https://safdn.org/cop2027/ and https://safdn.org/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: 2027 Women’s Leadership Community of Practice
+    kind: program-fee
+    amount: 250
+    period: year
+    includes: full year, including two eCornell courses; scholarships considered on
+      request; currency not stated
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: No published cancellation steps or notice window found on the pages read.
+  free_trial: not-stated
+  expensable: not-stated
+career_stages:
+  - senior
+  - executive
+top_career_stage: executive
+access:
+  join_route: application
+  selective: selective
+offer_schedules:
+  - offer: 2027 Women’s Leadership Community of Practice
+    schedule:
+      frequency: cohort-based
+    program_structure:
+      intake: "Application Deadline: January 29, 2027; Anticipated Program Launch:
+        March 2027"
+      pairing: application-based
+      meeting_frequency: not-stated
+events_12m:
+  count: 0
+  as_of: 2027-01-01
+  coverage: not-visible
+```
+- **Note:** The foundation says it covers nearly 80% of the cost; the average program cost is $1,172 per participant.
+- **Note:** The inaugural cohort is approximately 10–15 women; no single exact cohort size is published.
+- **Note:** The page names two co-facilitators, not coaches or mentors, so they were not recorded as people.
+- **Note:** No individually dated public event is published. Social accounts on the pages belong to the Scranton Area Community Foundation as a whole and were not recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts:
+  - name: 2027 Women’s Leadership Community of Practice
+    kind: cohort
+    closes_date: 2027-01-29
+    dates_note: "Anticipated Program Launch: March 2027"
+    cycle_status: open
+    source_url: https://safdn.org/cop2027/
+    checked_date: 2027-01-01
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+```
+- **People and cohorts (2027-01-01):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Girls on the Run Lehigh Valley & Pocono
+- **Section:** United States (US)
+- **Checked:** 2027-01-01
+- **Source:** https://www.gotrlehighpocono.org/ and https://www.gotrlehighpocono.org/programs and https://www.gotrlehighpocono.org/3rd-5th-grade-program-details and https://www.gotrlehighpocono.org/5K-Keystone (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: "Household income: $80,001 +"
+    kind: program-fee
+    amount: 185
+    period: per-event
+    includes: program registration; currency not stated
+    basis: claimed
+  - name: "Household income: $50,001–$80,000"
+    kind: program-fee
+    amount: 160
+    period: per-event
+    includes: program registration; currency not stated
+    basis: claimed
+  - name: "Household income: $40,001–$50,000"
+    kind: program-fee
+    amount: 135
+    period: per-event
+    includes: program registration; currency not stated
+    basis: claimed
+  - name: "Household income: $30,001–$40,000"
+    kind: program-fee
+    amount: 110
+    period: per-event
+    includes: program registration; currency not stated
+    basis: claimed
+  - name: "Household income: $20,001–$30,000"
+    kind: program-fee
+    amount: 55
+    period: per-event
+    includes: program registration; currency not stated
+    basis: claimed
+  - name: "Household income: under $20,000"
+    kind: program-fee
+    amount: 20
+    period: per-event
+    includes: program registration; currency not stated
+    basis: claimed
+  - name: NEPA/Pocono 5K Buddy — Early Bird
+    kind: event-ticket
+    amount: 25
+    period: per-event
+    includes: running buddy registration; currency not stated
+    basis: claimed
+  - name: NEPA/Pocono 5K Buddy — later registration
+    kind: event-ticket
+    amount: 30
+    period: per-event
+    includes: running buddy registration; currency not stated
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: No published cancellation steps or notice window found on the pages read.
+  free_trial: not-stated
+  expensable: not-stated
+career_stages:
+  - student
+top_career_stage: student
+offer_schedules:
+  - offer: Girls on the Run (3rd–5th grades)
+    schedule:
+      frequency: cohort-based
+      session_length: 75–90 minutes
+    program_structure:
+      intake: "Fall 2026: August registration; mid-September practices start, varies
+        by site"
+      pairing: group
+  - offer: Camp GOTR
+    schedule:
+      frequency: not-stated
+events_12m:
+  count: 0
+  as_of: 2027-01-01
+  coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.gotrlehighpocono.org/5K-Keystone
+socials:
+  - https://instagram.com/girlsontherun_lehighandpocono
+  - https://www.twitter.com/gotrlehigh
+  - https://www.facebook.com/gotrlehighandpocono
+```
+- **Note:** Price conflict on the same program page: the text says registration is $15–$175 per girl; the table records the fee guide values.
+- **Note:** The NEPA/Pocono 5K page lists Sunday, November 22 without a year, so it is not recorded as a dated event.
+- **Note:** Social links are the council's own; a tracking parameter on the Instagram link was removed.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts:
+  - name: Fall 2026 Season
+    kind: program
+    dates_note: "Fall 2026; August: Registration will open; Mid-September: Practices
+      will start"
+    cycle_status: started
+    source_url: https://www.gotrlehighpocono.org/3rd-5th-grade-program-details
+    checked_date: 2027-01-01
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+```
+- **People and cohorts (2027-01-01):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Greater Hazleton Chamber of Commerce — Women’s Networking Committee
+- **Section:** United States (US)
+- **Checked:** 2027-01-01
+- **Source:** https://www.hazletonchamber.org/ and https://www.hazletonchamber.org/news/1219-chamber-women-s-networking-committee-announces-applications-are-available-for-women-s-empowerment-grant-2026.html (official-site, verified_by: assistant)
+```yaml
+career_stages:
+  - returner
+  - career-changer
+offer_schedules:
+  - offer: Women's Empowerment Grant
+    schedule:
+      frequency: annual
+events_12m:
+  count: 0
+  as_of: 2027-01-01
+  coverage: not-visible
+outcomes_claimed:
+  - claim: "Community claims: The Women's Networking Committee has distributed
+      nearly $50,000 in educational assistance to 48 women across the Greater
+      Hazleton area."
+    kind: funding
+    as_of: 2027-01-01
+    claimed_at: https://www.hazletonchamber.org/news/1219-chamber-women-s-networking-committee-announces-applications-are-available-for-women-s-empowerment-grant-2026.html
+event_platforms:
+  - platform: own-site
+    url: https://web.hazletonchamber.org/events?oe=true
+```
+- **Note:** The event calendar belongs to the Greater Hazleton Chamber as a whole. Social accounts on the pages are also the chamber's and were not recorded.
+- **Note:** The 2026 grant recipients named on the page are not speakers, mentors or ambassadors.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-01):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### University of Scranton — Women’s Entrepreneurship Center (WEC)
+- **Section:** Campus (tertiary)
+- **Checked:** 2027-01-01
+- **Source:** https://scranton.edu/academics/ksom/womens-entrepreneurship-center.shtml (official-site, verified_by: assistant)
+```yaml
+career_stages:
+  - founder
+access:
+  join_route: application
+  selective: selective
+offer_schedules:
+  - offer: StartUP
+    schedule:
+      frequency: weekly
+    program_structure:
+      intake: Applications are currently being accepted for Fall 2026 Series.
+      pairing: application-based
+      meeting_frequency: weekly
+events_12m:
+  count: 0
+  as_of: 2027-01-01
+  coverage: not-visible
+```
+- **Note:** The page still says applications are currently being accepted for the Fall 2026 series; that season has passed, so the cycle status is unknown.
+- **Note:** University of Scranton homepage was not separately opened; people were checked on the center's own page only.
+- **Note:** Social accounts on the page belong to the University of Scranton as a whole and were not recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts:
+  - name: StartUP
+    kind: program
+    dates_note: Fall 2026 Series
+    cycle_status: unknown
+    source_url: https://scranton.edu/academics/ksom/womens-entrepreneurship-center.shtml
+    checked_date: 2027-01-01
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+```
+- **People and cohorts (2027-01-01):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Berks Women in Motion
+- **Section:** United States (US)
+- **Checked:** 2027-01-01
+- **Status:** Lead only.
+- **Source:** https://allevents.in/org/berks-women-in-motion/15722797 (event-listing, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: Membership
+    kind: dues-tier
+    amount: 0
+    period: year
+    includes: no membership fee; currency not stated
+    basis: claimed
+events_12m:
+  count: 6
+  as_of: 2027-01-01
+  coverage: partial
+  events:
+    - date: 2026-02-17
+      title: BWIM February Roundtable
+      url: https://allevents.in/org/berks-women-in-motion/15722797
+    - date: 2026-03-23
+      title: March BWIM Cook for a Cause
+      url: https://allevents.in/org/berks-women-in-motion/15722797
+    - date: 2026-07-15
+      title: BWIM Happy Hour Social
+      url: https://allevents.in/org/berks-women-in-motion/15722797
+    - date: 2026-10-19
+      title: October BWIM Cook for a Cause
+      url: https://allevents.in/org/berks-women-in-motion/15722797
+    - date: 2026-11-17
+      title: BWIM November Roundtable
+      url: https://allevents.in/org/berks-women-in-motion/15722797
+    - date: 2026-12-15
+      title: BWIM Holiday Mixer
+      url: https://allevents.in/org/berks-women-in-motion/15722797
+event_platforms:
+  - platform: AllEvents
+    url: https://allevents.in/org/berks-women-in-motion/15722797
+offer_schedules:
+  - offer: Monthly networking meetings
+    schedule:
+      frequency: monthly
+      session_length: 90 minutes
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **Note:** Information comes from the organizer's AllEvents page; no official website was found. The page lists no upcoming events.
