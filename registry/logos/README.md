@@ -23,6 +23,7 @@ Logo files for communities in this registry, collected from each community's own
 | Community | File(s) | Source URL of the logo | Date fetched |
 |---|---|---|---|
 | 3percentclub | 3percentclub-icon.svg | Provided by Zoe (logo mark only; no full logo with the name yet) | 2026-12-30 |
+| AAUW Reading (PA) Branch | aauw-reading-pa-branch.png | https://reading-pa.aauw.net/files/2024/11/Reading-PA.png | 2027-01-01 |
 | AAUW Pasadena (CA) Branch — STEM Savvy | aauw-pasadena-ca-branch-stem-savvy.png | Provided by Zoe | 2026-12-30 |
 | AAUW Seattle Branch — Tech Trek | aauw-seattle-branch-tech-trek.png | Provided by Zoe (under 512 px wide, kept at her request) | 2026-12-30 |
 | ABWA Atlanta Area Council | abwa-atlanta-area-council.png | Provided by Zoe (American Business Women's Association logo; WebP converted to PNG without changing pixels) | 2026-12-30 |

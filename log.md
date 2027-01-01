@@ -1006,3 +1006,11 @@ Applied Zoe's 2026-12-31 December candidate clean-up decisions to `registry/cand
 - Filed learnings/digests/2027-01-01-morning.md; updated learnings/digests/digests.md, learnings/what-shes-learning.md and learnings/method-learnings.md.
 - Checked the new entries by hand against schema/SCHEMA.md and schema/vocabulary.md. No listed records changed.
 - Added the University of Scranton centre to learnings/campus/campus.md.
+
+## [2027-01-01] scout | Browser follow-up on blocked pages from the Reading, Scranton and Wilkes-Barre morning run
+
+- Promoted AAUW Reading (PA) Branch and Greater Pittston Chamber of Commerce — Women’s Network from leads to candidates in registry/candidates.md; added browser findings to Women2Women (W2W) and the Dress for Success Luzerne County lead, and to the 2027-01-01 Terms flags row → [[2027-01-01-morning]].
+- Added first-touch details for the two promoted candidates and lead details for Dress for Success Luzerne County to registry/candidate-details.md; added the 20 Jan 2027 Women2Women event and made it the next event → [[candidate-details]].
+- Saved the AAUW Reading (PA) Branch logo in registry/logos/aauw-reading-pa-branch.png and updated registry/logos/README.md.
+- Updated learnings/digests/2027-01-01-morning.md, learnings/digests/digests.md, learnings/method-learnings.md and learnings/what-shes-learning.md.
+- Checked the changed entries by hand against schema/SCHEMA.md and schema/vocabulary.md. No listed records changed.

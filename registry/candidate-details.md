@@ -28555,7 +28555,7 @@ cohorts: []
 ### Greater Reading Chamber Alliance — Women2Women (W2W)
 - **Section:** United States (US)
 - **Checked:** 2027-01-01
-- **Source:** https://greaterreading.org/women2women/ and https://greaterreading.org/w2w-conference-expo/ and https://greaterreading.org/women2women/signature-events/ and https://greaterreading.org/ (official-site, verified_by: assistant)
+- **Source:** https://greaterreading.org/women2women/ and https://greaterreading.org/w2w-conference-expo/ and https://greaterreading.org/women2women/signature-events/ and https://greaterreading.org/ and https://business.greaterreading.org/events/catgid/22 (official-site, verified_by: assistant)
 ```yaml
 offer_schedules:
   - offer: W2W monthly events
@@ -28575,23 +28575,27 @@ offer_schedules:
     schedule:
       frequency: annual
 events_12m:
-  count: 1
+  count: 2
   as_of: 2027-01-01
   coverage: partial
   events:
+    - date: 2027-01-20
+      title: W2W - Boundaries Without Guilt (Jan 2027)
+      url: https://business.greaterreading.org/events/catgid/22
     - date: 2027-03-03
       title: Women2Women Conference & Expo 2027
       url: https://greaterreading.org/w2w-conference-expo/
 next_event:
-  date: 2027-03-03
-  url: https://greaterreading.org/w2w-conference-expo/
-  title: Women2Women Conference & Expo 2027
+  date: 2027-01-20
+  url: https://business.greaterreading.org/events/catgid/22
+  title: W2W - Boundaries Without Guilt (Jan 2027)
 event_platforms:
   - platform: own-site
     url: https://business.greaterreading.org/events/catgid/22
 ```
 - **Note:** Investing in Future Generations runs twice a year. De Mujer a Mujer is an initiative of W2W, not a separate candidate. W2W also lists a Lean In Circle, filed separately.
 - **Note:** The program serves women broadly and also offers networking events for high school and college students; no specific career-stage audience is recorded.
+- **Note:** The Women2Women calendar runs on GrowthZone and names Reading, PA as the main location and Wyomissing, PA as the training location; it does not state which city hosts the 20 Jan 2027 event. That event has a Register link; no cost or cancellation terms are shown.
 - **Note:** The 2027 conference registration deadline is Sunday, Feb. 21. Its published speakers are for an upcoming event and were not recorded.
 - **Note:** Social accounts on the pages belong to the Greater Reading Chamber Alliance as a whole and were not recorded.
 ```yaml
@@ -29199,6 +29203,156 @@ cohorts:
     collected_by: gigi
 ```
 - **People and cohorts (2027-01-01):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### AAUW Reading (PA) Branch
+- **Section:** United States (US)
+- **Checked:** 2027-01-01
+- **Source:** https://reading-pa.aauw.net/ (official-site, verified_by: assistant; read in the browser and through the page reader)
+```yaml
+career_stages:
+  - student
+top_career_stage: student
+outcomes_claimed:
+  - claim: "Community claims: AAUW Reading has served Reading and Berks County for more than 100 years through scholarships, education, community partnerships, advocacy and volunteer service."
+    kind: other
+    as_of: 2027-01-01
+    claimed_at: https://reading-pa.aauw.net/
+offer_schedules:
+  - offer: Scholarships
+    schedule:
+      frequency: not-stated
+  - offer: Awards
+    schedule:
+      frequency: annual
+  - offer: Community Action Grants
+    schedule:
+      frequency: not-stated
+  - offer: Book Bonanza
+    schedule:
+      frequency: annual
+  - offer: Jigsaw puzzle competition
+    schedule:
+      frequency: not-stated
+  - offer: Interest groups
+    schedule:
+      frequency: not-stated
+events_12m:
+  count: 0
+  as_of: 2027-01-01
+  coverage: not-visible
+```
+- **Note:** Branch of AAUW. Audience includes women and girls, from high school seniors to people starting college, returning to school or continuing education, and members interested in lifelong learning.
+- **Note:** Scholarships include graduate and non-traditional scholarships. Community Action Grants include Sisters in STEM. The branch also does nonpartisan public policy advocacy.
+- **Note:** Four member interest groups: Literary Arts, Home Arts, Fine Arts and Cultural Arts. They are interest groups, not published cohorts.
+- **Note:** Membership through Join Us links; no dues listed. No cancellation terms were published on the page read.
+- **Note:** The homepage links to a 2026 events calendar on its own site but shows no specific event dates.
+- **Note:** The page mentions volunteer service but does not say the branch is volunteer-run. It publishes no social links.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-01):** First-touch check of the community's own page. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Greater Pittston Chamber of Commerce — Women’s Network
+- **Section:** United States (US)
+- **Checked:** 2027-01-01
+- **Source:** https://pittstonchamber.info/events/details/women-s-network-holiday-party-marketplace-2026-4214 (official-site, verified_by: assistant; read in the browser)
+- **Source:** https://www.pittstonchamber.info/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: GPCC Women's Network Annual Holiday Party & Marketplace — members
+    kind: event-ticket
+    amount: 50
+    period: per-event
+    includes: 8 Dec 2026 event; currency not stated
+    basis: claimed
+  - name: GPCC Women's Network Annual Holiday Party & Marketplace — non-members
+    kind: event-ticket
+    amount: 60
+    period: per-event
+    includes: 8 Dec 2026 event; currency not stated
+    basis: claimed
+access:
+  join_route: application
+  selective: not-stated
+offer_schedules:
+  - offer: Women's Network Holiday Party & Marketplace
+    schedule:
+      frequency: annual
+      session_length: 3.5 hours
+events_12m:
+  count: 1
+  as_of: 2027-01-01
+  coverage: partial
+  with_recap: 1
+  events:
+    - date: 2026-12-08
+      title: GPCC Women's Network Annual Holiday Party & Marketplace
+      url: https://pittstonchamber.info/events/details/women-s-network-holiday-party-marketplace-2026-4214
+      recap_url: https://pittstonchamber.info/events/details/women-s-network-holiday-party-marketplace-2026-4214
+      city: Wilkes-Barre
+event_platforms:
+  - platform: own-site
+    url: https://pittstonchamber.info/events/details/women-s-network-holiday-party-marketplace-2026-4214
+```
+- **Note:** The 8 Dec 2026 event ran 5:00–8:30 PM EST at the Keystone Grand Ballroom, Mohegan Sun Pocono, Wilkes-Barre. Photos on the event page show an indoor marketplace and dining event. Registration was on the chamber's own GrowthZone/ChamberMaster site.
+- **Note:** No cancellation or refund terms were published on the pages read. No career stages were listed. The chamber homepage links a Women's Network application.
+- **Note:** The former network page https://www.pittstonchamber.info/womens-network ended at https://www.pittstonchamber.info/list/, the chamber's business directory. The Events menu's Women's Network link is an event search for 2019–2020.
+- **Note:** Branding and social accounts on the pages belong to the Greater Pittston Chamber of Commerce as a whole and were not recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-01):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Dress for Success Luzerne County
+- **Section:** United States (US)
+- **Checked:** 2027-01-01
+- **Status:** Lead only.
+- **Source:** https://business.wyomingvalleychamber.org/calendar/Details/2026-international-women-s-day-luncheon-1630368?sourceTypeId=Hub (other: page of the co-organizing Greater Wyoming Valley Chamber of Commerce; verified_by: assistant; read in the browser)
+```yaml
+price_tiers:
+  - name: 2026 International Women's Day Luncheon — individual ticket
+    kind: event-ticket
+    amount: 65
+    period: per-event
+    includes: individual admission; currency not stated
+    basis: claimed
+  - name: 2026 International Women's Day Luncheon — table of 10
+    kind: event-ticket
+    amount: 600
+    period: per-event
+    includes: table of 10; currency not stated
+    basis: claimed
+offer_schedules:
+  - offer: 2026 International Women's Day Luncheon
+    schedule:
+      frequency: not-stated
+      session_length: 2.5 hours
+events_12m:
+  count: 1
+  as_of: 2027-01-01
+  coverage: partial
+  events:
+    - date: 2026-03-06
+      title: 2026 International Women's Day Luncheon
+      url: https://business.wyomingvalleychamber.org/calendar/Details/2026-international-women-s-day-luncheon-1630368?sourceTypeId=Hub
+      city: Kingston
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **Note:** Dress for Success Luzerne County's own site was not opened because its robots.txt disallows general agents. This entry comes from the co-organizing chamber's page only.
+- **Note:** The luncheon was a collaboration between Dress for Success Luzerne County and the Greater Wyoming Valley Chamber of Commerce, presented by America250Pa and the William G McGowan Charitable Trust. Held 6 Mar 2026, 11:30 AM–2:00 PM EST, at the Sidney and Pauline Friedman Jewish Community Center in Kingston.
+- **Note:** Registration on the chamber's GrowthZone site is now closed. No cancellation terms were published on the page.
+- **Note:** The event included a fireside chat and introduced the Legacies of Success exhibit about women of Luzerne County. Audience was women in the region; no career stage specified. Attendees were asked to bring new basic-needs items for women in transition.
+- **Note:** Social accounts and event registration belong to the Greater Wyoming Valley Chamber and were not recorded for Dress for Success.
+- **People and cohorts (2027-01-01):** The co-organizing chamber's page names a fireside-chat speaker and interviewer. They were not recorded because they were not seen on a page published by Dress for Success itself. No mentors, coaches, ambassadors or named cohorts were listed.
 
 ### Berks Women in Motion
 - **Section:** United States (US)

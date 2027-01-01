@@ -26,11 +26,15 @@ Entries are dated by run, newest first. A new dated entry goes in after every ru
 ### Known communities resurfacing
 - BPW/PA, already in Stale, resurfaced as local directory entries for Reading, Scranton and Carbondale.
 - Lean In resurfaced as a circle run by the Greater Reading Chamber Alliance.
-- AAUW resurfaced as a Reading branch returning HTTP 403. BW NICE, United Way Women United and YWCA did not produce new entries in these cities.
+- AAUW resurfaced as a Reading branch returning HTTP 403; its homepage later loaded in the browser. BW NICE, United Way Women United and YWCA did not produce new entries in these cities.
 
 ### Blocked sources
 - Both Dress for Success sites disallowed all general agents in robots.txt and were not opened.
-- Pittston Chamber, Greater Reading Chamber and Wyoming Valley Chamber event sites and AAUW Reading returned HTTP 403. These became leads or left ticket prices unknown.
+- Pittston Chamber, Greater Reading Chamber and Wyoming Valley Chamber event sites and AAUW Reading returned HTTP 403. These initially became leads or left ticket prices unknown.
+- Browser fallback later the same morning: all six blocked pages loaded on one open each. Three showed an automatic Cloudflare verification page that cleared by itself. → [[2027-01-01-morning]]
+- A loaded page is not always the community page: the Pittston Women's Network URL ended at the chamber's business directory, while the network's own event page confirmed the community and its event.
+- downtownwilkesbarre.org/robots.txt initially returned HTTP 403; a later check returned HTTP 200 and showed only a few disallowed paths.
+- After the browser check, a direct request to AAUW Reading still returned HTTP 403, while the page reader showed the URL of its official logo, which downloaded directly.
 - Meetup, LinkedIn, Facebook, Instagram and X were not opened.
 
 ### Recurring scope questions
@@ -39,11 +43,15 @@ Entries are dated by run, newest first. A new dated entry goes in after every ru
 ### Changed for next time
 - Open the media kit or brand page when a site links one, before taking the header or footer logo.
 - For smaller cities, follow resource and partner links from the first verified organizations early, rather than repeating similar city searches.
+- When a community's own landing page fails or ends at an unrelated page, use a dated event page the same organization publishes.
+- Rechecking robots.txt later can clarify access, but does not change an explicit disallow: the Dress for Success sites remain closed.
 - Next, unless Zoe decides otherwise: Erie, then State College, Pennsylvania.
 
 ### Timing and effort
 - Alberta time (UTC-6). Reading the repo and conventions began at 8:03am. Research searches began at 8:04am. Filing began at 8:13am.
-- 91 web searches and 117 page requests: 73 page opens, 36 robots.txt requests and 8 logo asset requests, including failures and repeats. No browser used for research, no Sankey, no Figma.
+- First pass: 91 web searches and 117 page requests: 73 page opens, 36 robots.txt requests and 8 logo asset requests, including failures and repeats. No browser in the first pass; first commit at 8:16:24am.
+- Browser fallback finished at 8:18:39am. Filing the browser findings began at 8:18am; checking the changes finished at 8:22am.
+- Total so far, first pass plus browser fallback: 91 web searches and 126 page requests: 81 page opens (including 6 browser opens and 2 follow-up opens), 36 first-pass robots.txt requests and 9 logo asset requests, including failures and repeats. The later robots.txt rechecks for the browser fallback were not itemized and are not included in that total. No Sankey, no Figma.
 
 ## 2026-12-31, evening: deeper checks on 294 December filed records
 

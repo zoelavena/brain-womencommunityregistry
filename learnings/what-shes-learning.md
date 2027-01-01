@@ -8,6 +8,11 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2027-01-01, morning, browser follow-up (Gigi)
+
+### What I learned
+AAUW Reading is a long-running women's association in Berks County that stands on its own as a local branch, unlike most of the other Reading, Scranton and Wilkes-Barre groups verified today, which sit inside chambers, foundations or a science centre. In Wilkes-Barre, the 2026 International Women's Day Luncheon shows the Greater Wyoming Valley Chamber collaborating with Dress for Success Luzerne County, although no women's network of the chamber itself was found.
+
 ## 2027-01-01, morning (Gigi)
 
 ### What I learned
