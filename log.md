@@ -1014,3 +1014,21 @@ Applied Zoe's 2026-12-31 December candidate clean-up decisions to `registry/cand
 - Saved the AAUW Reading (PA) Branch logo in registry/logos/aauw-reading-pa-branch.png and updated registry/logos/README.md.
 - Updated learnings/digests/2027-01-01-morning.md, learnings/digests/digests.md, learnings/method-learnings.md and learnings/what-shes-learning.md.
 - Checked the changed entries by hand against schema/SCHEMA.md and schema/vocabulary.md. No listed records changed.
+
+## [2027-01-02] scout | Erie and State College (morning learn run)
+
+- Added 9 candidates and 6 leads to the US section of registry/candidates.md, 2 programs to Campus (tertiary), 1 Out of scope row and 1 Terms flags row → [[2027-01-02-morning]].
+- Added first-touch details, including people and cohorts, for 11 communities to registry/candidate-details.md → [[candidate-details]].
+- Saved 4 logo files for 4 communities in registry/logos/ and updated registry/logos/README.md.
+- Filed learnings/digests/2027-01-02-morning.md; updated learnings/digests/digests.md, learnings/what-shes-learning.md and learnings/method-learnings.md.
+- Added two Penn State programs to learnings/campus/campus.md.
+- Checked the new entries by hand against schema/SCHEMA.md and schema/vocabulary.md. No listed records changed.
+- Files changed: `registry/candidates.md`, `registry/candidate-details.md`, `registry/logos/erie-community-foundation-erie-womens-fund.png`, `registry/logos/aauw-state-college-branch.png`, `registry/logos/centre-county-united-way-women-united.png`, `registry/logos/girls-on-the-run-mid-state-pa.svg`, `registry/logos/README.md`, `learnings/digests/2027-01-02-morning.md`, `learnings/digests/digests.md`, `learnings/what-shes-learning.md`, `learnings/method-learnings.md`, `learnings/campus/campus.md`, `log.md`.
+
+## [2027-01-02] scout | Browser follow-up and pre-commit checks for Erie and State College
+
+- Recorded 2 browser opens, each URL once, starting around 8:05am Alberta time (UTC-6): ATHENA Erie's robots.txt failed with ERR_SSL_VERSION_OR_CIPHER_MISMATCH and the Mercyhurst event page returned HTTP 403; kept both as leads in registry/candidates.md and updated its 2027-01-02 Terms flags row → [[2027-01-02-morning]].
+- Checked the EWF Education Session on 2027-02-10 in registry/candidate-details.md: no city is published for the event, so city remains omitted as schema/SCHEMA.md requires.
+- Checked the 7 MBA past speakers in registry/candidate-details.md against the people rules; kept them as the MBA's own public listing for a past event.
+- Updated learnings/digests/2027-01-02-morning.md and learnings/method-learnings.md with the browser results, counts and timing.
+- Files changed in this follow-up: `registry/candidates.md`, `learnings/digests/2027-01-02-morning.md`, `learnings/method-learnings.md`, `log.md`.

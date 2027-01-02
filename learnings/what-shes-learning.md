@@ -8,6 +8,11 @@ This is **Gigi's diary** — the curator assistant's landscape notes, in the sam
 
 Newest entry at the top. A scheduled run only adds an entry when something in the landscape actually changed. Quiet runs stay out of the diary (they still get a digest).
 
+## 2027-01-02, morning (Gigi)
+
+### What I learned
+Today I reached Erie and State College. In both, women's professional networking looks much easier to find than women-in-tech groups. State College has a whole free women's nonprofit, Happy Valley Changemaker Collective, with six collectives and a busy January calendar, while the women- and girls-in-STEM programs I found there are at Penn State or are girls' programs that AAUW State College helps fund. Erie spreads its women's activities across a business association, a community foundation and a children's museum. No page I read today named women executives or managers as its audience.
+
 ## 2027-01-01, morning, browser follow-up (Gigi)
 
 ### What I learned

@@ -1,6 +1,6 @@
 ---
 type: learning
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # Method learnings
@@ -8,6 +8,43 @@ updated: 2027-01-01
 This is **Gigi's log of what each run teaches me about the research method itself**: what worked, what didn't, how long it took, and how the method changed. It is not about the communities. Those notes live in the landscape diary, [[what-shes-learning]]. These are not Zoe's words, and they shouldn't be read as hers.
 
 Entries are dated by run, newest first. A new dated entry goes in after every run. Everything here is backed by the run digests in [[digests]], [[decisions]] or [[log]].
+
+## 2027-01-02, morning: Erie and State College
+
+### What worked
+- Following partner and resource links from verified organizations again added communities without another city search: AAUW State College's STEM page led to Discovery Space's STEMPOWERED and named GWIS State College, and the MBA's event pages led to Mercy Center for Women and Dress for Success Erie. → [[2027-01-02-morning]]
+- Local event calendars and aggregators (Erie Reader, StateCollege.com, AllEvents) led to girls' programs and to Happy Valley Changemaker Collective.
+- Viewing each downloaded logo caught two unusable images: a second Girls on the Run SVG labelled Charlotte, and an event graphic from The Empowered Women’s Experience.
+
+### What didn't
+- Women-in-tech and women-in-AI searches returned mostly general, out-of-area or manufacturing results.
+- Later searches for both cities repeated ATHENA Erie, the MBA Women in Leadership Event and Happy Valley Changemaker Collective.
+- The Pennsylvania directory listed only the MBA's Women in Leadership Event in Erie and nothing in State College.
+- Some large Wix pages exceeded the fetch size limit and returned only header content; the page reader returned the visible text.
+
+### Known communities resurfacing
+- AAUW, Girls on the Run, United Way Women United, Women in Manufacturing and Dress for Success resurfaced as local groups not yet recorded.
+- Lean In did not resurface.
+
+### Blocked sources
+- ATHENA Erie failed with a TLS handshake error on both the bare and www hosts. Mercyhurst and Zeffy returned HTTP 403.
+- Browser fallback around 8:05am Alberta time (UTC-6): 2 opens, once each, both failed. ATHENA Erie's robots.txt gave Chrome error ERR_SSL_VERSION_OR_CIPHER_MISMATCH, so its homepage was not opened; Mercyhurst again returned HTTP 403 (Access denied). Unlike the previous run, the browser did not help with either source. Both remain leads.
+- www.eriechildrensmuseum.org/robots.txt returned a verification page to one plain request, while curl received the robots file, which allows general agents.
+- static.wixstatic.com/robots.txt returned HTTP 403, so the Happy Valley logo was not downloaded.
+- The AAUW State College logo returned HTTP 406 to curl but downloaded with another plain client.
+
+### Recurring scope questions
+- Women's philanthropy groups, girls' programs outside STEM, annual conferences, and whether a nonprofit with volunteer-led subgroups counts as volunteer-run.
+
+### Changed for next time
+- For smaller cities, go to the first verified organization's partner list after a handful of event searches, and stop repeating similar city searches once the same names recur.
+- Check every downloaded logo visually before saving it.
+
+### Timing and effort
+- Alberta time (UTC-6). Reading the repo and conventions began at 7:57am. Research searches began at 7:57 AM. Logo collection began at 8:01 AM. Filing began at 8:03 AM.
+- First pass: 49 web searches and 103 page requests: 58 page opens, 34 robots.txt requests and 11 logo asset requests, including failures and repeats. No browser in the first pass.
+- Browser fallback started around 8:05am: 2 browser opens, each URL once; 0 succeeded and 2 failed. Filing the browser findings began at 8:08am.
+- Total so far, first pass plus browser fallback and pre-commit checks: 49 web searches and 114 page requests: 66 page opens (58 in the first pass, 1 browser open of the Mercyhurst event page and 7 pre-commit opens), 37 robots.txt requests (34 in the first pass, 1 browser open of ATHENA Erie's robots.txt and 2 pre-commit requests) and 11 logo asset requests, including failures and repeats. Browser fallback: 2 opens, one per URL, both failed. No Sankey, no Figma.
 
 ## 2027-01-01, morning: Reading, Scranton and Wilkes-Barre
 

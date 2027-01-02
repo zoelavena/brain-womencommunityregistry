@@ -26,6 +26,7 @@ Logo files for communities in this registry, collected from each community's own
 | AAUW Reading (PA) Branch | aauw-reading-pa-branch.png | https://reading-pa.aauw.net/files/2024/11/Reading-PA.png | 2027-01-01 |
 | AAUW Pasadena (CA) Branch — STEM Savvy | aauw-pasadena-ca-branch-stem-savvy.png | Provided by Zoe | 2026-12-30 |
 | AAUW Seattle Branch — Tech Trek | aauw-seattle-branch-tech-trek.png | Provided by Zoe (under 512 px wide, kept at her request) | 2026-12-30 |
+| AAUW State College Branch | aauw-state-college-branch.png | https://aauwstatecollege.org/wp-content/uploads/Branding_Logos/AAUW_SC_logo-1.png | 2027-01-02 |
 | ABWA Atlanta Area Council | abwa-atlanta-area-council.png | Provided by Zoe (American Business Women's Association logo; WebP converted to PNG without changing pixels) | 2026-12-30 |
 | ABWA Cities by the Bay Chapter | abwa-cities-by-the-bay-chapter.png | Provided by Zoe (American Business Women's Association logo; WebP converted to PNG without changing pixels) | 2026-12-30 |
 | ABWA Enterprising Women Networking SF Chapter | abwa-enterprising-women-networking-sf-chapter.png | https://enterprisingwomennetworking.com/wp-content/uploads/2025/09/logooriginal-.png | 2026-12-30 |
@@ -57,6 +58,7 @@ Logo files for communities in this registry, collected from each community's own
 | Castle Rock Chamber — Women of Influence | castle-rock-chamber-women-of-influence.png | https://castlerock.org/wp-content/uploads/2024/02/WOI_Rock_Logo-1.png | 2026-12-30 |
 | Center for Women & Enterprise (CWE) | center-for-women-and-enterprise-cwe.svg, center-for-women-and-enterprise-cwe-icon.svg | https://cweonline.org/images/logo.svg; icon: https://cweonline.org/images/icon-logo.svg | 2026-12-30 |
 | Center for Women's Entrepreneurship at Chatham University (CWE) | center-for-womens-entrepreneurship-at-chatham-university-cwe.png | https://images.squarespace-cdn.com/content/v1/67a00d2244a3075e7e6f4100/106f45eb-676a-4333-bb9a-7a54e64a96ad/CWE-WBC-20_rev_screen.png?format=1500w | 2026-12-30 |
+| Centre County United Way — Women United | centre-county-united-way-women-united.png | https://www.ccunitedway.org/sites/ccunitedway/files/JaNae%20Camp%20Pages/Logos/wu%20header%20refresh%20v2.png | 2027-01-02 |
 | Chic Geek | chic-geek.png, chic-geek-icon.png | https://images.squarespace-cdn.com/content/v1/5e5353135cbd1c32c5415f68/cfdf7cab-1667-432e-a784-a2de93b26f4f/Primary+Logo_White.png; icon: https://images.squarespace-cdn.com/content/v1/5e5353135cbd1c32c5415f68/1630781872838-GWIF99BSXK87TRBTUZK3/Chic+Geek+Brandmark+White | 2026-12-30 |
 | Cobb Women in Business | cobb-women-in-business.svg | https://cobbwomen.com/ (inline SVG) | 2026-12-30 |
 | Code Adventure | code-adventure.png | https://www.codeadventure.net/logo2.png | 2026-12-30 |
@@ -74,6 +76,7 @@ Logo files for communities in this registry, collected from each community's own
 | Eastside EntrepreneuHERs and SnoCo EntrepreneuHERs | eastside-entrepreneuhers-and-snoco-entrepreneuhers.png | https://images.squarespace-cdn.com/content/v1/6a4542a71f3afe0a68da86d2/d2b73499-2f74-451c-92e0-5f0b20560717/Untitled+design+%2812%29.png?format=1500w | 2026-12-30 |
 | EchoHer | echoher.png | https://echoher.org/assets/echoher-logo-B9QxPrA5.png | 2026-12-30 |
 | Entreprenista (Entreprenista League) | entreprenista-entreprenista-league.svg | https://www.entreprenista.com/ (inline SVG) | 2026-12-30 |
+| Erie Community Foundation — Erie Women’s Fund | erie-community-foundation-erie-womens-fund.png | https://eriecommunityfoundation.org/wp-content/uploads/2024/12/EWFlogoNEW_COLOR-WORDMARK.png | 2027-01-02 |
 | Executive Women of New Jersey (EWNJ) | executive-women-of-new-jersey-ewnj.png | https://www.ewnj.org/wp-content/uploads/2020/08/cropped-EWNJ-Logo.png | 2026-12-30 |
 | Female Founder Collective (FFC) | female-founder-collective-ffc.svg | https://femalefoundercollective.com/hubfs/logo-ffc.svg | 2026-12-30 |
 | Femme Alliance Network (FAN) | femme-alliance-network-fan.png | https://static.wixstatic.com/media/3ac143_7eda8a9f77124eabb79fd4195be09e67~mv2.webp | 2026-12-30 |
@@ -83,6 +86,7 @@ Logo files for communities in this registry, collected from each community's own
 | Girl Security | girl-security.svg | https://cdn.prod.website-files.com/689662923f19ee9b093f7eff/68d196d7435d5d5a1e4e19b8_logo-girlsecurity.svg | 2026-12-30 |
 | Girls on the Run Berks County | girls-on-the-run-berks-county.svg | https://d13ocxgzab8gux.cloudfront.net/common/Council-Icons/v2/Web-Logo-PA-2-355.svg | 2027-01-01 |
 | Girls on the Run Lehigh Valley & Pocono | girls-on-the-run-lehigh-valley-and-pocono.svg | https://gotrwebsite.s3.amazonaws.com/common/Council-Icons/v2/Web-Logo-PA-2-198.svg | 2027-01-01 |
+| Girls on the Run Mid State PA | girls-on-the-run-mid-state-pa.svg | https://d13ocxgzab8gux.cloudfront.net/common/Council-Icons/v2/Web-Logo-PA-2-315_2.svg | 2027-01-02 |
 | Golden Women in Business (GWiB) | golden-women-in-business-gwib.png | https://images.squarespace-cdn.com/content/v1/5f185fb37991f7203c0f9d3a/1595648544340-CU613G8ON94F5SMZZKU0/GWiB2020_Wide-LogoNOSlogan.png?format=1500w | 2026-12-30 |
 | Greater Reading Chamber Alliance — Women2Women (W2W) | greater-reading-chamber-alliance-women2women-w2w.png, greater-reading-chamber-alliance-women2women-w2w-icon.png | https://greaterreading.org/wp-content/uploads/2024/10/women2women_main_white.png and https://greaterreading.org/wp-content/uploads/2024/10/W2W-stamp.png (from https://greaterreading.org/media-kit/) | 2027-01-01 |
 | Hear Me Code (Washington, DC) | hear-me-code-washington-dc.png | https://hearmecode.com/images/hearmecode_logo.png | 2026-12-30 |

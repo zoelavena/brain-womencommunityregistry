@@ -51,6 +51,11 @@ Tertiary research has two parts. Student clubs and university programs for women
 
 - University of Scranton — Women’s Entrepreneurship Center (WEC), Scranton, Pennsylvania. Listed in Campus (tertiary) on [[candidates]].
 
+### Added in the 2027-01-02 morning learn run (State College)
+
+- Graduate Women in Science — GWIS State College, State College, Pennsylvania. Listed in Campus (tertiary) on [[candidates]].
+- Penn State — Women in Engineering Program, State College, Pennsylvania. Listed in Campus (tertiary) on [[candidates]].
+
 ## Volunteer-run groups (tertiary)
 
 Filed as records, not campus candidates, after Zoe's 2026-12-06 decision. See [[decisions]].

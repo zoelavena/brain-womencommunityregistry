@@ -29404,3 +29404,977 @@ city_ambassadors: []
 cohorts: []
 ```
 - **Note:** Information comes from the organizer's AllEvents page; no official website was found. The page lists no upcoming events.
+
+### Erie Community Foundation — Erie Women’s Fund
+- **Section:** United States (US)
+- **Checked:** 2027-01-02
+- **Source:** https://eriecommunityfoundation.org/community-impact/erie-womens-fund/ and https://eriecommunityfoundation.org/community-impact/erie-womens-fund/ewf-events/ and https://eriecommunityfoundation.org/community-impact/erie-womens-fund/membership-ewf/ and https://eriecommunityfoundation.org/event/ewf-coffee-connect-4/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: Platinum
+    kind: dues-tier
+    amount: 2500
+    period: year
+    includes: "annual membership gift; currency not stated"
+    basis: claimed
+  - name: Gold
+    kind: dues-tier
+    amount: 1000
+    period: year
+    includes: "annual membership gift; currency not stated"
+    basis: claimed
+  - name: Silver
+    kind: dues-tier
+    amount: 500
+    period: year
+    includes: "annual membership gift; currency not stated"
+    basis: claimed
+  - name: Bronze
+    kind: dues-tier
+    amount: 250
+    period: year
+    includes: "annual membership gift; currency not stated"
+    basis: claimed
+  - name: Platinum monthly
+    kind: dues-tier
+    amount: 209
+    period: month
+    includes: currency not stated
+    basis: claimed
+  - name: Gold monthly
+    kind: dues-tier
+    amount: 84
+    period: month
+    includes: currency not stated
+    basis: claimed
+  - name: Silver monthly
+    kind: dues-tier
+    amount: 42
+    period: month
+    includes: currency not stated
+    basis: claimed
+  - name: Bronze monthly
+    kind: dues-tier
+    amount: 21
+    period: month
+    includes: currency not stated
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: "Monthly contributions continue automatically unless changed or canceled; members can manage recurring gifts online through the Monthly Giving Guide. No notice window found."
+  free_trial: not-stated
+  expensable: not-stated
+access:
+  join_route: open
+offer_schedules:
+  - offer: Prospective Member Events
+    schedule:
+      frequency: irregular
+  - offer: Education Sessions
+    schedule:
+      frequency: irregular
+  - offer: Major Grant Reception & Summer Gathering
+    schedule:
+      frequency: annual
+  - offer: Women Driving Philanthropy
+    schedule:
+      frequency: annual
+  - offer: Annual Meeting
+    schedule:
+      frequency: annual
+  - offer: Furchak Ferko Grant Reception & Holiday Party
+    schedule:
+      frequency: annual
+events_12m:
+  count: 5
+  as_of: 2027-01-02
+  coverage: partial
+  events:
+    - date: 2027-01-14
+      title: EWF Coffee Connect
+      url: https://eriecommunityfoundation.org/event/ewf-coffee-connect-4/
+      city: Erie
+    - date: 2027-01-19
+      title: EWF Coffee Connect
+      url: https://eriecommunityfoundation.org/event/ewf-coffee-connect-5/
+      city: Erie
+    - date: 2027-01-26
+      title: EWF Coffee Connect
+      url: https://eriecommunityfoundation.org/event/ewf-coffee-connect-6/
+      city: Erie
+    - date: 2027-02-10
+      title: EWF Education Session
+      url: https://eriecommunityfoundation.org/event/ewf-education-session-2/
+    - date: 2027-02-23
+      title: EWF Coffee Connect
+      url: https://eriecommunityfoundation.org/event/ewf-coffee-connect-7/
+      city: Erie
+next_event:
+  date: 2027-01-14
+  title: EWF Coffee Connect
+  url: https://eriecommunityfoundation.org/event/ewf-coffee-connect-4/
+  city: Erie
+event_platforms:
+  - platform: own-site
+    url: https://eriecommunityfoundation.org/community-impact/erie-womens-fund/ewf-events/
+outcomes_claimed:
+  - claim: "Community claims: $1.4M+ total grants to nonprofits since 2007."
+    kind: funding
+    as_of: 2027-01-02
+    claimed_at: https://eriecommunityfoundation.org/community-impact/erie-womens-fund/
+socials:
+  - https://www.instagram.com/eriewomensfund/
+  - https://www.facebook.com/eriewomensfund
+  - https://www.linkedin.com/company/erie-womens-fund/
+```
+- **Note:** Prospective member events run 1–3 times a year; education sessions run 2–4 times a year. The foundation claims 190+ members giving annually.
+- **Note:** The January 25, 2027 start of the major grant application cycle was not counted as an event.
+- **Note:** To cancel the free Coffee Connect, the event page asks attendees to contact the listed organizer; no contact details are copied here.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-02):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Manufacturer & Business Association — Women in Leadership
+- **Section:** United States (US)
+- **Checked:** 2027-01-02
+- **Source:** https://mbausa.org/events/women-in-leadership/ and https://mbausa.org/training/women-in-leadership-training/ and https://mbausa.org/the-mba-to-host-7th-annual-women-in-leadership-event-on-march-26-at-bayfront-convention-center/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: Women in Leadership Event — Members
+    kind: event-ticket
+    amount: 65
+    period: per-event
+    includes: currency not stated
+    basis: claimed
+  - name: Women in Leadership Event — Nonmembers
+    kind: event-ticket
+    amount: 85
+    period: per-event
+    includes: currency not stated
+    basis: claimed
+  - name: Women in Leadership Training — members
+    kind: program-fee
+    amount: 240
+    period: per-event
+    includes: "includes lunch; currency not stated"
+    basis: claimed
+  - name: Women in Leadership Training — non-members
+    kind: program-fee
+    amount: 310
+    period: per-event
+    includes: "includes lunch; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: No published cancellation steps or notice window found on the pages read.
+  free_trial: not-stated
+  expensable: not-stated
+offer_schedules:
+  - offer: Women in Leadership Event
+    schedule:
+      frequency: annual
+  - offer: Women in Leadership Training
+    schedule:
+      frequency: irregular
+      session_length: "9am to 4pm"
+    program_structure:
+      pairing: group
+events_12m:
+  count: 2
+  as_of: 2027-01-02
+  coverage: partial
+  events:
+    - date: 2026-03-26
+      title: "7th Annual Women in Leadership Event"
+      url: https://mbausa.org/the-mba-to-host-7th-annual-women-in-leadership-event-on-march-26-at-bayfront-convention-center/
+      city: Erie
+    - date: 2027-03-23
+      title: "8th Annual Women in Leadership Event"
+      url: https://mbausa.org/events/women-in-leadership/
+      city: Erie
+next_event:
+  date: 2027-03-23
+  title: "8th Annual Women in Leadership Event"
+  url: https://mbausa.org/events/women-in-leadership/
+  city: Erie
+event_platforms:
+  - platform: own-site
+    url: https://mbausa.org/events/women-in-leadership/
+```
+- **Note:** The training is for professional women in any industry, including women currently in leadership roles and women who aim to step into them; no specific career-stage label was assigned.
+- **Note:** The MBA says the March 2026 event was sold out and would have more than 300 attendees.
+- **Note:** The 2026 speakers are listed in the MBA's 19 Mar 2026 pre-event press release; the same speaker lineup appears on the current Women in Leadership event page, whose top says details for 2027 are still to come.
+- **Note:** Social accounts on the pages belong to the Manufacturer & Business Association as a whole and were not recorded.
+```yaml
+past_speakers:
+  - name: Christy Uffelman, MHCS, BCC
+    company: EDGE Leadership
+    title: chief executive officer and founder
+    role: speaker
+    event_date: 2026-03-26
+    event_title: "7th Annual Women in Leadership Event"
+    source_url: https://mbausa.org/the-mba-to-host-7th-annual-women-in-leadership-event-on-march-26-at-bayfront-convention-center/
+    checked_date: 2027-01-02
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: Andrea Bierer
+    company: DBC Remodeling & Construction
+    title: marketing manager and co-owner
+    role: speaker
+    event_date: 2026-03-26
+    event_title: "7th Annual Women in Leadership Event"
+    source_url: https://mbausa.org/the-mba-to-host-7th-annual-women-in-leadership-event-on-march-26-at-bayfront-convention-center/
+    checked_date: 2027-01-02
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: Rachel Artise
+    company: Boss Up Inc.
+    title: entrepreneur, CEO and business coach
+    role: speaker
+    event_date: 2026-03-26
+    event_title: "7th Annual Women in Leadership Event"
+    source_url: https://mbausa.org/the-mba-to-host-7th-annual-women-in-leadership-event-on-march-26-at-bayfront-convention-center/
+    checked_date: 2027-01-02
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: Christine Blashock, Esq.
+    company: Erie Insurance
+    title: chief diversity and community development officer
+    role: speaker
+    event_date: 2026-03-26
+    event_title: "7th Annual Women in Leadership Event"
+    source_url: https://mbausa.org/the-mba-to-host-7th-annual-women-in-leadership-event-on-march-26-at-bayfront-convention-center/
+    checked_date: 2027-01-02
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: Janel Bonsell
+    company: Schaffner Knight Minnaugh CPAs
+    title: partner
+    role: speaker
+    event_date: 2026-03-26
+    event_title: "7th Annual Women in Leadership Event"
+    source_url: https://mbausa.org/the-mba-to-host-7th-annual-women-in-leadership-event-on-march-26-at-bayfront-convention-center/
+    checked_date: 2027-01-02
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: Amy Bridger, Ed.D.
+    company: Penn State Behrend
+    title: assistant dean and senior director of Innovation and Corporate Strategy
+    role: speaker
+    event_date: 2026-03-26
+    event_title: "7th Annual Women in Leadership Event"
+    source_url: https://mbausa.org/the-mba-to-host-7th-annual-women-in-leadership-event-on-march-26-at-bayfront-convention-center/
+    checked_date: 2027-01-02
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: Elisabeth Smith
+    company: Acutec Precision Aerospace
+    title: president and CEO
+    role: speaker
+    event_date: 2026-03-26
+    event_title: "7th Annual Women in Leadership Event"
+    source_url: https://mbausa.org/the-mba-to-host-7th-annual-women-in-leadership-event-on-march-26-at-bayfront-convention-center/
+    checked_date: 2027-01-02
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-02):** First-touch check of the community's own pages. Recorded 7 past speakers or moderators. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### expERIEnce Children’s Museum — Girl Scout Workshops
+- **Section:** United States (US)
+- **Checked:** 2027-01-02
+- **Source:** https://www.eriechildrensmuseum.org/gs-workshop/ and https://www.eriechildrensmuseum.org/terms/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: Girl Scout Workshops — Girl Scout
+    kind: event-ticket
+    amount: 13
+    period: per-event
+    includes: "includes museum admission after the workshop; official badges not included; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: non-refundable
+  refund_note: "All sales are final; no coupons or discounted admission accepted."
+  free_trial: not-stated
+  expensable: not-stated
+career_stages:
+  - student
+top_career_stage: student
+access:
+  join_route: open
+offer_schedules:
+  - offer: Girl Scout Workshops
+    schedule:
+      frequency: monthly
+      session_length: "60 minutes"
+    program_structure:
+      pairing: group
+events_12m:
+  count: 6
+  as_of: 2027-01-02
+  coverage: partial
+  events:
+    - date: 2027-01-23
+      title: "Mechanical Engineering: Fling Flyer Badge"
+      url: https://www.eriechildrensmuseum.org/gs-workshop/
+      city: Erie
+    - date: 2027-02-27
+      title: "Mechanical Engineering: Leap Bot Badge"
+      url: https://www.eriechildrensmuseum.org/gs-workshop/
+      city: Erie
+    - date: 2027-03-20
+      title: "Mechanical Engineering: Race Car Badge"
+      url: https://www.eriechildrensmuseum.org/gs-workshop/
+      city: Erie
+    - date: 2027-04-24
+      title: "Mechanical Engineering: Balloon Car Badge"
+      url: https://www.eriechildrensmuseum.org/gs-workshop/
+      city: Erie
+    - date: 2027-05-22
+      title: "Mechanical Engineering: Crane Badge"
+      url: https://www.eriechildrensmuseum.org/gs-workshop/
+      city: Erie
+    - date: 2027-06-12
+      title: "Mechanical Engineering: Paddle Boat Badge"
+      url: https://www.eriechildrensmuseum.org/gs-workshop/
+      city: Erie
+next_event:
+  date: 2027-01-23
+  title: "Mechanical Engineering: Fling Flyer Badge"
+  url: https://www.eriechildrensmuseum.org/gs-workshop/
+  city: Erie
+event_platforms:
+  - platform: own-site
+    url: https://www.eriechildrensmuseum.org/gs-workshop/
+  - platform: Roller
+    url: https://ecom.roller.app/experiencechildrensmuseum/experiencechildrensmuseumcheckout/en-us/product/2081629?date=2027-01-23
+```
+- **Note:** The page describes a 60-minute educator-led workshop and also gives an overall time of 6:00–8:00 PM.
+- **Note:** The Race Car Badge workshop is listed for March 20, 2027, but its Roller registration link carries the date 2027-03-27. The date shown on the page was recorded.
+- **Note:** Social accounts on the pages belong to expERIEnce Children’s Museum as a whole and were not recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-02):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Happy Valley Changemaker Collective
+- **Section:** United States (US)
+- **Checked:** 2027-01-02
+- **Source:** https://www.hvchangemakers.com/ and https://www.hvchangemakers.com/events and https://www.hvchangemakers.com/entrepreneurship and https://www.hvchangemakers.com/team and https://www.hvchangemakers.com/event-details/a-toast-to-becoming-2027-01-05-12-00 (official-site, verified_by: assistant)
+```yaml
+cost_model: freemium
+price_notes: "Joining a collective is free; some events are ticketed, and ticket prices were not shown on the pages read."
+career_stages:
+  - founder
+access:
+  join_route: open
+offer_schedules:
+  - offer: WEAM — Women's Entrepreneurship & Mentorship
+    schedule:
+      frequency: monthly
+    program_structure:
+      pairing: group
+      meeting_frequency: monthly
+  - offer: WINGS — Women's Networking Group
+    schedule:
+      frequency: monthly
+    program_structure:
+      pairing: group
+      meeting_frequency: monthly
+  - offer: Lifestyle & Community Monthly Meet-Up
+    schedule:
+      frequency: monthly
+events_12m:
+  count: 12
+  as_of: 2027-01-02
+  coverage: partial
+  events:
+    - date: 2027-01-05
+      title: A Toast to Becoming
+      url: https://www.hvchangemakers.com/event-details/a-toast-to-becoming-2027-01-05-12-00
+      city: State College
+    - date: 2027-01-06
+      title: Lifestyle & Community Monthly Meet-Up
+      url: https://www.hvchangemakers.com/event-details/lifestyle-community-monthly-meet-up-2027-01-06-17-30
+    - date: 2027-01-08
+      title: Coffee Chats
+      url: https://www.hvchangemakers.com/event-details/coffee-chats-2027-01-08-10-00
+    - date: 2027-01-10
+      title: "StrongHER Together: Kickoff"
+      url: https://www.hvchangemakers.com/event-details/strongher-together-kickoff
+    - date: 2027-01-12
+      title: "Taxes Untangled: A Live Q&A"
+      url: https://www.hvchangemakers.com/event-details/taxes-untangled-a-live-q-a
+      city: State College
+    - date: 2027-01-13
+      title: "Table Talks: Resources for Micro Nonprofits"
+      url: https://www.hvchangemakers.com/event-details/table-talks-resources-for-micro-nonprofits
+      city: State College
+    - date: 2027-01-14
+      title: "She Who Rises: StrongHER Together, Lift & Learn (January 14)"
+      url: https://www.hvchangemakers.com/event-details/she-who-rises-strongher-together-lift-learn-january-14
+    - date: 2027-01-17
+      title: "Creation & Expression 2027 Planning Gathering!"
+      url: https://www.hvchangemakers.com/event-details/creation-expression-2027-planning-gathering
+    - date: 2027-01-19
+      title: "Let's Get Growing!"
+      url: https://www.hvchangemakers.com/event-details/lets-get-growing-2027-01-19-18-00
+    - date: 2027-01-20
+      title: "Taxes Untangled: A Live Q&A"
+      url: https://www.hvchangemakers.com/event-details/taxes-untangled-a-live-q-a-1
+      city: State College
+    - date: 2027-01-27
+      title: "Clocked Out: Work, Wealth & Real Conversations"
+      url: https://www.hvchangemakers.com/event-details/clocked-out-work-wealth-real-conversations-2027-01-27-16-30
+    - date: 2027-01-30
+      title: "Begin Within: The Well Within Retreat"
+      url: https://www.hvchangemakers.com/event-details/begin-within-the-well-within-retreat
+next_event:
+  date: 2027-01-05
+  title: A Toast to Becoming
+  url: https://www.hvchangemakers.com/event-details/a-toast-to-becoming-2027-01-05-12-00
+  city: State College
+event_platforms:
+  - platform: own-site
+    url: https://www.hvchangemakers.com/events
+socials:
+  - https://www.instagram.com/hvchangemakers/
+  - https://www.facebook.com/groups/hvchangemakers/
+  - https://www.linkedin.com/company/hvchangemakers
+```
+- **Note:** Entrepreneurship Collective supports women founders, leaders, and innovators at every stage of their entrepreneurial journey.
+- **Note:** Only the January events listed in the events list were counted; the calendar also shows early February events.
+- **Note:** Team members and collective leaders are listed as organizers, not as coaches, mentors or ambassadors, so they were not recorded as people.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-02):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### AAUW State College Branch
+- **Section:** United States (US)
+- **Checked:** 2027-01-02
+- **Source:** https://aauwstatecollege.org/ and https://aauwstatecollege.org/join-aauw/ and https://aauwstatecollege.org/psu-forum-lectureship/ and https://aauwstatecollege.org/stem-mini-grants/ and https://aauwstatecollege.org/event-calendar/ and https://aauwstatecollege.org/branch-bulletin-archive/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: Annual Membership
+    kind: dues-tier
+    amount: 96
+    period: year
+    includes: "$76 national, $12 Pennsylvania, $8 State College; currency not stated"
+    basis: claimed
+  - name: Life Membership
+    kind: dues-tier
+    amount: 1480
+    period: one-time
+    includes: "state and local dues of $20/year continue; currency not stated"
+    basis: claimed
+  - name: Student Membership — AAUW College/University Partners
+    kind: dues-tier
+    amount: 0
+    period: year
+    includes: "including Penn State; currency not stated"
+    basis: claimed
+  - name: Student Membership — other schools
+    kind: dues-tier
+    amount: 18.81
+    period: year
+    includes: currency not stated
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: No published cancellation steps or notice window found on the pages read.
+  free_trial: not-stated
+  expensable: not-stated
+access:
+  join_route: open
+  selective: not-applicable
+offer_schedules:
+  - offer: Used Book Sale
+    schedule:
+      frequency: annual
+  - offer: AAUW State College Centennial Lectureship
+    schedule:
+      frequency: annual
+  - offer: STEM Mini-Grant Program
+    schedule:
+      frequency: on-demand
+    program_structure:
+      intake: Proposals are accepted on a rolling basis.
+events_12m:
+  count: 0
+  as_of: 2027-01-02
+  coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://aauwstatecollege.org/event-calendar/
+  - platform: Google Calendar
+    url: https://calendar.google.com/calendar/u/0?cid=Y182ZjYwNDRmNWU5MThmODRkMTQ1ZWZjNTBjZjM1YzFiYjdkYTVkZGQ4M2EyYTVlZjM1NDc4ZGRlNzRmZjhiMGYxQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
+socials:
+  - https://www.facebook.com/AAUWStateCollege
+  - https://www.instagram.com/aauw_statecollege
+  - https://www.youtube.com/@AAUWStateCollege
+  - https://www.facebook.com/AAUWSCBookSale
+  - https://www.instagram.com/aauwscbooksale
+```
+- **Note:** The branch publishes monthly newsletters; the latest listed is December 7, 2026. Its event calendar embeds Google Calendar, which was not opened.
+- **Note:** Two social accounts belong to the branch's Used Book Sale and are linked from the branch homepage.
+```yaml
+past_speakers:
+  - name: Caroline Fitzgerald
+    company: GOALS
+    title: Founder and CEO
+    role: speaker
+    event_date: 2025-10-13
+    event_title: AAUW State College Centennial Lectureship
+    source_url: https://aauwstatecollege.org/psu-forum-lectureship/
+    checked_date: 2027-01-02
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: Susan Robinson
+    role: speaker
+    event_date: 2024-10-07
+    event_title: AAUW State College Centennial Lectureship
+    source_url: https://aauwstatecollege.org/psu-forum-lectureship/
+    checked_date: 2027-01-02
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: Lisa Salters
+    company: ESPN
+    title: Emmy-winning sports reporter
+    role: speaker
+    event_date: 2024-03-29
+    event_title: AAUW State College Centennial Lectureship
+    source_url: https://aauwstatecollege.org/psu-forum-lectureship/
+    checked_date: 2027-01-02
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: Dr. Na’ilah Nasir
+    company: Spencer Foundation
+    title: President
+    role: speaker
+    event_date: 2022-12-01
+    event_title: AAUW State College Centennial Lectureship
+    source_url: https://aauwstatecollege.org/psu-forum-lectureship/
+    checked_date: 2027-01-02
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: Jessica Weiner
+    company: Talk to Jess, LLC
+    title: CEO
+    role: speaker
+    event_date: 2019-10-15
+    event_title: AAUW State College Centennial Lectureship
+    source_url: https://aauwstatecollege.org/psu-forum-lectureship/
+    checked_date: 2027-01-02
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+  - name: Dr. Amy Goldberg
+    company: Lewis Katz School of Medicine at Temple University
+    title: Professor and Chair of the Department of Surgery
+    role: speaker
+    event_date: 2019-04-16
+    event_title: AAUW State College Centennial Lectureship
+    source_url: https://aauwstatecollege.org/psu-forum-lectureship/
+    checked_date: 2027-01-02
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-02):** First-touch check of the community's own pages. Recorded 6 past speakers or moderators. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Girls on the Run Mid State PA
+- **Section:** United States (US)
+- **Checked:** 2027-01-02
+- **Source:** https://www.gotrmidstatepa.org/ and https://www.gotrmidstatepa.org/3rd-5th-grade-program-details and https://www.gotrmidstatepa.org/5k-state-college and https://www.gotrmidstatepa.org/programs (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: Full-Price Registration
+    kind: program-fee
+    amount: 175
+    period: per-event
+    includes: "annual household income $75,000 and above; currency not stated"
+    basis: claimed
+  - name: "Sliding-scale registration — $65,000–$74,999"
+    kind: program-fee
+    amount: 150
+    period: per-event
+    includes: currency not stated
+    basis: claimed
+  - name: "Sliding-scale registration — $50,000–$64,999"
+    kind: program-fee
+    amount: 100
+    period: per-event
+    includes: currency not stated
+    basis: claimed
+  - name: "Sliding-scale registration — $35,000–$49,999"
+    kind: program-fee
+    amount: 75
+    period: per-event
+    includes: currency not stated
+    basis: claimed
+  - name: "Sliding-scale registration — $25,000–$34,999"
+    kind: program-fee
+    amount: 50
+    period: per-event
+    includes: currency not stated
+    basis: claimed
+  - name: "Sliding-scale registration — lower than $25,000"
+    kind: program-fee
+    amount: 10
+    period: per-event
+    includes: currency not stated
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: No published cancellation steps or notice window found on the pages read.
+  free_trial: not-stated
+  expensable: not-stated
+career_stages:
+  - student
+top_career_stage: student
+access:
+  join_route: application
+  selective: selective
+  capacity: 15
+  waitlist: sometimes
+offer_schedules:
+  - offer: Girls on the Run (3rd–5th grades)
+    schedule:
+      frequency: cohort-based
+      session_length: "90 minutes"
+    program_structure:
+      intake: "Spring 2027 Season registration is open from January 20-February 1; Centre County practices begin week of March 1"
+      cohort_size: 15
+      pairing: group
+events_12m:
+  count: 5
+  as_of: 2027-01-02
+  coverage: partial
+  events:
+    - date: 2026-11-14
+      title: Centre County 5K
+      url: https://www.gotrmidstatepa.org/5k-state-college
+      city: State College
+    - date: 2027-04-25
+      title: York College 5K
+      url: https://www.gotrmidstatepa.org/3rd-5th-grade-program-details
+    - date: 2027-05-01
+      title: Centre County 5K (site based)
+      url: https://www.gotrmidstatepa.org/3rd-5th-grade-program-details
+    - date: 2027-05-01
+      title: Lewisburg 5K
+      url: https://www.gotrmidstatepa.org/3rd-5th-grade-program-details
+      city: Lewisburg
+    - date: 2027-05-02
+      title: Harrisburg 5K
+      url: https://www.gotrmidstatepa.org/3rd-5th-grade-program-details
+      city: Harrisburg
+next_event:
+  date: 2027-04-25
+  title: York College 5K
+  url: https://www.gotrmidstatepa.org/3rd-5th-grade-program-details
+event_platforms:
+  - platform: own-site
+    url: https://www.gotrmidstatepa.org/5k-state-college
+  - platform: Pinwheel
+    url: https://www.pinwheel.us/register/index/gotrmidstatepa-fall-26-5k-reg
+outcomes_claimed:
+  - claim: "Community claims: Over 25,800 girls served throughout the Mid State since 2011."
+    kind: other
+    as_of: 2027-01-02
+    claimed_at: https://www.gotrmidstatepa.org/
+socials:
+  - https://www.instagram.com/girlsontherunmidstatepa/
+  - https://www.linkedin.com/company/gotrmidstatepa/
+  - https://www.facebook.com/Girlsontherunmidstatepa/
+```
+- **Note:** Capacity and cohort size refer to a maximum of 15 registered participants per team. Teams under capacity can fill after the lottery on a first-come, first-served basis.
+- **Note:** The page describes 17 ninety-minute sessions in one place and an 8-week, 16-lesson program in its camp FAQ.
+- **Note:** For the November 2026 Centre County 5K, public online registration opened at $30 and day-of registration was $35; program participants were already registered.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts:
+  - name: SPRING 2027 Season
+    kind: program
+    opens_date: 2027-01-20
+    closes_date: 2027-02-01
+    dates_note: "Centre County, Central PA and Capital Area practices begin week of March 1; registration reopens February 2 for teams with open spots"
+    cycle_status: announced
+    source_url: https://www.gotrmidstatepa.org/3rd-5th-grade-program-details
+    checked_date: 2027-01-02
+    basis: community_page
+    listing_status: listed
+    collected_by: gigi
+```
+- **People and cohorts (2027-01-02):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Centre County United Way — Women United
+- **Section:** United States (US)
+- **Checked:** 2027-01-02
+- **Source:** https://www.ccunitedway.org/women-united and https://www.ccunitedway.org/women-united-membership and https://www.ccunitedway.org/women-united-events (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: Novice
+    kind: dues-tier
+    amount: 250
+    includes: "annual grant review meeting and invitations to all WU events; period and currency not stated"
+    basis: claimed
+  - name: Builder
+    kind: dues-tier
+    amount: 500
+    includes: "annual grant review meeting, invitations to all events and discounted member pricing; period and currency not stated"
+    basis: claimed
+  - name: Connector
+    kind: dues-tier
+    amount: 1000
+    includes: "annual grant review meeting, invitations, discounted pricing and free admission to 1 event; period and currency not stated"
+    basis: claimed
+  - name: Partner
+    kind: dues-tier
+    amount: 2500
+    includes: "annual grant review meeting, invitations and free admission to all WU events; period and currency not stated"
+    basis: claimed
+cost_terms:
+  refund: not-stated
+  refund_note: No published cancellation steps or notice window found on the pages read.
+  free_trial: not-stated
+  expensable: not-stated
+access:
+  join_route: open
+offer_schedules:
+  - offer: Women United meetings
+    schedule:
+      frequency: irregular
+  - offer: Women United grants
+    schedule:
+      frequency: annual
+events_12m:
+  count: 1
+  as_of: 2027-01-02
+  coverage: partial
+  events:
+    - date: 2026-06-17
+      title: Women United Afterhours at the State College Food Bank
+      url: https://www.ccunitedway.org/women-united-events
+event_platforms:
+  - platform: own-site
+    url: https://www.ccunitedway.org/women-united-events
+outcomes_claimed:
+  - claim: "Community claims: Women United grants total awarded to date $199,938."
+    kind: funding
+    as_of: 2027-01-02
+    claimed_at: https://www.ccunitedway.org/women-united
+```
+- **Note:** The membership page does not state the period for its giving levels.
+- **Note:** Social accounts on the pages belong to Centre County United Way as a whole and were not recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-02):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### The Empowered Women’s Experience
+- **Section:** United States (US)
+- **Checked:** 2027-01-02
+- **Source:** https://www.ewesc.com/ and https://www.ewesc.com/events.html and https://www.ewesc.com/about.html and https://www.ewesc.com/faq.html (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: What's Next 2026 — Early Bird
+    kind: event-ticket
+    amount: 95
+    period: per-event
+    includes: "through March 13, 2026; currency not stated"
+    basis: claimed
+  - name: What's Next 2026 — Regular Pricing
+    kind: event-ticket
+    amount: 115
+    period: per-event
+    includes: "March 14–31, 2026; currency not stated"
+    basis: claimed
+  - name: What's Next 2026 — I Really Want to Go Pricing
+    kind: event-ticket
+    amount: 135
+    period: per-event
+    includes: "April 15–22, 2026; currency not stated"
+    basis: claimed
+cost_terms:
+  refund: non-refundable
+  refund_note: All ticket sales for the 2026 What's Next event are final.
+  free_trial: not-stated
+  expensable: not-stated
+access:
+  join_route: open
+offer_schedules:
+  - offer: Annual event
+    schedule:
+      frequency: annual
+      session_length: day-long
+events_12m:
+  count: 0
+  as_of: 2027-01-02
+  coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://www.ewesc.com/events.html
+socials:
+  - https://www.facebook.com/pg/ewestatecollege/about/
+cost_model: freemium
+```
+- **Note:** The membership price period is not stated; membership is free.
+- **Note:** The official FAQ dates ticket sales to 2026 but does not state the date of the event itself, so no dated event was added from official pages. AllEvents listed the retreat on 22 Apr 2026.
+- **Note:** The homepage's Twitter, Instagram and LinkedIn links are generic platform pages, not the community's accounts, and were not recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-02):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Discovery Space — STEMPOWERED
+- **Section:** United States (US)
+- **Checked:** 2027-01-02
+- **Source:** https://discoveryspace.org/project/stempowered/ (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: STEMPOWERED
+    kind: program-fee
+    amount: 0
+    period: per-event
+    includes: "transportation provided; currency not stated"
+    basis: claimed
+career_stages:
+  - student
+top_career_stage: student
+access:
+  join_route: not-stated
+  capacity: 20
+offer_schedules:
+  - offer: STEMPOWERED
+    schedule:
+      frequency: not-stated
+    program_structure:
+      pairing: group
+events_12m:
+  count: 0
+  as_of: 2027-01-02
+  coverage: not-visible
+event_platforms:
+  - platform: Roller
+    url: https://ecom.roller.app/discoveryspaceofcentralpennsylvania/middleschool/en-us/home
+```
+- **Note:** Social accounts on the pages belong to Discovery Space as a whole and were not recorded.
+- **Note:** Registration is linked through Roller; the page says program information is distributed through the school.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-02):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Graduate Women in Science — GWIS State College
+- **Section:** Campus (tertiary)
+- **Checked:** 2027-01-02
+- **Source:** https://sites.psu.edu/gwisstatecollege/ and https://sites.psu.edu/gwisstatecollege/membership/ (official-site, verified_by: assistant)
+```yaml
+career_stages:
+  - student
+top_career_stage: student
+access:
+  join_route: open
+offer_schedules:
+  - offer: Meetings
+    schedule:
+      frequency: monthly
+  - offer: Empower Conference
+    schedule:
+      frequency: annual
+events_12m:
+  count: 0
+  as_of: 2027-01-02
+  coverage: not-visible
+event_platforms:
+  - platform: own-site
+    url: https://sites.psu.edu/gwisstatecollege/calendar/
+socials:
+  - https://www.facebook.com/groups/19962351131/
+  - https://twitter.com/GWIS_PSU
+```
+- **Note:** Penn State's Huck Institutes page lists Empower '26 on 7 Feb 2026 at University Park; the chapter's own pages read did not show a dated event, so no dated event was added here.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-02):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
+
+### Penn State — Women in Engineering Program
+- **Section:** Campus (tertiary)
+- **Checked:** 2027-01-02
+- **Source:** https://inclusion.engr.psu.edu/student-programs/women-in-engineering-program/index.aspx (official-site, verified_by: assistant)
+```yaml
+price_tiers:
+  - name: WEP Wednesdays dinner
+    kind: event-ticket
+    amount: 0
+    period: per-event
+    includes: "free dinner with RSVP; currency not stated"
+    basis: claimed
+career_stages:
+  - student
+top_career_stage: student
+offer_schedules:
+  - offer: WEP Wednesdays
+    schedule:
+      frequency: irregular
+  - offer: Graduate Women Networking Luncheons
+    schedule:
+      frequency: monthly
+events_12m:
+  count: 0
+  as_of: 2027-01-02
+  coverage: not-visible
+```
+- **Note:** WEP Wednesdays are held every two to three weeks throughout the academic year.
+- **Note:** Social accounts on the page belong to Penn State Engineering as a whole and were not recorded.
+```yaml
+past_speakers: []
+coaches_mentors: []
+city_ambassadors: []
+cohorts: []
+```
+- **People and cohorts (2027-01-02):** First-touch check of the community's own pages. No qualifying speakers, moderators, coaches, mentors or ambassadors found; those lists are empty. Candidates have no registry ID yet, so these entries have no `entry_id`.
